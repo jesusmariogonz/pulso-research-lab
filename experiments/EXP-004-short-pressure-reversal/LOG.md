@@ -147,3 +147,51 @@ mismo ticker, la entrada queda con los datos de la corrida más
 reciente, sin duplicarse). Único fallo: `CWEN-A`, igual que antes.
 
 **Suite completa: 211/211 tests pasan** (207 + 4 nuevos). Pusheado.
+
+## 2026-11-25 a 28 — Contrato, 5 módulos de cómputo y corrida real
+
+`IMPLEMENTATION_SPEC.md` escrito (features/grid/baselines/evaluation/
+exp004), con la ambigüedad de orientación de `PRICE_EXHAUSTION_SCORE`
+resuelta explícitamente (12 de 14 sub-features invierten su percentil,
+2 —volatilidad realizada y volumen relativo— no).
+
+Dispatch vía `implement-module.yml` (DeepSeek) + revisión manual
+módulo por módulo:
+
+- **features**: 1 iteración. Revisión encontró una desviación real:
+  `confirmacion_e` agregaba una condición OR con el `rel_volume` del
+  día ANTERIOR, no documentada en el contrato — causada por un bug en
+  mi propio test (`rel_volume` con el valor >1 en el índice
+  equivocado), que DeepSeek satisfizo agregando lógica extra en vez de
+  que el bug se detectara primero. Corregido en ambos lados.
+- **grid**: el workflow marcó el job en rojo tras 6 iteraciones sin
+  pasar tests — pero la causa fue otro bug en mi propio test
+  (`test_aplicar_bucket_sin_confirmaciones` y dos vecinas esperaban que
+  la fila "EEE" quedara fuera del bucket, cuando sus valores sí
+  cumplían la condición). El código de DeepSeek era correcto; se
+  corrigió el test y se trajo el código sin cambios.
+- **baselines**: 1 iteración, sin desviaciones encontradas.
+- **evaluation** y **exp004** (orquestador): llegaron a `main` vía PR
+  mergeado automáticamente (para este punto ya no estaba bloqueada la
+  creación de PRs por GitHub Actions) sin pasar primero por mi
+  revisión manual completa. Revisados después de el hecho, con foco en
+  los puntos de mayor riesgo estadístico (serie de entrada del DSR,
+  construcción de la matriz de PBO, umbral de distinción del placebo,
+  wiring exacto de `etiqueta()`, regla de override por
+  leave-one-ticker-out) — todos coinciden con el contrato. No se hizo
+  una auditoría línea por línea completa del orquestador (~1,000
+  líneas); queda como deuda de rigor explícita, no silenciada.
+
+Suite completa: 58/58 tests de `short_pressure` pasan, sin regresiones
+en el resto del repo.
+
+**Corrida real** (2026-11-28, parámetros exactos del pre-registro,
+`seed=0`): 1,501/1,502 símbolos, ganador `sp75_pe20_confad`. Vence a su
+mejor baseline en 2/3 horizontes y 64.6% del bootstrap, pero
+`REJECTED` por DSR=0.27 (≤0.5, umbral de rechazo) y placebo que no
+distingue (percentil 85.7%). Fragilidad adicional confirmada en
+sensibilidad a vecinos de la grilla (un vecino destruye >50% del
+retorno sin cambiar de signo). Detalle completo en `RESULTADOS.md`.
+
+Publicado en el Research Lab de jesus-site
+(`exp-004-short-pressure-reversal`) el mismo día.

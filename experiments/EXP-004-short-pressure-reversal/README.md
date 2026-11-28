@@ -1,9 +1,13 @@
 # EXP-004 · Short Pressure Reversal — espacio del experimento
 
 Índice único de todo lo que existe sobre este experimento. **Estado:
-`EXPERIMENTAL`** (pre-registrado y bloqueado; infraestructura de datos
-ya construida y corrida — ver abajo; los módulos de cómputo
-[features/grid/baselines/evaluation/orquestador] todavía no empiezan).
+`REJECTED`** (corrida real completa, 2026-11-28, sobre 1,501 símbolos
+del S&P 1500, 2019–2026 — ver [RESULTADOS.md](RESULTADOS.md)). Vence a
+su mejor baseline en 2 de 3 horizontes y en 64.6% del bootstrap, pero el
+Deflated Sharpe Ratio (0.27, corregido por las 140 variantes probadas)
+y el placebo contra 1,000 carteras aleatorias (percentil 85.7%) no
+pasan la barra pre-registrada. Publicado en
+[jgonzalez.app](https://jgonzalez.app/pulso-mercado/research/exp-004-short-pressure-reversal).
 
 ## Qué investiga
 
@@ -20,6 +24,8 @@ y se deja que los datos decidan.
 | Archivo | Qué es |
 |---|---|
 | `PREREGISTRATION.md` | Pre-registro (v1, LOCKED 2026-11-20 antes de ver datos reales): universo (S&P 1500 actual), features, grilla de 140 variantes, split discovery/validation/locked test, 6 baselines, criterios de etiqueta. |
+| `IMPLEMENTATION_SPEC.md` | Contrato de implementación por módulo (lo que DeepSeek debe cumplir) de features/grid/baselines/evaluation/orquestador. |
+| `RESULTADOS.md` | Resultado de la corrida real sobre datos reales — veredicto `REJECTED` y todas las métricas de robustez. |
 | `LOG.md` | Bitácora cronológica: decisiones, errores, correcciones. |
 
 ## Infraestructura de datos (construida y corrida el 2026-11-21)
@@ -34,12 +40,23 @@ criterio que `build.py` existente). Descarga real completa
 precios (vía `build.py` reusado sin modificar). Detalle completo,
 incluido un bug real de parseo encontrado y corregido, en `LOG.md`.
 
-## Por qué no hay IMPLEMENTATION_SPEC.md ni resultados todavía
+## Módulos de cómputo (implementados y revisados, 2026-11-25 a 28)
 
-Falta escribir el contrato de implementación para DeepSeek (como se
-hizo en EXP-001/EXP-002) de los módulos de cómputo (features de short
-pressure/price exhaustion/reversal confirmation, grid de 140
-variantes, baselines, evaluation con DSR/PBO/placebo, orquestador).
+Los 5 módulos (`features`, `grid`, `baselines`, `evaluation`,
+`exp004`) se escribieron vía DeepSeek a partir de
+`IMPLEMENTATION_SPEC.md`, con contrato + tests humanos por módulo
+(mismo patrón que EXP-001/EXP-002/EXP-005). La revisión manual
+encontró y corrigió desviaciones reales del contrato en `features`
+(una condición extra no especificada en `confirmacion_e`, originada por
+un bug en mi propio test) y confirmó `grid`/`baselines` sin
+desviaciones. `evaluation` y el orquestador `exp004` llegaron a `main`
+vía PR mergeado automáticamente (bloqueo de creación de PRs por
+GitHub Actions ya resuelto para ese momento) sin pasar primero por
+revisión manual completa; se revisaron después, enfocado en los puntos
+de mayor riesgo (fuente de la serie para DSR, construcción de PBO,
+umbral del placebo, wiring de `etiqueta()`), sin encontrar
+desviaciones — no es una auditoría línea por línea completa de las
+~1,000 líneas del orquestador. Detalle completo en `LOG.md`.
 
 ## Datos verificados antes de pre-registrar (no de memoria)
 
