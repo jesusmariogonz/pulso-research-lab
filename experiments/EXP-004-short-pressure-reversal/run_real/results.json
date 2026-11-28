@@ -1,0 +1,286 @@
+{
+  "comparacion_bootstrap_vs_mejor_baseline": {
+    "alpha": 0.05,
+    "frac_supera_baseline": 0.6461,
+    "ic_inferior": -0.020850278983079767,
+    "ic_superior": 0.04423613652313577,
+    "media_baseline": 0.021957418090399774,
+    "media_bucket": 0.03865623349935798,
+    "media_diferencia": 0.007697427224763783,
+    "n_replicas": 10000
+  },
+  "concentracion": {
+    "frac_max_ticker": 0.09523809523809523,
+    "ticker_max": "AMPH"
+  },
+  "dsr": 0.2657213268591242,
+  "experiment": "EXP-004",
+  "fechas_t0": {
+    "discovery": 99,
+    "locked": 58,
+    "total": 195,
+    "validation": 38
+  },
+  "label": "REJECTED",
+  "leave_one_ticker_out": {
+    "detalle": {
+      "AMPH": {
+        "media_sin_ticker": 0.03556833277308598,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "CHRD": {
+        "media_sin_ticker": 0.023795549238988762,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "CRI": {
+        "media_sin_ticker": 0.0232364371661747,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "CYTK": {
+        "media_sin_ticker": 0.023755601318003132,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "EYE": {
+        "media_sin_ticker": 0.022317768375202746,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "FIZZ": {
+        "media_sin_ticker": 0.030451637055077547,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "FRPT": {
+        "media_sin_ticker": 0.025153718866835335,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "HGV": {
+        "media_sin_ticker": 0.025247296221781672,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "HUM": {
+        "media_sin_ticker": 0.02897228498493873,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "HZO": {
+        "media_sin_ticker": 0.022273065268845434,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "IPGP": {
+        "media_sin_ticker": 0.035643248438516205,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "JBGS": {
+        "media_sin_ticker": 0.02107682864471632,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "JBLU": {
+        "media_sin_ticker": 0.01669309732697844,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "LPG": {
+        "media_sin_ticker": 0.02718197277314414,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "MTUS": {
+        "media_sin_ticker": 0.03003875774571434,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "NEOG": {
+        "media_sin_ticker": 0.032128784023176,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "PBF": {
+        "media_sin_ticker": 0.02150036765267411,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "TPL": {
+        "media_sin_ticker": 0.024279287300888446,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "UPWK": {
+        "media_sin_ticker": 0.028536443645919212,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      },
+      "VSH": {
+        "media_sin_ticker": 0.02536295378313764,
+        "revierte": false,
+        "signo_sin_ticker": 1
+      }
+    },
+    "reversiones": 0,
+    "revierte_con_algun_ticker": false,
+    "signo_original": 1
+  },
+  "mejor_baseline_10d": "baseline_caida_simple",
+  "metricas_locked": {
+    "baseline_buy_hold": {
+      "10": {
+        "frac_positivo": 0.6379310344827587,
+        "media": 0.006655749308584056,
+        "mediana": 0.008845806913356465
+      },
+      "20": {
+        "frac_positivo": 0.6896551724137931,
+        "media": 0.012079060367347457,
+        "mediana": 0.01730627987823291
+      },
+      "5": {
+        "frac_positivo": 0.5862068965517241,
+        "media": 0.00432887305224344,
+        "mediana": 0.004740477521544333
+      }
+    },
+    "baseline_caida_simple": {
+      "10": {
+        "frac_positivo": 0.6724137931034483,
+        "media": 0.011752608288224097,
+        "mediana": 0.011419712448594268
+      },
+      "20": {
+        "frac_positivo": 0.5862068965517241,
+        "media": 0.020197847768820696,
+        "mediana": 0.015019423748274972
+      },
+      "5": {
+        "frac_positivo": 0.6206896551724138,
+        "media": 0.009534425248261312,
+        "mediana": 0.0076448086288746575
+      }
+    },
+    "baseline_combo_ingenuo": {
+      "10": {
+        "frac_positivo": null,
+        "media": null,
+        "mediana": null
+      },
+      "20": {
+        "frac_positivo": null,
+        "media": null,
+        "mediana": null
+      },
+      "5": {
+        "frac_positivo": null,
+        "media": null,
+        "mediana": null
+      }
+    },
+    "baseline_price_exhaustion": {
+      "10": {
+        "frac_positivo": 0.5172413793103449,
+        "media": 0.010643479226074287,
+        "mediana": 0.0024900395069752117
+      },
+      "20": {
+        "frac_positivo": 0.6379310344827587,
+        "media": 0.015246739565932334,
+        "mediana": 0.0235943316960459
+      },
+      "5": {
+        "frac_positivo": 0.6379310344827587,
+        "media": 0.01343631191887963,
+        "mediana": 0.008369632712240359
+      }
+    },
+    "baseline_short_pressure": {
+      "10": {
+        "frac_positivo": 0.6,
+        "media": 0.006334528941217632,
+        "mediana": 0.006446461286457057
+      },
+      "20": {
+        "frac_positivo": 0.4727272727272727,
+        "media": 0.0013057980133628908,
+        "mediana": -0.007957149918513928
+      },
+      "5": {
+        "frac_positivo": 0.5636363636363636,
+        "media": 0.005168227552368193,
+        "mediana": 0.0067280499861674115
+      }
+    },
+    "ganador": {
+      "10": {
+        "frac_positivo": 0.6428571428571429,
+        "media": 0.03865623349935798,
+        "mediana": 0.0437122376741067
+      },
+      "20": {
+        "frac_positivo": 0.42857142857142855,
+        "media": 0.03841616984988213,
+        "mediana": -0.022415589219627274
+      },
+      "5": {
+        "frac_positivo": 0.5714285714285714,
+        "media": 0.008342010167365759,
+        "mediana": 0.018195099465715944
+      }
+    }
+  },
+  "motivo": null,
+  "n_horizontes_superados": 2,
+  "n_simbolos_con_datos": 1501,
+  "n_simbolos_universo": 1502,
+  "n_trials_dsr": 140,
+  "n_variantes_grid_total": 140,
+  "n_variantes_pbo": 15,
+  "n_variantes_sobreviven_filtro_soporte": 16,
+  "notes": [
+    "CWEN-A: sin archivo de datos, omitido",
+    "MFE/MAE/drawdown post-señal/tiempo-a-objetivo fuera de alcance v1",
+    "análisis por sector fuera de alcance (sin clasificación GICS)",
+    "análisis por régimen bull/bear y vol alta/baja exploratorio-no-incluido-en-v1",
+    "baseline 5 (price exhaustion sin short pressure) idéntico al baseline 3 por diseño del pre-registro; reportado una sola vez"
+  ],
+  "pbo": 0.26587301587301587,
+  "placebo": {
+    "media_real": 0.026137093532087447,
+    "n_placebos": 1000,
+    "n_senales_locked": 21,
+    "percentil_real_vs_placebo": 0.857,
+    "placebo_distingue": false
+  },
+  "sensibilidad_vecinos": {
+    "confirmaciones_fijas": [
+      "a",
+      "d"
+    ],
+    "media_ganador": 0.03865623349935798,
+    "price_exhaustion": [
+      {
+        "media": 0.04614948386919164,
+        "n_senales": 8,
+        "umbral_price_exhaustion": 0.15,
+        "umbral_short_pressure": 0.75
+      }
+    ],
+    "short_pressure": [
+      {
+        "media": 0.01588541962583503,
+        "n_senales": 10,
+        "umbral_price_exhaustion": 0.2,
+        "umbral_short_pressure": 0.8
+      }
+    ],
+    "vecino_destruye_mas_50pct": true,
+    "vecino_revierte_signo": false
+  },
+  "variant_id_ganador": "sp75_pe20_confad"
+}
