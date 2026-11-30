@@ -41,6 +41,7 @@ repo, y se verifican contra los SHA-256 del manifiesto.
 | [EXP-005](experiments/EXP-005-reverse-winners/PREREGISTRATION.md) | Reverse Winners (ingeniería inversa de las mayores ganadoras de 30 días: qué características tenían antes de subir, grilla cerrada de hasta 243 variantes, debe superar un baseline de momentum de un solo factor) | `INCONCLUSIVE` — corrida real completa (1,501 símbolos, 2010-2026): el bucket descubierto supera a los 4 baselines pero el Deflated Sharpe Ratio (0.534) no alcanza el umbral de validación (0.95) tras corregir por las 81 variantes probadas. Ver [RESULTADOS.md](experiments/EXP-005-reverse-winners/RESULTADOS.md) |
 
 | [EXP-006](experiments/EXP-006-strategy-dna/PROPUESTA.md) | Strategy DNA (reverse-engineering de las reglas de entrada/sizing/salida de traders de eToro, sin copiar sus operaciones) | **IDEA, no iniciado** — propuesta guardada |
+| [EXP-007](experiments/EXP-007-etoro-pilot-ejecucion/PREREGISTRATION.md) | Piloto de ejecución en eToro (cuenta demo, solo bucket Mediano Plazo/Trend Following, confirmación manual por operación) — mide si la fricción real de ejecución coincide con el spread estático medido en la investigación de factibilidad de `algo_trading_platform` | `LOCKED` — bloqueado en espera de que el usuario conecte el skill de escritura de eToro con una API key escopeada solo a demo |
 
 ## Agenda de investigación futura
 
