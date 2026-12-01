@@ -1,7 +1,8 @@
-# EXP-007 — Piloto de ejecución en eToro (cuenta demo)
+# EXP-007 — Piloto de ejecución en eToro (Agent Portfolio)
 
-**Estado: LOCKED** (bloqueado el 2026-11-30, antes de colocar ninguna
-operación). A diferencia de EXP-001/002/004/005, este no es un
+**Estado: LOCKED** (bloqueado el 2026-11-30, revisado el 2026-12-01
+tras descubrir el mecanismo real de ejecución — ver registro de
+cambios). A diferencia de EXP-001/002/004/005, este no es un
 experimento de *discovery* (no se busca una señal nueva): es un
 **piloto de ejecución real** sobre una estrategia ya conocida
 (`trend_following`, bucket Mediano Plazo de `algo_trading_platform`),
@@ -42,10 +43,22 @@ no validar una estrategia nueva.
   pilotea Largo Plazo (ya cambia de signo con el costo asumido) ni
   Riesgo Alto (ya en alerta desde antes de este experimento) hasta no
   tener evidencia de ejecución limpia con el bucket más robusto.
-- **Solo cuenta demo de eToro.** Nunca cuenta real durante este
-  experimento — decisión explícita, no un detalle técnico. Pasar a
-  real requeriría un experimento nuevo, con su propio pre-registro,
-  después de que este cierre con evidencia.
+- **Solo un "Agent Portfolio" de eToro** (`POST /api/v2/agent-portfolios`),
+  no la cuenta demo ni la real del usuario. Es un portafolio con
+  **balance virtual fijo** (10,000 USD, propio de este mecanismo, no
+  prestado de ninguna cuenta real/demo) sobre el que el agente puede
+  operar con su propio scope (`etoro-public:agent-portfolio:write`),
+  sin tocar en ningún momento el dinero real ni demo del usuario. Esto
+  reemplaza el diseño original de "cuenta demo" (ver registro de
+  cambios) — es una barrera adicional, no solo una preferencia: aunque
+  la key de escritura tuviera por error un scope más amplio, operar
+  contra el Agent Portfolio nunca mueve saldo de una cuenta real.
+- El usuario puede, **de forma completamente aparte y opcional**,
+  "copiar" el desempeño de este Agent Portfolio hacia su cuenta real o
+  demo invirtiendo un monto (`investmentAmountInUsd`, mecanismo de
+  mirror/copy-trading de eToro) — pero eso es una decisión posterior,
+  explícita, después de tener evidencia de este piloto. No ocurre
+  automáticamente ni está en el alcance de este pre-registro.
 - **Universo**: el subconjunto de `universe.txt` (Mediano Plazo) ya
   verificado contra eToro en `symbol_mapping.json` — se usa
   `etoro_instrument_id` de ese archivo, nunca el ticker como string
@@ -58,12 +71,15 @@ no validar una estrategia nueva.
 
 ## Mecanismo de ejecución (quién hace qué)
 
-- Las señales las genera el motor ya existente
-  (`src/strategies/trend_following.py` de `algo_trading_platform`,
-  **sin modificar** para este piloto).
+- Las señales las genera el screener diario ya existente
+  (`python -m src.screening.daily_signals --bucket mediano_plazo` de
+  `algo_trading_platform`, **sin modificar** para este piloto —
+  incluye el position sizing por 1% de riesgo ya vigente en
+  producción).
 - Cada operación se coloca vía el skill oficial de eToro
-  (`mcp.public-api.etoro.com`), con `account: "demo"` siempre explícito
-  (nunca el default).
+  (`mcp.public-api.etoro.com`), contra el `agentPortfolioId` creado
+  para este experimento — nunca contra `account: "real"` ni
+  `"demo"`.
 - **Ninguna orden se coloca sin aprobación explícita del usuario en el
   momento**, siguiendo el propio gate del skill (`prepare-trade` →
   mostrar la confirmación → "sí" explícito → `place-trade`) — nunca una
@@ -114,13 +130,14 @@ Etiqueta final (calculada, no narrada):
   intentó, y no lo resolvió del todo, EXP-003 — este piloto asume esa
   pregunta como ya hecha, no la repite).
 - No es una decisión de migrar el motor completo — es evidencia de
-  ejecución para una decisión futura, acotada a un solo bucket y a
-  cuenta demo.
-- No opera con dinero real bajo ninguna circunstancia dentro del
-  alcance de este pre-registro.
+  ejecución para una decisión futura, acotada a un solo bucket y a un
+  balance virtual.
+- No opera con dinero real ni demo del usuario bajo ninguna
+  circunstancia dentro del alcance de este pre-registro.
 
 ## Registro de cambios
 
 | Fecha | Cambio |
 |---|---|
-| 2026-11-30 | Pre-registro bloqueado. Pendiente: que el usuario conecte el skill de escritura de eToro con una API key escopeada **solo a demo** antes de que pueda colocarse la primera señal. |
+| 2026-11-30 | Pre-registro bloqueado con diseño original de "cuenta demo". |
+| 2026-12-01 | Rediseñado hacia **Agent Portfolio** (balance virtual propio, scope `agent-portfolio:write`) al descubrir que eToro tiene este mecanismo dedicado para agentes de IA — más seguro que operar contra la cuenta demo del usuario, porque el balance nunca es prestado de una cuenta real/demo. Corregida también la referencia al generador de señales (`src/screening/daily_signals.py`, no `src/strategies/trend_following.py`). Pendiente: que el usuario conecte una key de escritura de eToro (generada en `etoro.com` → Settings → Trading → API Key Management, no en la app móvil ni en `api-portal.etoro.com` directamente) a esta sesión; aún sin confirmar si el scope `agent-portfolio:write` se obtiene por ese mismo flujo o requiere registrar una aplicación OAuth aparte. |
