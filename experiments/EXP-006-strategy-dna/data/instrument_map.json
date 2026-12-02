@@ -383,6 +383,10 @@
   "symbol": "JEF",
   "source": "assets_history"
  },
+ "1645": {
+  "symbol": "VFC",
+  "source": "assets_history"
+ },
  "1681": {
   "symbol": "GWW",
   "source": "assets_history"
@@ -411,6 +415,10 @@
   "symbol": "CPB",
   "source": "assets_history"
  },
+ "1734": {
+  "symbol": "PVH",
+  "source": "assets_history"
+ },
  "1737": {
   "symbol": "DHI",
   "source": "assets_history"
@@ -437,6 +445,10 @@
  },
  "1815": {
   "symbol": "PHM",
+  "source": "assets_history"
+ },
+ "1817": {
+  "symbol": "NWL",
   "source": "assets_history"
  },
  "1819": {
@@ -515,6 +527,10 @@
   "symbol": "SNAP",
   "source": "assets_history"
  },
+ "1980": {
+  "symbol": "EVO.ST",
+  "source": "assets_history"
+ },
  "2010": {
   "symbol": "AZN.L",
   "source": "assets_history"
@@ -523,8 +539,28 @@
   "symbol": "BP.L",
   "source": "assets_history"
  },
+ "2029": {
+  "symbol": "DGE.L",
+  "source": "assets_history"
+ },
  "2040": {
   "symbol": "IAG.L",
+  "source": "assets_history"
+ },
+ "2045": {
+  "symbol": "ITV.L",
+  "source": "assets_history"
+ },
+ "2049": {
+  "symbol": "LGEN.L",
+  "source": "assets_history"
+ },
+ "2062": {
+  "symbol": "PSN.L",
+  "source": "assets_history"
+ },
+ "2064": {
+  "symbol": "RKT.L",
   "source": "assets_history"
  },
  "2070": {
@@ -537,6 +573,10 @@
  },
  "2110": {
   "symbol": "BA.L",
+  "source": "assets_history"
+ },
+ "2115": {
+  "symbol": "MNG.L",
   "source": "assets_history"
  },
  "2122": {
@@ -587,12 +627,32 @@
   "symbol": "BOSS.DE",
   "source": "assets_history"
  },
+ "2551": {
+  "symbol": "VNA.DE",
+  "source": "assets_history"
+ },
+ "2586": {
+  "symbol": "PUM.DE",
+  "source": "assets_history"
+ },
  "2587": {
   "symbol": "RHM.DE",
   "source": "assets_history"
  },
  "2653": {
   "symbol": "CKN.L",
+  "source": "assets_history"
+ },
+ "2659": {
+  "symbol": "SDLF.L",
+  "source": "assets_history"
+ },
+ "2704": {
+  "symbol": "INCH.L",
+  "source": "assets_history"
+ },
+ "2801": {
+  "symbol": "ASHM.L",
   "source": "assets_history"
  },
  "2941": {
@@ -1143,6 +1203,10 @@
   "symbol": "UAA",
   "source": "assets_history"
  },
+ "6886": {
+  "symbol": "UL.US",
+  "source": "assets_history"
+ },
  "6895": {
   "symbol": "VICI",
   "source": "assets_history"
@@ -1239,12 +1303,24 @@
   "symbol": "SAP",
   "source": "assets_history"
  },
+ "8681": {
+  "symbol": "GSK",
+  "source": "assets_history"
+ },
+ "8682": {
+  "symbol": "DEO",
+  "source": "assets_history"
+ },
  "8705": {
   "symbol": "ALSN",
   "source": "assets_history"
  },
  "8724": {
   "symbol": "CIB",
+  "source": "assets_history"
+ },
+ "8805": {
+  "symbol": "HLN",
   "source": "assets_history"
  },
  "8829": {
@@ -1281,6 +1357,10 @@
  },
  "8932": {
   "symbol": "AVNT.US",
+  "source": "assets_history"
+ },
+ "8957": {
+  "symbol": "ATKR",
   "source": "assets_history"
  },
  "8959": {

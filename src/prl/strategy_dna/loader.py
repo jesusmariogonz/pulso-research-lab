@@ -3,7 +3,9 @@ from __future__ import annotations
 import gzip, json
 from pathlib import Path
 
-SUBJECTS = ("KeshavLohiya", "thomaspj", "Momentum-LS", "TheDividendFund")
+SUBJECTS = ("KeshavLohiya", "thomaspj", "Momentum-LS", "TheDividendFund", "mick_repo")
+# mick_repo es sujeto ADICIONAL (reincorporado el 2026-12-02): estaba en la propuesta original; ver SUJETO_SUSTITUTO.md
+ADDITIONAL = ("mick_repo",)
 DATA_DIR = Path(__file__).resolve().parents[3] / "experiments" / "EXP-006-strategy-dna" / "data"
 
 

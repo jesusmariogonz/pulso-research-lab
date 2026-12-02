@@ -4,14 +4,14 @@ Generado por `scripts/build_quality_report.py` sobre `data/raw/` (ver `data/mani
 
 ## Mapa instrumentId → símbolo
 
-- 384 ids con símbolo en `assets/history`; sin conflictos (mismo id con 2 símbolos): 0; símbolos con 2 ids: 0.
+- 404 ids con símbolo en `assets/history`; sin conflictos (mismo id con 2 símbolos): 0; símbolos con 2 ids: 0.
 - Ids que en los datos congelados solo aparecen con símbolo en blanco: [2214, 8103, 8604, 8880, 9062, 9538, 9735]. Resueltos con `GET /api/v1/market-data/instruments` (suplemento transcrito): [2214, 8103, 8604, 8880, 9062, 9538, 9735]; sin resolver: [].
 - Formato de símbolo no uniforme entre rutas (p. ej. `OGN.US` en `symbolFull` vs. el ticker usado en otras fuentes): el mapeo a series de precios externas es **pendiente** y debe validarse símbolo a símbolo.
 
 ## Estabilidad de la API (hallazgo)
 
 - Dos descargas de `TheDividendFund/assets/history` con horas de diferencia dieron **valores numéricos idénticos** pero la primera traía símbolos en blanco (4 instrumentos, 278 filas-activo en 266 días) y la segunda ninguno. La resolución de `symbol` es inestable en el servidor, no los pesos.
-- Implicación: los blancos se pueden resolver con un mapa id→símbolo (aquí sin conflictos) y/o re-descargando. **Esto también cuestiona la causa por la que se descartó mick_repo (89% en blanco): pudo ser transitorio.** No se re-evaluó (decisión del usuario), solo se deja constancia.
+- Implicación: los blancos se resuelven con un mapa id→símbolo (aquí sin conflictos) y/o re-descargando. **mick_repo lo confirma:** el 2026-12-02 una primera lectura dio ~89% de peso en blanco y una descarga posterior (misma ruta, horas después) dio 0%; por eso se reincorporó como sujeto ADICIONAL (ver `SUJETO_SUSTITUTO.md`).
 
 ## KeshavLohiya
 
@@ -44,6 +44,14 @@ Generado por `scripts/build_quality_report.py` sobre `data/raw/` (ver `data/mani
 **Serie de ganancia diaria:** 1066 puntos 2024-01-01 → 2026-12-01 (la última fecha es 1 día anterior a la historia), sin huecos; compuesta recalculada 0.537053 vs. reportada 0.537053; mín/máx diaria -0.0517/0.0554; días con retorno exactamente 0: 202 (¿fines de semana/feriados? no verificado); no finitos: 0.
 
 **Cartera viva:** 131 posiciones (131 ids únicos), 31 instrumentos, 131 largas / 0 cortas, apalancamiento [1], aperturas 2026-05-12 → 2026-12-02, suma investmentPct 81.21%. Sin resolver: 0 posiciones (0.00% del peso) ids [].
+
+## mick_repo (sujeto adicional)
+
+**Historia (assets/history):** 1067 filas 2024-01-01 → 2026-12-02, sin huecos de calendario en el efectivo (1067 días con efectivo). Asignación por instrumento: 349 días desde 2025-12-02; huecos de asignación (fecha previa → siguiente): [('2025-12-02', '2025-12-14'), ('2026-04-03', '2026-04-05'), ('2026-04-15', '2026-04-17'), ('2026-06-21', '2026-06-23'), ('2026-07-10', '2026-07-12'), ('2026-09-06', '2026-09-08'), ('2026-09-20', '2026-09-22')]. Instrumentos distintos: 23; activos por día 12–16. Peso con símbolo en blanco: media 0.000%, máx 0.000%. Suma pesos+efectivo: 0.9773–1.0156 (días fuera de ±5%: 0).
+
+**Serie de ganancia diaria:** 1066 puntos 2024-01-01 → 2026-12-01 (la última fecha es 1 día anterior a la historia), sin huecos; compuesta recalculada 1.164621 vs. reportada 1.164621; mín/máx diaria -0.0519/0.0738; días con retorno exactamente 0: 179 (¿fines de semana/feriados? no verificado); no finitos: 0.
+
+**Cartera viva:** 122 posiciones (122 ids únicos), 14 instrumentos, 122 largas / 0 cortas, apalancamiento [1], aperturas 2024-10-04 → 2026-10-29, suma investmentPct 82.10%. Sin resolver: 0 posiciones (0.00% del peso) ids [].
 
 ## Procedencia y límites de los archivos
 

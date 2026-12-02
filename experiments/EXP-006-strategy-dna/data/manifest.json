@@ -1,8 +1,8 @@
 {
  "created": "2026-12-02",
  "files_sha256": {
-  "instrument_map.json": "918af7ea7cd621e2ec2116a91d007de9a694bf0dbe84653291b5431298b519cc",
-  "quality_report.md": "3faa306150b8e7df9581aaa9155ffb39e3740258b7421d2ab0b5cf0803c6d408",
+  "instrument_map.json": "f377c6eea0463961546fa733ec7e8d2051ce4a221ffb93b6b8e7b004034cf7c1",
+  "quality_report.md": "5dd63a91fbc54445c7ee4fb28c43971b13c14dd5c7765d8be9549c682f19a5e5",
   "raw/KeshavLohiya__assets_history.json.gz": "7dcfe83e558c7e8eeefe4026c64c2747c11043faf917e62235d1eec54252a57a",
   "raw/KeshavLohiya__gain_daily.json.gz": "c77de4d99ad50ad3b527114a2c6ff8d48d99a14b2c76a4eb733bc245d0a7175a",
   "raw/KeshavLohiya__portfolio_live.json": "6a57be5d295e1e8ae7aa1c6bdab38d7b8312af1699c79902b2b3195ca8d2a401",
@@ -13,6 +13,9 @@
   "raw/TheDividendFund__gain_daily.json.gz": "9d33638c14c83d20e8388bc451edbfd6f737c46cdd3eff9a093dc98ba5c5c8ad",
   "raw/TheDividendFund__portfolio_live.json.gz": "5e55bbfda876b552a09a812c4c91e647e81f9f9135e41a2c069f4c3f05552224",
   "raw/instrument_supplement__v1_market_data_instruments.json": "e022ce154e4ee4c7bb7c92eb477431d157e7155a1f56d92fd1a216c5dcd2954d",
+  "raw/mick_repo__assets_history.json.gz": "0ebb55006244c599d460115f72eca0d000d24525041497e3baa5e5bdab1ef759",
+  "raw/mick_repo__gain_daily.json.gz": "9f92fce096a8b1f4e46931a9ea382e74775fc7f37a9a50334c84c999ad1ba47a",
+  "raw/mick_repo__portfolio_live.json.gz": "4ea7a2e02b760d6e12f41919f3c84e66707b10b917995440af0686a5998f2d37",
   "raw/profile_summary_LastTwoYears__selected_fields.json": "9cb6a4da6db5643d9ba3cd28867375ecc6a09786513467bf11d25291b80ad549",
   "raw/thomaspj__assets_history.json.gz": "9b14e7e30ca3283e949b70b42c5f3d05fc01d9f9a766a72cc322a68060d9aa77",
   "raw/thomaspj__gain_daily.json.gz": "873e4f74f218f463265d925b5cf33753ac47b5200340f476104ed06e47dc599e",
@@ -89,6 +92,33 @@
    "endpoint": "/api/v1/user-info/people/TheDividendFund/portfolio/live",
    "fetched_utc": "2026-12-02T21:59:08+00:00",
    "file_sha256": "5e55bbfda876b552a09a812c4c91e647e81f9f9135e41a2c069f4c3f05552224",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "mick_repo__assets_history.json.gz": {
+   "body_bytes": 466738,
+   "body_sha256": "572d717b450eae546e8313d520540f64ec924a594a98bfa3a5780ad37d3986ec",
+   "endpoint": "/api/v2/portfolios/mick_repo/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "0ebb55006244c599d460115f72eca0d000d24525041497e3baa5e5bdab1ef759",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "mick_repo__gain_daily.json.gz": {
+   "body_bytes": 38224,
+   "body_sha256": "bfaa519547e29468f480c6d8edfeeb5a4c65403fdd7c7845a0c823172a98169a",
+   "endpoint": "/api/v2/portfolios/mick_repo/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "9f92fce096a8b1f4e46931a9ea382e74775fc7f37a9a50334c84c999ad1ba47a",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "mick_repo__portfolio_live.json.gz": {
+   "body_bytes": 35127,
+   "body_sha256": "6a21b277f5b269f9021838a8f92754d787fb576797007b08cdea6d8372351b2e",
+   "endpoint": "/api/v1/user-info/people/mick_repo/portfolio/live",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "4ea7a2e02b760d6e12f41919f3c84e66707b10b917995440af0686a5998f2d37",
    "http_status": 200,
    "provenance": "byte_exact"
   },

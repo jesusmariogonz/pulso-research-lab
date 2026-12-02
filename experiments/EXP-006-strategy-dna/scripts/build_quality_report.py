@@ -25,11 +25,11 @@ out = ["# EXP-006 — Informe de calidad de datos (etapa 1)", "",
        "- Formato de símbolo no uniforme entre rutas (p. ej. `OGN.US` en `symbolFull` vs. el ticker usado en otras fuentes): el mapeo a series de precios externas es **pendiente** y debe validarse símbolo a símbolo.", "",
        "## Estabilidad de la API (hallazgo)", "",
        "- Dos descargas de `TheDividendFund/assets/history` con horas de diferencia dieron **valores numéricos idénticos** pero la primera traía símbolos en blanco (4 instrumentos, 278 filas-activo en 266 días) y la segunda ninguno. La resolución de `symbol` es inestable en el servidor, no los pesos.",
-       "- Implicación: los blancos se pueden resolver con un mapa id→símbolo (aquí sin conflictos) y/o re-descargando. **Esto también cuestiona la causa por la que se descartó mick_repo (89% en blanco): pudo ser transitorio.** No se re-evaluó (decisión del usuario), solo se deja constancia.", ""]
+       "- Implicación: los blancos se resuelven con un mapa id→símbolo (aquí sin conflictos) y/o re-descargando. **mick_repo lo confirma:** el 2026-12-02 una primera lectura dio ~89% de peso en blanco y una descarga posterior (misma ruta, horas después) dio 0%; por eso se reincorporó como sujeto ADICIONAL (ver `SUJETO_SUSTITUTO.md`).", ""]
 for u in L.SUBJECTS:
     h = q.history_report(H[u]); g = q.gain_report(L.load_gain(u)); lv = q.live_report(L.load_live(u), final)
     ag = h["asset_day_gaps"]
-    out += [f"## {u}", "",
+    out += [f"## {u}" + (" (sujeto adicional)" if u in L.ADDITIONAL else ""), "",
             f"**Historia (assets/history):** {h['rows']} filas {h['first']} → {h['last']}, sin huecos de calendario en el efectivo ({h['cash_nonnull_days']} días con efectivo). Asignación por instrumento: {h['days_with_assets']} días desde {h['first_asset_day']}; "
             f"huecos de asignación (fecha previa → siguiente): {ag}. Instrumentos distintos: {h['distinct_instruments']}; activos por día {h['n_assets_min']}–{h['n_assets_max']}. "
             f"Peso con símbolo en blanco: media {h['blank_symbol_weight_mean']:.3%}, máx {h['blank_symbol_weight_max']:.3%}. Suma pesos+efectivo: {h['weight_plus_cash_min']:.4f}–{h['weight_plus_cash_max']:.4f} (días fuera de ±5%: {h['days_weight_plus_cash_off_by_gt5pct']}).", "",

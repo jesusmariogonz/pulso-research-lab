@@ -72,6 +72,33 @@
    "http_status": 200,
    "provenance": "byte_exact"
   },
+  "mick_repo__assets_history.json.gz": {
+   "body_bytes": 466738,
+   "body_sha256": "572d717b450eae546e8313d520540f64ec924a594a98bfa3a5780ad37d3986ec",
+   "endpoint": "/api/v2/portfolios/mick_repo/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "0ebb55006244c599d460115f72eca0d000d24525041497e3baa5e5bdab1ef759",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "mick_repo__gain_daily.json.gz": {
+   "body_bytes": 38224,
+   "body_sha256": "bfaa519547e29468f480c6d8edfeeb5a4c65403fdd7c7845a0c823172a98169a",
+   "endpoint": "/api/v2/portfolios/mick_repo/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "9f92fce096a8b1f4e46931a9ea382e74775fc7f37a9a50334c84c999ad1ba47a",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "mick_repo__portfolio_live.json.gz": {
+   "body_bytes": 35127,
+   "body_sha256": "6a21b277f5b269f9021838a8f92754d787fb576797007b08cdea6d8372351b2e",
+   "endpoint": "/api/v1/user-info/people/mick_repo/portfolio/live",
+   "fetched_utc": "2026-12-02T22:11:38+00:00",
+   "file_sha256": "4ea7a2e02b760d6e12f41919f3c84e66707b10b917995440af0686a5998f2d37",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
   "thomaspj__assets_history.json.gz": {
    "body_bytes": 430813,
    "body_sha256": "14d335e5fe79e583c87c8de8e460315ca85f1c274c55a73af6dfd4689e1028d1",

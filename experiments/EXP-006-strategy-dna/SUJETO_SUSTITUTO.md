@@ -18,3 +18,26 @@
 - Cartera con ~23% de efectivo y posiciones pequeñas (promedio 0.84%): efectos de la plataforma sobre `valuePct` no verificados; no interpretar.
 - Mismos huecos de datos que ETAPA1_DATOS.md (sin operaciones cerradas, sin salidas).
 - Ya no hay prueba de la hipótesis original de mick_repo (value + downside); ese sujeto queda excluido.
+
+---
+
+## Actualización 2026-12-02 (tarde): mick_repo se reincorpora como sujeto ADICIONAL
+
+**Motivo:** el hallazgo de la etapa 1 (la resolución de `symbol` en `assets/history` es inestable en el servidor; los pesos no cambian). Se volvió a descargar mick_repo:
+
+| | Primera lectura (sesión anterior) | Descarga congelada (esta) |
+|---|---|---|
+| Peso con símbolo en blanco | ~89% promedio | **0%** (0 instrumentos en blanco) |
+| Días con asignación por instrumento | — | 349 (desde 2025-12-02, mismos huecos que los demás) |
+| Instrumentos distintos / activos por día | 3 símbolos visibles | 23 / 12–16 |
+| Cartera viva | 122 posiciones, 14 instrumentos | 122 posiciones, 14 instrumentos, **0 sin resolver** |
+| Serie de ganancia | — | 1,066 puntos, compuesta = reportada (116.5% en 2024-01-01→2026-12-01) |
+
+Cartera concentrada y largo plazo (todo largo, 1x), con peso en consumo defensivo/salud europeos y del Reino Unido (p. ej. RKT.L, UL, GSK, VNA.DE, PEP, DEO, HLN, DGE.L el 2026-12-02). Eso se reporta solo como descripción, no como prueba de estilo.
+
+**Cómo entra:** como sujeto **adicional**, no sustituye a TheDividendFund (que se mantiene como 4.º sujeto). Total: 5 sujetos.
+
+**Sesgos que se declaran:**
+- A diferencia de TheDividendFund, mick_repo **no fue elegido por una regla neutra**: lo puso el usuario en la propuesta original, con selección retrospectiva no documentada (su ganancia de 2 años es alta). No se debe leer su rendimiento como evidencia de habilidad.
+- Se le aplica el mismo protocolo que a los demás; el pre-registro lo marcará como muestra de conveniencia/adicional y sus resultados se reportan por separado y sin entrar en conclusiones agregadas sin esa etiqueta.
+- La inestabilidad de símbolos podría reaparecer: cada descarga futura debe pasar por el mapa id→símbolo y el reporte de calidad.
