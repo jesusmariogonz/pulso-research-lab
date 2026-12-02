@@ -1,0 +1,12 @@
+{
+ "provenance": "transcribed_inline (GET /api/v1/market-data/instruments?instrumentIds=2214,8103,8604,8880,9062,9538,9735, 2026-12-02 ~22:0x UTC; campos transcritos: id, nombre, symbolFull, tipo, bolsa)",
+ "instruments": {
+  "2214": {"name": "DNO ASA", "symbolFull": "DNO.OL", "instrumentTypeID": 5, "exchangeID": 14},
+  "8103": {"name": "Saia Inc.", "symbolFull": "SAIA", "instrumentTypeID": 5, "exchangeID": 4},
+  "8604": {"name": "Kyndryl Holdings Inc", "symbolFull": "KD", "instrumentTypeID": 5, "exchangeID": 5},
+  "8880": {"name": "Organon & Co.", "symbolFull": "OGN.US", "instrumentTypeID": 5, "exchangeID": 5},
+  "9062": {"name": "Ingersoll Rand Inc.", "symbolFull": "IR", "instrumentTypeID": 5, "exchangeID": 5},
+  "9538": {"name": "Cabot Corporation", "symbolFull": "CBT", "instrumentTypeID": 5, "exchangeID": 5},
+  "9735": {"name": "Csw Industri Inc", "symbolFull": "CSW", "instrumentTypeID": 5, "exchangeID": 5}
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "files": {
+  "KeshavLohiya__assets_history.json.gz": {
+   "body_bytes": 366258,
+   "body_sha256": "af88a95f0b4ad076178084115e018cde4e5120a9c7eaea86dde43fa2e0010aaa",
+   "endpoint": "/api/v2/portfolios/KeshavLohiya/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T21:59:08+00:00",
+   "file_sha256": "7dcfe83e558c7e8eeefe4026c64c2747c11043faf917e62235d1eec54252a57a",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "KeshavLohiya__gain_daily.json.gz": {
+   "body_bytes": 38145,
+   "body_sha256": "1b5b4fb4839fb07bbe52637ffdc0cc3feba2fb48400b466c4e3a3ac567bbcc6a",
+   "endpoint": "/api/v2/portfolios/KeshavLohiya/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T21:59:27+00:00",
+   "file_sha256": "c77de4d99ad50ad3b527114a2c6ff8d48d99a14b2c76a4eb733bc245d0a7175a",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "Momentum-LS__assets_history.json.gz": {
+   "body_bytes": 1481885,
+   "body_sha256": "d369a5df531a97b386413af998870a1be7f04e2e5ceb6efbe81a53a7dd7eedd6",
+   "endpoint": "/api/v2/portfolios/Momentum-LS/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T21:59:09+00:00",
+   "file_sha256": "3f5893fe74f1d8daf60b9f106eef417483f160954015143656eae93cbea5dbb9",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "Momentum-LS__gain_daily.json.gz": {
+   "body_bytes": 37701,
+   "body_sha256": "67ea520f07c11aa6cda0e5cd2666949df728a824394a572f8b85b243c0de8465",
+   "endpoint": "/api/v2/portfolios/Momentum-LS/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T21:59:27+00:00",
+   "file_sha256": "1bfb88cb9612852e1c64e7c304a84761f15c821fd013a05ef74b9ed759a9a541",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "Momentum-LS__portfolio_live.json.gz": {
+   "body_bytes": 52596,
+   "body_sha256": "dfe2cab5283e7c6f2163f79e30fabad5aeb7371e0f62a28395c05bd94fed229e",
+   "endpoint": "/api/v1/user-info/people/Momentum-LS/portfolio/live",
+   "fetched_utc": "2026-12-02T21:59:08+00:00",
+   "file_sha256": "b2c6efbc9747173beb35f728718229a5fe8a5d6179b36d5b9bc13fde495fef4e",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "TheDividendFund__assets_history.json.gz": {
+   "body_bytes": 867581,
+   "body_sha256": "b94e7f380a9d478062e43183004def34dfc1a328b54816e90185d20a8a9c3c0f",
+   "endpoint": "/api/v2/portfolios/TheDividendFund/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T21:59:46+00:00",
+   "file_sha256": "d836f9111897cb14586d9929b45f1caaa4cb4de7d52bc27869ae650014108320",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "TheDividendFund__gain_daily.json.gz": {
+   "body_bytes": 38192,
+   "body_sha256": "8fe8b6505c223f7c7328239c8bc63d322407db04eb339301b4ad6d9c3a39b3af",
+   "endpoint": "/api/v2/portfolios/TheDividendFund/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T21:59:27+00:00",
+   "file_sha256": "9d33638c14c83d20e8388bc451edbfd6f737c46cdd3eff9a093dc98ba5c5c8ad",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "TheDividendFund__portfolio_live.json.gz": {
+   "body_bytes": 37869,
+   "body_sha256": "e4ba1e1c6acb3cc618bde579f5900c69853a8c211af982c92de0e7f4a51ece00",
+   "endpoint": "/api/v1/user-info/people/TheDividendFund/portfolio/live",
+   "fetched_utc": "2026-12-02T21:59:08+00:00",
+   "file_sha256": "5e55bbfda876b552a09a812c4c91e647e81f9f9135e41a2c069f4c3f05552224",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "thomaspj__assets_history.json.gz": {
+   "body_bytes": 430813,
+   "body_sha256": "14d335e5fe79e583c87c8de8e460315ca85f1c274c55a73af6dfd4689e1028d1",
+   "endpoint": "/api/v2/portfolios/thomaspj/assets/history?period=LastTwoYears",
+   "fetched_utc": "2026-12-02T21:59:08+00:00",
+   "file_sha256": "9b14e7e30ca3283e949b70b42c5f3d05fc01d9f9a766a72cc322a68060d9aa77",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "thomaspj__gain_daily.json.gz": {
+   "body_bytes": 38086,
+   "body_sha256": "9cc6e095c36e6af543d6083d2a84ec63832fb57812c13d7094524d6b176f3b4c",
+   "endpoint": "/api/v2/portfolios/thomaspj/gain/daily?minDate=2024-01-01&maxDate=2026-12-02",
+   "fetched_utc": "2026-12-02T21:59:27+00:00",
+   "file_sha256": "873e4f74f218f463265d925b5cf33753ac47b5200340f476104ed06e47dc599e",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  },
+  "thomaspj__portfolio_live.json.gz": {
+   "body_bytes": 51655,
+   "body_sha256": "12a6ee1281cb7db8a17942c9baf2c2f8240f53806a5bdd91302a21e7324fc346",
+   "endpoint": "/api/v1/user-info/people/thomaspj/portfolio/live",
+   "fetched_utc": "2026-12-02T21:59:08+00:00",
+   "file_sha256": "3841053c4b15983da55a75d68882e377fba1882b26630f9fdae431d3792dd62f",
+   "http_status": 200,
+   "provenance": "byte_exact"
+  }
+ },
+ "source": "eToro Public API via MCP (read-only, OAuth)"
+}

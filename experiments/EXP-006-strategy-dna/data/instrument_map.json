@@ -1,0 +1,1566 @@
+{
+ "1001": {
+  "symbol": "AAPL",
+  "source": "assets_history"
+ },
+ "1002": {
+  "symbol": "GOOG",
+  "source": "assets_history"
+ },
+ "1003": {
+  "symbol": "META",
+  "source": "assets_history"
+ },
+ "1004": {
+  "symbol": "MSFT",
+  "source": "assets_history"
+ },
+ "1005": {
+  "symbol": "AMZN",
+  "source": "assets_history"
+ },
+ "1009": {
+  "symbol": "AXP",
+  "source": "assets_history"
+ },
+ "1011": {
+  "symbol": "BAC",
+  "source": "assets_history"
+ },
+ "1012": {
+  "symbol": "CAT",
+  "source": "assets_history"
+ },
+ "1014": {
+  "symbol": "CVX.US",
+  "source": "assets_history"
+ },
+ "1016": {
+  "symbol": "DIS",
+  "source": "assets_history"
+ },
+ "1017": {
+  "symbol": "GE",
+  "source": "assets_history"
+ },
+ "1018": {
+  "symbol": "HD",
+  "source": "assets_history"
+ },
+ "1019": {
+  "symbol": "HPQ",
+  "source": "assets_history"
+ },
+ "1021": {
+  "symbol": "INTC",
+  "source": "assets_history"
+ },
+ "1022": {
+  "symbol": "JNJ",
+  "source": "assets_history"
+ },
+ "1023": {
+  "symbol": "JPM",
+  "source": "assets_history"
+ },
+ "1024": {
+  "symbol": "KO",
+  "source": "assets_history"
+ },
+ "1025": {
+  "symbol": "MCD",
+  "source": "assets_history"
+ },
+ "1027": {
+  "symbol": "MRK",
+  "source": "assets_history"
+ },
+ "1028": {
+  "symbol": "PFE",
+  "source": "assets_history"
+ },
+ "1029": {
+  "symbol": "PG",
+  "source": "assets_history"
+ },
+ "1030": {
+  "symbol": "T.US",
+  "source": "assets_history"
+ },
+ "1032": {
+  "symbol": "UNH",
+  "source": "assets_history"
+ },
+ "1033": {
+  "symbol": "RTX",
+  "source": "assets_history"
+ },
+ "1034": {
+  "symbol": "VZ",
+  "source": "assets_history"
+ },
+ "1036": {
+  "symbol": "XOM",
+  "source": "assets_history"
+ },
+ "1037": {
+  "symbol": "C",
+  "source": "assets_history"
+ },
+ "1041": {
+  "symbol": "MA",
+  "source": "assets_history"
+ },
+ "1042": {
+  "symbol": "NKE",
+  "source": "assets_history"
+ },
+ "1043": {
+  "symbol": "PEP",
+  "source": "assets_history"
+ },
+ "1046": {
+  "symbol": "V",
+  "source": "assets_history"
+ },
+ "1049": {
+  "symbol": "DB",
+  "source": "assets_history"
+ },
+ "1063": {
+  "symbol": "LNTH",
+  "source": "assets_history"
+ },
+ "1102": {
+  "symbol": "PBR",
+  "source": "assets_history"
+ },
+ "1104": {
+  "symbol": "SAN",
+  "source": "assets_history"
+ },
+ "1111": {
+  "symbol": "TSLA",
+  "source": "assets_history"
+ },
+ "1115": {
+  "symbol": "NOK",
+  "source": "assets_history"
+ },
+ "1117": {
+  "symbol": "FSLR",
+  "source": "assets_history"
+ },
+ "1118": {
+  "symbol": "BRK.B",
+  "source": "assets_history"
+ },
+ "1126": {
+  "symbol": "ADBE",
+  "source": "assets_history"
+ },
+ "1127": {
+  "symbol": "NFLX",
+  "source": "assets_history"
+ },
+ "1129": {
+  "symbol": "WDC",
+  "source": "assets_history"
+ },
+ "1130": {
+  "symbol": "MU",
+  "source": "assets_history"
+ },
+ "1135": {
+  "symbol": "ORCL",
+  "source": "assets_history"
+ },
+ "1136": {
+  "symbol": "LMT",
+  "source": "assets_history"
+ },
+ "1137": {
+  "symbol": "NVDA",
+  "source": "assets_history"
+ },
+ "1138": {
+  "symbol": "FDX",
+  "source": "assets_history"
+ },
+ "1141": {
+  "symbol": "BIDU",
+  "source": "assets_history"
+ },
+ "1142": {
+  "symbol": "SBUX",
+  "source": "assets_history"
+ },
+ "1155": {
+  "symbol": "BABA",
+  "source": "assets_history"
+ },
+ "1160": {
+  "symbol": "WIX",
+  "source": "assets_history"
+ },
+ "1161": {
+  "symbol": "RYAAY",
+  "source": "assets_history"
+ },
+ "1184": {
+  "symbol": "PINS",
+  "source": "assets_history"
+ },
+ "1186": {
+  "symbol": "UBER",
+  "source": "assets_history"
+ },
+ "1202": {
+  "symbol": "SAP.DE",
+  "source": "assets_history"
+ },
+ "1234": {
+  "symbol": "AIR.PA",
+  "source": "assets_history"
+ },
+ "1238": {
+  "symbol": "BNP.PA",
+  "source": "assets_history"
+ },
+ "1246": {
+  "symbol": "TTE.PA",
+  "source": "assets_history"
+ },
+ "1253": {
+  "symbol": "MC.PA",
+  "source": "assets_history"
+ },
+ "1262": {
+  "symbol": "SAN.PA",
+  "source": "assets_history"
+ },
+ "1265": {
+  "symbol": "SU.PA",
+  "source": "assets_history"
+ },
+ "1282": {
+  "symbol": "ENEL.MI",
+  "source": "assets_history"
+ },
+ "1283": {
+  "symbol": "ENI.MI",
+  "source": "assets_history"
+ },
+ "1288": {
+  "symbol": "ISP.MI",
+  "source": "assets_history"
+ },
+ "1329": {
+  "symbol": "RDDT",
+  "source": "assets_history"
+ },
+ "1341": {
+  "symbol": "GEV",
+  "source": "assets_history"
+ },
+ "1343": {
+  "symbol": "KVYO",
+  "source": "assets_history"
+ },
+ "1378": {
+  "symbol": "JD.US",
+  "source": "assets_history"
+ },
+ "1442": {
+  "symbol": "IB01.L",
+  "source": "assets_history"
+ },
+ "1450": {
+  "symbol": "ACN",
+  "source": "assets_history"
+ },
+ "1461": {
+  "symbol": "COST",
+  "source": "assets_history"
+ },
+ "1467": {
+  "symbol": "GS",
+  "source": "assets_history"
+ },
+ "1474": {
+  "symbol": "LOW",
+  "source": "assets_history"
+ },
+ "1481": {
+  "symbol": "BKNG",
+  "source": "assets_history"
+ },
+ "1483": {
+  "symbol": "PSX",
+  "source": "assets_history"
+ },
+ "1484": {
+  "symbol": "PYPL",
+  "source": "assets_history"
+ },
+ "1486": {
+  "symbol": "SHEL",
+  "source": "assets_history"
+ },
+ "1490": {
+  "symbol": "TGT",
+  "source": "assets_history"
+ },
+ "1497": {
+  "symbol": "VLO",
+  "source": "assets_history"
+ },
+ "1503": {
+  "symbol": "MPC",
+  "source": "assets_history"
+ },
+ "1510": {
+  "symbol": "COP",
+  "source": "assets_history"
+ },
+ "1524": {
+  "symbol": "UAL",
+  "source": "assets_history"
+ },
+ "1531": {
+  "symbol": "HAL",
+  "source": "assets_history"
+ },
+ "1539": {
+  "symbol": "IP.US",
+  "source": "assets_history"
+ },
+ "1552": {
+  "symbol": "ABT.US",
+  "source": "assets_history"
+ },
+ "1555": {
+  "symbol": "FCX",
+  "source": "assets_history"
+ },
+ "1557": {
+  "symbol": "NUE",
+  "source": "assets_history"
+ },
+ "1565": {
+  "symbol": "PBF",
+  "source": "assets_history"
+ },
+ "1567": {
+  "symbol": "LLY",
+  "source": "assets_history"
+ },
+ "1582": {
+  "symbol": "LUMN",
+  "source": "assets_history"
+ },
+ "1585": {
+  "symbol": "GIS",
+  "source": "assets_history"
+ },
+ "1586": {
+  "symbol": "CAG",
+  "source": "assets_history"
+ },
+ "1594": {
+  "symbol": "NEE",
+  "source": "assets_history"
+ },
+ "1620": {
+  "symbol": "WM",
+  "source": "assets_history"
+ },
+ "1632": {
+  "symbol": "DVA",
+  "source": "assets_history"
+ },
+ "1643": {
+  "symbol": "JEF",
+  "source": "assets_history"
+ },
+ "1681": {
+  "symbol": "GWW",
+  "source": "assets_history"
+ },
+ "1682": {
+  "symbol": "GPI",
+  "source": "assets_history"
+ },
+ "1687": {
+  "symbol": "GLW",
+  "source": "assets_history"
+ },
+ "1704": {
+  "symbol": "CHTR",
+  "source": "assets_history"
+ },
+ "1706": {
+  "symbol": "AMAT",
+  "source": "assets_history"
+ },
+ "1722": {
+  "symbol": "BDX",
+  "source": "assets_history"
+ },
+ "1725": {
+  "symbol": "CPB",
+  "source": "assets_history"
+ },
+ "1737": {
+  "symbol": "DHI",
+  "source": "assets_history"
+ },
+ "1739": {
+  "symbol": "KKR",
+  "source": "assets_history"
+ },
+ "1740": {
+  "symbol": "FTI",
+  "source": "assets_history"
+ },
+ "1745": {
+  "symbol": "LEN",
+  "source": "assets_history"
+ },
+ "1757": {
+  "symbol": "NEM",
+  "source": "assets_history"
+ },
+ "1812": {
+  "symbol": "ABG",
+  "source": "assets_history"
+ },
+ "1815": {
+  "symbol": "PHM",
+  "source": "assets_history"
+ },
+ "1819": {
+  "symbol": "CLMT",
+  "source": "assets_history"
+ },
+ "1832": {
+  "symbol": "AMD",
+  "source": "assets_history"
+ },
+ "1839": {
+  "symbol": "CRM",
+  "source": "assets_history"
+ },
+ "1843": {
+  "symbol": "APH",
+  "source": "assets_history"
+ },
+ "1865": {
+  "symbol": "FISV",
+  "source": "assets_history"
+ },
+ "1866": {
+  "symbol": "ABM",
+  "source": "assets_history"
+ },
+ "1879": {
+  "symbol": "SPG",
+  "source": "assets_history"
+ },
+ "1886": {
+  "symbol": "Z",
+  "source": "assets_history"
+ },
+ "1905": {
+  "symbol": "MTZ",
+  "source": "assets_history"
+ },
+ "1906": {
+  "symbol": "LRCX",
+  "source": "assets_history"
+ },
+ "1914": {
+  "symbol": "INTU",
+  "source": "assets_history"
+ },
+ "1917": {
+  "symbol": "RACE",
+  "source": "assets_history"
+ },
+ "1927": {
+  "symbol": "RPM",
+  "source": "assets_history"
+ },
+ "1939": {
+  "symbol": "ATI",
+  "source": "assets_history"
+ },
+ "1945": {
+  "symbol": "CMG",
+  "source": "assets_history"
+ },
+ "1959": {
+  "symbol": "XYL",
+  "source": "assets_history"
+ },
+ "1976": {
+  "symbol": "MS",
+  "source": "assets_history"
+ },
+ "1978": {
+  "symbol": "RMS.PA",
+  "source": "assets_history"
+ },
+ "1979": {
+  "symbol": "SNAP",
+  "source": "assets_history"
+ },
+ "2010": {
+  "symbol": "AZN.L",
+  "source": "assets_history"
+ },
+ "2019": {
+  "symbol": "BP.L",
+  "source": "assets_history"
+ },
+ "2040": {
+  "symbol": "IAG.L",
+  "source": "assets_history"
+ },
+ "2070": {
+  "symbol": "RIO.L",
+  "source": "assets_history"
+ },
+ "2072": {
+  "symbol": "RR.L",
+  "source": "assets_history"
+ },
+ "2110": {
+  "symbol": "BA.L",
+  "source": "assets_history"
+ },
+ "2122": {
+  "symbol": "HBR.L",
+  "source": "assets_history"
+ },
+ "2171": {
+  "symbol": "SHEL.L",
+  "source": "assets_history"
+ },
+ "2205": {
+  "symbol": "CBSH",
+  "source": "assets_history"
+ },
+ "2208": {
+  "symbol": "FFIN",
+  "source": "assets_history"
+ },
+ "2214": {
+  "symbol": "DNO.OL",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "2260": {
+  "symbol": "NOVO-B.CO",
+  "source": "assets_history"
+ },
+ "2463": {
+  "symbol": "GMAB.US",
+  "source": "assets_history"
+ },
+ "2474": {
+  "symbol": "PSN.US",
+  "source": "assets_history"
+ },
+ "2479": {
+  "symbol": "BAK",
+  "source": "assets_history"
+ },
+ "2483": {
+  "symbol": "MBLY",
+  "source": "assets_history"
+ },
+ "2485": {
+  "symbol": "ENLT",
+  "source": "assets_history"
+ },
+ "2545": {
+  "symbol": "BOSS.DE",
+  "source": "assets_history"
+ },
+ "2587": {
+  "symbol": "RHM.DE",
+  "source": "assets_history"
+ },
+ "2653": {
+  "symbol": "CKN.L",
+  "source": "assets_history"
+ },
+ "2941": {
+  "symbol": "PPFB.DE",
+  "source": "assets_history"
+ },
+ "3025": {
+  "symbol": "GLD",
+  "source": "assets_history"
+ },
+ "3163": {
+  "symbol": "VXX",
+  "source": "assets_history"
+ },
+ "4001": {
+  "symbol": "B",
+  "source": "assets_history"
+ },
+ "4035": {
+  "symbol": "COO",
+  "source": "assets_history"
+ },
+ "4046": {
+  "symbol": "DPZ",
+  "source": "assets_history"
+ },
+ "4058": {
+  "symbol": "CPAY",
+  "source": "assets_history"
+ },
+ "4067": {
+  "symbol": "GSAT",
+  "source": "assets_history"
+ },
+ "4071": {
+  "symbol": "HRI",
+  "source": "assets_history"
+ },
+ "4074": {
+  "symbol": "HUBS",
+  "source": "assets_history"
+ },
+ "4077": {
+  "symbol": "ILMN",
+  "source": "assets_history"
+ },
+ "4087": {
+  "symbol": "JAZZ",
+  "source": "assets_history"
+ },
+ "4102": {
+  "symbol": "LNG",
+  "source": "assets_history"
+ },
+ "4108": {
+  "symbol": "MELI",
+  "source": "assets_history"
+ },
+ "4111": {
+  "symbol": "MNST",
+  "source": "assets_history"
+ },
+ "4124": {
+  "symbol": "PANW",
+  "source": "assets_history"
+ },
+ "4157": {
+  "symbol": "SU",
+  "source": "assets_history"
+ },
+ "4194": {
+  "symbol": "ZTS",
+  "source": "assets_history"
+ },
+ "4236": {
+  "symbol": "AVGO",
+  "source": "assets_history"
+ },
+ "4243": {
+  "symbol": "BTI",
+  "source": "assets_history"
+ },
+ "4244": {
+  "symbol": "ASML",
+  "source": "assets_history"
+ },
+ "4246": {
+  "symbol": "ITUB",
+  "source": "assets_history"
+ },
+ "4247": {
+  "symbol": "ENB",
+  "source": "assets_history"
+ },
+ "4257": {
+  "symbol": "OXY",
+  "source": "assets_history"
+ },
+ "4260": {
+  "symbol": "NOW",
+  "source": "assets_history"
+ },
+ "4261": {
+  "symbol": "DELL",
+  "source": "assets_history"
+ },
+ "4263": {
+  "symbol": "WDAY",
+  "source": "assets_history"
+ },
+ "4268": {
+  "symbol": "EQIX",
+  "source": "assets_history"
+ },
+ "4272": {
+  "symbol": "CCL",
+  "source": "assets_history"
+ },
+ "4275": {
+  "symbol": "LYB",
+  "source": "assets_history"
+ },
+ "4284": {
+  "symbol": "AVB",
+  "source": "assets_history"
+ },
+ "4286": {
+  "symbol": "TEAM",
+  "source": "assets_history"
+ },
+ "4294": {
+  "symbol": "ANET",
+  "source": "assets_history"
+ },
+ "4307": {
+  "symbol": "O",
+  "source": "assets_history"
+ },
+ "4309": {
+  "symbol": "LULU",
+  "source": "assets_history"
+ },
+ "4312": {
+  "symbol": "HPE",
+  "source": "assets_history"
+ },
+ "4317": {
+  "symbol": "KLAC",
+  "source": "assets_history"
+ },
+ "4336": {
+  "symbol": "TEVA",
+  "source": "assets_history"
+ },
+ "4346": {
+  "symbol": "FTNT",
+  "source": "assets_history"
+ },
+ "4356": {
+  "symbol": "STX.US",
+  "source": "assets_history"
+ },
+ "4358": {
+  "symbol": "MRVL",
+  "source": "assets_history"
+ },
+ "4363": {
+  "symbol": "VST",
+  "source": "assets_history"
+ },
+ "4378": {
+  "symbol": "PAYC",
+  "source": "assets_history"
+ },
+ "4389": {
+  "symbol": "OKTA",
+  "source": "assets_history"
+ },
+ "4398": {
+  "symbol": "DOCU",
+  "source": "assets_history"
+ },
+ "4399": {
+  "symbol": "TTD",
+  "source": "assets_history"
+ },
+ "4403": {
+  "symbol": "ZS",
+  "source": "assets_history"
+ },
+ "4414": {
+  "symbol": "NTNX",
+  "source": "assets_history"
+ },
+ "4421": {
+  "symbol": "CIEN",
+  "source": "assets_history"
+ },
+ "4430": {
+  "symbol": "SLV",
+  "source": "assets_history"
+ },
+ "4481": {
+  "symbol": "TSM",
+  "source": "assets_history"
+ },
+ "4482": {
+  "symbol": "TME",
+  "source": "assets_history"
+ },
+ "4483": {
+  "symbol": "PDD",
+  "source": "assets_history"
+ },
+ "4509": {
+  "symbol": "ASML.NV",
+  "source": "assets_history"
+ },
+ "5040": {
+  "symbol": "HO.PA",
+  "source": "assets_history"
+ },
+ "5491": {
+  "symbol": "ASX",
+  "source": "assets_history"
+ },
+ "5505": {
+  "symbol": "CHWY",
+  "source": "assets_history"
+ },
+ "5506": {
+  "symbol": "CRWD",
+  "source": "assets_history"
+ },
+ "5604": {
+  "symbol": "KTOS",
+  "source": "assets_history"
+ },
+ "5617": {
+  "symbol": "ALRM",
+  "source": "assets_history"
+ },
+ "5635": {
+  "symbol": "EEFT",
+  "source": "assets_history"
+ },
+ "5641": {
+  "symbol": "PODD",
+  "source": "assets_history"
+ },
+ "5657": {
+  "symbol": "SMTC",
+  "source": "assets_history"
+ },
+ "5660": {
+  "symbol": "RUN",
+  "source": "assets_history"
+ },
+ "5665": {
+  "symbol": "FDS",
+  "source": "assets_history"
+ },
+ "5712": {
+  "symbol": "NET",
+  "source": "assets_history"
+ },
+ "5733": {
+  "symbol": "INGA.NV",
+  "source": "assets_history"
+ },
+ "5798": {
+  "symbol": "EQNR.OL",
+  "source": "assets_history"
+ },
+ "5960": {
+  "symbol": "SE",
+  "source": "assets_history"
+ },
+ "5967": {
+  "symbol": "CPRT",
+  "source": "assets_history"
+ },
+ "5971": {
+  "symbol": "ODFL",
+  "source": "assets_history"
+ },
+ "5974": {
+  "symbol": "ARE",
+  "source": "assets_history"
+ },
+ "5982": {
+  "symbol": "LII",
+  "source": "assets_history"
+ },
+ "5984": {
+  "symbol": "LPX",
+  "source": "assets_history"
+ },
+ "5997": {
+  "symbol": "ARWR",
+  "source": "assets_history"
+ },
+ "6002": {
+  "symbol": "VNO",
+  "source": "assets_history"
+ },
+ "6056": {
+  "symbol": "QTWO",
+  "source": "assets_history"
+ },
+ "6071": {
+  "symbol": "AXON",
+  "source": "assets_history"
+ },
+ "6086": {
+  "symbol": "NTRA",
+  "source": "assets_history"
+ },
+ "6094": {
+  "symbol": "COHR",
+  "source": "assets_history"
+ },
+ "6099": {
+  "symbol": "CNK",
+  "source": "assets_history"
+ },
+ "6127": {
+  "symbol": "GKOS",
+  "source": "assets_history"
+ },
+ "6134": {
+  "symbol": "TECH",
+  "source": "assets_history"
+ },
+ "6168": {
+  "symbol": "COIN",
+  "source": "assets_history"
+ },
+ "6197": {
+  "symbol": "PR",
+  "source": "assets_history"
+ },
+ "6271": {
+  "symbol": "LSTR",
+  "source": "assets_history"
+ },
+ "6314": {
+  "symbol": "AXSM",
+  "source": "assets_history"
+ },
+ "6387": {
+  "symbol": "BBIO",
+  "source": "assets_history"
+ },
+ "6394": {
+  "symbol": "CAKE.US",
+  "source": "assets_history"
+ },
+ "6422": {
+  "symbol": "FIZZ",
+  "source": "assets_history"
+ },
+ "6434": {
+  "symbol": "GOOGL",
+  "source": "assets_history"
+ },
+ "6459": {
+  "symbol": "LSCC",
+  "source": "assets_history"
+ },
+ "6473": {
+  "symbol": "MSTR",
+  "source": "assets_history"
+ },
+ "6479": {
+  "symbol": "NICE",
+  "source": "assets_history"
+ },
+ "6495": {
+  "symbol": "PAAS",
+  "source": "assets_history"
+ },
+ "6520": {
+  "symbol": "RPRX",
+  "source": "assets_history"
+ },
+ "6525": {
+  "symbol": "RVMD",
+  "source": "assets_history"
+ },
+ "6541": {
+  "symbol": "SSRM",
+  "source": "assets_history"
+ },
+ "6549": {
+  "symbol": "TER",
+  "source": "assets_history"
+ },
+ "6552": {
+  "symbol": "TSEM",
+  "source": "assets_history"
+ },
+ "6554": {
+  "symbol": "TXG",
+  "source": "assets_history"
+ },
+ "6581": {
+  "symbol": "ADC",
+  "source": "assets_history"
+ },
+ "6582": {
+  "symbol": "AEM",
+  "source": "assets_history"
+ },
+ "6584": {
+  "symbol": "AG",
+  "source": "assets_history"
+ },
+ "6588": {
+  "symbol": "AKR",
+  "source": "assets_history"
+ },
+ "6597": {
+  "symbol": "APLE",
+  "source": "assets_history"
+ },
+ "6604": {
+  "symbol": "AU",
+  "source": "assets_history"
+ },
+ "6610": {
+  "symbol": "BCS",
+  "source": "assets_history"
+ },
+ "6619": {
+  "symbol": "BMI",
+  "source": "assets_history"
+ },
+ "6624": {
+  "symbol": "BSX.US",
+  "source": "assets_history"
+ },
+ "6634": {
+  "symbol": "CCJ",
+  "source": "assets_history"
+ },
+ "6636": {
+  "symbol": "CDE",
+  "source": "assets_history"
+ },
+ "6651": {
+  "symbol": "CNQ",
+  "source": "assets_history"
+ },
+ "6654": {
+  "symbol": "QS",
+  "source": "assets_history"
+ },
+ "6662": {
+  "symbol": "CVE",
+  "source": "assets_history"
+ },
+ "6669": {
+  "symbol": "DHT",
+  "source": "assets_history"
+ },
+ "6677": {
+  "symbol": "EC",
+  "source": "assets_history"
+ },
+ "6678": {
+  "symbol": "ZIM",
+  "source": "assets_history"
+ },
+ "6679": {
+  "symbol": "EGO",
+  "source": "assets_history"
+ },
+ "6681": {
+  "symbol": "ELF",
+  "source": "assets_history"
+ },
+ "6688": {
+  "symbol": "EQNR",
+  "source": "assets_history"
+ },
+ "6697": {
+  "symbol": "EXK",
+  "source": "assets_history"
+ },
+ "6705": {
+  "symbol": "FRO",
+  "source": "assets_history"
+ },
+ "6706": {
+  "symbol": "FSK",
+  "source": "assets_history"
+ },
+ "6707": {
+  "symbol": "FSM",
+  "source": "assets_history"
+ },
+ "6714": {
+  "symbol": "GFI.US",
+  "source": "assets_history"
+ },
+ "6734": {
+  "symbol": "TFII",
+  "source": "assets_history"
+ },
+ "6736": {
+  "symbol": "HRB",
+  "source": "assets_history"
+ },
+ "6741": {
+  "symbol": "HWM",
+  "source": "assets_history"
+ },
+ "6758": {
+  "symbol": "KGC",
+  "source": "assets_history"
+ },
+ "6772": {
+  "symbol": "LYG",
+  "source": "assets_history"
+ },
+ "6804": {
+  "symbol": "ONTO",
+  "source": "assets_history"
+ },
+ "6843": {
+  "symbol": "SBSW",
+  "source": "assets_history"
+ },
+ "6844": {
+  "symbol": "NVO",
+  "source": "assets_history"
+ },
+ "6860": {
+  "symbol": "SSL",
+  "source": "assets_history"
+ },
+ "6870": {
+  "symbol": "TD",
+  "source": "assets_history"
+ },
+ "6882": {
+  "symbol": "UAA",
+  "source": "assets_history"
+ },
+ "6895": {
+  "symbol": "VICI",
+  "source": "assets_history"
+ },
+ "6899": {
+  "symbol": "WEX",
+  "source": "assets_history"
+ },
+ "6903": {
+  "symbol": "WPM",
+  "source": "assets_history"
+ },
+ "6904": {
+  "symbol": "CPNG",
+  "source": "assets_history"
+ },
+ "6916": {
+  "symbol": "RBLX",
+  "source": "assets_history"
+ },
+ "6940": {
+  "symbol": "SQM",
+  "source": "assets_history"
+ },
+ "7808": {
+  "symbol": "PSO",
+  "source": "assets_history"
+ },
+ "7852": {
+  "symbol": "AMKR",
+  "source": "assets_history"
+ },
+ "7930": {
+  "symbol": "LQDA",
+  "source": "assets_history"
+ },
+ "7990": {
+  "symbol": "DKNG",
+  "source": "assets_history"
+ },
+ "7991": {
+  "symbol": "PLTR",
+  "source": "assets_history"
+ },
+ "7999": {
+  "symbol": "SNOW",
+  "source": "assets_history"
+ },
+ "8048": {
+  "symbol": "DASH.US",
+  "source": "assets_history"
+ },
+ "8101": {
+  "symbol": "STLA.US",
+  "source": "assets_history"
+ },
+ "8103": {
+  "symbol": "SAIA",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "8537": {
+  "symbol": "ENR.DE",
+  "source": "assets_history"
+ },
+ "8585": {
+  "symbol": "GTLB",
+  "source": "assets_history"
+ },
+ "8601": {
+  "symbol": "CEG",
+  "source": "assets_history"
+ },
+ "8604": {
+  "symbol": "KD",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "8611": {
+  "symbol": "WBD",
+  "source": "assets_history"
+ },
+ "8632": {
+  "symbol": "UPST",
+  "source": "assets_history"
+ },
+ "8637": {
+  "symbol": "DUOL",
+  "source": "assets_history"
+ },
+ "8638": {
+  "symbol": "E",
+  "source": "assets_history"
+ },
+ "8678": {
+  "symbol": "SAP",
+  "source": "assets_history"
+ },
+ "8705": {
+  "symbol": "ALSN",
+  "source": "assets_history"
+ },
+ "8724": {
+  "symbol": "CIB",
+  "source": "assets_history"
+ },
+ "8829": {
+  "symbol": "VG",
+  "source": "assets_history"
+ },
+ "8845": {
+  "symbol": "ROL",
+  "source": "assets_history"
+ },
+ "8860": {
+  "symbol": "CSL",
+  "source": "assets_history"
+ },
+ "8867": {
+  "symbol": "VRT",
+  "source": "assets_history"
+ },
+ "8880": {
+  "symbol": "OGN.US",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "8914": {
+  "symbol": "HLNE",
+  "source": "assets_history"
+ },
+ "8925": {
+  "symbol": "CELH",
+  "source": "assets_history"
+ },
+ "8927": {
+  "symbol": "TWST",
+  "source": "assets_history"
+ },
+ "8932": {
+  "symbol": "AVNT.US",
+  "source": "assets_history"
+ },
+ "8959": {
+  "symbol": "KNSL",
+  "source": "assets_history"
+ },
+ "8963": {
+  "symbol": "SKY.US",
+  "source": "assets_history"
+ },
+ "8974": {
+  "symbol": "ABCL",
+  "source": "assets_history"
+ },
+ "9025": {
+  "symbol": "KTB",
+  "source": "assets_history"
+ },
+ "9026": {
+  "symbol": "HL",
+  "source": "assets_history"
+ },
+ "9038": {
+  "symbol": "CVLT",
+  "source": "assets_history"
+ },
+ "9053": {
+  "symbol": "CDNA",
+  "source": "assets_history"
+ },
+ "9060": {
+  "symbol": "DOW",
+  "source": "assets_history"
+ },
+ "9062": {
+  "symbol": "IR",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "9077": {
+  "symbol": "FICO",
+  "source": "assets_history"
+ },
+ "9093": {
+  "symbol": "NCNO",
+  "source": "assets_history"
+ },
+ "9106": {
+  "symbol": "RHP",
+  "source": "assets_history"
+ },
+ "9107": {
+  "symbol": "VSXY",
+  "source": "assets_history"
+ },
+ "9110": {
+  "symbol": "EXLS",
+  "source": "assets_history"
+ },
+ "9119": {
+  "symbol": "INSM",
+  "source": "assets_history"
+ },
+ "9123": {
+  "symbol": "RLAY",
+  "source": "assets_history"
+ },
+ "9250": {
+  "symbol": "GRAB",
+  "source": "assets_history"
+ },
+ "9255": {
+  "symbol": "SOFI",
+  "source": "assets_history"
+ },
+ "9266": {
+  "symbol": "SIMO",
+  "source": "assets_history"
+ },
+ "9271": {
+  "symbol": "MNDY",
+  "source": "assets_history"
+ },
+ "9432": {
+  "symbol": "JOBY",
+  "source": "assets_history"
+ },
+ "9442": {
+  "symbol": "VAL.US",
+  "source": "assets_history"
+ },
+ "9444": {
+  "symbol": "ERIE",
+  "source": "assets_history"
+ },
+ "9465": {
+  "symbol": "FIX",
+  "source": "assets_history"
+ },
+ "9473": {
+  "symbol": "SAIC",
+  "source": "assets_history"
+ },
+ "9479": {
+  "symbol": "KRYS",
+  "source": "assets_history"
+ },
+ "9484": {
+  "symbol": "VSH",
+  "source": "assets_history"
+ },
+ "9500": {
+  "symbol": "PARR",
+  "source": "assets_history"
+ },
+ "9506": {
+  "symbol": "MOD",
+  "source": "assets_history"
+ },
+ "9509": {
+  "symbol": "MMSI",
+  "source": "assets_history"
+ },
+ "9511": {
+  "symbol": "VRRM",
+  "source": "assets_history"
+ },
+ "9513": {
+  "symbol": "AMLX",
+  "source": "assets_history"
+ },
+ "9517": {
+  "symbol": "INSW",
+  "source": "assets_history"
+ },
+ "9538": {
+  "symbol": "CBT",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "9555": {
+  "symbol": "CRS",
+  "source": "assets_history"
+ },
+ "9596": {
+  "symbol": "TVTX",
+  "source": "assets_history"
+ },
+ "9609": {
+  "symbol": "WD",
+  "source": "assets_history"
+ },
+ "9646": {
+  "symbol": "FORM",
+  "source": "assets_history"
+ },
+ "9649": {
+  "symbol": "OSCR",
+  "source": "assets_history"
+ },
+ "9735": {
+  "symbol": "CSW",
+  "source": "v1_market_data_instruments(supplement)"
+ },
+ "9785": {
+  "symbol": "RNAM",
+  "source": "assets_history"
+ },
+ "9803": {
+  "symbol": "TTMI",
+  "source": "assets_history"
+ },
+ "9808": {
+  "symbol": "KNSA",
+  "source": "assets_history"
+ },
+ "9810": {
+  "symbol": "ENVA",
+  "source": "assets_history"
+ },
+ "9814": {
+  "symbol": "POWL",
+  "source": "assets_history"
+ },
+ "9979": {
+  "symbol": "LEU",
+  "source": "assets_history"
+ },
+ "9999": {
+  "symbol": "AVPT",
+  "source": "assets_history"
+ },
+ "10151": {
+  "symbol": "ATRO",
+  "source": "assets_history"
+ },
+ "10213": {
+  "symbol": "LASR",
+  "source": "assets_history"
+ },
+ "10450": {
+  "symbol": "AGX",
+  "source": "assets_history"
+ },
+ "10476": {
+  "symbol": "SEI.US",
+  "source": "assets_history"
+ },
+ "10690": {
+  "symbol": "IAG.US",
+  "source": "assets_history"
+ },
+ "10733": {
+  "symbol": "EQX",
+  "source": "assets_history"
+ },
+ "10829": {
+  "symbol": "SN",
+  "source": "assets_history"
+ },
+ "10968": {
+  "symbol": "DFTX",
+  "source": "assets_history"
+ },
+ "11075": {
+  "symbol": "BULL",
+  "source": "assets_history"
+ },
+ "11230": {
+  "symbol": "GKP.L",
+  "source": "assets_history"
+ },
+ "12200": {
+  "symbol": "ETOR",
+  "source": "assets_history"
+ },
+ "12207": {
+  "symbol": "HNGE",
+  "source": "assets_history"
+ },
+ "12786": {
+  "symbol": "OET.OL",
+  "source": "assets_history"
+ },
+ "13577": {
+  "symbol": "NIQ",
+  "source": "assets_history"
+ },
+ "13578": {
+  "symbol": "ARX",
+  "source": "assets_history"
+ },
+ "13586": {
+  "symbol": "FIG",
+  "source": "assets_history"
+ },
+ "13615": {
+  "symbol": "BETA",
+  "source": "assets_history"
+ },
+ "14266": {
+  "symbol": "RACE.MI",
+  "source": "assets_history"
+ },
+ "14281": {
+  "symbol": "CORZ",
+  "source": "assets_history"
+ },
+ "14310": {
+  "symbol": "NTSK",
+  "source": "assets_history"
+ },
+ "14427": {
+  "symbol": "UUUU",
+  "source": "assets_history"
+ },
+ "15233": {
+  "symbol": "ESLT",
+  "source": "assets_history"
+ },
+ "15239": {
+  "symbol": "SKHY",
+  "source": "assets_history"
+ }
+}

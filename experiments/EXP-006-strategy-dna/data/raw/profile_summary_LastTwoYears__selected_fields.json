@@ -1,0 +1,62 @@
+{
+ "KeshavLohiya": {
+  "annualizedReturn": 0.1442,
+  "aumValue": 19206747,
+  "copiers": 6639,
+  "gain": 0.95449996,
+  "longPositionsPct": 100.0,
+  "peakToValley": -27.24,
+  "riskScore": 4,
+  "subType": "pi-elite-pro",
+  "totalTradedInstruments": 36,
+  "trades": 130,
+  "type": "trader",
+  "weeksSinceRegistration": 686,
+  "winRatio": 76.92
+ },
+ "Momentum-LS": {
+  "annualizedReturn": 0.098500006,
+  "aumValue": 14395986,
+  "copiers": 1461,
+  "gain": 0.3026,
+  "longPositionsPct": 74.68,
+  "peakToValley": -22.55,
+  "riskScore": 4,
+  "subType": "top-traders",
+  "totalTradedInstruments": 504,
+  "trades": 4223,
+  "type": "smart-portfolio",
+  "weeksSinceRegistration": 193,
+  "winRatio": 53.45
+ },
+ "TheDividendFund": {
+  "annualizedReturn": 0.1506,
+  "aumValue": 3176504,
+  "copiers": 1191,
+  "gain": 0.2165,
+  "longPositionsPct": 100.0,
+  "peakToValley": -18.08,
+  "riskScore": 3,
+  "subType": "pi-elite-pro",
+  "totalTradedInstruments": 121,
+  "trades": 1313,
+  "type": "trader",
+  "weeksSinceRegistration": 227,
+  "winRatio": 45.77
+ },
+ "thomaspj": {
+  "annualizedReturn": 0.24069999,
+  "aumValue": 130730721,
+  "copiers": 22427,
+  "gain": 0.090500005,
+  "longPositionsPct": 100.0,
+  "peakToValley": -30.02,
+  "riskScore": 5,
+  "subType": "pi-certified",
+  "totalTradedInstruments": 45,
+  "trades": 2238,
+  "type": "trader",
+  "weeksSinceRegistration": 364,
+  "winRatio": 49.82
+ }
+}
