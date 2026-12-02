@@ -134,8 +134,10 @@ completa: 278/278 tras el merge.
 **Corrida real** (2026-11-23, commit `025a906`, universo completo de
 1,501 símbolos con datos, parámetros exactos del pre-registro,
 `seed=0`): **`INCONCLUSIVE`**. El bucket descubierto (alta volatilidad
-realizada 20d + bajo drawdown 60d + cerca de su máximo de 20d + beta
-alto) supera a los 4 baselines en el locked test (2022-2026), incluido
+realizada 20d + drawdown 60d profundo + lejos de su máximo de 20d +
+beta alto; ver la corrección del 2026-12-02 en `RESULTADOS.md`: esta
+línea decía "bajo drawdown… cerca de su máximo", una lectura invertida
+del signo) supera a los 4 baselines en el locked test (2022-2026), incluido
 el baseline de momentum simple (la condición que de verdad importaba),
 con un bootstrap pareado de 87.9% de réplicas a favor — pero el
 Deflated Sharpe Ratio (0.534, corregido por las 81 variantes

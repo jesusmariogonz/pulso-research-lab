@@ -37,12 +37,30 @@ máximo:
 
 Interpretación (aquí sí entra criterio, no solo el hecho): los
 ganadores de 30 días, vistos en T0 (antes de ganar), tenían volatilidad
-realizada alta, poco drawdown reciente, estaban cerca de su máximo de
-20 días y tenían beta alto frente a SPY. Es, en esencia, "momentum con
-volatilidad" — no exactamente el momentum de un solo factor que ya
-documenta la literatura, pero tampoco una señal completamente nueva:
-describe acciones que ya estaban subiendo con fuerza y volatilidad,
-consistente con lo que un lector escéptico esperaría de antemano. La
+realizada alta, una caída marcada desde su máximo de 60 días, estaban
+lejos de su máximo de 20 días y tenían beta alto frente a SPY. Es, en
+esencia, **rebote de acciones muy golpeadas, volátiles y de beta alto**
+— no momentum de acciones que ya venían subiendo.
+
+> **Corrección (2026-12-02).** La versión original de este párrafo
+> decía "poco drawdown reciente" y "cerca de su máximo de 20 días", y lo
+> llamaba "momentum con volatilidad". Era una lectura al revés del signo:
+> `drawdown_60d` y `dist_max20` se calculan como `precio / máximo − 1`
+> (siempre ≤ 0), así que "bajo" (percentil ≤ 10%) selecciona las
+> acciones MÁS lejos de su máximo, y la diferencia de medianas negativa
+> de la tabla de arriba lo confirma. El código, los umbrales y todos los
+> resultados numéricos NO cambian — solo la descripción en palabras. Por
+> ejemplo, la cohorte que entró al paper portfolio el 2026-11-27 tenía
+> mediana de drawdown_60d de −44% (universo elegible: −8%), dist_max20 de
+> −27% (−5%), beta de 2.8 (0.5) y volatilidad de 122% (42%). Esto
+> también cambia la comparación con el baseline de momentum: el bucket
+> y ese baseline describen perfiles distintos, no el mismo.
+
+Esta lectura ya no es "lo que un lector escéptico esperaría de antemano"
+(momentum): es más cercana a un factor de reversión de corto plazo con
+beta alto, que se comporta como apuesta apalancada al mercado en
+rebotes (en los 3 primeros días en vivo, la cohorte subió muy por
+encima del SPY). La
 grilla cerrada resultante fue `3^4 = 81` variantes (no 243: solo 4
 features discriminaron, no 5 — el límite de 5 nunca se alcanzó y no se
 forzó).
