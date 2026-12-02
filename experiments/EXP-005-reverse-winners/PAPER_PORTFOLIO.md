@@ -115,3 +115,5 @@ que la validación forward.
   estadística. Esta cartera es la pieza que le faltaba al "Paper Lab"
   de Strategy Lab (jesus-site): ver el bucket operar con capital, no
   solo como estadística agregada.
+
+> Plan para una posible versión productiva (ciclos de 60 sesiones, porcentaje de la cartera): ver `PLAN_PRODUCTIVO.md`.
