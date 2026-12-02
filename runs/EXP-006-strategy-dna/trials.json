@@ -1,0 +1,974 @@
+{
+ "experiment": "EXP-006",
+ "preregistered": "2026-12-02",
+ "n_trials": 101,
+ "n_holm_A_C": 41,
+ "n_holm_D": 5,
+ "trials": [
+  {
+   "id": "A:KeshavLohiya",
+   "family": "A_cash_in_drawdown",
+   "subject": "KeshavLohiya",
+   "stat": "OLS beta of active-cash change (7d fwd) on drawdown",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "A:thomaspj",
+   "family": "A_cash_in_drawdown",
+   "subject": "thomaspj",
+   "stat": "OLS beta of active-cash change (7d fwd) on drawdown",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "A:Momentum-LS",
+   "family": "A_cash_in_drawdown",
+   "subject": "Momentum-LS",
+   "stat": "OLS beta of active-cash change (7d fwd) on drawdown",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "A:TheDividendFund",
+   "family": "A_cash_in_drawdown",
+   "subject": "TheDividendFund",
+   "stat": "OLS beta of active-cash change (7d fwd) on drawdown",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "A:mick_repo",
+   "family": "A_cash_in_drawdown",
+   "subject": "mick_repo",
+   "stat": "OLS beta of active-cash change (7d fwd) on drawdown",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:r21",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:r63",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:r252m21",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:KeshavLohiya:long:vol60",
+   "family": "C_entry_timing",
+   "subject": "KeshavLohiya",
+   "side": "long",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:r21",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:r63",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:r252m21",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:thomaspj:long:vol60",
+   "family": "C_entry_timing",
+   "subject": "thomaspj",
+   "side": "long",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:r21",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:r63",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:r252m21",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:long:vol60",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "long",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:r21",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:r63",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:r252m21",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:TheDividendFund:long:vol60",
+   "family": "C_entry_timing",
+   "subject": "TheDividendFund",
+   "side": "long",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:r21",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:r63",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:r252m21",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:mick_repo:long:vol60",
+   "family": "C_entry_timing",
+   "subject": "mick_repo",
+   "side": "long",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:r21",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "r21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:r63",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "r63",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:r252m21",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "r252m21",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:dist52wHigh",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "dist52wHigh",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:distSMA200",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "distSMA200",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "C:Momentum-LS:short:vol60",
+   "family": "C_entry_timing",
+   "subject": "Momentum-LS",
+   "side": "short",
+   "feature": "vol60",
+   "stat": "mean(percentile-0.5) over entry clusters",
+   "counted_in_holm": true,
+   "status": "planned"
+  },
+  {
+   "id": "D:KeshavLohiya:M3",
+   "family": "D_factor_alpha",
+   "subject": "KeshavLohiya",
+   "model": "M3",
+   "primary": true,
+   "counted_in_holm": true,
+   "holm_family": "D_primary",
+   "status": "planned"
+  },
+  {
+   "id": "D:KeshavLohiya:M1",
+   "family": "D_factor_alpha",
+   "subject": "KeshavLohiya",
+   "model": "M1",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:KeshavLohiya:M4",
+   "family": "D_factor_alpha",
+   "subject": "KeshavLohiya",
+   "model": "M4",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:thomaspj:M3",
+   "family": "D_factor_alpha",
+   "subject": "thomaspj",
+   "model": "M3",
+   "primary": true,
+   "counted_in_holm": true,
+   "holm_family": "D_primary",
+   "status": "planned"
+  },
+  {
+   "id": "D:thomaspj:M1",
+   "family": "D_factor_alpha",
+   "subject": "thomaspj",
+   "model": "M1",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:thomaspj:M4",
+   "family": "D_factor_alpha",
+   "subject": "thomaspj",
+   "model": "M4",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:Momentum-LS:M3",
+   "family": "D_factor_alpha",
+   "subject": "Momentum-LS",
+   "model": "M3",
+   "primary": true,
+   "counted_in_holm": true,
+   "holm_family": "D_primary",
+   "status": "planned"
+  },
+  {
+   "id": "D:Momentum-LS:M1",
+   "family": "D_factor_alpha",
+   "subject": "Momentum-LS",
+   "model": "M1",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:Momentum-LS:M4",
+   "family": "D_factor_alpha",
+   "subject": "Momentum-LS",
+   "model": "M4",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:TheDividendFund:M3",
+   "family": "D_factor_alpha",
+   "subject": "TheDividendFund",
+   "model": "M3",
+   "primary": true,
+   "counted_in_holm": true,
+   "holm_family": "D_primary",
+   "status": "planned"
+  },
+  {
+   "id": "D:TheDividendFund:M1",
+   "family": "D_factor_alpha",
+   "subject": "TheDividendFund",
+   "model": "M1",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:TheDividendFund:M4",
+   "family": "D_factor_alpha",
+   "subject": "TheDividendFund",
+   "model": "M4",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:mick_repo:M3",
+   "family": "D_factor_alpha",
+   "subject": "mick_repo",
+   "model": "M3",
+   "primary": true,
+   "counted_in_holm": true,
+   "holm_family": "D_primary",
+   "status": "planned"
+  },
+  {
+   "id": "D:mick_repo:M1",
+   "family": "D_factor_alpha",
+   "subject": "mick_repo",
+   "model": "M1",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "D:mick_repo:M4",
+   "family": "D_factor_alpha",
+   "subject": "mick_repo",
+   "model": "M4",
+   "primary": false,
+   "counted_in_holm": false,
+   "holm_family": null,
+   "status": "planned"
+  },
+  {
+   "id": "R:KeshavLohiya:trend_up",
+   "family": "R_regime_descriptive",
+   "subject": "KeshavLohiya",
+   "regime": "trend_up",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:KeshavLohiya:trend_down",
+   "family": "R_regime_descriptive",
+   "subject": "KeshavLohiya",
+   "regime": "trend_down",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:KeshavLohiya:vol_high",
+   "family": "R_regime_descriptive",
+   "subject": "KeshavLohiya",
+   "regime": "vol_high",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:KeshavLohiya:vol_low",
+   "family": "R_regime_descriptive",
+   "subject": "KeshavLohiya",
+   "regime": "vol_low",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:thomaspj:trend_up",
+   "family": "R_regime_descriptive",
+   "subject": "thomaspj",
+   "regime": "trend_up",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:thomaspj:trend_down",
+   "family": "R_regime_descriptive",
+   "subject": "thomaspj",
+   "regime": "trend_down",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:thomaspj:vol_high",
+   "family": "R_regime_descriptive",
+   "subject": "thomaspj",
+   "regime": "vol_high",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:thomaspj:vol_low",
+   "family": "R_regime_descriptive",
+   "subject": "thomaspj",
+   "regime": "vol_low",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:Momentum-LS:trend_up",
+   "family": "R_regime_descriptive",
+   "subject": "Momentum-LS",
+   "regime": "trend_up",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:Momentum-LS:trend_down",
+   "family": "R_regime_descriptive",
+   "subject": "Momentum-LS",
+   "regime": "trend_down",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:Momentum-LS:vol_high",
+   "family": "R_regime_descriptive",
+   "subject": "Momentum-LS",
+   "regime": "vol_high",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:Momentum-LS:vol_low",
+   "family": "R_regime_descriptive",
+   "subject": "Momentum-LS",
+   "regime": "vol_low",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:TheDividendFund:trend_up",
+   "family": "R_regime_descriptive",
+   "subject": "TheDividendFund",
+   "regime": "trend_up",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:TheDividendFund:trend_down",
+   "family": "R_regime_descriptive",
+   "subject": "TheDividendFund",
+   "regime": "trend_down",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:TheDividendFund:vol_high",
+   "family": "R_regime_descriptive",
+   "subject": "TheDividendFund",
+   "regime": "vol_high",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:TheDividendFund:vol_low",
+   "family": "R_regime_descriptive",
+   "subject": "TheDividendFund",
+   "regime": "vol_low",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:mick_repo:trend_up",
+   "family": "R_regime_descriptive",
+   "subject": "mick_repo",
+   "regime": "trend_up",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:mick_repo:trend_down",
+   "family": "R_regime_descriptive",
+   "subject": "mick_repo",
+   "regime": "trend_down",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:mick_repo:vol_high",
+   "family": "R_regime_descriptive",
+   "subject": "mick_repo",
+   "regime": "vol_high",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "R:mick_repo:vol_low",
+   "family": "R_regime_descriptive",
+   "subject": "mick_repo",
+   "regime": "vol_low",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|thomaspj:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "thomaspj"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|thomaspj:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "thomaspj"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|Momentum-LS:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "Momentum-LS"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|Momentum-LS:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "Momentum-LS"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|TheDividendFund:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "TheDividendFund"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|TheDividendFund:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "TheDividendFund"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|mick_repo:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "mick_repo"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:KeshavLohiya|mick_repo:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "KeshavLohiya",
+    "mick_repo"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|Momentum-LS:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "Momentum-LS"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|Momentum-LS:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "Momentum-LS"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|TheDividendFund:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "TheDividendFund"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|TheDividendFund:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "TheDividendFund"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|mick_repo:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "mick_repo"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:thomaspj|mick_repo:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "thomaspj",
+    "mick_repo"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:Momentum-LS|TheDividendFund:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "Momentum-LS",
+    "TheDividendFund"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:Momentum-LS|TheDividendFund:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "Momentum-LS",
+    "TheDividendFund"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:Momentum-LS|mick_repo:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "Momentum-LS",
+    "mick_repo"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:Momentum-LS|mick_repo:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "Momentum-LS",
+    "mick_repo"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:TheDividendFund|mick_repo:raw",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "TheDividendFund",
+    "mick_repo"
+   ],
+   "kind": "raw",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "K:TheDividendFund|mick_repo:resid_M3",
+   "family": "K_correlation_descriptive",
+   "pair": [
+    "TheDividendFund",
+    "mick_repo"
+   ],
+   "kind": "resid_M3",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "V1:KeshavLohiya",
+   "family": "V_validation_investedPct",
+   "subject": "KeshavLohiya",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "V1:thomaspj",
+   "family": "V_validation_investedPct",
+   "subject": "thomaspj",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "V1:Momentum-LS",
+   "family": "V_validation_investedPct",
+   "subject": "Momentum-LS",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "V1:TheDividendFund",
+   "family": "V_validation_investedPct",
+   "subject": "TheDividendFund",
+   "counted_in_holm": false,
+   "status": "planned"
+  },
+  {
+   "id": "V1:mick_repo",
+   "family": "V_validation_investedPct",
+   "subject": "mick_repo",
+   "counted_in_holm": false,
+   "status": "planned"
+  }
+ ]
+}
