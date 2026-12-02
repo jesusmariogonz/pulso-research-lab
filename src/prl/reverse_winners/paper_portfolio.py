@@ -44,6 +44,21 @@ import pandas as pd
 
 from prl.reverse_winners import features, grid
 
+# Cobertura mínima de precios de cierre para dar por procesable una fecha.
+# Bug real del 2026-12-01: la descarga de Yahoo cruzó las 8pm ET y ~25% del
+# universo (de la "Q" a la "Z") llegó con la fila del día pero SIN cierre.
+# La cartera valuó 16 de 60 posiciones con el precio del día anterior y
+# publicó un equity que mezclaba dos fechas. Mejor no procesar la fecha y
+# esperar a que haya datos completos, que anotar un punto falso.
+COBERTURA_MINIMA_PRECIOS = 0.95
+
+
+def fecha_con_cobertura(n_con_precio: int, n_universo: int, umbral: float = COBERTURA_MINIMA_PRECIOS) -> bool:
+    """True si al menos `umbral` del universo tiene precio de cierre ese día."""
+    if n_universo <= 0:
+        return False
+    return n_con_precio / n_universo >= umbral
+
 
 def detectar_senales(
     tabla_features_hoy: dict[str, "pd.Series"],

@@ -185,3 +185,14 @@ def test_precio_faltante_usa_el_ultimo_precio_conocido_para_marcar_y_liquidar():
     assert cerrada["exit_price"] == 10.0
     assert cerrada["exit_price_estimado"] is True
     assert cerrada["pnl"] == pytest.approx(0.0)
+
+
+def test_fecha_con_cobertura_rechaza_datos_incompletos():
+    from prl.reverse_winners.paper_portfolio import fecha_con_cobertura
+
+    # Caso real del 2026-12-01: 1107 de ~1491 símbolos con cierre (74%).
+    assert not fecha_con_cobertura(1107, 1491)
+    assert fecha_con_cobertura(1488, 1491)
+    assert fecha_con_cobertura(95, 100)
+    assert not fecha_con_cobertura(94, 100)
+    assert not fecha_con_cobertura(0, 0)

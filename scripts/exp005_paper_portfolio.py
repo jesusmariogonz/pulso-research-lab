@@ -211,12 +211,27 @@ def main() -> dict:
         estado = pp.inicializar_estado(str(fecha_arranque.date()), CAPITAL_INICIAL)
         fechas_a_procesar = calendario[calendario == fecha_arranque]
 
+    fechas_omitidas: list[str] = []
     if len(fechas_a_procesar) == 0:
         print("Sin fechas nuevas todavía — se reescribe el snapshot público por si cambió su formato.")
     else:
         datos = _cargar_datos(universo, df_bench_adj)
 
+        n_universo_datos = len(datos)
         for fecha in fechas_a_procesar:
+            # Protección contra datos incompletos del día (ver
+            # COBERTURA_MINIMA_PRECIOS en paper_portfolio.py). Se corta en la
+            # primera fecha incompleta: las fechas se procesan en orden y la
+            # siguiente corrida con datos completos retoma desde aquí.
+            n_con_precio = sum(1 for t in datos if _precio_en(datos, t, fecha) is not None)
+            if not pp.fecha_con_cobertura(n_con_precio, n_universo_datos):
+                print(
+                    f"{fecha.date()}: solo {n_con_precio}/{n_universo_datos} símbolos con cierre "
+                    f"(mínimo {pp.COBERTURA_MINIMA_PRECIOS:.0%}) — NO se procesa; se reintenta "
+                    f"cuando haya datos completos."
+                )
+                fechas_omitidas.append(str(fecha.date()))
+                break
             step_actual = int(calendario.get_loc(fecha))
 
             tabla = _tabla_features_elegibles(datos, fecha, MIN_HISTORIA)
@@ -247,8 +262,8 @@ def main() -> dict:
     SNAPSHOT_PATH.write_text(
         json.dumps(_construir_snapshot(estado), indent=2, ensure_ascii=False, sort_keys=True)
     )
-    print(f"Procesadas {len(fechas_a_procesar)} fecha(s) nueva(s).")
-    return {"fechas_nuevas": len(fechas_a_procesar)}
+    print(f"Fechas candidatas: {len(fechas_a_procesar)}; omitidas por datos incompletos: {fechas_omitidas or 'ninguna'}.")
+    return {"fechas_nuevas": len(fechas_a_procesar), "fechas_omitidas": fechas_omitidas}
 
 
 if __name__ == "__main__":
