@@ -1,0 +1,667 @@
+{
+ "endpoint": "/api/v1/market-data/instruments/{id}/history/candles/desc/OneDay/1000",
+ "instruments": {
+  "1001": {
+   "body_sha256": "0d33a33955032423e0f698f42a1c5246744c782bdd254bf6d197c36d03716721",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1002": {
+   "body_sha256": "612438252400d1fdd3fd3043dc80694d0ad46c412465c144bbc77157fdc207f1",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1003": {
+   "body_sha256": "0c0356552b7d2775301ad580661c7c8bf50c253c405c005dcd2f431326349b62",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1004": {
+   "body_sha256": "7e1b4967aef3ff3678e5c6af06902ab9300cc20a565b3c9ec03d28c0804b29f2",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1005": {
+   "body_sha256": "98f035a0424ea5b18a4719285b073dbb630bcd4b964a14f5b5def86876b03858",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1011": {
+   "body_sha256": "7401cfb4d1f9e75b84b28104c95ca681ffef935bf7348467360fad8ca469a6da",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1018": {
+   "body_sha256": "f2a1a9693238088e29ea63cea79c8b3b9caf61cf79e23f288a1dfa6e353d1a94",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1024": {
+   "body_sha256": "7cee824bcd37293211ee1922d3cfdd5298872aafb141a87d91ffabcbb4ea8338",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1025": {
+   "body_sha256": "c25c08d82417c727fc1b531e3be54c9d6f6e9f11ad43c689bff8179b84797c36",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1029": {
+   "body_sha256": "998288594c3ca928943d65c12931b8f054484ca569df56166dfc489e58e58568",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1030": {
+   "body_sha256": "3b61b367d0f8bf6724b2f1e934b36617cb209cd4c06150c9441fb3584778e43f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1034": {
+   "body_sha256": "f84ef7e808a5dda7a6f95b912c8e92ac34848ffe19311d992302c1e115d1f22c",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1042": {
+   "body_sha256": "7ec2800b8b9329cb218f095aaf39c0b40050edd803aaccb5ba4cf824869b6a4d",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1043": {
+   "body_sha256": "b5b80d1cd028c867b57199a20f0521c7a143241c483cad8b880d229d5770dc7f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1063": {
+   "body_sha256": "265320daebf12ca543f08389e0d6b5684771f6a92df41aff3c8e4c291b4405d7",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1117": {
+   "body_sha256": "17d993b17ee76a17366f64b7c85dfdd44ea2b520634e6edb0ce2f9e96d8b0ad2",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1118": {
+   "body_sha256": "3b72e77556e53eb7a9dc2e7ff710edfd55a8548ea215b71818fe2f0e5113bd78",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1127": {
+   "body_sha256": "f855d5d41e40dac03e7611c88ccb4bdd3da6a4933ef5d114627713e9db94af72",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1130": {
+   "body_sha256": "78d43e272bea23e4233c0f41371a7a5de506c352031d2fd61bf5325165788339",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1137": {
+   "body_sha256": "e90285b844ed0a9e37323fd36ca30ca86025136912d0e7de06ca1def37731af0",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:02+00:00",
+   "interval": "OneDay"
+  },
+  "1141": {
+   "body_sha256": "2f4fc08e6b3a6e90f99caad12d624827ee45a69c997a10cc399b8d713ef4ce14",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1155": {
+   "body_sha256": "6013f2174e8ebcf4cab6987c178a746d219296a2c25c69dbe1ada4fe877bd5d0",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1186": {
+   "body_sha256": "2afaa6062b795422179bf2ca7aa130163e49a1f04fe1755430de694332b780fa",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1238": {
+   "body_sha256": "8e447097a2121524f5608a670d1c4520f6a2d6cda87d7dbc3741cdae6b28d9f1",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:32+00:00",
+   "interval": "OneDay"
+  },
+  "1262": {
+   "body_sha256": "c2ef5b3cf3682716f93a40261b2f43bdbb60d7867ee234bd0da12ca140feb1f6",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1288": {
+   "body_sha256": "18a7b72fff5eaa06babf7434779cf10520544ac67b45d15ecd2c8698d5b9eab1",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1442": {
+   "body_sha256": "92b83b3ed61cb5bb0607183c07455aa141e53c8deadc32e80e66d22790ae4768",
+   "n": 652,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1474": {
+   "body_sha256": "e77ba8fec6889e67ccfa549a38c907c1cdefa064ddf8eeed1fa2d8570bbdcfd5",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:33+00:00",
+   "interval": "OneDay"
+  },
+  "1483": {
+   "body_sha256": "21edd03810e82abe7acccc5a48799b15bcac7b826c3e4293a1f26f09f970ace8",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1490": {
+   "body_sha256": "51cceeca8f665bb9237b43dfe002f8606d9d777dfc4bf7d7f546b0884f226e46",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1497": {
+   "body_sha256": "68f125f3c18f6e3e278b863c0918a563199b07df736d3c5d6568933c68b22874",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1503": {
+   "body_sha256": "bf29bc4b091124b43fe114fb63511613f364c365fdb395282474e5e7e77d754f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1582": {
+   "body_sha256": "698725fff65e87c1c538d62d0eae96029f195fe13901e302f00f8ec09b251aa5",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1594": {
+   "body_sha256": "92ab8da452a118108f6a1ab2da6097165be540bde798ba6e827ba9be14461639",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1737": {
+   "body_sha256": "6ce195637da4727767dfb7cf161d8cc065fb1419a241de8d1ebeda82e61dfc15",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1739": {
+   "body_sha256": "46ddc4916041112f5f30b6ece23a961445abc83e0fda5ba5ce06f3e14c7c455e",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1745": {
+   "body_sha256": "3991502fb261a095f1f945f9665a068a0a4af40d58bdb2ea1b728263cba1ebc0",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1815": {
+   "body_sha256": "f2df96604a86fa5f9633eb610876bc13ec12be9918c6617d464758c88e2a6656",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1832": {
+   "body_sha256": "7b8408a3445e186bfda073fa8de0bf8435aa3c4fa23191c903ec47c0cb044d96",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1914": {
+   "body_sha256": "7b50175be8eef8e455f0ff3a7cbee4b522c07af3dd0862524b6ca6946c615b7f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "1978": {
+   "body_sha256": "e4e8ab11a6ed4f790890ed0659a87248b674a2cf0a8f4213ec2851a07ab936d3",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2010": {
+   "body_sha256": "cc2c72d3d291b658a8fea81062280c1e5b2dcbd7d47391bed60c6d3fbf640f1b",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2029": {
+   "body_sha256": "097054fdfe75db79be9ecd334eb1a3044a2a4da297fa936fa0ae6015f0fe6a99",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2045": {
+   "body_sha256": "9e86a112026de1a5f06d98a2262e8b5edd51127324894c365a879854e40d4031",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2049": {
+   "body_sha256": "6e59dae69a535614213c00df971a4c8937e9ff8ab1c06eeddcbdf5cd8566abb9",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2064": {
+   "body_sha256": "7b2babc471ac72c00f6d304f153d5ed95c075a4ba57b04fc58dc5e1f28341e44",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2072": {
+   "body_sha256": "8f3f8156a6c081d31106092ea6ce095585e1a5b5604eb9e266cca3842bd36552",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2115": {
+   "body_sha256": "8be2da71eef429aa63a8de300f4520a89ff5d458a57660d37b873408733fe073",
+   "n": 798,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2122": {
+   "body_sha256": "075a9e650788bc93bfcbd87ce3e0faf0a0ef724bec5551c63c7559be3f28d39d",
+   "n": 781,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2260": {
+   "body_sha256": "db445fea296b7d72d15d4e2a55cd195b51f38c306d28c5b503d3e8f9a99e1c2e",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2463": {
+   "body_sha256": "48df6c8aeb4eff8d0b531955a312f1e3973a574e5b08d6d19a6a93acfb04f255",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2483": {
+   "body_sha256": "a7f2a73cfb9bc89863c82040511441ca4678a5637ab03952e6ece00c37f02b1d",
+   "n": 996,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2551": {
+   "body_sha256": "07e999358b69f4c4ae065ba7bef8cedcbb607c82c5b29968fc0f5e0f6d22e147",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:53+00:00",
+   "interval": "OneDay"
+  },
+  "2586": {
+   "body_sha256": "b46e578942bac7be602c97e5132c06d621ce352d3f70ed2df7873a2d5b55a51b",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2587": {
+   "body_sha256": "f250cd889b5dbf0b74a2ef3c3697ebbbdc315f6db52eb97560cd8e966d57ae1f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2653": {
+   "body_sha256": "204a15e4a9c4bac93a407d11daef8a75e3c0c9517eadbe2083546eb8864e1934",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:52+00:00",
+   "interval": "OneDay"
+  },
+  "2659": {
+   "body_sha256": "de39dd0a9aff853f7f55002d1c6381efc01b9e6efc7da160dba802295eaa404b",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:05:53+00:00",
+   "interval": "OneDay"
+  },
+  "2704": {
+   "body_sha256": "bead4d34545dba8d3234b2992855d011da49fa4a211c246c4957ac1fa3df8a7f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4108": {
+   "body_sha256": "c9babf6978bf90f36f441c7c9f605800293173edba5bbd04503417e7bd5799d3",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4124": {
+   "body_sha256": "ddb44094281a88662315a7d209d0dec058b29666f7f145b0ae1836e008342b4b",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4157": {
+   "body_sha256": "527f377f8ac0d2381d7fe358f2d3420378b6b91807c5f217f51e2a8d5ebf06b2",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4194": {
+   "body_sha256": "4966c4933da0201c10ecc1754df30573e90bccce9c7da93710b52870247f20ba",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4247": {
+   "body_sha256": "406902232221f036b655fb538bdbda1e3afe091d74b7ddaa1a848c6070c01359",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4257": {
+   "body_sha256": "c6b5db75765c5fa5ed7a7823ec9786e016404423346fe72d38ec67dc4f759b97",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4307": {
+   "body_sha256": "a1bfbed62eb1e5ca4e4a95b4822739bcc4fcf72ab0213842e5f43dee891042e7",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4309": {
+   "body_sha256": "31feade5164c45dd7d2daf175f78066d40464ebe49ddf83ad4219685e2848641",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "4346": {
+   "body_sha256": "f57ea5ce3340764fcc65fd08a0cdeffb0a276096ee46a16c5ea13a55ff65375d",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "4389": {
+   "body_sha256": "1cab17e5529f0c556d934051f387f2d41490e4a890e8e05b67e0788e4b6542ea",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "4399": {
+   "body_sha256": "d9467d0bdf5230fb31f48a0c3a8d51a0a7e1a4d18fda2774d695860b734a367c",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "4482": {
+   "body_sha256": "a2f32ee6398c964b6004aaead4d3d68955aa8e868f7982c706975cc2d6ffcd9f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "5506": {
+   "body_sha256": "df60357db991978cf4d927f230dcd55cf45462451844d260046f1484382a8e1a",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "5604": {
+   "body_sha256": "7ebf9c262876c1663895106a42a9fc1debc3002ddfb1358f4ceb55f07b7f8347",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "5960": {
+   "body_sha256": "9a2e615bb256c5b4a9150f41742006e0b8ca31f8cde5f0754b4577ad859eb8d1",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6127": {
+   "body_sha256": "d1a10c2717ac34b0ad0a87c69feebea5b8cd09be858b627afe13a28fdf1fefb9",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6168": {
+   "body_sha256": "b40d4b7971e4e4b2155ba14896cf44d80176d5cf839ac1ec0da41776ececa1a1",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6197": {
+   "body_sha256": "05d34981406924cb3c410d7bd2667ff7a7f464bd29ebbc30eaa3080ecf628a8c",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6394": {
+   "body_sha256": "f23b3313147c4d2bc2493bb793770ec0625deb8cff504d96f904fd1c58582b29",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6479": {
+   "body_sha256": "c4bc19a3fc7f84e863062099cabdf7ae147bb8d46a7d607914f5dc8bbeeb1b82",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6520": {
+   "body_sha256": "39f440769733f0272bf61d7bf4b415e79965076d48bc605dfd6e0ff61e2c432a",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6525": {
+   "body_sha256": "485afeb8e5fdaa4e2dc9fc072d5d05f1f48219b3125435b46c15d756dbe5800c",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6581": {
+   "body_sha256": "18cac66406c5642d14e67b158fc8b294432b700eaa9b94774a20a080616815ba",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6624": {
+   "body_sha256": "0fc08bce3ab07649989c9a5fed755fb6d83e89c73192b7095069aa7d813b58c7",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6651": {
+   "body_sha256": "9946a11258964058a7f0638330391f0c8dc4ccf4996c91ed8b4f194bd8714084",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:09+00:00",
+   "interval": "OneDay"
+  },
+  "6669": {
+   "body_sha256": "4aab035724b539ecf59ff785e191d1337bd4e76fc0e3d1accdf2e29377f6ac52",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:08+00:00",
+   "interval": "OneDay"
+  },
+  "6678": {
+   "body_sha256": "ba59b6c4e09089c5431dcfd4e9cd5c650c07c69747798ca2b03773e716aab7ab",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "6688": {
+   "body_sha256": "0bcb88ed0272042e8cdf55901d0b5670493957e8a03aeea131d1df5dbbd029fa",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "6705": {
+   "body_sha256": "a6c899317f87e253ce1c36f4ab6f787b71612e27119535986c05f9997bec4328",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "6886": {
+   "body_sha256": "b987e3787f3807f1a54698be108a7c71049eb230a65d266550841451d25b5db3",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "6904": {
+   "body_sha256": "785e32925339881a442c7792994f432a8c77891efdba76ec2d98d8a7b8eb0452",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "7990": {
+   "body_sha256": "f60861ac8619af2984dde909019d3d3216654d01c8d140947d81ea55439e92f6",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "7991": {
+   "body_sha256": "0adcd4859b78296650008f3a95ec12a95a690b344ae18a4c39d02d82a9fc701f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8678": {
+   "body_sha256": "2e1a2b5e8f9aa8e36b7d4cf1e88c048dcc85ded3dad0e33cc5ff4c3b784b1264",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8681": {
+   "body_sha256": "7c5ee47a7e9a431b3d9ca8b511651d4e0fb0167e21e67ff878bc98ce1d1fc6bc",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8682": {
+   "body_sha256": "7d44b1454de61544ac777418792a32bf81f41c8e2fd5510365fc685056b1edb3",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8805": {
+   "body_sha256": "6fe97bcafb96d9e915760d59c021ad515a379640c8e0c2f3dd47809abde263ea",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8829": {
+   "body_sha256": "6c6de58d190318a8ca9b8fc8fbfffc7e4f8e72213c8fc4ed401494c6998f6680",
+   "n": 454,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8845": {
+   "body_sha256": "f23fafa919490e767449d49e65ae232024fa94c33edd5ff8d9274e84ca1287b5",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8880": {
+   "body_sha256": "b637cf6aa4d9265922777398e65e9e0e699ffc0b86831be9a7ecb6cdf4e26805",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "8974": {
+   "body_sha256": "790896ab39b179b35b024e98ea2c73847a9d6c2f86a575ec43cc7234d5245982",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9077": {
+   "body_sha256": "79da7bf667a37e82183fb8e4827b61553dee1a0355a1c37448c9d880dd3d089f",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9123": {
+   "body_sha256": "f7c63dfa23409e13ccd65a25888d6712f4a619058084ac100ff929e4e75a73c9",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9250": {
+   "body_sha256": "b8e38353852b53a6152b4ca42f891d75b5e8ea7a15f513981bbcb49a0d5fbb52",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9255": {
+   "body_sha256": "0dc6b279bb358773b4e18653b014795e2a8c8265901ba8d0d7727d01a065bfb5",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9271": {
+   "body_sha256": "07c510d50cc473ec4eebe3f467d405b69a66c766f8d4f0914f7b214b6e506788",
+   "n": 1000,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9432": {
+   "body_sha256": "3e6a490908880860838f15192440d0cb82b04720e4a70fc72565d37313af1beb",
+   "n": 726,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9513": {
+   "body_sha256": "3b0fa572370257bf59b1e6c4337f2f4bc2a84c83d937302435fc506f3d1920d4",
+   "n": 726,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "9808": {
+   "body_sha256": "b002461f7197d869b92d6e66dc8630a1262fe7049efae25d7da2932d8dc601bd",
+   "n": 726,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "10829": {
+   "body_sha256": "1db034f0a45763bd4c0c80d5a08cd60503e3b5b4162f4e98aecd5a9c4465feae",
+   "n": 817,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "11230": {
+   "body_sha256": "baca5a09d8ad54d7679e4d48d0548a4e5d7af0187b3fe27c3dad84e1ba16fa41",
+   "n": 623,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  },
+  "14427": {
+   "body_sha256": "6726495698e1c4a842752f5537f056ca05b697d237dc3d22e6051bf7421c54d0",
+   "n": 275,
+   "fetched_utc": "2026-12-03T04:06:23+00:00",
+   "interval": "OneDay"
+  }
+ },
+ "csv_gz_sha256": "8bd7144ce7bc5163b1bf89b314c2e7164d9ce3c50851805e038c4c6b35925d3f",
+ "rows": 106574
+}

@@ -2,6 +2,9 @@
  "created": "2026-12-02",
  "files_sha256": {
   "instrument_map.json": "f377c6eea0463961546fa733ec7e8d2051ce4a221ffb93b6b8e7b004034cf7c1",
+  "price_coverage.md": "72d14332edab8cc085085f1c6fb6b5c8c398bc1fe6105849aef6b2a4cd2efd35",
+  "prices/etoro_candles_1d.csv.gz": "8bd7144ce7bc5163b1bf89b314c2e7164d9ce3c50851805e038c4c6b35925d3f",
+  "prices/manifest_prices.json": "786ac21324a854e37d0fd2597b86b04f5c699327d817e7261a1eefec95e39746",
   "quality_report.md": "5dd63a91fbc54445c7ee4fb28c43971b13c14dd5c7765d8be9549c682f19a5e5",
   "raw/KeshavLohiya__assets_history.json.gz": "7dcfe83e558c7e8eeefe4026c64c2747c11043faf917e62235d1eec54252a57a",
   "raw/KeshavLohiya__gain_daily.json.gz": "c77de4d99ad50ad3b527114a2c6ff8d48d99a14b2c76a4eb733bc245d0a7175a",

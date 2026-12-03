@@ -2,7 +2,7 @@
 import json, hashlib, glob, os
 base = os.path.join(os.path.dirname(__file__), '..', 'data')
 m = {}
-for f in sorted(glob.glob(base + '/raw/*')) + [base + '/instrument_map.json', base + '/quality_report.md']:
+for f in sorted(glob.glob(base + '/raw/*')) + [base + '/instrument_map.json', base + '/quality_report.md', base + '/price_coverage.md', base + '/prices/etoro_candles_1d.csv.gz', base + '/prices/manifest_prices.json']:
     if f.endswith(('manifest_raw.json', 'manifest_transcribed.json')):
         continue
     m[os.path.relpath(f, base)] = hashlib.sha256(open(f, 'rb').read()).hexdigest()
