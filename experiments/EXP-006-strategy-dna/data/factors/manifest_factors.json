@@ -1,0 +1,77 @@
+{
+ "release_tag": "data-2026-12-02",
+ "series": {
+  "SPY": {
+   "source_sha256": "96467d1c1c3ae07bd3fd017c89135f3d3d6fe5882761a775542256330e3a3a51",
+   "rows": 8519,
+   "first": "1993-01-29",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "IWM": {
+   "source_sha256": "37841ffd220c0f95097d8e45701ea2d95aa7b422bf9fc85dc0d65e9ecbd40ef9",
+   "rows": 6669,
+   "first": "2000-05-26",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "VLUE": {
+   "source_sha256": "7f5410c5a02d0086aa12b78b4ed3197bd9b52b7bc3822bd3dd9768b9d973ec67",
+   "rows": 3428,
+   "first": "2013-04-18",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "MTUM": {
+   "source_sha256": "43648c420a1cdf84a15ac6e9e1c915a734bd23b0739824b6d5be8da684ba9c21",
+   "rows": 3428,
+   "first": "2013-04-18",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "QUAL": {
+   "source_sha256": "b596ff0acd4b16cab2444961871241590f540ee69f5dfe05d238d98e2edc629f",
+   "rows": 3365,
+   "first": "2013-07-18",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "USMV": {
+   "source_sha256": "7d751a7b7c49b63fe0431c171a509386f3762045ad2b714c985a2c398f3a04b7",
+   "rows": 3801,
+   "first": "2011-10-20",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "EFA": {
+   "source_sha256": "f67a411de587744d6a53ffa650659725b875f16494388e91b2dfa11226b2fcc6",
+   "rows": 6354,
+   "first": "2001-08-27",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "QQQ": {
+   "source_sha256": "3032a7418ad3eb16b08aefbe8730b9fae45af024fff3ca333c3524c8629e9676",
+   "rows": 6977,
+   "first": "1999-03-10",
+   "last": "2026-12-02",
+   "field": "adj_close"
+  },
+  "VIX": {
+   "source_sha256": "345ec0a015054d8c01800d165dd6c2446ea62ed59dd437fbfeb76edd4d67da8c",
+   "rows": 9301,
+   "first": "1990-01-02",
+   "last": "2026-12-02",
+   "field": "close"
+  },
+  "DTB3": {
+   "source_sha256": "a568b25cdb9767ab19d029e444984650d294c609f3d758a880cbede59472b716",
+   "rows": 18219,
+   "first": "1954-01-04",
+   "last": "2026-12-01",
+   "field": "value"
+  }
+ },
+ "csv_gz_sha256": "0df6c65a32e5432c80b1ce887027c868c26553d6d8f48e5905c4507ce82df36d",
+ "rows": 18300
+}
