@@ -118,3 +118,5 @@ No se reconstruyen ni se simulan reglas de trading con este documento. Si un res
 ## 14. Enmiendas
 
 (ninguna al momento del bloqueo) — formato: fecha · qué cambia · por qué · si se hizo antes o después de ver resultados.
+
+* **2026-12-03 · aclaración, no cambio de diseño (antes de ver resultados):** en §6, "entradas a ≤5 días de calendario" se implementa comparando cada entrada con la **primera** fecha del grupo (sin encadenar). Ver `IMPLEMENTATION_SPEC.md`, `entry_clusters`. Motivo: la redacción original era ambigua; se fija antes de calcular cualquier estadístico.

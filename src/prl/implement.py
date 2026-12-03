@@ -69,6 +69,10 @@ MODULOS["short_pressure_baselines"] = {"spec": _EXP004, "destino": ROOT / "src" 
 MODULOS["short_pressure_evaluation"] = {"spec": _EXP004, "destino": ROOT / "src" / "prl" / "short_pressure" / "evaluation.py", "test": ROOT / "tests" / "short_pressure" / "test_short_pressure_evaluation.py"}
 MODULOS["short_pressure_exp004"] = {"spec": _EXP004, "destino": ROOT / "src" / "prl" / "short_pressure" / "exp004.py", "test": ROOT / "tests" / "short_pressure" / "test_short_pressure_exp004.py"}
 
+_EXP006 = ROOT / "experiments" / "EXP-006-strategy-dna" / "IMPLEMENTATION_SPEC.md"
+for _n in ("regression", "bootstrap", "entry_features", "cash_drawdown"):
+    MODULOS[f"strategy_dna_{_n}"] = {"spec": _EXP006, "destino": ROOT / "src" / "prl" / "strategy_dna" / f"{_n}.py", "test": ROOT / "tests" / "strategy_dna" / f"test_strategy_dna_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "
