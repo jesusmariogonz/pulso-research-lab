@@ -218,7 +218,16 @@ def main() -> dict:
         datos = _cargar_datos(universo, df_bench_adj)
 
         n_universo_datos = len(datos)
+        ahora_ny = pd.Timestamp.now(tz="America/New_York")
         for fecha in fechas_a_procesar:
+            # No procesar la barra parcial del día en curso (ver HORA_CIERRE_NY).
+            if not pp.fecha_ya_cerrada(fecha, ahora_ny):
+                print(
+                    f"{fecha.date()}: la sesión de hoy aún no cierra (hora NY {ahora_ny:%H:%M}, "
+                    f"mínimo {pp.HORA_CIERRE_NY[0]:02d}:{pp.HORA_CIERRE_NY[1]:02d}) — NO se procesa."
+                )
+                fechas_omitidas.append(str(fecha.date()))
+                break
             # Protección contra datos incompletos del día (ver
             # COBERTURA_MINIMA_PRECIOS en paper_portfolio.py). Se corta en la
             # primera fecha incompleta: las fechas se procesan en orden y la

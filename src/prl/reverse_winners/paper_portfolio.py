@@ -53,6 +53,30 @@ from prl.reverse_winners import features, grid
 COBERTURA_MINIMA_PRECIOS = 0.95
 
 
+# Hora (Nueva York) a partir de la cual se da por cerrada la barra diaria de
+# la fecha de HOY. Bug real del 2026-12-03: una corrida programada de GitHub
+# a las 12:02pm ET procesó el 12-03 con la barra PARCIAL del día (precios de
+# mitad de sesión, 49 de 60 posiciones a >0.5% del cierre real) y, como una
+# fecha ya procesada no se vuelve a calcular, el equity publicado quedó con
+# precios intradía. El cierre regular es 16:00 ET; se espera hasta las 16:30.
+HORA_CIERRE_NY = (16, 30)
+
+
+def fecha_ya_cerrada(fecha, ahora_ny) -> bool:
+    """True si la barra diaria de `fecha` ya es la del cierre (no una parcial).
+
+    `ahora_ny` es un pandas.Timestamp con zona America/New_York. Una fecha
+    anterior a hoy siempre está cerrada; la de hoy solo después de las 16:30.
+    """
+    fecha_d = pd.Timestamp(fecha).date()
+    hoy = ahora_ny.date()
+    if fecha_d < hoy:
+        return True
+    if fecha_d > hoy:
+        return False
+    return (ahora_ny.hour, ahora_ny.minute) >= HORA_CIERRE_NY
+
+
 def fecha_con_cobertura(n_con_precio: int, n_universo: int, umbral: float = COBERTURA_MINIMA_PRECIOS) -> bool:
     """True si al menos `umbral` del universo tiene precio de cierre ese día."""
     if n_universo <= 0:

@@ -196,3 +196,18 @@ def test_fecha_con_cobertura_rechaza_datos_incompletos():
     assert fecha_con_cobertura(95, 100)
     assert not fecha_con_cobertura(94, 100)
     assert not fecha_con_cobertura(0, 0)
+
+
+def test_fecha_ya_cerrada_no_acepta_la_barra_parcial_de_hoy():
+    import pandas as pd
+    from prl.reverse_winners.paper_portfolio import fecha_ya_cerrada
+
+    tz = "America/New_York"
+    # Caso real del 2026-12-03: corrida a las 12:02pm ET con la barra parcial.
+    assert not fecha_ya_cerrada("2026-12-03", pd.Timestamp("2026-12-03 12:02", tz=tz))
+    assert not fecha_ya_cerrada("2026-12-03", pd.Timestamp("2026-12-03 16:29", tz=tz))
+    assert fecha_ya_cerrada("2026-12-03", pd.Timestamp("2026-12-03 16:30", tz=tz))
+    assert fecha_ya_cerrada("2026-12-03", pd.Timestamp("2026-12-03 17:16", tz=tz))
+    # Fechas anteriores siempre cerradas; futuras nunca.
+    assert fecha_ya_cerrada("2026-12-02", pd.Timestamp("2026-12-03 08:00", tz=tz))
+    assert not fecha_ya_cerrada("2026-12-04", pd.Timestamp("2026-12-03 17:00", tz=tz))
