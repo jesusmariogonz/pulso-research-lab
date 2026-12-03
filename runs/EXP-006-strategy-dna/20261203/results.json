@@ -1,0 +1,2197 @@
+{
+ "meta": {
+  "seed": 20261202,
+  "preregistration": "experiments/EXP-006-strategy-dna/PREREGISTRATION.md",
+  "manifest_sha256": "f59367ef11263bfa261f1169a9a2008c5cdc6710a6a56dc671658d6eefa61bd1",
+  "prices_sha256": "8bd7144ce7bc5163b1bf89b314c2e7164d9ce3c50851805e038c4c6b35925d3f",
+  "factors_sha256": "0df6c65a32e5432c80b1ce887027c868c26553d6d8f48e5905c4507ce82df36d",
+  "subjects": [
+   "KeshavLohiya",
+   "thomaspj",
+   "Momentum-LS",
+   "TheDividendFund",
+   "mick_repo"
+  ],
+  "additional": [
+   "mick_repo"
+  ]
+ },
+ "A": {
+  "KeshavLohiya": {
+   "n_pairs": 1059,
+   "episodes": 4,
+   "episode_list": [
+    [
+     "2024-10-30",
+     "2025-06-17"
+    ],
+    [
+     "2025-06-25",
+     "2025-07-23"
+    ],
+    [
+     "2026-06-25",
+     "2026-07-15"
+    ],
+    [
+     "2026-11-20",
+     "2026-12-01"
+    ]
+   ],
+   "min_dd": -0.2725328425934146,
+   "beta": -0.14669230342593403,
+   "ci": [
+    -0.30832797778681054,
+    0.1002718327560481
+   ],
+   "p": 0.32,
+   "dropped": 0,
+   "half_slope_signs": [
+    -1.0,
+    1.0
+   ],
+   "stable_sign": false,
+   "evaluable": true,
+   "direction": "sube efectivo al profundizarse el drawdown",
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj": {
+   "n_pairs": 1059,
+   "episodes": 4,
+   "episode_list": [
+    [
+     "2024-08-05",
+     "2024-10-04"
+    ],
+    [
+     "2025-03-10",
+     "2025-03-24"
+    ],
+    [
+     "2025-03-31",
+     "2025-05-01"
+    ],
+    [
+     "2026-03-20",
+     null
+    ]
+   ],
+   "min_dd": -0.3552919297645988,
+   "beta": 0.004309883326802185,
+   "ci": [
+    -0.09464912204721758,
+    0.11668189855686953
+   ],
+   "p": 0.8204,
+   "dropped": 0,
+   "half_slope_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "evaluable": true,
+   "direction": "despliega efectivo",
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS": {
+   "n_pairs": 1059,
+   "episodes": 3,
+   "episode_list": [
+    [
+     "2026-02-05",
+     "2026-02-11"
+    ],
+    [
+     "2026-03-06",
+     "2026-04-01"
+    ],
+    [
+     "2026-07-02",
+     null
+    ]
+   ],
+   "min_dd": -0.22569818224991667,
+   "beta": -0.048632578144620506,
+   "ci": [
+    -0.04958895322347047,
+    0.015136567239901406
+   ],
+   "p": 0.396,
+   "dropped": 0,
+   "half_slope_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "evaluable": true,
+   "direction": "sube efectivo al profundizarse el drawdown",
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund": {
+   "n_pairs": 1059,
+   "episodes": 4,
+   "episode_list": [
+    [
+     "2024-08-05",
+     "2024-08-13"
+    ],
+    [
+     "2025-04-04",
+     "2025-04-24"
+    ],
+    [
+     "2026-03-30",
+     "2026-04-13"
+    ],
+    [
+     "2026-10-16",
+     null
+    ]
+   ],
+   "min_dd": -0.18163929048053762,
+   "beta": -0.05059473555957296,
+   "ci": [
+    -0.44479178001062397,
+    0.28340313285095325
+   ],
+   "p": 0.8016,
+   "dropped": 0,
+   "half_slope_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "evaluable": true,
+   "direction": "sube efectivo al profundizarse el drawdown",
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "mick_repo": {
+   "n_pairs": 1059,
+   "episodes": 4,
+   "episode_list": [
+    [
+     "2024-11-12",
+     "2024-11-28"
+    ],
+    [
+     "2025-04-07",
+     "2025-04-15"
+    ],
+    [
+     "2026-03-12",
+     "2026-04-17"
+    ],
+    [
+     "2026-10-05",
+     "2026-10-15"
+    ]
+   ],
+   "min_dd": -0.1526767069858863,
+   "beta": -0.005164423299088439,
+   "ci": [
+    -0.09947214146374808,
+    0.08014734087706045
+   ],
+   "p": 0.8992,
+   "dropped": 0,
+   "half_slope_signs": [
+    -1.0,
+    1.0
+   ],
+   "stable_sign": false,
+   "evaluable": true,
+   "direction": "sube efectivo al profundizarse el drawdown",
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  }
+ },
+ "C": {
+  "KeshavLohiya|long|r21": {
+   "clusters": 18,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.14285714285714282,
+   "ci": [
+    -0.27336860670194,
+    -0.00771053791887133
+   ],
+   "p": 0.0396,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.9504000000000001,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "KeshavLohiya|long|r63": {
+   "clusters": 18,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.07627865961199294,
+   "ci": [
+    -0.20966159611992946,
+    0.06239528218694878
+   ],
+   "p": 0.2572,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "KeshavLohiya|long|r252m21": {
+   "clusters": 18,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.0004409171075837727,
+   "ci": [
+    -0.1624834656084656,
+    0.1536596119929453
+   ],
+   "p": 0.9904,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "KeshavLohiya|long|dist52wHigh": {
+   "clusters": 18,
+   "prior": "S<0",
+   "evaluable": true,
+   "S": -0.11948853615520282,
+   "ci": [
+    -0.27579365079365076,
+    0.03968253968253969
+   ],
+   "p": 0.1432,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": true,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "KeshavLohiya|long|distSMA200": {
+   "clusters": 18,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.13425925925925924,
+   "ci": [
+    -0.2793320105820106,
+    0.014335317460317378
+   ],
+   "p": 0.0724,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "KeshavLohiya|long|vol60": {
+   "clusters": 18,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.0989858906525573,
+   "ci": [
+    -0.03307429453262787,
+    0.22509369488536146
+   ],
+   "p": 0.1412,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|r21": {
+   "clusters": 37,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.15620978120978118,
+   "ci": [
+    -0.24147361647361645,
+    -0.06783301158301161
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|r63": {
+   "clusters": 37,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.1395860145860146,
+   "ci": [
+    -0.22754450879450883,
+    -0.04927874302874306
+   ],
+   "p": 0.002,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.058,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|r252m21": {
+   "clusters": 37,
+   "prior": "S>0",
+   "evaluable": true,
+   "S": 0.31172243672243677,
+   "ci": [
+    0.23686186186186187,
+    0.3775766838266838
+   ],
+   "p": 0.0,
+   "half_signs": [
+    1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": true,
+   "holm_p": 0.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|dist52wHigh": {
+   "clusters": 37,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.07057057057057059,
+   "ci": [
+    -0.1715505684255684,
+    0.03131971256971253
+   ],
+   "p": 0.1712,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|distSMA200": {
+   "clusters": 37,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.037912912912912905,
+   "ci": [
+    -0.13873337623337623,
+    0.06258580008579999
+   ],
+   "p": 0.4776,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|long|vol60": {
+   "clusters": 37,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.09979622479622481,
+   "ci": [
+    -0.005201630201630203,
+    0.20394144144144136
+   ],
+   "p": 0.0652,
+   "half_signs": [
+    1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|r21": {
+   "clusters": 31,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.16545058883768565,
+   "ci": [
+    -0.25006720430107526,
+    -0.06854838709677419
+   ],
+   "p": 0.0008,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.024800000000000003,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|r63": {
+   "clusters": 31,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.10976702508960572,
+   "ci": [
+    -0.2052611367127496,
+    -0.006208397337429598
+   ],
+   "p": 0.0396,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.9504000000000001,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|r252m21": {
+   "clusters": 31,
+   "prior": "S<0",
+   "evaluable": true,
+   "S": -0.2597926267281106,
+   "ci": [
+    -0.3412058371735791,
+    -0.16903161802355357
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": true,
+   "holm_p": 0.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|dist52wHigh": {
+   "clusters": 31,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.25492831541218636,
+   "ci": [
+    -0.35144649257552485,
+    -0.14572932667690747
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|distSMA200": {
+   "clusters": 31,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.1082309267793139,
+   "ci": [
+    -0.2165482590885817,
+    0.005952380952380942
+   ],
+   "p": 0.0644,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "Momentum-LS|short|vol60": {
+   "clusters": 31,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.030017921146953414,
+   "ci": [
+    -0.12769777265745008,
+    0.07597286226318484
+   ],
+   "p": 0.5764,
+   "half_signs": [
+    -1.0,
+    0.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund|long|r21": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.21230158730158732,
+   "ci": [
+    0.11752491694352162,
+    0.2981266149870801
+   ],
+   "p": 0.0,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "TheDividendFund|long|r63": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.0864248800295312,
+   "ci": [
+    -0.017584902177925424,
+    0.18600036913990403
+   ],
+   "p": 0.0988,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund|long|r252m21": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.1620985603543743,
+   "ci": [
+    -0.2681363049095607,
+    -0.04895487264673314
+   ],
+   "p": 0.0048,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.1344,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund|long|dist52wHigh": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.0005998523440383833,
+   "ci": [
+    -0.11111226467331116,
+    0.11041897379106683
+   ],
+   "p": 0.9704,
+   "half_signs": [
+    -1.0,
+    1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund|long|distSMA200": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.03483757844222961,
+   "ci": [
+    -0.06667589516426725,
+    0.13588962716869693
+   ],
+   "p": 0.5096,
+   "half_signs": [
+    -1.0,
+    1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "TheDividendFund|long|vol60": {
+   "clusters": 43,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.1070967146548542,
+   "ci": [
+    0.030398671096345514,
+    0.1827727021040974
+   ],
+   "p": 0.0076,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.2052,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "mick_repo|long|r21": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.20496894409937896,
+   "ci": [
+    -0.29132591442374056,
+    -0.11663000345065566
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "mick_repo|long|r63": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.26363008971704627,
+   "ci": [
+    -0.3300573671497585,
+    -0.1928894927536232
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "mick_repo|long|r252m21": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.09584195997239477,
+   "ci": [
+    -0.183234126984127,
+    -0.0067287784679089
+   ],
+   "p": 0.0336,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.84,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "mick_repo|long|dist52wHigh": {
+   "clusters": 46,
+   "prior": "S<0",
+   "evaluable": true,
+   "S": -0.29304692891649414,
+   "ci": [
+    -0.36611779675638373,
+    -0.21768676673567985
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": true,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "mick_repo|long|distSMA200": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.3196169772256729,
+   "ci": [
+    -0.38509316770186336,
+    -0.2500841097308489
+   ],
+   "p": 0.0,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "mick_repo|long|vol60": {
+   "clusters": 46,
+   "prior": "S<0",
+   "evaluable": true,
+   "S": 0.18176328502415462,
+   "ci": [
+    0.09350845410628021,
+    0.26432022084195994
+   ],
+   "p": 0.0,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": false,
+   "holm_p": 0.0,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  },
+  "thomaspj|long|r21": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.007160110420979977,
+   "ci": [
+    -0.11068193581780536,
+    0.09421368184955127
+   ],
+   "p": 0.9028,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj|long|r63": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.0811766735679779,
+   "ci": [
+    -0.02156875431331954,
+    0.18202208419599725
+   ],
+   "p": 0.1116,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj|long|r252m21": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": -0.12560386473429952,
+   "ci": [
+    -0.220928226363009,
+    -0.0280344202898551
+   ],
+   "p": 0.0112,
+   "half_signs": [
+    -1.0,
+    -1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.2912,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj|long|dist52wHigh": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.015355417529330572,
+   "ci": [
+    -0.08040351104209802,
+    0.1083937198067633
+   ],
+   "p": 0.7508,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj|long|distSMA200": {
+   "clusters": 46,
+   "prior": "S>0",
+   "evaluable": true,
+   "S": 0.035714285714285705,
+   "ci": [
+    -0.06695350241545893,
+    0.1365683229813663
+   ],
+   "p": 0.4868,
+   "half_signs": [
+    1.0,
+    -1.0
+   ],
+   "stable_sign": false,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": true,
+   "holm_p": 1.0,
+   "label": "SIN EVIDENCIA / INCONCLUSIVE"
+  },
+  "thomaspj|long|vol60": {
+   "clusters": 46,
+   "prior": null,
+   "evaluable": true,
+   "S": 0.15295031055900624,
+   "ci": [
+    0.06477527605244998,
+    0.23904632505175982
+   ],
+   "p": 0.0008,
+   "half_signs": [
+    1.0,
+    1.0
+   ],
+   "stable_sign": true,
+   "equivalent_within_margin": false,
+   "consistent_with_prior": null,
+   "holm_p": 0.024800000000000003,
+   "label": "DETECTADO (pasa Holm, signo estable en ambas mitades)"
+  }
+ },
+ "C_meta": {
+  "entries_since_2024": 653,
+  "excluded_no_price_or_history": 23,
+  "clusters": 221
+ },
+ "D": {
+  "KeshavLohiya": {
+   "M1": {
+    "alpha_ann": 0.1607300854578497,
+    "alpha_se_ann": 0.12048080281008879,
+    "alpha_t": 1.3340721651000695,
+    "alpha_p": 0.18218020709953553,
+    "beta_mkt": 0.5298763149430111,
+    "beta_mkt_se": 0.15130980464921592,
+    "r2": 0.15083964913624615,
+    "nobs": 722,
+    "coef": [
+     0.0006378177994359115,
+     0.49657130048137543,
+     0.03330501446163573
+    ],
+    "se": [
+     0.0004780984238495587,
+     0.09295086221695464,
+     0.06952820073420402
+    ]
+   },
+   "M3": {
+    "alpha_ann": 0.14693650133546698,
+    "alpha_se_ann": 0.11965365586520814,
+    "alpha_t": 1.228015143147765,
+    "alpha_p": 0.21944128340795738,
+    "beta_mkt": 0.601139611386677,
+    "beta_mkt_se": 0.15446639310086271,
+    "r2": 0.17063554335122133,
+    "nobs": 722,
+    "coef": [
+     0.0005830813545058213,
+     0.5662165688003495,
+     0.03492304258632755,
+     0.05100379632322473,
+     0.15881375362902667,
+     -0.20050153951178143
+    ],
+    "se": [
+     0.0004748160947032069,
+     0.09900392954537235,
+     0.06956229412397733,
+     0.07846290546415345,
+     0.08764161259509216,
+     0.05730975035418346
+    ],
+    "holm_p": 0.6583238502238722,
+    "label": "sin evidencia de alfa"
+   },
+   "M4": {
+    "alpha_ann": 0.14780306566833723,
+    "alpha_se_ann": 0.11668800871095633,
+    "alpha_t": 1.2666517091268126,
+    "alpha_p": 0.20527985427874412,
+    "beta_mkt": 0.6608860651673251,
+    "beta_mkt_se": 0.18058991092580734,
+    "r2": 0.1871672277397619,
+    "nobs": 722,
+    "coef": [
+     0.0005865201018584811,
+     0.6319622876082891,
+     0.02892377755903597,
+     0.01330277773220334,
+     0.11105605871679894,
+     -0.1933342454912051,
+     0.0336437971431305,
+     -0.008247631507413382,
+     0.27352402069360227
+    ],
+    "se": [
+     0.0004630476536149061,
+     0.1398013637800281,
+     0.060008366279686885,
+     0.07711577307231209,
+     0.0855530034520557,
+     0.07001151205225514,
+     0.19438661905302618,
+     0.17228420442779488,
+     0.09720570397377504
+    ]
+   }
+  },
+  "thomaspj": {
+   "M1": {
+    "alpha_ann": -0.04248200097197667,
+    "alpha_se_ann": 0.0794272492180969,
+    "alpha_t": -0.5348542394478074,
+    "alpha_p": 0.5927506534544877,
+    "beta_mkt": 1.116150810989961,
+    "beta_mkt_se": 0.07012319343401727,
+    "r2": 0.5917907533284421,
+    "nobs": 722,
+    "coef": [
+     -0.00016857936893641535,
+     1.1310911784016764,
+     -0.014940367411715364
+    ],
+    "se": [
+     0.0003151874968972099,
+     0.06676939908481787,
+     0.06025079454621414
+    ]
+   },
+   "M3": {
+    "alpha_ann": -0.020737724234181097,
+    "alpha_se_ann": 0.06957192304572724,
+    "alpha_t": -0.29807605318816477,
+    "alpha_p": 0.7656451180613486,
+    "beta_mkt": 0.9458344878878218,
+    "beta_mkt_se": 0.07815888941091738,
+    "r2": 0.6766924566640607,
+    "nobs": 722,
+    "coef": [
+     -8.229255648484562e-05,
+     0.9559115377740146,
+     -0.010077049886192891,
+     0.019203317618697,
+     -0.09370886283076046,
+     0.5364769317812575
+    ],
+    "se": [
+     0.0002760790597052668,
+     0.0553778397910304,
+     0.04498098586757803,
+     0.04326477863785565,
+     0.07924166830174256,
+     0.08090966212692571
+    ],
+    "holm_p": 1.0,
+    "label": "sin evidencia de alfa"
+   },
+   "M4": {
+    "alpha_ann": -0.019724635826094926,
+    "alpha_se_ann": 0.06859742361877244,
+    "alpha_t": -0.2875419335821391,
+    "alpha_p": 0.7736973985522365,
+    "beta_mkt": 0.8868837209012461,
+    "beta_mkt_se": 0.07899509649790985,
+    "r2": 0.683935326197732,
+    "nobs": 722,
+    "coef": [
+     -7.827236438926557e-05,
+     0.8875085243906318,
+     -0.0006248034893856143,
+     0.025456348682201233,
+     -0.09718154752674119,
+     0.4936014551452213,
+     -0.39801623961627003,
+     -0.12234450138376465,
+     0.09689696886960429
+    ],
+    "se": [
+     0.00027221199848719225,
+     0.05915379935446713,
+     0.047432840320298285,
+     0.04569130583631569,
+     0.08572328420453991,
+     0.07585714452419712,
+     0.1714738470984329,
+     0.109579553563442,
+     0.06564656796969562
+    ]
+   }
+  },
+  "Momentum-LS": {
+   "M1": {
+    "alpha_ann": 0.07155832218552702,
+    "alpha_se_ann": 0.09575159565172164,
+    "alpha_t": 0.7473329472837916,
+    "alpha_p": 0.45486260926239364,
+    "beta_mkt": 0.6197367942436324,
+    "beta_mkt_se": 0.08167229301745704,
+    "r2": 0.21341129285593952,
+    "nobs": 722,
+    "coef": [
+     0.0002839615959743136,
+     0.587652435841443,
+     0.032084358402189365
+    ],
+    "se": [
+     0.0003799666494115938,
+     0.09709965514577985,
+     0.05391161886872984
+    ]
+   },
+   "M3": {
+    "alpha_ann": 0.11280117737309991,
+    "alpha_se_ann": 0.06858648391113792,
+    "alpha_t": 1.6446560742091323,
+    "alpha_p": 0.1000407560783037,
+    "beta_mkt": 0.32607027718801124,
+    "beta_mkt_se": 0.05117484008943284,
+    "r2": 0.5759972378022631,
+    "nobs": 722,
+    "coef": [
+     0.00044762371973452347,
+     0.27707120820301334,
+     0.048999068984997916,
+     0.2536007506847928,
+     -0.09380225425578982,
+     0.9179655320482907
+    ],
+    "se": [
+     0.00027216858694896,
+     0.04337113535476589,
+     0.031282175331114666,
+     0.05038418775942582,
+     0.06509286028401304,
+     0.05398348901140659
+    ],
+    "holm_p": 0.5002037803915185,
+    "label": "sin evidencia de alfa"
+   },
+   "M4": {
+    "alpha_ann": 0.11272591210885555,
+    "alpha_se_ann": 0.06686175863867588,
+    "alpha_t": 1.6859549375306102,
+    "alpha_p": 0.09180447915836404,
+    "beta_mkt": 0.36253151872287726,
+    "beta_mkt_se": 0.05073795857028837,
+    "r2": 0.5935087258873045,
+    "nobs": 722,
+    "coef": [
+     0.00044732504805101406,
+     0.3198587265840292,
+     0.04267279213884804,
+     0.2106104890675738,
+     -0.11742559818790511,
+     0.9090005527336922,
+     0.2425225075210974,
+     -0.09690930680202764,
+     0.2567105738843926
+    ],
+    "se": [
+     0.00026532443904236463,
+     0.051190750029048014,
+     0.028781568190602697,
+     0.0506995656532674,
+     0.06894021167934784,
+     0.053477450823280384,
+     0.16573052708891475,
+     0.10281174585476961,
+     0.07306340776200332
+    ]
+   }
+  },
+  "TheDividendFund": {
+   "M1": {
+    "alpha_ann": 0.003727374739957616,
+    "alpha_se_ann": 0.05951267359770861,
+    "alpha_t": 0.06263161297631786,
+    "alpha_p": 0.950059855312387,
+    "beta_mkt": 0.9313296989326386,
+    "beta_mkt_se": 0.057609047252779086,
+    "r2": 0.5717395458773713,
+    "nobs": 722,
+    "coef": [
+     1.4791169603006413e-05,
+     0.8084531938497159,
+     0.12287650508292267
+    ],
+    "se": [
+     0.00023616140316551034,
+     0.0726099646656067,
+     0.034510992597529
+    ]
+   },
+   "M3": {
+    "alpha_ann": 0.03350305200823265,
+    "alpha_se_ann": 0.056125965997167564,
+    "alpha_t": 0.5969260646653887,
+    "alpha_p": 0.5505567443930407,
+    "beta_mkt": 0.8366176078055084,
+    "beta_mkt_se": 0.05190491674266959,
+    "r2": 0.6107130747425225,
+    "nobs": 722,
+    "coef": [
+     0.00013294861908028828,
+     0.7114237421338143,
+     0.12519386567169413,
+     0.10094987182853186,
+     -0.3118127973776821,
+     0.22218576326981296
+    ],
+    "se": [
+     0.00022272208729034746,
+     0.06805822288872015,
+     0.0316186819357507,
+     0.052941712125182463,
+     0.05807768884967629,
+     0.05898484618712599
+    ],
+    "holm_p": 1.0,
+    "label": "sin evidencia de alfa"
+   },
+   "M4": {
+    "alpha_ann": 0.03290820539157973,
+    "alpha_se_ann": 0.051355190398064916,
+    "alpha_t": 0.6407960935691462,
+    "alpha_p": 0.5216551713103315,
+    "beta_mkt": 0.77850708144629,
+    "beta_mkt_se": 0.05530705065613243,
+    "r2": 0.6445974955865457,
+    "nobs": 722,
+    "coef": [
+     0.0001305881166332529,
+     0.6505671293930819,
+     0.12793995205320802,
+     0.06343670556322693,
+     -0.2974063428992531,
+     0.152241045562153,
+     0.16189371652869886,
+     -0.3225686366105192,
+     0.26958946148772983
+    ],
+    "se": [
+     0.0002037904380875592,
+     0.06210277404459405,
+     0.02832598539896241,
+     0.04763453844977069,
+     0.056081115207877556,
+     0.060376232196459975,
+     0.17239031045182196,
+     0.07172898175323389,
+     0.04820077905165732
+    ]
+   }
+  },
+  "mick_repo": {
+   "M1": {
+    "alpha_ann": 0.1537686304708897,
+    "alpha_se_ann": 0.09767770150218173,
+    "alpha_t": 1.5742449720467175,
+    "alpha_p": 0.1154308260593972,
+    "beta_mkt": 0.5249386846021387,
+    "beta_mkt_se": 0.07290506430563934,
+    "r2": 0.12244153524348345,
+    "nobs": 722,
+    "coef": [
+     0.0006101929780590862,
+     0.28955835074008435,
+     0.2353803338620543
+    ],
+    "se": [
+     0.00038760992659595927,
+     0.06314177779331666,
+     0.07250062820214474
+    ]
+   },
+   "M3": {
+    "alpha_ann": 0.1386643156645223,
+    "alpha_se_ann": 0.08745659970373756,
+    "alpha_t": 1.5855214601785659,
+    "alpha_p": 0.11284790501256986,
+    "beta_mkt": 0.6437507262742027,
+    "beta_mkt_se": 0.06979455369405158,
+    "r2": 0.245685972081213,
+    "nobs": 722,
+    "coef": [
+     0.0005502552208909616,
+     0.40186260709066907,
+     0.24188811918353365,
+     0.2184521693934716,
+     0.20569006267316148,
+     -0.36405890983792677
+    ],
+    "se": [
+     0.0003470499988243554,
+     0.08351862826017853,
+     0.07530273250908627,
+     0.06502468402490268,
+     0.06482622088579805,
+     0.05937829035786351
+    ],
+    "holm_p": 0.5002037803915185,
+    "label": "sin evidencia de alfa"
+   },
+   "M4": {
+    "alpha_ann": 0.14061288198131067,
+    "alpha_se_ann": 0.06459552734332007,
+    "alpha_t": 2.1768207144430365,
+    "alpha_p": 0.029493946879395095,
+    "beta_mkt": 0.8794171692757924,
+    "beta_mkt_se": 0.055009223698693814,
+    "r2": 0.4566272365125543,
+    "nobs": 722,
+    "coef": [
+     0.000557987626909963,
+     0.6635188735110433,
+     0.2158982957647491,
+     0.1030094171543124,
+     0.06033771216888717,
+     -0.3002092306299935,
+     0.38874186035129193,
+     0.11000305814518348,
+     0.7283679972801004
+    ],
+    "se": [
+     0.00025633145771158754,
+     0.0737565652552187,
+     0.0467839663040151,
+     0.05219860751315169,
+     0.056879113636889585,
+     0.05996397939050351,
+     0.16391753117515762,
+     0.07739660006349586,
+     0.04672968010391431
+    ]
+   }
+  }
+ },
+ "R": {
+  "KeshavLohiya|trend_up": {
+   "n_days": 666,
+   "flag_lt60": false,
+   "alpha_ann": 0.20407669446326632,
+   "beta_mkt": 0.3577998502922158,
+   "beta_se": 0.08958234801095248
+  },
+  "KeshavLohiya|trend_down": {
+   "n_days": 56,
+   "flag_lt60": true,
+   "alpha_ann": -0.11563799410490569,
+   "beta_mkt": 0.8083126765145995,
+   "beta_se": 0.267239914072082
+  },
+  "KeshavLohiya|vol_high": {
+   "n_days": 253,
+   "flag_lt60": false,
+   "alpha_ann": -0.09335667483155312,
+   "beta_mkt": 0.7086945150546203,
+   "beta_se": 0.20198622677736328
+  },
+  "KeshavLohiya|vol_low": {
+   "n_days": 469,
+   "flag_lt60": false,
+   "alpha_ann": 0.2778455777412962,
+   "beta_mkt": 0.3032109130546178,
+   "beta_se": 0.11007082046543044
+  },
+  "thomaspj|trend_up": {
+   "n_days": 666,
+   "flag_lt60": false,
+   "alpha_ann": -0.061311356590889834,
+   "beta_mkt": 1.1307818259570508,
+   "beta_se": 0.06900497954381919
+  },
+  "thomaspj|trend_down": {
+   "n_days": 56,
+   "flag_lt60": true,
+   "alpha_ann": 0.2592382516338192,
+   "beta_mkt": 1.0955605294460675,
+   "beta_se": 0.14798698188210407
+  },
+  "thomaspj|vol_high": {
+   "n_days": 253,
+   "flag_lt60": false,
+   "alpha_ann": -0.10235249913209865,
+   "beta_mkt": 1.1102980186238902,
+   "beta_se": 0.09160253599777161
+  },
+  "thomaspj|vol_low": {
+   "n_days": 469,
+   "flag_lt60": false,
+   "alpha_ann": -0.009483756431463843,
+   "beta_mkt": 1.1133812951862274,
+   "beta_se": 0.0933707565460684
+  },
+  "Momentum-LS|trend_up": {
+   "n_days": 666,
+   "flag_lt60": false,
+   "alpha_ann": 0.030656333249366546,
+   "beta_mkt": 0.7801208284245373,
+   "beta_se": 0.07453987633551502
+  },
+  "Momentum-LS|trend_down": {
+   "n_days": 56,
+   "flag_lt60": true,
+   "alpha_ann": 0.5455309884370678,
+   "beta_mkt": 0.365967317629981,
+   "beta_se": 0.10172648047740744
+  },
+  "Momentum-LS|vol_high": {
+   "n_days": 253,
+   "flag_lt60": false,
+   "alpha_ann": 0.08495002428478315,
+   "beta_mkt": 0.4458324675358336,
+   "beta_se": 0.0768822354953148
+  },
+  "Momentum-LS|vol_low": {
+   "n_days": 469,
+   "flag_lt60": false,
+   "alpha_ann": 0.08369115770667382,
+   "beta_mkt": 0.8183533213040901,
+   "beta_se": 0.09850984616881756
+  },
+  "TheDividendFund|trend_up": {
+   "n_days": 666,
+   "flag_lt60": false,
+   "alpha_ann": -0.028124764000185334,
+   "beta_mkt": 1.0442515164532626,
+   "beta_se": 0.05638676548166699
+  },
+  "TheDividendFund|trend_down": {
+   "n_days": 56,
+   "flag_lt60": true,
+   "alpha_ann": 0.41800571284389104,
+   "beta_mkt": 0.7539462411966045,
+   "beta_se": 0.06741042898378932
+  },
+  "TheDividendFund|vol_high": {
+   "n_days": 253,
+   "flag_lt60": false,
+   "alpha_ann": 0.08733626166167709,
+   "beta_mkt": 0.798651444607013,
+   "beta_se": 0.05402528526864736
+  },
+  "TheDividendFund|vol_low": {
+   "n_days": 469,
+   "flag_lt60": false,
+   "alpha_ann": -0.026319053124248367,
+   "beta_mkt": 1.0727359882514609,
+   "beta_se": 0.06613351100509533
+  },
+  "mick_repo|trend_up": {
+   "n_days": 666,
+   "flag_lt60": false,
+   "alpha_ann": 0.11670672802189955,
+   "beta_mkt": 0.4780740748098461,
+   "beta_se": 0.07093487507714197
+  },
+  "mick_repo|trend_down": {
+   "n_days": 56,
+   "flag_lt60": true,
+   "alpha_ann": 0.8140187012589785,
+   "beta_mkt": 0.6063005908303246,
+   "beta_se": 0.15434013563907326
+  },
+  "mick_repo|vol_high": {
+   "n_days": 253,
+   "flag_lt60": false,
+   "alpha_ann": 0.19657092056407433,
+   "beta_mkt": 0.5232541991115873,
+   "beta_se": 0.11008228392226747
+  },
+  "mick_repo|vol_low": {
+   "n_days": 469,
+   "flag_lt60": false,
+   "alpha_ann": 0.13128325797341414,
+   "beta_mkt": 0.5055100875313581,
+   "beta_se": 0.09520937206926568
+  }
+ },
+ "K": {
+  "KeshavLohiya|thomaspj|raw": {
+   "corr": 0.32688760829645147,
+   "ci": [
+    0.12909667821136767,
+    0.4682220919427107
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|thomaspj|resid_M3": {
+   "corr": 0.12133278851553851,
+   "ci": [
+    -0.005220901326742502,
+    0.23427432387359362
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|Momentum-LS|raw": {
+   "corr": 0.1518307077607017,
+   "ci": [
+    0.013900671727648691,
+    0.27147898062873954
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|Momentum-LS|resid_M3": {
+   "corr": 0.0466129656542214,
+   "ci": [
+    -0.0540602477248457,
+    0.16054445777251544
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|TheDividendFund|raw": {
+   "corr": 0.30850843405320477,
+   "ci": [
+    0.1738322785097592,
+    0.43538613196832454
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|TheDividendFund|resid_M3": {
+   "corr": 0.07189461595526564,
+   "ci": [
+    0.0010577541385219538,
+    0.17034611333468097
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|mick_repo|raw": {
+   "corr": 0.18470983588626166,
+   "ci": [
+    0.07332884625797499,
+    0.27938415743062817
+   ],
+   "n": 722
+  },
+  "KeshavLohiya|mick_repo|resid_M3": {
+   "corr": 0.037266857759278064,
+   "ci": [
+    -0.06519347592612916,
+    0.13221695006662143
+   ],
+   "n": 722
+  },
+  "thomaspj|Momentum-LS|raw": {
+   "corr": 0.5490666175279678,
+   "ci": [
+    0.43587918809507564,
+    0.6636596520251191
+   ],
+   "n": 722
+  },
+  "thomaspj|Momentum-LS|resid_M3": {
+   "corr": 0.06829230749359584,
+   "ci": [
+    -0.04906677582531487,
+    0.21011542782088188
+   ],
+   "n": 722
+  },
+  "thomaspj|TheDividendFund|raw": {
+   "corr": 0.6579926098222382,
+   "ci": [
+    0.5665644607473408,
+    0.766255513724025
+   ],
+   "n": 722
+  },
+  "thomaspj|TheDividendFund|resid_M3": {
+   "corr": 0.13429792982005329,
+   "ci": [
+    0.028963231987136344,
+    0.2797424973316785
+   ],
+   "n": 722
+  },
+  "thomaspj|mick_repo|raw": {
+   "corr": 0.12429924770477213,
+   "ci": [
+    0.011722830664372557,
+    0.23776729554203888
+   ],
+   "n": 722
+  },
+  "thomaspj|mick_repo|resid_M3": {
+   "corr": 0.006147076253841763,
+   "ci": [
+    -0.10137458916478764,
+    0.10740628105260443
+   ],
+   "n": 722
+  },
+  "Momentum-LS|TheDividendFund|raw": {
+   "corr": 0.47604757426885164,
+   "ci": [
+    0.3804432087875534,
+    0.561288850184475
+   ],
+   "n": 722
+  },
+  "Momentum-LS|TheDividendFund|resid_M3": {
+   "corr": 0.15234130753397282,
+   "ci": [
+    0.010151930020682182,
+    0.2504854404911859
+   ],
+   "n": 722
+  },
+  "Momentum-LS|mick_repo|raw": {
+   "corr": 0.059350552479962175,
+   "ci": [
+    -0.07035854813117924,
+    0.18905833774424685
+   ],
+   "n": 722
+  },
+  "Momentum-LS|mick_repo|resid_M3": {
+   "corr": 0.0980549241133836,
+   "ci": [
+    0.012054280166758842,
+    0.19242642546603378
+   ],
+   "n": 722
+  },
+  "TheDividendFund|mick_repo|raw": {
+   "corr": 0.29006999711601733,
+   "ci": [
+    0.17850739179609254,
+    0.3830648706296559
+   ],
+   "n": 722
+  },
+  "TheDividendFund|mick_repo|resid_M3": {
+   "corr": 0.21624511204080005,
+   "ci": [
+    0.10877258263692997,
+    0.32437079824619697
+   ],
+   "n": 722
+  }
+ },
+ "bench": {
+  "KeshavLohiya": {
+   "subject": {
+    "ann_return": 0.28647305849673943,
+    "ann_vol": 0.20615348688515922,
+    "sharpe": 1.1183645263761264,
+    "sortino": 1.57382775218291,
+    "calmar": 0.9836148633738162,
+    "max_drawdown": -0.29124515007238894,
+    "n": 722
+   },
+   "SPY": {
+    "ann_return": 0.17564697599699897,
+    "ann_vol": 0.1612624772232079,
+    "sharpe": 0.8183467105924498,
+    "sortino": 1.1940851811508941,
+    "calmar": 0.9365216129702667,
+    "max_drawdown": -0.18755250659930633,
+    "n": 722
+   },
+   "QQQ": {
+    "ann_return": 0.17797825142023083,
+    "ann_vol": 0.2208627214835509,
+    "sharpe": 0.6578990005585118,
+    "sortino": 0.9436453736000271,
+    "calmar": 0.7816929312591053,
+    "max_drawdown": -0.22768307643968821,
+    "n": 722
+   },
+   "SPY_SMA200_rule": {
+    "ann_return": 0.14003748385775272,
+    "ann_vol": 0.1229393916216153,
+    "sharpe": 0.7796205605840453,
+    "sortino": 1.0719584789813366,
+    "calmar": 1.4368125262581632,
+    "max_drawdown": -0.09746399150795759,
+    "n": 722
+   },
+   "corr_spy": 0.38594817284558425,
+   "n_days": 722,
+   "first": "2024-01-02",
+   "last": "2026-12-01"
+  },
+  "thomaspj": {
+   "subject": {
+    "ann_return": 0.12683809173088623,
+    "ann_vol": 0.23754046673399049,
+    "sharpe": 0.4414213709208186,
+    "sortino": 0.6174951623258046,
+    "calmar": 0.3616456387597795,
+    "max_drawdown": -0.3507247928272059,
+    "n": 722
+   },
+   "SPY": {
+    "ann_return": 0.17564697599699897,
+    "ann_vol": 0.1612624772232079,
+    "sharpe": 0.8183467105924498,
+    "sortino": 1.1940851811508941,
+    "calmar": 0.9365216129702667,
+    "max_drawdown": -0.18755250659930633,
+    "n": 722
+   },
+   "QQQ": {
+    "ann_return": 0.17797825142023083,
+    "ann_vol": 0.2208627214835509,
+    "sharpe": 0.6578990005585118,
+    "sortino": 0.9436453736000271,
+    "calmar": 0.7816929312591053,
+    "max_drawdown": -0.22768307643968821,
+    "n": 722
+   },
+   "SPY_SMA200_rule": {
+    "ann_return": 0.14003748385775272,
+    "ann_vol": 0.1229393916216153,
+    "sharpe": 0.7796205605840453,
+    "sortino": 1.0719584789813366,
+    "calmar": 1.4368125262581632,
+    "max_drawdown": -0.09746399150795759,
+    "n": 722
+   },
+   "corr_spy": 0.7688888111125045,
+   "n_days": 722,
+   "first": "2024-01-02",
+   "last": "2026-12-01"
+  },
+  "Momentum-LS": {
+   "subject": {
+    "ann_return": 0.1912075843140113,
+    "ann_vol": 0.2049248489430499,
+    "sharpe": 0.747886719868311,
+    "sortino": 1.025661208041658,
+    "calmar": 0.794284349620546,
+    "max_drawdown": -0.24072938665524135,
+    "n": 722
+   },
+   "SPY": {
+    "ann_return": 0.17564697599699897,
+    "ann_vol": 0.1612624772232079,
+    "sharpe": 0.8183467105924498,
+    "sortino": 1.1940851811508941,
+    "calmar": 0.9365216129702667,
+    "max_drawdown": -0.18755250659930633,
+    "n": 722
+   },
+   "QQQ": {
+    "ann_return": 0.17797825142023083,
+    "ann_vol": 0.2208627214835509,
+    "sharpe": 0.6578990005585118,
+    "sortino": 0.9436453736000271,
+    "calmar": 0.7816929312591053,
+    "max_drawdown": -0.22768307643968821,
+    "n": 722
+   },
+   "SPY_SMA200_rule": {
+    "ann_return": 0.14003748385775272,
+    "ann_vol": 0.1229393916216153,
+    "sharpe": 0.7796205605840453,
+    "sortino": 1.0719584789813366,
+    "calmar": 1.4368125262581632,
+    "max_drawdown": -0.09746399150795759,
+    "n": 722
+   },
+   "corr_spy": 0.4601152404555637,
+   "n_days": 722,
+   "first": "2024-01-02",
+   "last": "2026-12-01"
+  },
+  "TheDividendFund": {
+   "subject": {
+    "ann_return": 0.16681621525442458,
+    "ann_vol": 0.17208125276346936,
+    "sharpe": 0.734091079559026,
+    "sortino": 1.0402158562901405,
+    "calmar": 0.9171535168834455,
+    "max_drawdown": -0.18188472505811049,
+    "n": 722
+   },
+   "SPY": {
+    "ann_return": 0.17564697599699897,
+    "ann_vol": 0.1612624772232079,
+    "sharpe": 0.8183467105924498,
+    "sortino": 1.1940851811508941,
+    "calmar": 0.9365216129702667,
+    "max_drawdown": -0.18755250659930633,
+    "n": 722
+   },
+   "QQQ": {
+    "ann_return": 0.17797825142023083,
+    "ann_vol": 0.2208627214835509,
+    "sharpe": 0.6578990005585118,
+    "sortino": 0.9436453736000271,
+    "calmar": 0.7816929312591053,
+    "max_drawdown": -0.22768307643968821,
+    "n": 722
+   },
+   "SPY_SMA200_rule": {
+    "ann_return": 0.14003748385775272,
+    "ann_vol": 0.1229393916216153,
+    "sharpe": 0.7796205605840453,
+    "sortino": 1.0719584789813366,
+    "calmar": 1.4368125262581632,
+    "max_drawdown": -0.09746399150795759,
+    "n": 722
+   },
+   "corr_spy": 0.7470264647130709,
+   "n_days": 722,
+   "first": "2024-01-02",
+   "last": "2026-12-01"
+  },
+  "mick_repo": {
+   "subject": {
+    "ann_return": 0.2860501384250722,
+    "ann_vol": 0.1648046964171988,
+    "sharpe": 1.349754970364278,
+    "sortino": 2.0035526850194705,
+    "calmar": 1.9384531057029828,
+    "max_drawdown": -0.14756618954748235,
+    "n": 722
+   },
+   "SPY": {
+    "ann_return": 0.17564697599699897,
+    "ann_vol": 0.1612624772232079,
+    "sharpe": 0.8183467105924498,
+    "sortino": 1.1940851811508941,
+    "calmar": 0.9365216129702667,
+    "max_drawdown": -0.18755250659930633,
+    "n": 722
+   },
+   "QQQ": {
+    "ann_return": 0.17797825142023083,
+    "ann_vol": 0.2208627214835509,
+    "sharpe": 0.6578990005585118,
+    "sortino": 0.9436453736000271,
+    "calmar": 0.7816929312591053,
+    "max_drawdown": -0.22768307643968821,
+    "n": 722
+   },
+   "SPY_SMA200_rule": {
+    "ann_return": 0.14003748385775272,
+    "ann_vol": 0.1229393916216153,
+    "sharpe": 0.7796205605840453,
+    "sortino": 1.0719584789813366,
+    "calmar": 1.4368125262581632,
+    "max_drawdown": -0.09746399150795759,
+    "n": 722
+   },
+   "corr_spy": 0.26206785454613596,
+   "n_days": 722,
+   "first": "2024-01-02",
+   "last": "2026-12-01"
+  }
+ },
+ "D_meta": {
+  "dropped_dates_not_us_trading_day": {
+   "KeshavLohiya": 344,
+   "thomaspj": 344,
+   "Momentum-LS": 344,
+   "TheDividendFund": 344,
+   "mick_repo": 344
+  }
+ },
+ "B": {
+  "KeshavLohiya": {
+   "days": 350,
+   "consecutive_pairs": 342,
+   "n_eff_median": 8.899612385424415,
+   "n_eff_min": 3.7653397937948516,
+   "n_eff_max": 11.430208679470988,
+   "hhi_median": 0.11236444487077747,
+   "top5_median": 0.6453407510431154,
+   "instrument_adds": 28,
+   "instrument_drops": 25,
+   "mean_daily_L1_invested_change": 0.011500325945629808
+  },
+  "thomaspj": {
+   "days": 350,
+   "consecutive_pairs": 342,
+   "n_eff_median": 11.276552421669127,
+   "n_eff_min": 7.993710313162403,
+   "n_eff_max": 15.366626048645253,
+   "hhi_median": 0.08867958597686211,
+   "top5_median": 0.5189311905975642,
+   "instrument_adds": 47,
+   "instrument_drops": 48,
+   "mean_daily_L1_invested_change": 0.01767547530463132
+  },
+  "Momentum-LS": {
+   "days": 349,
+   "consecutive_pairs": 341,
+   "n_eff_median": 39.61517087410608,
+   "n_eff_min": 19.46640113735389,
+   "n_eff_max": 46.32222952715467,
+   "hhi_median": 0.02524285464217539,
+   "top5_median": 0.17399193548387099,
+   "instrument_adds": 304,
+   "instrument_drops": 301,
+   "mean_daily_L1_invested_change": 0.021324559319252444
+  },
+  "TheDividendFund": {
+   "days": 349,
+   "consecutive_pairs": 341,
+   "n_eff_median": 19.506278826515572,
+   "n_eff_min": 6.731319559087632,
+   "n_eff_max": 28.641081232317052,
+   "hhi_median": 0.05126554423289924,
+   "top5_median": 0.3548839071257006,
+   "instrument_adds": 103,
+   "instrument_drops": 104,
+   "mean_daily_L1_invested_change": 0.015166111773064914
+  },
+  "mick_repo": {
+   "days": 349,
+   "consecutive_pairs": 341,
+   "n_eff_median": 11.965500099189466,
+   "n_eff_min": 9.756518870796933,
+   "n_eff_max": 13.94792473009057,
+   "hhi_median": 0.08357360676197222,
+   "top5_median": 0.4993368023671054,
+   "instrument_adds": 11,
+   "instrument_drops": 9,
+   "mean_daily_L1_invested_change": 0.005050200669545444
+  }
+ },
+ "V1": {
+  "KeshavLohiya": {
+   "history_date": "2026-12-02",
+   "n_instruments": 11,
+   "spearman": 1.0,
+   "L1_half": 0.00014953216173205913,
+   "investedPct_usable_as_cost_weight": true
+  },
+  "thomaspj": {
+   "history_date": "2026-12-02",
+   "n_instruments": 10,
+   "spearman": 0.9999999999999999,
+   "L1_half": 0.00014409563103844406,
+   "investedPct_usable_as_cost_weight": true
+  },
+  "Momentum-LS": {
+   "history_date": "2026-12-02",
+   "n_instruments": 52,
+   "spearman": 0.9922431278471381,
+   "L1_half": 0.0007143551807279203,
+   "investedPct_usable_as_cost_weight": true
+  },
+  "TheDividendFund": {
+   "history_date": "2026-12-02",
+   "n_instruments": 31,
+   "spearman": 0.9661639685638437,
+   "L1_half": 0.04927909882185827,
+   "investedPct_usable_as_cost_weight": true
+  },
+  "mick_repo": {
+   "history_date": "2026-12-02",
+   "n_instruments": 14,
+   "spearman": 1.0,
+   "L1_half": 0.00021387272601291162,
+   "investedPct_usable_as_cost_weight": true
+  }
+ },
+ "holm_A_C": {
+  "n": 41,
+  "tests": {
+   "A:KeshavLohiya": {
+    "p": 0.32,
+    "holm_p": 1.0,
+    "bh_q": 0.4524137931034483
+   },
+   "A:thomaspj": {
+    "p": 0.8204,
+    "holm_p": 1.0,
+    "bh_q": 0.909091891891892
+   },
+   "A:Momentum-LS": {
+    "p": 0.396,
+    "holm_p": 1.0,
+    "bh_q": 0.5412
+   },
+   "A:TheDividendFund": {
+    "p": 0.8016,
+    "holm_p": 1.0,
+    "bh_q": 0.909091891891892
+   },
+   "A:mick_repo": {
+    "p": 0.8992,
+    "holm_p": 1.0,
+    "bh_q": 0.9490974358974359
+   },
+   "C:KeshavLohiya|long|r21": {
+    "p": 0.0396,
+    "holm_p": 0.9504000000000001,
+    "bh_q": 0.08545263157894738
+   },
+   "C:KeshavLohiya|long|r63": {
+    "p": 0.2572,
+    "holm_p": 1.0,
+    "bh_q": 0.3766142857142857
+   },
+   "C:KeshavLohiya|long|r252m21": {
+    "p": 0.9904,
+    "holm_p": 1.0,
+    "bh_q": 0.9904000000000001
+   },
+   "C:KeshavLohiya|long|dist52wHigh": {
+    "p": 0.1432,
+    "holm_p": 1.0,
+    "bh_q": 0.2258153846153846
+   },
+   "C:KeshavLohiya|long|distSMA200": {
+    "p": 0.0724,
+    "holm_p": 1.0,
+    "bh_q": 0.13492727272727276
+   },
+   "C:KeshavLohiya|long|vol60": {
+    "p": 0.1412,
+    "holm_p": 1.0,
+    "bh_q": 0.2258153846153846
+   },
+   "C:Momentum-LS|long|r21": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:Momentum-LS|long|r63": {
+    "p": 0.002,
+    "holm_p": 0.058,
+    "bh_q": 0.0063076923076923076
+   },
+   "C:Momentum-LS|long|r252m21": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:Momentum-LS|long|dist52wHigh": {
+    "p": 0.1712,
+    "holm_p": 1.0,
+    "bh_q": 0.25997037037037035
+   },
+   "C:Momentum-LS|long|distSMA200": {
+    "p": 0.4776,
+    "holm_p": 1.0,
+    "bh_q": 0.6237125
+   },
+   "C:Momentum-LS|long|vol60": {
+    "p": 0.0652,
+    "holm_p": 1.0,
+    "bh_q": 0.12729523809523807
+   },
+   "C:Momentum-LS|short|r21": {
+    "p": 0.0008,
+    "holm_p": 0.024800000000000003,
+    "bh_q": 0.0027333333333333337
+   },
+   "C:Momentum-LS|short|r63": {
+    "p": 0.0396,
+    "holm_p": 0.9504000000000001,
+    "bh_q": 0.08545263157894738
+   },
+   "C:Momentum-LS|short|r252m21": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:Momentum-LS|short|dist52wHigh": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:Momentum-LS|short|distSMA200": {
+    "p": 0.0644,
+    "holm_p": 1.0,
+    "bh_q": 0.12729523809523807
+   },
+   "C:Momentum-LS|short|vol60": {
+    "p": 0.5764,
+    "holm_p": 1.0,
+    "bh_q": 0.6950705882352941
+   },
+   "C:TheDividendFund|long|r21": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:TheDividendFund|long|r63": {
+    "p": 0.0988,
+    "holm_p": 1.0,
+    "bh_q": 0.17612173913043477
+   },
+   "C:TheDividendFund|long|r252m21": {
+    "p": 0.0048,
+    "holm_p": 0.1344,
+    "bh_q": 0.014057142857142855
+   },
+   "C:TheDividendFund|long|dist52wHigh": {
+    "p": 0.9704,
+    "holm_p": 1.0,
+    "bh_q": 0.9904000000000001
+   },
+   "C:TheDividendFund|long|distSMA200": {
+    "p": 0.5096,
+    "holm_p": 1.0,
+    "bh_q": 0.633139393939394
+   },
+   "C:TheDividendFund|long|vol60": {
+    "p": 0.0076,
+    "holm_p": 0.2052,
+    "bh_q": 0.02077333333333333
+   },
+   "C:mick_repo|long|r21": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:mick_repo|long|r63": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:mick_repo|long|r252m21": {
+    "p": 0.0336,
+    "holm_p": 0.84,
+    "bh_q": 0.08103529411764705
+   },
+   "C:mick_repo|long|dist52wHigh": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:mick_repo|long|distSMA200": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:mick_repo|long|vol60": {
+    "p": 0.0,
+    "holm_p": 0.0,
+    "bh_q": 0.0
+   },
+   "C:thomaspj|long|r21": {
+    "p": 0.9028,
+    "holm_p": 1.0,
+    "bh_q": 0.9490974358974359
+   },
+   "C:thomaspj|long|r63": {
+    "p": 0.1116,
+    "holm_p": 1.0,
+    "bh_q": 0.19065000000000001
+   },
+   "C:thomaspj|long|r252m21": {
+    "p": 0.0112,
+    "holm_p": 0.2912,
+    "bh_q": 0.0287
+   },
+   "C:thomaspj|long|dist52wHigh": {
+    "p": 0.7508,
+    "holm_p": 1.0,
+    "bh_q": 0.8795085714285715
+   },
+   "C:thomaspj|long|distSMA200": {
+    "p": 0.4868,
+    "holm_p": 1.0,
+    "bh_q": 0.6237125
+   },
+   "C:thomaspj|long|vol60": {
+    "p": 0.0008,
+    "holm_p": 0.024800000000000003,
+    "bh_q": 0.0027333333333333337
+   }
+  }
+ },
+ "summary_labels": {
+  "detected": [
+   "C:TheDividendFund|long|r21",
+   "C:mick_repo|long|r21",
+   "C:mick_repo|long|r63",
+   "C:mick_repo|long|dist52wHigh",
+   "C:mick_repo|long|distSMA200",
+   "C:mick_repo|long|vol60",
+   "C:thomaspj|long|vol60"
+  ],
+  "alpha_detected": []
+ }
+}

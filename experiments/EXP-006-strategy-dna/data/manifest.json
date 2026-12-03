@@ -1,6 +1,8 @@
 {
  "created": "2026-12-02",
  "files_sha256": {
+  "factors/factors_daily.csv.gz": "0df6c65a32e5432c80b1ce887027c868c26553d6d8f48e5905c4507ce82df36d",
+  "factors/manifest_factors.json": "586ee675fa784970080c23488dcbcba2b5daff4b461baef1364ed6369daa7a2f",
   "instrument_map.json": "f377c6eea0463961546fa733ec7e8d2051ce4a221ffb93b6b8e7b004034cf7c1",
   "price_coverage.md": "72d14332edab8cc085085f1c6fb6b5c8c398bc1fe6105849aef6b2a4cd2efd35",
   "prices/etoro_candles_1d.csv.gz": "8bd7144ce7bc5163b1bf89b314c2e7164d9ce3c50851805e038c4c6b35925d3f",
