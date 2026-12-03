@@ -1,6 +1,6 @@
 # Reporte de calidad de datos
 
-Generado (UTC): 2026-12-03T15:01:18.838485+00:00
+Generado (UTC): 2026-12-03T22:20:47.164355+00:00
 
 Series descargadas: **1609** · fallidas: **13**
 
@@ -19,12 +19,12 @@ Series descargadas: **1609** · fallidas: **13**
 | TNX | yahoo | 1990-01-02 | 2026-12-03 | 9268 | 0 | 0 |
 | IRX | yahoo | 1990-01-02 | 2026-12-03 | 9268 | 0 | 1 |
 | DXY | yahoo | 1990-01-01 | 2026-12-03 | 9408 | 0 | 0 |
-| BAA10Y | fred | 1986-01-02 | 2026-12-01 | 10228 | 0 | 0 |
-| AAA10Y | fred | 1983-01-03 | 2026-12-01 | 10975 | 0 | 0 |
-| DGS10 | fred | 1962-01-02 | 2026-12-01 | 16213 | 0 | 0 |
-| DGS2 | fred | 1976-06-01 | 2026-12-01 | 12621 | 0 | 0 |
-| T10Y2Y | fred | 1976-06-01 | 2026-12-02 | 12622 | 0 | 0 |
-| DTB3 | fred | 1954-01-04 | 2026-12-01 | 18219 | 0 | 0 |
+| BAA10Y | fred | 1986-01-02 | 2026-12-02 | 10229 | 0 | 0 |
+| AAA10Y | fred | 1983-01-03 | 2026-12-02 | 10976 | 0 | 0 |
+| DGS10 | fred | 1962-01-02 | 2026-12-02 | 16214 | 0 | 0 |
+| DGS2 | fred | 1976-06-01 | 2026-12-02 | 12622 | 0 | 0 |
+| T10Y2Y | fred | 1976-06-01 | 2026-12-03 | 12623 | 0 | 0 |
+| DTB3 | fred | 1954-01-04 | 2026-12-02 | 18220 | 0 | 0 |
 | USREC | fred | 1854-12-01 | 2026-11-01 | 2064 | 0 | 1 |
 | FED_BALANCE | fred_vintage | 2002-12-18 | 2026-11-25 | 1789 | 0 | 0 |
 | M2 | fred_vintage | 1959-01-01 | 2026-10-01 | 28664 | 0 | 0 |
@@ -51,7 +51,7 @@ Series descargadas: **1609** · fallidas: **13**
 | MCHI | yahoo | 2011-03-31 | 2026-12-03 | 3943 | 0 | 0 |
 | INDA | yahoo | 2012-02-03 | 2026-12-03 | 3730 | 0 | 0 |
 | EIDO | yahoo | 2010-05-07 | 2026-12-03 | 4170 | 0 | 0 |
-| EZA | yahoo | 2003-02-07 | 2026-12-03 | 5994 | 0 | 2 |
+| EZA | yahoo | 2003-02-07 | 2026-12-03 | 5994 | 0 | 1 |
 | TUR | yahoo | 2008-03-28 | 2026-12-03 | 4702 | 0 | 0 |
 | EPOL | yahoo | 2010-05-26 | 2026-12-03 | 4157 | 0 | 0 |
 | MTUM | yahoo | 2013-04-18 | 2026-12-03 | 3429 | 0 | 0 |
@@ -66,7 +66,7 @@ Series descargadas: **1609** · fallidas: **13**
 | UUP | yahoo | 2007-03-01 | 2026-12-03 | 4973 | 0 | 0 |
 | FXE | yahoo | 2005-12-12 | 2026-12-03 | 5277 | 0 | 0 |
 | FXY | yahoo | 2007-02-13 | 2026-12-03 | 4984 | 0 | 0 |
-| FXB | yahoo | 2006-06-26 | 2026-12-03 | 5143 | 0 | 1 |
+| FXB | yahoo | 2006-06-26 | 2026-12-03 | 5143 | 0 | 0 |
 | FXF | yahoo | 2006-06-26 | 2026-12-03 | 5143 | 0 | 0 |
 | FXC | yahoo | 2006-06-26 | 2026-12-03 | 5143 | 0 | 0 |
 | FXA | yahoo | 2006-06-26 | 2026-12-03 | 5143 | 0 | 0 |
@@ -486,7 +486,7 @@ Series descargadas: **1609** · fallidas: **13**
 | CVLT | yahoo | 2006-09-22 | 2026-12-03 | 5081 | 0 | 1 |
 | CVNA | yahoo | 2017-04-28 | 2026-12-03 | 2414 | 0 | 1 |
 | CVS | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 0 |
-| CVSA | yahoo | 1991-06-21 | 2026-12-03 | 8927 | 0 | 3 |
+| CVSA | yahoo | 1991-06-21 | 2026-12-03 | 8927 | 0 | 2 |
 | CVX | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 0 |
 | CW | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 1 |
 | CWEN | yahoo | 2015-05-15 | 2026-12-03 | 2906 | 0 | 0 |
@@ -1169,7 +1169,7 @@ Series descargadas: **1609** · fallidas: **13**
 | PGNY | yahoo | 2019-10-25 | 2026-12-03 | 1786 | 0 | 1 |
 | PGR | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 0 |
 | PH | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 1 |
-| PHIN | yahoo | 2023-06-28 | 2026-12-03 | 863 | 0 | 1 |
+| PHIN | yahoo | 2023-06-28 | 2026-12-03 | 863 | 0 | 0 |
 | PHM | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 0 |
 | PI | yahoo | 2016-07-21 | 2026-12-03 | 2608 | 0 | 1 |
 | PII | yahoo | 1990-01-02 | 2026-12-03 | 9299 | 0 | 1 |
@@ -3505,7 +3505,6 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-10-13 (+26%)
 
 ### EZA
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### VLUE
@@ -3516,9 +3515,6 @@ Series descargadas: **1609** · fallidas: **13**
 
 ### USO
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-09 (-25%), 2020-04-21 (-25%)
-
-### FXB
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 
 ### AAPL
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 1997-08-06 (+33%), 2000-09-29 (-52%)
@@ -3548,7 +3544,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 2021-02-05 (+32%), 2021-08-27 (+30%), 2022-02-04 (+36%)
 
 ### C
-- [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 2008-11-20 (-26%), 2008-11-24 (+58%), 2009-01-21 (+31%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2008-11-20 (-26%), 2008-11-24 (+58%), 2009-01-21 (+31%)
 
 ### CARG
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2020-02-14 (-27%), 2022-02-25 (+44%), 2022-08-09 (-26%)
@@ -3593,7 +3589,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-04-08 (+29%), 2022-05-11 (-26%)
 
 ### GS
-- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-10-13 (+25%), 2008-11-24 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-11-24 (+26%)
 
 ### HD
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-10-12 (-29%)
@@ -3798,7 +3794,7 @@ Series descargadas: **1609** · fallidas: **13**
 
 ### ADAM
 - [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 2008-09-19 (+28%), 2008-10-07 (+32%), 2009-03-20 (+25%)
-- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
+- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### ADC
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-12-01 (-29%), 2008-12-02 (+29%)
@@ -3931,7 +3927,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2019-07-10 (-36%), 2019-12-12 (+45%), 2020-05-11 (+28%)
 
 ### AMT
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-11-06 (-35%), 2002-07-16 (+25%), 2002-08-07 (-29%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2001-11-06 (-35%), 2002-07-16 (+25%), 2002-08-07 (-29%)
 
 ### AMTM
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2024-09-30 (+26%)
@@ -4049,7 +4045,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2009-03-10 (-34%), 2017-12-06 (+26%), 2021-01-14 (+30%)
 
 ### AVNT
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2002-12-18 (-50%), 2020-03-18 (-32%), 2020-03-19 (+32%)
+- [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2002-12-18 (-50%), 2002-12-19 (+25%), 2020-03-18 (-32%)
 
 ### AVT
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-02-24 (+29%)
@@ -4139,7 +4135,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### BJRI
-- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1997-03-12 (-29%), 1997-03-18 (+28%), 1997-03-31 (-27%)
+- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1997-03-12 (-29%), 1997-03-18 (+28%), 1997-03-31 (-27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 11 cierres idénticos (posible dato rancio)
 
 ### BKE
@@ -4200,7 +4196,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2008-10-09 (-31%), 2008-11-24 (+38%), 2009-02-27 (+26%)
 
 ### BXMT
-- [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1997-01-10 (+28%), 1997-07-23 (+28%), 1999-12-31 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 13 días con |retorno| > 25%: 1997-01-10 (+28%), 1997-07-23 (+28%), 2008-10-10 (+42%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 22 cierres idénticos (posible dato rancio)
 
 ### BYD
@@ -4280,7 +4276,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-09-17 (-32%), 2020-03-12 (-31%), 2020-03-18 (-27%)
 
 ### CCOI
-- [aviso] `RETORNOS_EXTREMOS` — 29 días con |retorno| > 25%: 2002-02-06 (-37%), 2002-10-16 (-29%), 2002-11-08 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 28 días con |retorno| > 25%: 2002-02-06 (-37%), 2002-10-16 (-29%), 2002-11-08 (+26%)
 
 ### CCS
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-16 (-33%), 2020-03-18 (-28%)
@@ -4504,7 +4500,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### CTSH
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 1998-09-01 (+25%), 1999-12-21 (+29%), 1999-12-22 (+29%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 1999-12-21 (+29%), 1999-12-22 (+29%)
 
 ### CUBI
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2012-10-31 (+30%)
@@ -4524,7 +4520,6 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2014-04-25 (-31%), 2026-01-27 (-31%)
 
 ### CVSA
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2002-10-04 (-26%), 2004-10-21 (-25%), 2007-10-26 (+38%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
@@ -4544,7 +4539,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2023-12-07 (-33%)
 
 ### CXW
-- [aviso] `RETORNOS_EXTREMOS` — 15 días con |retorno| > 25%: 2000-04-07 (+38%), 2000-06-12 (+56%), 2000-09-25 (+40%)
+- [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 2000-04-07 (+38%), 2000-06-12 (+56%), 2000-09-25 (+40%)
 
 ### CYTK
 - [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 2008-10-13 (+29%), 2009-05-26 (+25%), 2013-01-09 (+26%)
@@ -4559,7 +4554,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-07-16 (+27%), 2020-03-18 (-26%)
 
 ### DAN
-- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2008-10-23 (-29%), 2008-11-19 (-44%), 2008-11-20 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2008-10-23 (-29%), 2008-11-19 (-44%), 2008-11-20 (+28%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 20 cierres idénticos (posible dato rancio)
 
 ### DAR
@@ -4646,7 +4641,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### DPZ
-- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-10-14 (-26%), 2020-02-20 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-10-14 (-25%), 2020-02-20 (+26%)
 
 ### DRH
 - [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2008-12-08 (+35%), 2009-04-09 (+30%), 2020-03-16 (-31%)
@@ -4824,7 +4819,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2006-05-12 (-26%), 2009-04-30 (+29%), 2011-12-21 (-34%)
 
 ### EXPO
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 1991-08-13 (-25%), 1995-10-17 (+28%), 2000-02-10 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 1995-10-17 (+28%), 2000-02-10 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 8 cierres idénticos (posible dato rancio)
 
 ### EXTR
@@ -4838,7 +4833,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### F
-- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-11-26 (+30%), 2008-11-28 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2008-11-19 (-25%), 2008-11-26 (+30%), 2008-11-28 (+25%)
 
 ### FANG
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-09 (-45%), 2020-11-09 (+31%)
@@ -5038,7 +5033,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### GIII
-- [aviso] `RETORNOS_EXTREMOS` — 21 días con |retorno| > 25%: 1990-09-24 (-26%), 1991-08-13 (+33%), 1994-03-04 (+37%)
+- [aviso] `RETORNOS_EXTREMOS` — 22 días con |retorno| > 25%: 1990-09-24 (-26%), 1991-08-13 (+33%), 1994-03-04 (+37%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 9 cierres idénticos (posible dato rancio)
 
 ### GILD
@@ -5085,7 +5080,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-09-17 (-26%), 2008-11-26 (+42%), 2008-12-01 (-27%)
 
 ### GPK
-- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1999-11-02 (+29%), 2000-01-03 (+42%), 2000-03-10 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1999-11-02 (+29%), 2000-01-03 (+42%), 2000-03-10 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### GRBK
@@ -5162,7 +5157,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### HL
-- [aviso] `RETORNOS_EXTREMOS` — 12 días con |retorno| > 25%: 2000-11-20 (+25%), 2000-11-27 (+30%), 2001-01-04 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 2000-11-27 (+30%), 2001-05-16 (+27%), 2001-05-18 (+28%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### HLIT
@@ -5293,7 +5288,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1994-11-07 (+26%), 1999-09-13 (-34%), 1999-10-04 (-28%)
 
 ### INDB
-- [aviso] `RETORNOS_EXTREMOS` — 31 días con |retorno| > 25%: 1990-07-31 (+33%), 1990-08-01 (-25%), 1990-09-14 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 32 días con |retorno| > 25%: 1990-07-31 (+33%), 1990-09-14 (+27%), 1990-09-19 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 17 cierres idénticos (posible dato rancio)
 
 ### INSP
@@ -5329,7 +5324,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1995-07-18 (-25%), 1996-05-31 (-32%), 1996-09-11 (-28%)
 
 ### IVT
-- [aviso] `RETORNOS_EXTREMOS` — 19 días con |retorno| > 25%: 2014-12-18 (-27%), 2015-01-14 (+25%), 2015-02-11 (-43%)
+- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2014-12-18 (-27%), 2015-02-11 (-43%), 2015-03-30 (+43%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 302 cierres idénticos (posible dato rancio)
 
 ### IVZ
@@ -5365,7 +5360,7 @@ Series descargadas: **1609** · fallidas: **13**
 
 ### JHX
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2025-08-20 (-34%)
-- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 8 cierres idénticos (posible dato rancio)
+- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 10 cierres idénticos (posible dato rancio)
 
 ### JJSF
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 1992-06-18 (-28%)
@@ -5450,7 +5445,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### LAD
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2008-02-21 (-32%), 2008-10-27 (-28%), 2008-10-29 (+122%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2008-02-21 (-32%), 2008-10-27 (-28%), 2008-10-29 (+122%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### LAMR
@@ -5463,7 +5458,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2018-01-12 (+28%), 2020-04-23 (+27%), 2020-04-29 (+35%)
 
 ### LCII
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 1990-05-17 (+55%), 1991-05-08 (+33%), 1991-05-22 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1990-05-17 (+55%), 1991-05-08 (+33%), 1991-05-09 (-25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 13 cierres idénticos (posible dato rancio)
 
 ### LECO
@@ -5599,7 +5594,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### MCRI
-- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1994-01-06 (+27%), 1996-08-22 (+39%), 1997-04-29 (+32%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1994-01-06 (+27%), 1996-08-22 (+39%), 1997-04-29 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 12 cierres idénticos (posible dato rancio)
 
 ### MD
@@ -5635,7 +5630,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### MIDD
-- [aviso] `RETORNOS_EXTREMOS` — 15 días con |retorno| > 25%: 1990-08-22 (-26%), 1990-12-21 (+63%), 1991-05-14 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 13 días con |retorno| > 25%: 1990-08-22 (-26%), 1990-12-21 (+63%), 1991-05-14 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 28 cierres idénticos (posible dato rancio)
 
 ### MKTX
@@ -5714,7 +5709,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 26 días con |retorno| > 25%: 2008-07-08 (+29%), 2008-07-17 (+39%), 2008-09-18 (+75%)
 
 ### MTH
-- [aviso] `RETORNOS_EXTREMOS` — 12 días con |retorno| > 25%: 1990-05-01 (+35%), 1992-08-14 (-33%), 1993-12-15 (+43%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1990-05-01 (+35%), 1992-08-14 (-33%), 1993-12-15 (+43%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 21 cierres idénticos (posible dato rancio)
 
 ### MTRN
@@ -5829,7 +5824,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 8 días con |retorno| > 25%: 2000-12-06 (-27%), 2001-01-03 (+30%), 2002-07-18 (-44%)
 
 ### NSP
-- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1999-01-28 (-49%), 2001-11-05 (+26%), 2002-08-01 (-44%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1999-01-28 (-49%), 2001-11-05 (+26%), 2002-08-01 (-44%)
 
 ### NSSC
 - [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 1990-08-30 (+26%), 1991-12-24 (+27%), 2001-04-09 (-25%)
@@ -5883,7 +5878,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### OFG
-- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1990-08-14 (+26%), 1990-08-23 (+36%), 1990-08-28 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 8 días con |retorno| > 25%: 1990-08-14 (+26%), 1990-08-23 (+36%), 2005-04-28 (-32%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 10 cierres idénticos (posible dato rancio)
 
 ### OGE
@@ -5980,7 +5975,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 20 cierres idénticos (posible dato rancio)
 
 ### PATK
-- [aviso] `RETORNOS_EXTREMOS` — 30 días con |retorno| > 25%: 1990-09-11 (+26%), 1990-10-16 (+26%), 1990-10-19 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 29 días con |retorno| > 25%: 1990-09-11 (+26%), 1990-10-16 (+26%), 1990-10-19 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 12 cierres idénticos (posible dato rancio)
 
 ### PAYC
@@ -6016,7 +6011,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 36 cierres idénticos (posible dato rancio)
 
 ### PEGA
-- [aviso] `RETORNOS_EXTREMOS` — 20 días con |retorno| > 25%: 1996-08-08 (+32%), 1997-10-30 (-34%), 1998-10-16 (+37%)
+- [aviso] `RETORNOS_EXTREMOS` — 21 días con |retorno| > 25%: 1996-08-08 (+32%), 1997-10-30 (-34%), 1998-10-16 (+37%)
 
 ### PENG
 - [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 2017-11-16 (+25%), 2018-10-05 (+26%), 2019-01-09 (-25%)
@@ -6039,9 +6034,6 @@ Series descargadas: **1609** · fallidas: **13**
 
 ### PH
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
-
-### PHIN
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 
 ### PI
 - [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 2017-11-02 (-34%), 2018-02-02 (-47%), 2018-05-08 (+28%)
@@ -6118,7 +6110,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### PR
-- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 2019-09-16 (+32%), 2020-03-09 (-63%), 2020-03-17 (-33%)
+- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 2019-09-16 (+32%), 2020-03-09 (-63%), 2020-03-12 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 10 cierres idénticos (posible dato rancio)
 
 ### PRDO
@@ -6220,7 +6212,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2024-03-25 (+30%), 2024-10-30 (+42%), 2026-10-30 (-29%)
 
 ### RDN
-- [aviso] `RETORNOS_EXTREMOS` — 26 días con |retorno| > 25%: 2008-03-18 (+33%), 2008-07-02 (-29%), 2008-07-03 (+32%)
+- [aviso] `RETORNOS_EXTREMOS` — 27 días con |retorno| > 25%: 2008-03-18 (+33%), 2008-07-02 (-29%), 2008-07-03 (+32%)
 
 ### RDNT
 - [aviso] `RETORNOS_EXTREMOS` — 38 días con |retorno| > 25%: 1997-09-02 (+29%), 1998-06-02 (-26%), 1998-09-03 (-30%)
@@ -6307,7 +6299,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-10-13 (+26%)
 
 ### RRC
-- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1990-04-10 (-67%), 1990-04-25 (+33%), 1990-05-22 (+40%)
+- [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1990-04-10 (-67%), 1990-04-16 (+25%), 1990-04-25 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 68 cierres idénticos (posible dato rancio)
 
 ### RRR
@@ -6337,7 +6329,7 @@ Series descargadas: **1609** · fallidas: **13**
 
 ### SAFE
 - [error] `PRECIO_NO_POSITIVO` — 994 precios <= 0
-- [aviso] `RETORNOS_EXTREMOS` — 40 días con |retorno| > 25%: 1993-12-06 (-126%), 1994-01-20 (+27%), 1994-08-01 (-26%)
+- [aviso] `RETORNOS_EXTREMOS` — 37 días con |retorno| > 25%: 1993-12-06 (-126%), 1994-01-20 (+27%), 1994-08-01 (-26%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 48 cierres idénticos (posible dato rancio)
 
 ### SAFT
@@ -6430,7 +6422,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### SIG
-- [aviso] `RETORNOS_EXTREMOS` — 38 días con |retorno| > 25%: 1992-04-30 (+27%), 1992-07-28 (-27%), 1992-08-12 (+37%)
+- [aviso] `RETORNOS_EXTREMOS` — 38 días con |retorno| > 25%: 1991-11-11 (-25%), 1992-04-30 (+27%), 1992-07-28 (-27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 15 cierres idénticos (posible dato rancio)
 
 ### SIGI
@@ -6926,7 +6918,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2024-05-02 (-45%), 2025-05-07 (-38%), 2026-05-12 (+29%)
 
 ### VSXY
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2021-08-03 (+27%), 2024-03-07 (-30%), 2026-06-02 (+47%)
+- [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2021-08-03 (+27%), 2024-03-07 (-30%), 2026-06-02 (+47%)
 
 ### VTOL
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-16 (-25%), 2020-06-12 (+55%)
@@ -7052,7 +7044,7 @@ Series descargadas: **1609** · fallidas: **13**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### WT
-- [aviso] `RETORNOS_EXTREMOS` — 82 días con |retorno| > 25%: 1996-05-23 (+25%), 1996-06-28 (+26%), 1998-07-07 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 74 días con |retorno| > 25%: 1996-05-23 (+25%), 1996-06-28 (+26%), 1998-07-07 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 46 cierres idénticos (posible dato rancio)
 
 ### WTRG
