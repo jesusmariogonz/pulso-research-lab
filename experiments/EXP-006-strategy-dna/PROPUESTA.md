@@ -2,10 +2,11 @@
 
 **Reverse Engineering the Alpha: from copying traders to replicating strategies**
 
-**Estado: IDEA, no ejecutada.** Guardada el 2026-11-28 a pedido
-explícito del usuario — "Agrega un experimento más, solo guárdalo, no
-ejecutes nada ahorita". Nada de lo descrito aquí se ha investigado,
-recolectado ni backtesteado.
+**Estado: CERRADO el 2026-12-03** (ver `CIERRE.md`, `PREREGISTRATION.md` y
+`RESULTADOS.md`). Idea guardada el 2026-11-28 a pedido explícito del usuario;
+**este texto es la propuesta original y no se reescribe**: lo que se hizo
+realmente (alcance reducido, 5 sujetos, sin backtest) está en los documentos
+nombrados.
 
 **Nombre/número:** el usuario lo nombró "EXP-004 — Strategy DNA" al
 pedirlo, pero EXP-004 ya está asignado en este repo a Short Pressure
