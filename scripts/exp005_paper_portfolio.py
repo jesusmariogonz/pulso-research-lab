@@ -60,7 +60,14 @@ SNAPSHOT_PATH = RUN_DIR / "paper_portfolio.json"
 
 BENCHMARK = "SPY"
 CAPITAL_INICIAL = 1000.0
-HORIZONTE_SESIONES = 30
+# Sin salida obligatoria por antigüedad desde 2026-12-04 (decisión del usuario):
+# una posición se mantiene mientras siga calificando en el recálculo del
+# viernes. Sin trailing stop ni stop alguno. Las 60 posiciones abiertas y el
+# equity previos se conservan (el estado NO se reinicia). Las operaciones
+# cerradas antes de este cambio, si las hubiera, conservan su registro.
+HORIZONTE_SESIONES = None
+REGLA_SALIDA = "rebalanceo_viernes"
+FECHA_CAMBIO_DE_REGLA = "2026-12-04"
 MIN_HISTORIA = 252
 
 # Idéntico a BUCKET_CONGELADO de exp005_forward_check.py — una sola fuente
@@ -125,6 +132,18 @@ def _precio_en(datos: dict[str, dict], ticker: str, fecha: pd.Timestamp) -> floa
     return None if pd.isna(valor) else float(valor)
 
 
+def _precio_apertura_en(datos: dict[str, dict], ticker: str, fecha: pd.Timestamp) -> float | None:
+    """Apertura AJUSTADA de `ticker` en `fecha` (mismo factor que el cierre ajustado)."""
+    dato = datos.get(ticker)
+    if dato is None:
+        return None
+    abre = dato["df_adj"]["open"]
+    if fecha not in abre.index:
+        return None
+    valor = abre.loc[fecha]
+    return None if pd.isna(valor) else float(valor)
+
+
 def _construir_snapshot(estado: dict) -> dict:
     ultimo = estado["historial_diario"][-1] if estado["historial_diario"] else None
     return {
@@ -132,6 +151,13 @@ def _construir_snapshot(estado: dict) -> dict:
         "nombre": "Reverse Winners — Paper Portfolio",
         "bucket_congelado": BUCKET_CONGELADO,
         "horizonte_sesiones": HORIZONTE_SESIONES,
+        "regla_salida": REGLA_SALIDA,
+        "fecha_cambio_de_regla": FECHA_CAMBIO_DE_REGLA,
+        "ultimo_rebalanceo": (estado.get("rebalanceos") or [{}])[-1].get("fecha"),
+        "proximo_rebalanceo": pp.proximo_rebalanceo(estado["historial_diario"][-1]["fecha"])
+        if estado["historial_diario"]
+        else None,
+        "rebalanceos": estado.get("rebalanceos", []),
         "cadencia_entradas": "diaria",
         "fecha_inicio": estado["fecha_inicio"],
         "capital_inicial": estado["capital_inicial"],
@@ -164,6 +190,8 @@ def _construir_snapshot(estado: dict) -> dict:
                 "retorno_no_realizado_pct": round(
                     (p["ultimo_precio_conocido"] / p["entry_price"] - 1.0) * 100.0, 2
                 ),
+                "salida_programada": bool(p.get("salida_programada")),
+                "salida_decidida_fecha": (p.get("salida_programada") or {}).get("decidida_fecha"),
             }
             for p in estado["posiciones_abiertas"]
         ],
@@ -178,6 +206,13 @@ def _construir_snapshot(estado: dict) -> dict:
                 "dolares_invertidos": round(p["dolares_invertidos"], 2),
                 "pnl": round(p["pnl"], 2),
                 "pnl_pct": round(p["pnl_pct"] * 100.0, 2),
+                "exit_tipo": p.get("exit_tipo", "horizonte_30_sesiones"),
+                "exit_motivo": p.get("exit_motivo"),
+                "decidida_fecha": p.get("decidida_fecha"),
+                "precio_referencia": round(p["precio_referencia"], 2) if p.get("precio_referencia") else None,
+                "diferencia_vs_referencia_pct": round(p["diferencia_vs_referencia_pct"], 2)
+                if p.get("diferencia_vs_referencia_pct") is not None
+                else None,
             }
             for p in estado["posiciones_cerradas"]
         ],
@@ -253,6 +288,16 @@ def main() -> dict:
                 if (precio := _precio_en(datos, t, fecha)) is not None
             }
 
+            # Aperturas de hoy solo de las posiciones con salida programada
+            # (decidida en un rebalanceo previo): se ejecutan a la apertura.
+            precios_apertura = {
+                p["ticker"]: precio
+                for p in estado["posiciones_abiertas"]
+                if p.get("salida_programada")
+                and (precio := _precio_apertura_en(datos, p["ticker"], fecha)) is not None
+            }
+            es_rebalanceo = pp.es_dia_de_rebalanceo(fecha)
+
             estado = pp.step_diario(
                 estado,
                 fecha=str(fecha.date()),
@@ -260,6 +305,8 @@ def main() -> dict:
                 precios_cierre=precios_cierre,
                 tickers_nuevos=tickers_nuevos,
                 horizonte_sesiones=HORIZONTE_SESIONES,
+                precios_apertura=precios_apertura,
+                es_rebalanceo=es_rebalanceo,
             )
 
     # Siempre se reescriben ambos archivos, incluso sin fechas nuevas: así un

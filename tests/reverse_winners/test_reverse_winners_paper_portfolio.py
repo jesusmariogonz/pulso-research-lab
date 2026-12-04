@@ -211,3 +211,76 @@ def test_fecha_ya_cerrada_no_acepta_la_barra_parcial_de_hoy():
     # Fechas anteriores siempre cerradas; futuras nunca.
     assert fecha_ya_cerrada("2026-12-02", pd.Timestamp("2026-12-03 08:00", tz=tz))
     assert not fecha_ya_cerrada("2026-12-04", pd.Timestamp("2026-12-03 17:00", tz=tz))
+
+
+# --- Modelo vigente desde 2026-12-04: sin salida por antigüedad, solo recálculo del viernes ---
+
+def _abrir(estado, ticker="AAA", precio=100.0, fecha="2026-11-27", step=0):
+    from prl.reverse_winners import paper_portfolio as pp
+
+    return pp.step_diario(
+        estado, fecha=fecha, step_actual=step, precios_cierre={ticker: precio},
+        tickers_nuevos=[ticker], horizonte_sesiones=None,
+    )
+
+
+def test_sin_horizonte_una_posicion_no_se_vende_por_antiguedad():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    for i in range(1, 120):  # muchas más de 30 sesiones
+        e = pp.step_diario(e, fecha=f"d{i:03d}", step_actual=i, precios_cierre={"AAA": 100.0 + i},
+                           tickers_nuevos=[], horizonte_sesiones=None)
+    assert len(e["posiciones_abiertas"]) == 1 and not e["posiciones_cerradas"]
+
+
+def test_rebalanceo_mantiene_lo_que_sigue_calificando_aunque_haya_ganado_mucho():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 300.0},
+                       tickers_nuevos=["AAA"], horizonte_sesiones=None, es_rebalanceo=True)
+    pos = [p for p in e["posiciones_abiertas"] if p["entry_fecha"] == "2026-11-27"][0]
+    assert not pos.get("salida_programada")
+    assert e["rebalanceos"][-1]["mantenidas"] == ["AAA"]
+
+
+def test_rebalanceo_programa_salida_y_se_ejecuta_a_la_apertura_de_la_siguiente_sesion():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    # Viernes: ya no califica -> se programa, NO se vende al cierre del viernes.
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True)
+    assert e["efectivo"] == 0 and not e["posiciones_cerradas"]
+    assert e["posiciones_abiertas"][0]["salida_programada"]["precio_referencia"] == 120.0
+    # Lunes: se ejecuta a la APERTURA (115), no al cierre (130) ni al cierre del viernes (120).
+    e = pp.step_diario(e, fecha="2026-12-07", step_actual=6, precios_cierre={"AAA": 130.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, precios_apertura={"AAA": 115.0})
+    c = e["posiciones_cerradas"][0]
+    assert c["exit_price"] == 115.0 and c["exit_tipo"] == "rebalanceo_viernes"
+    assert round(c["diferencia_vs_referencia_pct"], 2) == round((115 / 120 - 1) * 100, 2)
+    assert round(e["efectivo"], 2) == 1150.0 and not e["posiciones_abiertas"]
+
+
+def test_salida_programada_sin_precio_de_apertura_queda_pendiente_sin_inventar_precio():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True)
+    e = pp.step_diario(e, fecha="2026-12-07", step_actual=6, precios_cierre={"AAA": 130.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, precios_apertura={})
+    assert len(e["posiciones_abiertas"]) == 1 and not e["posiciones_cerradas"]
+
+
+def test_dia_de_rebalanceo_es_viernes_o_jueves_si_el_viernes_es_festivo():
+    from prl.reverse_winners.paper_portfolio import es_dia_de_rebalanceo, proximo_rebalanceo
+
+    assert es_dia_de_rebalanceo("2026-12-04")            # viernes
+    assert not es_dia_de_rebalanceo("2026-12-03")        # jueves normal
+    assert not es_dia_de_rebalanceo("2026-12-07")        # lunes
+    assert es_dia_de_rebalanceo("2027-03-25")            # jueves antes del Buen Viernes
+    assert not es_dia_de_rebalanceo("2027-03-26")        # Buen Viernes (NYSE cerrada)
+    assert proximo_rebalanceo("2026-12-04") == "2026-12-11"
+    assert proximo_rebalanceo("2026-12-03") == "2026-12-04"

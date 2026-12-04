@@ -25,6 +25,7 @@
   "efectivo": 0.0,
   "equity_actual": 1108.72,
   "experimento": "EXP-005",
+  "fecha_cambio_de_regla": "2026-12-04",
   "fecha_inicio": "2026-11-13",
   "historial_diario": [
     {
@@ -112,7 +113,7 @@
       "fecha": "2026-12-03"
     }
   ],
-  "horizonte_sesiones": 30,
+  "horizonte_sesiones": null,
   "n_posiciones_abiertas": 60,
   "n_posiciones_cerradas": 0,
   "nombre": "Reverse Winners — Paper Portfolio",
@@ -124,6 +125,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 1.23,
       "retorno_no_realizado_pct": -22.35,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ABR",
       "ultimo_precio_conocido": 0.96
     },
@@ -132,6 +135,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 14.99,
       "retorno_no_realizado_pct": 6.67,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ADEA",
       "ultimo_precio_conocido": 15.99
     },
@@ -140,6 +145,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 4.89,
       "retorno_no_realizado_pct": 27.81,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "AESI",
       "ultimo_precio_conocido": 6.25
     },
@@ -148,6 +155,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 2.87,
       "retorno_no_realizado_pct": -12.89,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "AGNT",
       "ultimo_precio_conocido": 2.5
     },
@@ -156,6 +165,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 322.04,
       "retorno_no_realizado_pct": 6.84,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "AMAT",
       "ultimo_precio_conocido": 344.08
     },
@@ -164,6 +175,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 424.54,
       "retorno_no_realizado_pct": 15.52,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "AMD",
       "ultimo_precio_conocido": 490.43
     },
@@ -172,6 +185,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 95.78,
       "retorno_no_realizado_pct": 13.45,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "AVAV",
       "ultimo_precio_conocido": 108.66
     },
@@ -180,6 +195,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 163.02,
       "retorno_no_realizado_pct": 39.36,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "BE",
       "ultimo_precio_conocido": 227.18
     },
@@ -188,6 +205,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 2.94,
       "retorno_no_realizado_pct": 3.57,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "CCOI",
       "ultimo_precio_conocido": 3.05
     },
@@ -196,6 +215,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 12.76,
       "retorno_no_realizado_pct": 2.82,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "CDE",
       "ultimo_precio_conocido": 13.12
     },
@@ -204,6 +225,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 256.58,
       "retorno_no_realizado_pct": 14.35,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "CIEN",
       "ultimo_precio_conocido": 293.4
     },
@@ -212,6 +235,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 5.15,
       "retorno_no_realizado_pct": 8.93,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "CLSK",
       "ultimo_precio_conocido": 5.61
     },
@@ -220,6 +245,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 39.17,
       "retorno_no_realizado_pct": 19.68,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "COHU",
       "ultimo_precio_conocido": 46.88
     },
@@ -228,6 +255,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 246.37,
       "retorno_no_realizado_pct": -1.86,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "DAVE",
       "ultimo_precio_conocido": 241.78
     },
@@ -236,6 +265,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 165.75,
       "retorno_no_realizado_pct": 14.95,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "DDOG",
       "ultimo_precio_conocido": 190.53
     },
@@ -244,6 +275,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 316.96,
       "retorno_no_realizado_pct": 18.68,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "DELL",
       "ultimo_precio_conocido": 376.18
     },
@@ -252,6 +285,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 73.48,
       "retorno_no_realizado_pct": 13.42,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "DOCN",
       "ultimo_precio_conocido": 83.34
     },
@@ -260,6 +295,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 180.42,
       "retorno_no_realizado_pct": 8.11,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "DY",
       "ultimo_precio_conocido": 195.06
     },
@@ -268,6 +305,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 80.83,
       "retorno_no_realizado_pct": 16.06,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ECG",
       "ultimo_precio_conocido": 93.81
     },
@@ -276,6 +315,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 21.69,
       "retorno_no_realizado_pct": 5.12,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ENPH",
       "ultimo_precio_conocido": 22.8
     },
@@ -284,6 +325,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 69.77,
       "retorno_no_realizado_pct": 14.86,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "FLEX",
       "ultimo_precio_conocido": 80.14
     },
@@ -292,6 +335,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 74.39,
       "retorno_no_realizado_pct": 16.45,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "FORM",
       "ultimo_precio_conocido": 86.63
     },
@@ -300,6 +345,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 15.0,
       "retorno_no_realizado_pct": 2.6,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "HIMS",
       "ultimo_precio_conocido": 15.39
     },
@@ -308,6 +355,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 12.12,
       "retorno_no_realizado_pct": 6.35,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "HL",
       "ultimo_precio_conocido": 12.89
     },
@@ -316,6 +365,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 42.76,
       "retorno_no_realizado_pct": 12.28,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "HPE",
       "ultimo_precio_conocido": 48.01
     },
@@ -324,6 +375,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 26.11,
       "retorno_no_realizado_pct": 11.22,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ICHR",
       "ultimo_precio_conocido": 29.04
     },
@@ -332,6 +385,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 59.58,
       "retorno_no_realizado_pct": 8.78,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "KLIC",
       "ultimo_precio_conocido": 64.81
     },
@@ -340,6 +395,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 30.91,
       "retorno_no_realizado_pct": 8.44,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "KRMN",
       "ultimo_precio_conocido": 33.52
     },
@@ -348,6 +405,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 12.26,
       "retorno_no_realizado_pct": 17.37,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "LBRT",
       "ultimo_precio_conocido": 14.39
     },
@@ -356,6 +415,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 85.43,
       "retorno_no_realizado_pct": 6.47,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "LEU",
       "ultimo_precio_conocido": 90.96
     },
@@ -364,6 +425,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 514.63,
       "retorno_no_realizado_pct": 19.04,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "LITE",
       "ultimo_precio_conocido": 612.64
     },
@@ -372,6 +435,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 192.69,
       "retorno_no_realizado_pct": 9.47,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "LRCX",
       "ultimo_precio_conocido": 210.94
     },
@@ -380,6 +445,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 5.59,
       "retorno_no_realizado_pct": 4.11,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "MARA",
       "ultimo_precio_conocido": 5.82
     },
@@ -388,6 +455,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 140.54,
       "retorno_no_realizado_pct": 14.88,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "MRVL",
       "ultimo_precio_conocido": 161.45
     },
@@ -396,6 +465,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 157.65,
       "retorno_no_realizado_pct": 22.15,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "MTZ",
       "ultimo_precio_conocido": 192.57
     },
@@ -404,6 +475,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 646.95,
       "retorno_no_realizado_pct": 17.64,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "MU",
       "ultimo_precio_conocido": 761.1
     },
@@ -412,6 +485,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 44.83,
       "retorno_no_realizado_pct": 14.37,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "MXL",
       "ultimo_precio_conocido": 51.27
     },
@@ -420,6 +495,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 150.49,
       "retorno_no_realizado_pct": 0.05,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "NVDA",
       "ultimo_precio_conocido": 150.57
     },
@@ -428,6 +505,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 74.18,
       "retorno_no_realizado_pct": 3.33,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "NXT",
       "ultimo_precio_conocido": 76.65
     },
@@ -436,6 +515,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 107.13,
       "retorno_no_realizado_pct": 0.52,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ORCL",
       "ultimo_precio_conocido": 107.69
     },
@@ -444,6 +525,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 101.46,
       "retorno_no_realizado_pct": 17.6,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "P",
       "ultimo_precio_conocido": 119.32
     },
@@ -452,6 +535,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 39.35,
       "retorno_no_realizado_pct": 17.89,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "PENG",
       "ultimo_precio_conocido": 46.39
     },
@@ -460,6 +545,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 58.02,
       "retorno_no_realizado_pct": 22.63,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "PRIM",
       "ultimo_precio_conocido": 71.15
     },
@@ -468,6 +555,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 8.31,
       "retorno_no_realizado_pct": 2.23,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "QDEL",
       "ultimo_precio_conocido": 8.49
     },
@@ -476,6 +565,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 31.82,
       "retorno_no_realizado_pct": -2.67,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "ROCK",
       "ultimo_precio_conocido": 30.97
     },
@@ -484,6 +575,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 21.0,
       "retorno_no_realizado_pct": 1.43,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "SEDG",
       "ultimo_precio_conocido": 21.3
     },
@@ -492,6 +585,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 23.76,
       "retorno_no_realizado_pct": 9.13,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "SMCI",
       "ultimo_precio_conocido": 25.93
     },
@@ -500,6 +595,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 97.36,
       "retorno_no_realizado_pct": 16.44,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "SMTC",
       "ultimo_precio_conocido": 113.37
     },
@@ -508,6 +605,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 85.36,
       "retorno_no_realizado_pct": 18.46,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "SNDK",
       "ultimo_precio_conocido": 101.12
     },
@@ -516,6 +615,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 38.05,
       "retorno_no_realizado_pct": 2.63,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "SNEX",
       "ultimo_precio_conocido": 39.05
     },
@@ -524,6 +625,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 54.12,
       "retorno_no_realizado_pct": -3.03,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "STRA",
       "ultimo_precio_conocido": 52.48
     },
@@ -532,6 +635,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 272.25,
       "retorno_no_realizado_pct": 19.4,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "STRL",
       "ultimo_precio_conocido": 325.08
     },
@@ -540,6 +645,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 509.66,
       "retorno_no_realizado_pct": 14.13,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "STX",
       "ultimo_precio_conocido": 581.69
     },
@@ -548,6 +655,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 222.96,
       "retorno_no_realizado_pct": 14.33,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "TER",
       "ultimo_precio_conocido": 254.92
     },
@@ -556,6 +665,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 63.16,
       "retorno_no_realizado_pct": 16.34,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "TTMI",
       "ultimo_precio_conocido": 73.48
     },
@@ -564,6 +675,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 36.29,
       "retorno_no_realizado_pct": 11.35,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "UCTT",
       "ultimo_precio_conocido": 40.41
     },
@@ -572,6 +685,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 26.03,
       "retorno_no_realizado_pct": 17.75,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "VCYT",
       "ultimo_precio_conocido": 30.65
     },
@@ -580,6 +695,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 131.17,
       "retorno_no_realizado_pct": 19.68,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "VICR",
       "ultimo_precio_conocido": 156.99
     },
@@ -588,6 +705,8 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 178.71,
       "retorno_no_realizado_pct": 15.01,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "VRT",
       "ultimo_precio_conocido": 205.54
     },
@@ -596,12 +715,18 @@
       "entry_fecha": "2026-11-27",
       "entry_price": 292.11,
       "retorno_no_realizado_pct": 12.9,
+      "salida_decidida_fecha": null,
+      "salida_programada": false,
       "ticker": "WDC",
       "ultimo_precio_conocido": 329.78
     }
   ],
   "posiciones_cerradas": [],
+  "proximo_rebalanceo": "2026-12-04",
+  "rebalanceos": [],
+  "regla_salida": "rebalanceo_viernes",
   "retorno_acumulado_pct": 10.87,
-  "ultima_actualizacion": "2026-12-03T22:45:37.631917+00:00",
+  "ultima_actualizacion": "2026-12-04T05:06:48.250961+00:00",
+  "ultimo_rebalanceo": null,
   "win_rate_pct": null
 }

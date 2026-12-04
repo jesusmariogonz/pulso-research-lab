@@ -38,6 +38,7 @@ misma convención.
 """
 from __future__ import annotations
 
+from datetime import timedelta
 from typing import Any
 
 import pandas as pd
@@ -219,13 +220,139 @@ def _calcular_equity(estado: dict[str, Any]) -> float:
     return estado["efectivo"] + valor_posiciones
 
 
+# Viernes festivos de la NYSE (el rebalanceo pasa al jueves anterior). Buen
+# viernes: 2026-04-03, 2027-03-26, 2028-04-14. Otros festivos caen en lunes u
+# otro día de la semana y no mueven el viernes. Lista corta a propósito:
+# revisarla cada año.
+VIERNES_FESTIVOS_NYSE = {"2026-04-03", "2027-03-26", "2028-04-14"}
+
+
+def es_dia_de_rebalanceo(fecha) -> bool:
+    """True si `fecha` es el último día de mercado de su semana (normalmente viernes)."""
+    f = pd.Timestamp(fecha)
+    if f.weekday() == 4:
+        return str(f.date()) not in VIERNES_FESTIVOS_NYSE
+    if f.weekday() == 3:
+        return str((f + timedelta(days=1)).date()) in VIERNES_FESTIVOS_NYSE
+    return False
+
+
+def proximo_rebalanceo(fecha) -> str:
+    """Fecha (ISO) del siguiente día de rebalanceo estrictamente posterior a `fecha`."""
+    f = pd.Timestamp(fecha) + timedelta(days=1)
+    for _ in range(14):
+        if es_dia_de_rebalanceo(f):
+            return str(f.date())
+        f += timedelta(days=1)
+    return str(f.date())
+
+
+def _ejecutar_salidas_programadas(
+    estado: dict[str, Any],
+    fecha: str,
+    step_actual: int,
+    precios_apertura: dict[str, float],
+) -> dict[str, Any]:
+    """Ejecuta, al PRECIO DE APERTURA de hoy, las salidas decididas en un rebalanceo previo.
+
+    La decisión se tomó después de conocer el cierre del viernes, así que no
+    se simula al cierre del viernes: se vende en la primera sesión posterior,
+    a su apertura. Si hoy no hay precio de apertura de un ticker, la salida
+    queda pendiente (nunca se inventa un precio) y se reintenta mañana.
+    """
+    siguen = []
+    cerradas_nuevas = []
+    efectivo = estado["efectivo"]
+    for pos in estado["posiciones_abiertas"]:
+        prog = pos.get("salida_programada")
+        if not prog or prog["decidida_fecha"] >= fecha or pos["ticker"] not in precios_apertura:
+            siguen.append(pos)
+            continue
+        precio_salida = precios_apertura[pos["ticker"]]
+        referencia = prog["precio_referencia"]
+        valor_salida = pos["dolares_invertidos"] * (precio_salida / pos["entry_price"])
+        efectivo += valor_salida
+        cerradas_nuevas.append(
+            {
+                **{k: v for k, v in pos.items() if k != "salida_programada"},
+                "exit_fecha": fecha,
+                "exit_step": step_actual,
+                "exit_price": precio_salida,
+                "exit_price_estimado": False,
+                "exit_tipo": "rebalanceo_viernes",
+                "exit_motivo": prog["motivo"],
+                "decidida_fecha": prog["decidida_fecha"],
+                "precio_referencia": referencia,
+                "diferencia_vs_referencia_pct": (precio_salida / referencia - 1.0) * 100.0 if referencia else None,
+                "valor_salida": valor_salida,
+                "pnl": valor_salida - pos["dolares_invertidos"],
+                "pnl_pct": (precio_salida / pos["entry_price"]) - 1.0,
+            }
+        )
+    return {
+        **estado,
+        "efectivo": efectivo,
+        "posiciones_abiertas": siguen,
+        "posiciones_cerradas": estado["posiciones_cerradas"] + cerradas_nuevas,
+    }
+
+
+def _programar_salidas_del_rebalanceo(
+    estado: dict[str, Any],
+    fecha: str,
+    tickers_que_califican: list[str],
+) -> dict[str, Any]:
+    """Recálculo del viernes: marca para vender las posiciones que YA NO califican.
+
+    Una posición que sigue calificando se mantiene sin importar su antigüedad
+    o su ganancia. No hay stop: la única salida es este recálculo. Registra la
+    decisión (qué calificaba, qué se mantiene, qué se programa) para auditoría.
+    """
+    califican = set(tickers_que_califican)
+    mantenidas, programadas, ya_programadas = [], [], []
+    nuevas_abiertas = []
+    for pos in estado["posiciones_abiertas"]:
+        if pos.get("salida_programada"):
+            ya_programadas.append(pos["ticker"])
+            nuevas_abiertas.append(pos)
+        elif pos["ticker"] in califican:
+            mantenidas.append(pos["ticker"])
+            nuevas_abiertas.append(pos)
+        else:
+            programadas.append(pos["ticker"])
+            nuevas_abiertas.append(
+                {
+                    **pos,
+                    "salida_programada": {
+                        "decidida_fecha": fecha,
+                        "motivo": "ya_no_califica",
+                        "precio_referencia": pos["ultimo_precio_conocido"],
+                    },
+                }
+            )
+    registro = {
+        "fecha": fecha,
+        "n_califican_hoy": len(califican),
+        "mantenidas": sorted(set(mantenidas)),
+        "salidas_programadas": sorted(set(programadas)),
+        "salidas_ya_pendientes": sorted(set(ya_programadas)),
+    }
+    return {
+        **estado,
+        "posiciones_abiertas": nuevas_abiertas,
+        "rebalanceos": estado.get("rebalanceos", []) + [registro],
+    }
+
+
 def step_diario(
     estado: dict[str, Any],
     fecha: str,
     step_actual: int,
     precios_cierre: dict[str, float],
     tickers_nuevos: list[str],
-    horizonte_sesiones: int = 30,
+    horizonte_sesiones: int | None = 30,
+    precios_apertura: dict[str, float] | None = None,
+    es_rebalanceo: bool = False,
 ) -> dict[str, Any]:
     """Avanza la cartera un día de mercado: cierra vencidas, abre nuevas, registra equity.
 
@@ -235,9 +362,17 @@ def step_diario(
     madura el mismo día en que hay señales nuevas sí puede financiarlas,
     en vez de quedar un día entero sin invertir de más.
     """
-    estado = _cerrar_posiciones_vencidas(estado, fecha, step_actual, precios_cierre, horizonte_sesiones)
+    # Modelo vigente (desde 2026-12-04): sin salida obligatoria por antigüedad
+    # (`horizonte_sesiones=None`); la única salida es el recálculo del viernes,
+    # ejecutada en la siguiente sesión a su apertura. Con un horizonte numérico
+    # se conserva el comportamiento anterior (solo para pruebas e historial).
+    estado = _ejecutar_salidas_programadas(estado, fecha, step_actual, precios_apertura or {})
+    if horizonte_sesiones is not None:
+        estado = _cerrar_posiciones_vencidas(estado, fecha, step_actual, precios_cierre, horizonte_sesiones)
     estado = _abrir_posiciones_nuevas(estado, fecha, step_actual, tickers_nuevos, precios_cierre)
     estado = _marcar_a_mercado(estado, precios_cierre)
+    if es_rebalanceo:
+        estado = _programar_salidas_del_rebalanceo(estado, fecha, tickers_nuevos)
 
     equity = _calcular_equity(estado)
     pico = max(estado["pico_equity"], equity)

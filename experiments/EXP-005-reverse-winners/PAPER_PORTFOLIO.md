@@ -117,3 +117,42 @@ que la validación forward.
   solo como estadística agregada.
 
 > Plan para una posible versión productiva (ciclos de 60 sesiones, porcentaje de la cartera): ver `PLAN_PRODUCTIVO.md`.
+
+## Cambio de regla de salida (2026-12-04) — modelo vigente
+
+Decisión del usuario: **se elimina la salida obligatoria a las 30 sesiones**.
+Sin trailing stop ni stop de ningún tipo. La selección de acciones (bucket
+congelado, universo S&P 1500, entradas diarias con el efectivo disponible
+repartido en partes iguales) **no cambia**. El estado no se reinició: las 60
+posiciones abiertas desde el 2026-11-27 y el equity acumulado (cierre del
+2026-12-03: $1,108.72, +10.87%) continúan tal cual; la curva de equity sigue
+siendo una sola serie continua.
+
+Nueva regla de salida, la única:
+
+1. **Cada viernes** (último día de mercado de la semana; el jueves si el
+   viernes es festivo de la NYSE), al cierre y con datos definitivos, se
+   recalcula la selección. Una posición que **ya no califica** se programa para
+   venderse; una que sigue calificando se mantiene sin importar su antigüedad
+   ni su ganancia.
+2. La venta programada se ejecuta **a la apertura de la siguiente sesión**
+   (apertura ajustada de los datos), no al cierre del viernes: la decisión se
+   toma conociendo ese cierre. Si ese día no hay precio de apertura, la salida
+   queda pendiente (nunca se inventa un precio).
+3. Cada rebalanceo queda registrado en `estado.json` (`rebalanceos`: cuántas
+   calificaban, cuáles se mantienen, cuáles se programan) y cada cierre guarda
+   `exit_tipo`, motivo, fecha de decisión, precio de referencia y la diferencia
+   contra el precio ejecutado.
+
+Qué NO cambia y qué conviene saber:
+- Las entradas siguen al cierre del día de la señal, como antes; solo las
+  salidas usan la apertura de la siguiente sesión.
+- Sigue sin costos de transacción en esta cartera (misma convención histórica).
+- **Ojo con el efecto de la regla:** como el bucket selecciona acciones muy
+  alejadas de su máximo, una acción que rebota deja de calificar y sale; la
+  composición puede rotar bastante cada semana (en simulaciones, solo entre
+  14% y 15% de la cartera se repetía entre ciclos de 60 sesiones). Sin costos
+  esto no se ve en el equity de esta cartera, pero en operación real cada
+  vuelta cuesta (a rotación semanal, 0.5%-1% por vuelta ya iguala al SPY).
+- No hay límite de pérdida por posición: una acción puede perder mucho entre
+  dos viernes.
