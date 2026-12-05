@@ -29,26 +29,37 @@ BTC_REFERENCIA_RETRO = 51812.0          # apertura 14:00 UTC del 12-04 (NO cuent
 
 # Trailing stop de cortos (AGREGADO el 2026-12-04 por pedido del usuario, DESPUÉS de la
 # entrada: no estaba en el pre-registro, que decía "sin stops"; se reporta aparte).
-# Nivel = (cierre más bajo desde la entrada) x (1 + pct); solo baja, nunca sube. Se activa si
-# el máximo de una barra POSTERIOR lo toca (llenado al nivel, o a la apertura si abre con gap
-# por encima). Bitcoin usa un % mayor porque se mueve mucho más por hora/día.
-STOP_PCT_ACCION = 6.0
-STOP_PCT_BTC = 10.0
+# RECALIBRADO A DIARIO (2026-12-05): la distancia = K_ATR x ATR(14) en % del precio, recalculado
+# con cada cierre diario (sin mirar el futuro). Nivel = (cierre más bajo desde la entrada) x
+# (1 + distancia del día); solo baja, nunca sube, aunque el ATR suba. Se activa si el máximo de una
+# barra POSTERIOR lo toca (llenado al nivel, o a la apertura si abre con gap por encima).
+K_ATR = 2.5
+ATR_N = 14
 
 
-def simular_stop(entrada, barras, pct):
-    """barras: lista de (etiqueta, open, high, close). Devuelve dict con estado del stop."""
-    stop = entrada * (1 + pct / 100)
+def atr_pct_serie(d):
+    """ATR(14) simple en % del cierre, por fecha (usa solo datos hasta esa fecha)."""
+    pc = d["Close"].shift(1)
+    tr = pd.concat([d["High"] - d["Low"], (d["High"] - pc).abs(), (d["Low"] - pc).abs()], axis=1).max(axis=1)
+    return (tr.rolling(ATR_N).mean() / d["Close"] * 100)
+
+
+def simular_stop(entrada, barras, atr_inicial, k=K_ATR):
+    """barras: lista de (etiqueta, open, high, close, atr_pct_al_cierre). atr_inicial: ATR% previo a la entrada."""
+    dist = k * atr_inicial
+    stop = entrada * (1 + dist / 100)
     minc = entrada
-    for etiqueta, o, h, c in barras:
+    for etiqueta, o, h, c, atr in barras:
         if h >= stop:
             fill = o if o > stop else stop
-            return {"pct": pct, "estado": "activado", "nivel_actual": r(stop, 2), "salida_en": etiqueta,
+            return {"k_atr": k, "distancia_pct": r(dist), "estado": "activado", "nivel_actual": r(stop, 2), "salida_en": etiqueta,
                     "salida_precio": r(fill, 2), "retorno_bruto_pct": r((entrada - fill) / entrada * 100),
                     "retorno_neto_pct": r((entrada - fill) / entrada * 100 - 2 * COSTO_POR_LADO * 100)}
         minc = min(minc, c)
-        stop = min(stop, minc * (1 + pct / 100))
-    return {"pct": pct, "estado": "abierta", "nivel_actual": r(stop, 2), "salida_en": None, "salida_precio": None,
+        if atr == atr:  # no NaN
+            dist = k * atr
+        stop = min(stop, minc * (1 + dist / 100))
+    return {"k_atr": k, "distancia_pct": r(dist), "estado": "abierta", "nivel_actual": r(stop, 2), "salida_en": None, "salida_precio": None,
             "distancia_al_stop_pct": r((stop / barras[-1][3] - 1) * 100) if barras else None}
 
 
@@ -57,7 +68,7 @@ def r(x, d=2):
 
 
 def descargar_diario(simbolos):
-    df = yf.download(list(simbolos), period="20d", interval="1d", auto_adjust=False,
+    df = yf.download(list(simbolos), period="60d", interval="1d", auto_adjust=False,
                      progress=False, group_by="ticker", threads=True)
     out = {}
     for s in simbolos:
@@ -70,8 +81,11 @@ def descargar_diario(simbolos):
     return out
 
 
-def corto_accion(d, parcial_ultimo):
-    d = d.loc[FECHA_ENTRADA:FECHA_SALIDA]
+def corto_accion(d_full, parcial_ultimo):
+    atr = atr_pct_serie(d_full)
+    d = d_full.loc[FECHA_ENTRADA:FECHA_SALIDA]
+    previo = atr.loc[:FECHA_ENTRADA].iloc[:-1]   # ATR al cierre anterior a la entrada
+    atr_ini = float(previo.dropna().iloc[-1]) if len(previo.dropna()) else 5.0
     if d.empty:
         return None
     entrada = float(d["Open"].iloc[0])
@@ -83,7 +97,7 @@ def corto_accion(d, parcial_ultimo):
             "parcial": bool(parcial_ultimo and i == len(d) - 1),
         })
     ult = dias[-1]
-    stop = simular_stop(entrada, [(str(f.date()), float(x["Open"]), float(x["High"]), float(x["Close"])) for f, x in d.iterrows()], STOP_PCT_ACCION)
+    stop = simular_stop(entrada, [(str(f.date()), float(x["Open"]), float(x["High"]), float(x["Close"]), float(atr.loc[f])) for f, x in d.iterrows()], atr_ini)
     if stop["estado"] == "abierta":
         stop["retorno_bruto_pct"], stop["retorno_neto_pct"] = ult["retorno_corto_bruto_pct"], r(ult["retorno_corto_bruto_pct"] - 2 * COSTO_POR_LADO * 100)
     return {
@@ -151,8 +165,20 @@ def main(salida: Path):
             "nota": "Entrada hipotética 'en la mañana' fijada DESPUÉS de que Bitcoin ya había caído: informativa, no cuenta como prueba.",
         },
     }
-    btc_barras = [(ts.strftime("%Y-%m-%dT%H:%MZ"), float(x["Open"]), float(x["High"]), float(x["Close"])) for ts, x in v.iloc[1:].iterrows()]
-    btc["stop"] = simular_stop(BTC_ENTRADA, btc_barras, STOP_PCT_BTC) if btc_barras else None
+    bd = yf.download("BTC-USD", period="60d", interval="1d", auto_adjust=False, progress=False, multi_level_index=False)
+    bd.index = pd.to_datetime(bd.index).tz_localize(None)
+    batr = atr_pct_serie(bd)  # ATR al cierre de cada día UTC completo; la barra de hoy aún no está completa
+    hoy_utc = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize()
+    batr_ok = batr[batr.index < hoy_utc].dropna()
+
+    def atr_btc(ts):  # último ATR de un día UTC ya cerrado antes de esa barra
+        t = ts.tz_convert("UTC").tz_localize(None).normalize()
+        x = batr_ok[batr_ok.index < t]
+        return float(x.iloc[-1]) if len(x) else float("nan")
+
+    btc_barras = [(ts.strftime("%Y-%m-%dT%H:%MZ"), float(x["Open"]), float(x["High"]), float(x["Close"]), atr_btc(ts)) for ts, x in v.iloc[1:].iterrows()]
+    btc_ini = atr_btc(BTC_ENTRADA_TS) if len(batr_ok) else 5.0
+    btc["stop"] = simular_stop(BTC_ENTRADA, btc_barras, btc_ini) if btc_barras else None
     if btc["stop"] and btc["stop"]["estado"] == "abierta":
         btc["stop"]["retorno_bruto_pct"], btc["stop"]["retorno_neto_pct"] = btc["retorno_bruto_pct"], btc["retorno_neto_pct"]
 
@@ -172,7 +198,7 @@ def main(salida: Path):
         "pnl_sin_stop_usd": r(sum(p["pnl_sin_stop_usd"] for p in pos)),
         "pnl_con_stop_usd": r(sum(p["pnl_con_stop_usd"] for p in pos)),
         "stops_activados": sum(1 for p in pos if p["stop"]["estado"] == "activado"),
-        "stop_pct": {"accion": STOP_PCT_ACCION, "bitcoin": STOP_PCT_BTC},
+        "k_atr": K_ATR, "atr_n": ATR_N, "recalibracion": "diaria",
         "nota_stop": "Trailing stop agregado después de la entrada (no está en el pre-registro, que decía 'sin stops'). Neto de costos 0.1% por lado; el P&L de posiciones abiertas es no realizado.",
     }
     cartera["pnl_sin_stop_pct"] = r(cartera["pnl_sin_stop_usd"] / cartera["nominal_total_usd"] * 100)

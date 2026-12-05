@@ -53,3 +53,8 @@ se activa si el máximo de una barra posterior lo toca (llenado al nivel o a la 
 gap). **Esto no estaba en el pre-registro original ("sin stops") y se fijó con Bitcoin ya a la
 baja**; los porcentajes son una elección no calibrada. El resultado sin stops se sigue
 reportando. Implementación: `scripts/seguimiento_cortos.py` (`simular_stop`).
+
+**Actualización 2026-12-05:** a pedido del usuario el stop se **recalibra a diario**: distancia =
+2.5 × ATR(14) en % del precio (recalculado con cada cierre diario, sin mirar el futuro) en lugar de
+6%/10% fijos. El nivel sigue siendo solo descendente. El multiplicador 2.5 es una elección mía, no
+optimizada. Con la volatilidad actual las distancias son anchas (≈8%–16%).
