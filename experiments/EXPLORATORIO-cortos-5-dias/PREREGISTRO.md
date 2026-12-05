@@ -44,3 +44,12 @@ positivo o negativo no justifica abrir ni descartar cortos reales. Sirve para ve
 mecánica y el tamaño de los movimientos. Los resultados previos del chat (el filtro
 bajista no predijo caídas en simulaciones históricas con sesgo de supervivencia)
 siguen siendo la referencia.
+
+## Adenda (2026-12-04, DESPUÉS de la entrada): cartera combinada y trailing stop
+A pedido del usuario se agregó (a) una vista de cartera que suma el P&L no realizado de las
+3 acciones y Bitcoin ($1,000 nominales cada una) y (b) un trailing stop de cortos simulado:
+nivel = cierre más bajo desde la entrada × (1 + 6% en acciones, 10% en Bitcoin); solo baja;
+se activa si el máximo de una barra posterior lo toca (llenado al nivel o a la apertura si hay
+gap). **Esto no estaba en el pre-registro original ("sin stops") y se fijó con Bitcoin ya a la
+baja**; los porcentajes son una elección no calibrada. El resultado sin stops se sigue
+reportando. Implementación: `scripts/seguimiento_cortos.py` (`simular_stop`).
