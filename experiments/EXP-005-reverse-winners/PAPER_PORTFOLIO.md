@@ -147,7 +147,7 @@ Nueva regla de salida, la única:
 Qué NO cambia y qué conviene saber:
 - Las entradas siguen al cierre del día de la señal, como antes; solo las
   salidas usan la apertura de la siguiente sesión.
-- Sigue sin costos de transacción en esta cartera (misma convención histórica).
+- (Superado el 2026-12-05: ver la sección final sobre costos de transacción.)
 - **Ojo con el efecto de la regla:** como el bucket selecciona acciones muy
   alejadas de su máximo, una acción que rebota deja de calificar y sale; la
   composición puede rotar bastante cada semana (en simulaciones, solo entre
@@ -156,3 +156,36 @@ Qué NO cambia y qué conviene saber:
   vuelta cuesta (a rotación semanal, 0.5%-1% por vuelta ya iguala al SPY).
 - No hay límite de pérdida por posición: una acción puede perder mucho entre
   dos viernes.
+
+## Cambios del 2026-12-05: venta al cierre del viernes y costos de transacción
+
+Decisión del usuario. Sustituye dos puntos del modelo del 2026-12-04; todo lo demás
+(bucket congelado, universo, entradas diarias, sin stop, recálculo de los viernes)
+sigue igual.
+
+1. **La venta se ejecuta el mismo viernes, al precio de cierre**, en vez de
+   programarse para la apertura del lunes. Lo que ya no califica en el recálculo del
+   viernes se vende ese día, `exit_tipo = rebalanceo_viernes_cierre`. El efectivo
+   liberado queda disponible para las señales de la siguiente sesión (igual que antes).
+   - **Sesgo declarado:** la señal se calcula con ese mismo cierre, así que el precio
+     de venta no sería alcanzable exactamente en la práctica (habría que decidir un
+     poco antes del cierre y mandar una orden al cierre). Frente a vender a la
+     apertura del lunes, que era el modelo anterior, el P&L de estas ventas es, en el
+     margen, optimista. La diferencia no se mide aquí.
+   - **Migración única:** las 30 salidas decididas el 2026-12-04 y todavía no
+     ejecutadas se convirtieron en ventas al precio de referencia (cierre del
+     2026-12-04), con `migrada_de_apertura_siguiente: true`. El equity de ese día no
+     cambió ($1,050.54): el valor pasó de posiciones a efectivo ($548.83).
+2. **Costos de transacción, contabilizados aparte:** 0.05% de comisión + 0.05% de
+   slippage por lado (0.10% por lado, 0.20% por vuelta completa), el mismo modelo que
+   asume el motor de paper trading del sitio. No reducen el capital invertido: el
+   `equity` y el `pnl` del estado siguen siendo **brutos**, y el snapshot agrega el
+   neto (`costos`, `equity_neto`, `pnl_neto`, `pnl_neto_si_vendiera_hoy_usd`). Así no
+   se reescribe el historial. Simplificación: el costo no se reinvierte.
+   - Los costos se aplican a TODAS las operaciones, incluidas las compras anteriores
+     a esta fecha (se calcularon sobre los dólares invertidos de cada posición).
+   - **Ojo con la comparación con un bróker real:** las comisiones reales suelen tener
+     mínimos por orden. Con posiciones de ~$17, un mínimo de $1 por orden pesaría
+     alrededor de 6% por lado, muy por encima del 0.05%. Este modelo es el del motor
+     del sitio, no el esquema de comisiones de un bróker concreto.
+

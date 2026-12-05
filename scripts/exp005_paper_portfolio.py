@@ -68,6 +68,13 @@ CAPITAL_INICIAL = 1000.0
 HORIZONTE_SESIONES = None
 REGLA_SALIDA = "rebalanceo_viernes"
 FECHA_CAMBIO_DE_REGLA = "2026-12-04"
+# Desde 2026-12-05 (decisión del usuario) lo que ya no califica en el recálculo del
+# viernes se VENDE ese mismo viernes al precio de cierre, en vez de programarse para
+# la apertura del lunes. Ver el supuesto y su sesgo en paper_portfolio.
+EJECUCION_SALIDAS = "cierre_mismo_dia"
+FECHA_CAMBIO_EJECUCION_SALIDAS = "2026-12-05"
+# Costos de transacción contabilizados aparte desde 2026-12-05 (ver paper_portfolio.COSTO_*).
+FECHA_COSTOS = "2026-12-05"
 MIN_HISTORIA = 252
 
 # Idéntico a BUCKET_CONGELADO de exp005_forward_check.py — una sola fuente
@@ -146,6 +153,8 @@ def _precio_apertura_en(datos: dict[str, dict], ticker: str, fecha: pd.Timestamp
 
 def _construir_snapshot(estado: dict) -> dict:
     ultimo = estado["historial_diario"][-1] if estado["historial_diario"] else None
+    resumen_costos = pp.resumen_de_costos(estado)
+    serie_neta = {h["fecha"]: h for h in pp.serie_equity_neto(estado)}
     return {
         "experimento": "EXP-005",
         "nombre": "Reverse Winners — Paper Portfolio",
@@ -153,6 +162,27 @@ def _construir_snapshot(estado: dict) -> dict:
         "horizonte_sesiones": HORIZONTE_SESIONES,
         "regla_salida": REGLA_SALIDA,
         "fecha_cambio_de_regla": FECHA_CAMBIO_DE_REGLA,
+        "ejecucion_salidas": EJECUCION_SALIDAS,
+        "fecha_cambio_ejecucion_salidas": FECHA_CAMBIO_EJECUCION_SALIDAS,
+        "costos": {
+            "comision_pct_por_lado": pp.COSTO_COMISION_PCT,
+            "slippage_pct_por_lado": pp.COSTO_SLIPPAGE_PCT,
+            "total_pct_por_lado": pp.COSTO_POR_LADO_PCT,
+            "desde": FECHA_COSTOS,
+            "modelo": (
+                "Mismo modelo que el motor de paper trading del sitio (0.05% de comisión + 0.05% de "
+                "slippage por lado). Se contabiliza aparte: equity y P&L del motor siguen siendo brutos."
+            ),
+            "compra_total_usd": round(resumen_costos["compra_total_usd"], 2),
+            "venta_total_usd": round(resumen_costos["venta_total_usd"], 2),
+            "realizados_usd": round(resumen_costos["realizados_usd"], 2),
+            "venta_estimada_abiertas_usd": round(resumen_costos["venta_estimada_abiertas_usd"], 2),
+            "equity_neto_actual": round(resumen_costos["equity_neto_actual"], 2),
+            "retorno_neto_pct": round(resumen_costos["retorno_neto_pct"], 2),
+        },
+        "pnl_realizado_neto_total": round(
+            sum(pp.costos_y_neto_cerrada(p)["pnl_neto"] for p in estado["posiciones_cerradas"]), 2
+        ),
         "ultimo_rebalanceo": (estado.get("rebalanceos") or [{}])[-1].get("fecha"),
         "proximo_rebalanceo": pp.proximo_rebalanceo(estado["historial_diario"][-1]["fecha"])
         if estado["historial_diario"]
@@ -192,6 +222,9 @@ def _construir_snapshot(estado: dict) -> dict:
                 ),
                 "salida_programada": bool(p.get("salida_programada")),
                 "salida_decidida_fecha": (p.get("salida_programada") or {}).get("decidida_fecha"),
+                "costo_compra_usd": round(pp.costos_y_neto_abierta(p)["costo_compra_usd"], 2),
+                "costo_venta_estimado_usd": round(pp.costos_y_neto_abierta(p)["costo_venta_estimado_usd"], 2),
+                "pnl_neto_si_vendiera_hoy_usd": round(pp.costos_y_neto_abierta(p)["pnl_neto_si_vendiera_hoy_usd"], 2),
             }
             for p in estado["posiciones_abiertas"]
         ],
@@ -213,6 +246,10 @@ def _construir_snapshot(estado: dict) -> dict:
                 "diferencia_vs_referencia_pct": round(p["diferencia_vs_referencia_pct"], 2)
                 if p.get("diferencia_vs_referencia_pct") is not None
                 else None,
+                "costo_compra_usd": round(pp.costos_y_neto_cerrada(p)["costo_compra_usd"], 2),
+                "costo_venta_usd": round(pp.costos_y_neto_cerrada(p)["costo_venta_usd"], 2),
+                "pnl_neto": round(pp.costos_y_neto_cerrada(p)["pnl_neto"], 2),
+                "migrada_de_apertura_siguiente": bool(p.get("migrada_de_apertura_siguiente")),
             }
             for p in estado["posiciones_cerradas"]
         ],
@@ -222,6 +259,8 @@ def _construir_snapshot(estado: dict) -> dict:
                 "equity": round(h["equity"], 2),
                 "cumulative_return_pct": round(h["cumulative_return_pct"], 2),
                 "drawdown_pct": round(h["drawdown_pct"], 2),
+                "equity_neto": round(serie_neta[h["fecha"]]["equity_neto"], 2),
+                "cumulative_return_neto_pct": round(serie_neta[h["fecha"]]["cumulative_return_neto_pct"], 2),
             }
             for h in estado["historial_diario"]
         ],
@@ -245,6 +284,10 @@ def main() -> dict:
         fecha_arranque = calendario[-1]
         estado = pp.inicializar_estado(str(fecha_arranque.date()), CAPITAL_INICIAL)
         fechas_a_procesar = calendario[calendario == fecha_arranque]
+
+    # Salidas decididas bajo la regla anterior (venta a la apertura siguiente) y aún
+    # pendientes: se convierten una sola vez en ventas al cierre de su fecha.
+    estado = pp.migrar_salidas_pendientes_a_cierre(estado)
 
     fechas_omitidas: list[str] = []
     if len(fechas_a_procesar) == 0:
@@ -307,6 +350,7 @@ def main() -> dict:
                 horizonte_sesiones=HORIZONTE_SESIONES,
                 precios_apertura=precios_apertura,
                 es_rebalanceo=es_rebalanceo,
+                ejecucion_salidas=EJECUCION_SALIDAS,
             )
 
     # Siempre se reescriben ambos archivos, incluso sin fechas nuevas: así un

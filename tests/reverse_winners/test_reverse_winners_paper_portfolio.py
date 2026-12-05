@@ -284,3 +284,122 @@ def test_dia_de_rebalanceo_es_viernes_o_jueves_si_el_viernes_es_festivo():
     assert not es_dia_de_rebalanceo("2027-03-26")        # Buen Viernes (NYSE cerrada)
     assert proximo_rebalanceo("2026-12-04") == "2026-12-11"
     assert proximo_rebalanceo("2026-12-03") == "2026-12-04"
+
+
+# --- Salida del rebalanceo al CIERRE del mismo viernes (desde 2026-12-05) ------------------
+
+def test_rebalanceo_al_cierre_vende_lo_que_ya_no_califica_el_mismo_viernes():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True,
+                       ejecucion_salidas="cierre_mismo_dia")
+    assert not e["posiciones_abiertas"]
+    c = e["posiciones_cerradas"][0]
+    assert c["exit_fecha"] == "2026-12-04" and c["exit_price"] == 120.0
+    assert c["exit_tipo"] == "rebalanceo_viernes_cierre" and c["exit_motivo"] == "ya_no_califica"
+    assert round(c["pnl"], 2) == 200.0 and round(e["efectivo"], 2) == 1200.0
+    r = e["rebalanceos"][-1]
+    assert r["salidas_ejecutadas"] == ["AAA"] and r["salidas_programadas"] == []
+    # Vender no cambia el equity bruto de ese día (el valor pasa de posición a efectivo).
+    assert round(e["historial_diario"][-1]["equity"], 2) == 1200.0
+
+
+def test_rebalanceo_al_cierre_mantiene_lo_que_sigue_calificando():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 300.0},
+                       tickers_nuevos=["AAA"], horizonte_sesiones=None, es_rebalanceo=True,
+                       ejecucion_salidas="cierre_mismo_dia")
+    assert len(e["posiciones_abiertas"]) == 1 and not e["posiciones_cerradas"]
+    assert e["rebalanceos"][-1]["mantenidas"] == ["AAA"]
+
+
+def test_rebalanceo_al_cierre_sin_precio_usa_el_ultimo_conocido_y_lo_marca_estimado():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True,
+                       ejecucion_salidas="cierre_mismo_dia")
+    c = e["posiciones_cerradas"][0]
+    assert c["exit_price"] == 100.0 and c["exit_price_estimado"] is True
+
+
+def test_sin_rebalanceo_no_se_vende_nada_aunque_ya_no_califique():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-03", step_actual=4, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=False,
+                       ejecucion_salidas="cierre_mismo_dia")
+    assert len(e["posiciones_abiertas"]) == 1 and not e["posiciones_cerradas"]
+
+
+def test_migracion_convierte_la_salida_programada_en_venta_al_cierre_de_su_fecha():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    # Regla anterior: el viernes solo programa la salida.
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True)
+    assert e["posiciones_abiertas"][0]["salida_programada"]
+    m = pp.migrar_salidas_pendientes_a_cierre(e)
+    assert not m["posiciones_abiertas"] and round(m["efectivo"], 2) == 1200.0
+    c = m["posiciones_cerradas"][0]
+    assert c["exit_fecha"] == "2026-12-04" and c["exit_price"] == 120.0 and c["migrada_de_apertura_siguiente"]
+    r = m["rebalanceos"][-1]
+    assert r["salidas_ejecutadas"] == ["AAA"] and r["salidas_programadas"] == []
+    # Idempotente.
+    assert pp.migrar_salidas_pendientes_a_cierre(m) == m
+
+
+# --- Costos de transacción: 0.05% comisión + 0.05% slippage por lado ------------------------
+
+def test_costo_por_lado_es_0_10_por_ciento_del_monto():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    assert pp.COSTO_POR_LADO_PCT == pytest.approx(0.10)
+    assert pp.costo_por_lado(1000.0) == pytest.approx(1.0)
+
+
+def test_neto_de_posicion_cerrada_descuenta_compra_y_venta():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True,
+                       ejecucion_salidas="cierre_mismo_dia")
+    n = pp.costos_y_neto_cerrada(e["posiciones_cerradas"][0])
+    assert n["costo_compra_usd"] == pytest.approx(1.0) and n["costo_venta_usd"] == pytest.approx(1.2)
+    assert n["pnl_neto"] == pytest.approx(200.0 - 1.0 - 1.2)
+
+
+def test_neto_de_posicion_abierta_incluye_la_venta_estimada_si_se_vendiera_hoy():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-03", step_actual=4, precios_cierre={"AAA": 110.0},
+                       tickers_nuevos=[], horizonte_sesiones=None)
+    n = pp.costos_y_neto_abierta(e["posiciones_abiertas"][0])
+    assert n["costo_compra_usd"] == pytest.approx(1.0)
+    assert n["costo_venta_estimado_usd"] == pytest.approx(1.1)
+    assert n["pnl_neto_si_vendiera_hoy_usd"] == pytest.approx(100.0 - 1.0 - 1.1)
+
+
+def test_resumen_de_costos_y_serie_neta_no_reescriben_el_equity_bruto():
+    from prl.reverse_winners import paper_portfolio as pp
+
+    e = _abrir(pp.inicializar_estado("2026-11-27", 1000.0))
+    e = pp.step_diario(e, fecha="2026-12-04", step_actual=5, precios_cierre={"AAA": 120.0},
+                       tickers_nuevos=[], horizonte_sesiones=None, es_rebalanceo=True,
+                       ejecucion_salidas="cierre_mismo_dia")
+    r = pp.resumen_de_costos(e)
+    assert r["compra_total_usd"] == pytest.approx(1.0) and r["venta_total_usd"] == pytest.approx(1.2)
+    assert r["realizados_usd"] == pytest.approx(2.2)
+    assert r["equity_neto_actual"] == pytest.approx(1200.0 - 2.2)
+    serie = pp.serie_equity_neto(e)
+    assert serie[-1]["equity_neto"] == pytest.approx(1200.0 - 2.2)
+    assert e["historial_diario"][-1]["equity"] == pytest.approx(1200.0)  # bruto intacto

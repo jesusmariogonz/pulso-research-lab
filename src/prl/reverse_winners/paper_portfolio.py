@@ -28,6 +28,11 @@ parte de lo ya validado):
 - Salida: al cumplirse el horizonte, se liquida al precio de cierre
   ajustado de esa fecha (o el último precio conocido, si falta ese día
   puntual — se marca `precio_cierre_estimado` en ese caso).
+- Actualización 2026-12-05: la salida del recálculo de los viernes se ejecuta al
+  cierre de ese mismo viernes (ver `_vender_no_calificadas_al_cierre`, con su sesgo
+  declarado) y los costos de transacción se contabilizan aparte (ver
+  `COSTO_POR_LADO_PCT`). El texto de arriba sobre el horizonte de 30 sesiones describe
+  el modelo original.
 - Sin stop-loss ni control de riesgo por posición: la validación
   original tampoco los tenía (midió el retorno crudo a 30 sesiones), así
   que agregar uno aquí sería una regla no probada.
@@ -344,6 +349,212 @@ def _programar_salidas_del_rebalanceo(
     }
 
 
+# --- Costos de transacción (desde 2026-12-05) -------------------------------
+# Mismo modelo que asume el motor de paper trading de jesus-site: 0.05% de
+# comisión + 0.05% de slippage POR LADO (compra y venta), es decir 0.10% por
+# lado y 0.20% por vuelta completa. Se contabilizan APARTE del capital
+# invertido (no reducen `dolares_invertidos`): `equity` y `pnl` del estado
+# siguen siendo BRUTOS y el neto se calcula con las funciones de abajo. Así el
+# historial previo no se reescribe. Simplificación: el costo no se reinvierte
+# (efecto de segundo orden). Ojo: las comisiones reales de un bróker suelen
+# tener mínimos por orden; en posiciones de ~$17 pesarían mucho más que 0.05%.
+COSTO_COMISION_PCT = 0.05
+COSTO_SLIPPAGE_PCT = 0.05
+COSTO_POR_LADO_PCT = COSTO_COMISION_PCT + COSTO_SLIPPAGE_PCT
+
+
+def costo_por_lado(notional: float) -> float:
+    """Costo (USD) de una compra o una venta de `notional` dólares."""
+    return notional * COSTO_POR_LADO_PCT / 100.0
+
+
+def _valor_actual(pos: dict[str, Any]) -> float:
+    return pos["dolares_invertidos"] * (pos["ultimo_precio_conocido"] / pos["entry_price"])
+
+
+def costos_y_neto_cerrada(pos: dict[str, Any]) -> dict[str, float]:
+    compra = costo_por_lado(pos["dolares_invertidos"])
+    venta = costo_por_lado(pos["valor_salida"])
+    return {"costo_compra_usd": compra, "costo_venta_usd": venta, "pnl_neto": pos["pnl"] - compra - venta}
+
+
+def costos_y_neto_abierta(pos: dict[str, Any]) -> dict[str, float]:
+    """Costo de compra ya pagado y P&L neto SI se vendiera hoy al último precio."""
+    compra = costo_por_lado(pos["dolares_invertidos"])
+    venta_est = costo_por_lado(_valor_actual(pos))
+    pnl = _valor_actual(pos) - pos["dolares_invertidos"]
+    return {
+        "costo_compra_usd": compra,
+        "costo_venta_estimado_usd": venta_est,
+        "pnl_neto_si_vendiera_hoy_usd": pnl - compra - venta_est,
+    }
+
+
+def resumen_de_costos(estado: dict[str, Any]) -> dict[str, Any]:
+    """Totales de costos y equity/retorno NETOS (costos ya incurridos, sin liquidar lo abierto)."""
+    todas = estado["posiciones_abiertas"] + estado["posiciones_cerradas"]
+    compra_total = sum(costo_por_lado(p["dolares_invertidos"]) for p in todas)
+    venta_total = sum(costo_por_lado(p["valor_salida"]) for p in estado["posiciones_cerradas"])
+    venta_est_abiertas = sum(costo_por_lado(_valor_actual(p)) for p in estado["posiciones_abiertas"])
+    historial = estado["historial_diario"]
+    equity_bruto = historial[-1]["equity"] if historial else estado["capital_inicial"]
+    realizados = compra_total + venta_total
+    equity_neto = equity_bruto - realizados
+    return {
+        "compra_total_usd": compra_total,
+        "venta_total_usd": venta_total,
+        "realizados_usd": realizados,
+        "venta_estimada_abiertas_usd": venta_est_abiertas,
+        "equity_neto_actual": equity_neto,
+        "retorno_neto_pct": (equity_neto / estado["capital_inicial"] - 1.0) * 100.0,
+    }
+
+
+def serie_equity_neto(estado: dict[str, Any]) -> list[dict[str, Any]]:
+    """Equity NETO por fecha: equity bruto menos los costos incurridos hasta esa fecha."""
+    todas = estado["posiciones_abiertas"] + estado["posiciones_cerradas"]
+    salida = []
+    for h in estado["historial_diario"]:
+        d = h["fecha"]
+        costos = sum(costo_por_lado(p["dolares_invertidos"]) for p in todas if p["entry_fecha"] <= d)
+        costos += sum(
+            costo_por_lado(p["valor_salida"]) for p in estado["posiciones_cerradas"] if p["exit_fecha"] <= d
+        )
+        equity_neto = h["equity"] - costos
+        salida.append(
+            {
+                "fecha": d,
+                "equity_neto": equity_neto,
+                "cumulative_return_neto_pct": (equity_neto / estado["capital_inicial"] - 1.0) * 100.0,
+            }
+        )
+    return salida
+
+
+# --- Salida del rebalanceo AL CIERRE DEL MISMO VIERNES (desde 2026-12-05) ----
+def _vender_no_calificadas_al_cierre(
+    estado: dict[str, Any],
+    fecha: str,
+    step_actual: int,
+    precios_cierre: dict[str, float],
+    tickers_que_califican: list[str],
+) -> dict[str, Any]:
+    """Recálculo del viernes: VENDE, al cierre de ese mismo día, lo que ya no califica.
+
+    Supuesto de ejecución (decisión del usuario, 2026-12-05): se vende al precio
+    de cierre del viernes. La señal se calcula con ese mismo cierre, así que el
+    precio de venta no sería alcanzable exactamente en la práctica (habría que
+    decidir un poco antes del cierre y mandar una orden al cierre): el P&L de
+    estas ventas es, en el margen, optimista frente a vender a la apertura del
+    lunes, que era el modelo anterior. Una posición que sigue calificando se
+    mantiene sin importar su antigüedad ni su ganancia. Si falta el precio de
+    cierre de un ticker, se usa el último conocido y se marca estimado.
+    """
+    califican = set(tickers_que_califican)
+    siguen, cerradas_nuevas, mantenidas, vendidas = [], [], [], []
+    efectivo = estado["efectivo"]
+    for pos in estado["posiciones_abiertas"]:
+        if pos["ticker"] in califican and not pos.get("salida_programada"):
+            siguen.append(pos)
+            mantenidas.append(pos["ticker"])
+            continue
+        precio_salida = precios_cierre.get(pos["ticker"], pos["ultimo_precio_conocido"])
+        valor_salida = pos["dolares_invertidos"] * (precio_salida / pos["entry_price"])
+        efectivo += valor_salida
+        vendidas.append(pos["ticker"])
+        cerradas_nuevas.append(
+            {
+                **{k: v for k, v in pos.items() if k != "salida_programada"},
+                "exit_fecha": fecha,
+                "exit_step": step_actual,
+                "exit_price": precio_salida,
+                "exit_price_estimado": pos["ticker"] not in precios_cierre,
+                "exit_tipo": "rebalanceo_viernes_cierre",
+                "exit_motivo": "ya_no_califica",
+                "decidida_fecha": fecha,
+                "precio_referencia": precio_salida,
+                "diferencia_vs_referencia_pct": 0.0,
+                "valor_salida": valor_salida,
+                "pnl": valor_salida - pos["dolares_invertidos"],
+                "pnl_pct": (precio_salida / pos["entry_price"]) - 1.0,
+            }
+        )
+    registro = {
+        "fecha": fecha,
+        "n_califican_hoy": len(califican),
+        "mantenidas": sorted(set(mantenidas)),
+        "salidas_programadas": [],
+        "salidas_ejecutadas": sorted(set(vendidas)),
+        "salidas_ya_pendientes": [],
+        "ejecucion": "cierre_mismo_dia",
+    }
+    return {
+        **estado,
+        "efectivo": efectivo,
+        "posiciones_abiertas": siguen,
+        "posiciones_cerradas": estado["posiciones_cerradas"] + cerradas_nuevas,
+        "rebalanceos": estado.get("rebalanceos", []) + [registro],
+    }
+
+
+def migrar_salidas_pendientes_a_cierre(estado: dict[str, Any]) -> dict[str, Any]:
+    """Convierte las salidas programadas bajo la regla anterior (venta a la apertura
+    siguiente) en ventas ejecutadas al cierre del día en que se decidieron.
+
+    Se usa una vez, el 2026-12-05, para las 30 salidas decididas el 2026-12-04 y aún
+    no ejecutadas. Se vende al `precio_referencia` (cierre de esa fecha), así que el
+    equity de ese día no cambia (el valor pasa de posiciones a efectivo). Es
+    idempotente: sin salidas pendientes no hace nada.
+    """
+    pendientes = [p for p in estado["posiciones_abiertas"] if p.get("salida_programada")]
+    if not pendientes:
+        return estado
+    siguen = [p for p in estado["posiciones_abiertas"] if not p.get("salida_programada")]
+    efectivo = estado["efectivo"]
+    cerradas_nuevas = []
+    for pos in pendientes:
+        prog = pos["salida_programada"]
+        precio_salida = prog["precio_referencia"]
+        valor_salida = pos["dolares_invertidos"] * (precio_salida / pos["entry_price"])
+        efectivo += valor_salida
+        cerradas_nuevas.append(
+            {
+                **{k: v for k, v in pos.items() if k != "salida_programada"},
+                "exit_fecha": prog["decidida_fecha"],
+                "exit_step": None,
+                "exit_price": precio_salida,
+                "exit_price_estimado": False,
+                "exit_tipo": "rebalanceo_viernes_cierre",
+                "exit_motivo": prog["motivo"],
+                "decidida_fecha": prog["decidida_fecha"],
+                "precio_referencia": precio_salida,
+                "diferencia_vs_referencia_pct": 0.0,
+                "migrada_de_apertura_siguiente": True,
+                "valor_salida": valor_salida,
+                "pnl": valor_salida - pos["dolares_invertidos"],
+                "pnl_pct": (precio_salida / pos["entry_price"]) - 1.0,
+            }
+        )
+    rebalanceos = []
+    for r in estado.get("rebalanceos", []):
+        if set(r.get("salidas_programadas", [])) & {p["ticker"] for p in pendientes}:
+            r = {
+                **r,
+                "salidas_ejecutadas": sorted(set(r.get("salidas_ejecutadas", [])) | set(r["salidas_programadas"])),
+                "salidas_programadas": [],
+                "ejecucion": "cierre_mismo_dia",
+                "migrado_de_apertura_siguiente": True,
+            }
+        rebalanceos.append(r)
+    return {
+        **estado,
+        "efectivo": efectivo,
+        "posiciones_abiertas": siguen,
+        "posiciones_cerradas": estado["posiciones_cerradas"] + cerradas_nuevas,
+        "rebalanceos": rebalanceos,
+    }
+
+
 def step_diario(
     estado: dict[str, Any],
     fecha: str,
@@ -353,6 +564,7 @@ def step_diario(
     horizonte_sesiones: int | None = 30,
     precios_apertura: dict[str, float] | None = None,
     es_rebalanceo: bool = False,
+    ejecucion_salidas: str = "apertura_siguiente",
 ) -> dict[str, Any]:
     """Avanza la cartera un día de mercado: cierra vencidas, abre nuevas, registra equity.
 
@@ -372,7 +584,13 @@ def step_diario(
     estado = _abrir_posiciones_nuevas(estado, fecha, step_actual, tickers_nuevos, precios_cierre)
     estado = _marcar_a_mercado(estado, precios_cierre)
     if es_rebalanceo:
-        estado = _programar_salidas_del_rebalanceo(estado, fecha, tickers_nuevos)
+        if ejecucion_salidas == "cierre_mismo_dia":
+            # Modelo vigente desde 2026-12-05: se vende al cierre del mismo viernes.
+            estado = _vender_no_calificadas_al_cierre(estado, fecha, step_actual, precios_cierre, tickers_nuevos)
+        else:
+            # Modelo del 2026-12-04 (solo pruebas e historial): se programa y se vende a la
+            # apertura de la siguiente sesión.
+            estado = _programar_salidas_del_rebalanceo(estado, fecha, tickers_nuevos)
 
     equity = _calcular_equity(estado)
     pico = max(estado["pico_equity"], equity)
