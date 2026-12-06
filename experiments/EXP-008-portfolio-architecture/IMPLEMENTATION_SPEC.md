@@ -337,3 +337,56 @@ este módulo) y la corrección DSR por presupuesto de búsqueda viven en
   "% del retorno" cuando el producto compuesto total no fue positivo);
   si no, devuelve
   `round(max(log(f) if f > 0 else 0.0 for f in factores) / log_total * 100, 2)`.
+
+## `prl.portfolio_architecture.evaluation`
+
+Dos piezas independientes: la etiqueta walk-forward (adaptación
+explícita del criterio de EXP-003 Capa 1) y el Deflated Sharpe Ratio
+(misma fórmula exacta ya usada en `prl.reverse_winners.evaluation` y
+`prl.short_pressure.evaluation` — se replica aquí, no se importa de
+esos paquetes de otro experimento: mismo patrón de duplicación
+declarada que ya usa el proyecto entre experimentos distintos). Importa
+`scipy.stats.norm` además de `pandas`/`numpy`/`math` — es la única
+excepción a "solo pandas/numpy/typing/dataclasses" de los módulos
+anteriores, igual que en esos dos experimentos previos. No importa
+`adapters`, `baseline`, `portfolios` ni `backtest`. Tests en
+`tests/portfolio_architecture/test_portfolio_architecture_evaluation.py`.
+
+* `etiqueta_walkforward(ventanas_positivas: int, total_ventanas: int, aporte_maximo_pct: float | None, alguna_ventana_insuficiente: bool) -> str`:
+
+  **Adaptación explícita y declarada del criterio de EXP-003 Capa 1**:
+  el original descartaba una ventana por "<10 operaciones" (cuenta de
+  trades discretos de una sola estrategia); aquí los portafolios son
+  mezclas de retornos diarios con rebalanceo implícito, sin trades
+  discretos que contar — por eso el gate de datos insuficientes lo pasa
+  ya calculado el llamador (`alguna_ventana_insuficiente`, `True` si
+  cualquier ventana de `backtest.metricas_ventana` devolvió `sharpe:
+  None`), no se recalcula aquí.
+
+  `ValueError` si `total_ventanas != 5` (este criterio está calibrado
+  específicamente para el esquema de 5 ventanas de `PREREGISTRATION.md`
+  — no es un parámetro libre). `ValueError` si `ventanas_positivas < 0`
+  o `ventanas_positivas > total_ventanas`.
+
+  1. Si `alguna_ventana_insuficiente`: `"INCONCLUSIVE (ventana con datos insuficientes)"`.
+  2. Si no, y `ventanas_positivas == 3`: `"INCONCLUSIVE (exactamente 3/5 ventanas positivas)"`.
+  3. Si no, y `ventanas_positivas >= 4`:
+     - si `aporte_maximo_pct is not None and aporte_maximo_pct > 60`:
+       `"INCONCLUSIVE (>=4/5 positivas pero una ventana aporta más del 60% del retorno compuesto)"`.
+     - si no: `"VALIDATED"`.
+  4. Si no (`ventanas_positivas <= 2`): `"REJECTED"`.
+
+* `deflated_sharpe_ratio(retornos: pd.Series, n_trials: int) -> float`:
+  réplica exacta de Bailey & López de Prado, mismas fórmulas ya en
+  producción en este repositorio (`prl.reverse_winners.evaluation`):
+  - `n = len(retornos)`, `sr = retornos.mean() / retornos.std(ddof=1)`,
+    `g3 = retornos.skew()`, `g4 = retornos.kurt() + 3.0`.
+  - `sr_std = sqrt((1 - g3*sr + (g4-1)/4*sr**2) / (n - 1))`.
+  - Si `n_trials <= 1`: `sr0 = 0.0`. Si no (`gamma = 0.5772156649015329`,
+    la constante de Euler-Mascheroni):
+    `sr0 = sr_std * ((1-gamma)*Φ⁻¹(1 - 1/n_trials) + gamma*Φ⁻¹(1 - 1/(n_trials*e)))`
+    (`Φ⁻¹ = scipy.stats.norm.ppf`, `e = math.e`).
+  - Resultado: `Φ((sr - sr0) / sr_std)` (`scipy.stats.norm.cdf`).
+  No se agrega ningún manejo especial de `NaN`/`ValueError` más allá de
+  lo que esta fórmula ya produce naturalmente (mismo comportamiento que
+  las dos copias existentes — no se endurece el contrato aquí).
