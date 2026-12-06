@@ -98,6 +98,40 @@ Los umbrales de la propuesta son alcanzables (P0 ya está cerca del nivel
 "Excelente") — no hace falta tratarlos como aspiracionales ni
 reemplazarlos.
 
+## Candidata D (Mean Reversion RSI2) — agregada después de la corrida inicial
+
+La primera corrida de este entregable solo construyó A/B/C (los 3 buckets
+de producción, que son los únicos que P0 usa). Para poder armar la grilla
+de pesos de la sección 3 del pre-registro hace falta también la curva de
+**D** (Mean Reversion RSI2), que **nunca está en `harness.BUCKETS` ni en
+`STRATEGIES` de `run.py`** — se revirtió de producción (ADR 0026/0027) y
+el código del harness no la conoce. Se agregó al script usando su propio
+universo (`config/universe_mean_reversion.txt`, unión de
+mediano_plazo+riesgo_alto, 119 símbolos) y `risk_pct=2%`, ambos tal como
+quedaron documentados en ADR 0019 — no son números nuevos, son los
+mismos con los que se validó originalmente.
+
+| | CAGR | Max DD | Sharpe |
+|---|---|---|---|
+| A (Time-Series Momentum / `largo_plazo`) | 9.83% | 15.73% | 0.77 |
+| B (Trend Following / `mediano_plazo`) | 32.60% | 17.75% | 1.46 |
+| C (Momentum/Breakout / `riesgo_alto`) | 27.76% | 26.26% | 0.96 |
+| **D (Mean Reversion RSI2)** | **14.35%** | **12.23%** | **1.10** |
+
+(Mismo periodo exacto que P0, 2022-09-23 a 2026-12-04, capital pleno
+$100,000 cada una — no a su fracción de peso, porque estas 4 series son
+el INSUMO de la grilla de combinaciones, no parte de P0 todavía.)
+
+D tiene el segundo mejor Sharpe de las 4 y, junto con A, el Max DD más
+bajo — consistente con lo que documentó ADR 0019 sobre su baja
+correlación con el resto del sistema. Esto no prejuzga si alguna
+combinación que la incluya termina siendo mejor que P0: esa es
+exactamente la pregunta que contesta la grilla, todavía pendiente.
+
+También se recongelaron las ventanas rolling de las 4 candidatas
+(`data/rolling_windows_por_candidata.json`, reemplaza al archivo
+anterior `rolling_windows_por_bucket.json` que solo tenía A/B/C).
+
 ## Qué sigue
 
 Con P0 y los 4 benchmarks congelados, y las ventanas rolling por bucket
