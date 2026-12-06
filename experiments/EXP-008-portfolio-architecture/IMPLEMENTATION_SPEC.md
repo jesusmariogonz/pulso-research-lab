@@ -266,3 +266,74 @@ curvas. Tests en
   `inversas = {c: 1 / v for c, v in volatilidades.items()}`, devuelve
   `{c: inversas[c] / sum(inversas.values()) for c in inversas}` (los
   pesos resultantes suman `1.0` dentro de error de punto flotante).
+
+## `prl.portfolio_architecture.backtest`
+
+Divide una serie de retornos diarios ya combinada (salida de
+`adapters.combinar_portafolio`, nunca llamada desde aquí) en TRAIN/OOS
+por ventana, y calcula las métricas de cada ventana OOS con las mismas
+fórmulas que `research/2026-11-filtros-sizing-adr0033/harness.py` de
+`algo_trading_platform` (`window_metrics`/`aporte_maximo_de_una_ventana`
+de EXP-003 Capa 1) — replicadas aquí, no importadas (ese código vive en
+otro repositorio y fuera del sandbox de este paquete). No importa
+`adapters`, `baseline` ni `portfolios`. Tests en
+`tests/portfolio_architecture/test_portfolio_architecture_backtest.py`.
+
+**Qué NO cubre todavía:** la etiqueta VALIDATED/INCONCLUSIVE/REJECTED
+(eso aplica el criterio exacto de EXP-003 sobre los números que produce
+este módulo) y la corrección DSR por presupuesto de búsqueda viven en
+`evaluation`, no aquí.
+
+* `dividir_train_oos(retornos: pd.Series, train_start: pd.Timestamp, test_start: pd.Timestamp, test_end: pd.Timestamp) -> tuple[pd.Series, pd.Series]`:
+  `ValueError` si `test_start <= train_start` o `test_end < test_start`.
+  `train = retornos[(index >= train_start) & (index < test_start)]`
+  (el final de TRAIN es estrictamente anterior al inicio de OOS — nunca
+  se comparte un día entre ambos tramos). `oos = retornos[(index >=
+  test_start) & (index <= test_end)]` (ambos extremos inclusive, mismo
+  criterio que `window_metrics` de `harness.py`). Ninguno de los dos
+  tramos lanza error si queda vacío (fechas fuera de rango de
+  `retornos`) — devuelve `pd.Series` vacía en ese caso, es
+  responsabilidad del llamador decidir qué hacer con una ventana sin
+  datos.
+
+* `metricas_ventana(retornos: pd.Series) -> dict`: métricas de un solo
+  tramo (TRAIN u OOS) de retornos diarios. Si `retornos` tiene menos de
+  2 observaciones, devuelve
+  `{"retorno_pct": None, "sharpe": None, "max_dd_pct": None, "n_observaciones": len(retornos)}`
+  (`None`, no `NaN` — para que sea serializable a JSON tal cual, mismo
+  criterio que `harness.window_metrics`). Si no:
+  - `equity_relativo = (1 + retornos).cumprod()` (arranca en el primer
+    `1 + retornos.iloc[0]`, no en `1.0` — es un crecimiento relativo
+    dentro del tramo, no una curva de equity con capital inicial).
+  - `retorno_pct = (equity_relativo.iloc[-1] / 1.0 - 1) * 100` —
+    **cuidado**: esto NO es `(equity_relativo.iloc[-1] /
+    equity_relativo.iloc[0] - 1) * 100`, porque `equity_relativo` ya
+    arranca aplicando el primer retorno, no en 1.0 — el retorno total
+    correcto del tramo completo es
+    `equity_relativo.iloc[-1] - 1`, multiplicado por 100.
+  - `sharpe`: `retornos.std(ddof=1)`; si es `0`, `sharpe = 0.0`; si no,
+    `retornos.mean() / retornos.std(ddof=1) * np.sqrt(252)` (mismo
+    criterio "neutral, no indefinido" que `baseline.sharpe`, replicado
+    aquí sin `rf` — las ventanas de EXP-003 nunca restaron tasa libre
+    de riesgo).
+  - `max_dd_pct`: `peak = equity_relativo.cummax()`,
+    `dd = (peak - equity_relativo) / peak`, `max_dd_pct = dd.max() * 100`.
+  - `n_observaciones = len(retornos)`.
+  - Todos los valores numéricos del dict redondeados a 4 decimales
+    (`round(x, 4)`) — mismo nivel de precisión que el resto del
+    pipeline (`build_baseline.py` usa 2-4 decimales en sus JSON).
+
+* `ventanas_positivas(metricas_por_ventana: list[dict]) -> int`: cuenta
+  cuántos elementos de `metricas_por_ventana` (cada uno formato de
+  `metricas_ventana`) tienen `sharpe` no `None` y `> 0`.
+
+* `aporte_maximo_pct(metricas_por_ventana: list[dict]) -> float | None`:
+  replica exacta de `aporte_maximo_de_una_ventana` de
+  `harness.py`/`capa1_walkforward.py`: convierte cada `retorno_pct` (si
+  es `None`, se trata como `0.0` para el factor de crecimiento, nunca se
+  excluye la ventana del cálculo) a un factor de crecimiento `1 +
+  retorno_pct / 100`; `log_total = sum(log(f) for f in factores if f >
+  0)`; si `log_total <= 0`, devuelve `None` (no tiene sentido repartir
+  "% del retorno" cuando el producto compuesto total no fue positivo);
+  si no, devuelve
+  `round(max(log(f) if f > 0 else 0.0 for f in factores) / log_total * 100, 2)`.
