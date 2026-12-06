@@ -1,5 +1,16 @@
 # Cortos simulados a 5 sesiones/días — documentación científica
 
+> **Actualización 2026-12-06: la pata de Bitcoin se retiró a pedido
+> explícito del usuario**, con la ventana todavía abierta (cerraba el
+> 2026-12-09, no por su propio criterio de salida). No se borra el
+> historial: su último estado registrado, justo antes de retirarla, queda
+> en la sección 10. `BITCOIN_PREREGISTRO.md` sigue intacto como la fuente
+> primaria de lo que se pre-registró; `scripts/seguimiento_cortos.py` ya no
+> la descarga ni la calcula desde esa fecha. El resto de este documento
+> (secciones 4 y 6) describe el diseño tal como estuvo vigente del
+> 2026-12-04 al 2026-12-06 — se deja sin reescribir, con esta nota como
+> única corrección, para no simular que Bitcoin nunca estuvo.
+
 **Etiqueta: EXPLORATORIO, solo papel.** No es un experimento pre-registrado
 con el mismo rigor que EXP-001...EXP-008 de este repositorio (no hay grilla
 de variantes, no hay corrección por múltiples pruebas, no hay DSR/placebo):
@@ -213,12 +224,16 @@ requieren intervención manual:
 | Trigger | Dispara | Escribe |
 |---|---|---|
 | `trig_01SrzD1wpNSLi7WcJMuFKAvS` — "Evaluar experimento de 3 cortos simulados" | 2026-12-10 23:20 UTC (tras el cierre del 12-10) | `experiments/EXPLORATORIO-cortos-5-dias/RESULTADO.md` |
-| `trig_01CxwDhwEfYyDpgVWn3PADaA` — "Evaluar corto simulado de Bitcoin" | 2026-12-09 19:10 UTC (tras el cierre de la barra de las 18:00 UTC) | `experiments/EXPLORATORIO-cortos-5-dias/RESULTADO_BITCOIN.md` |
 
 Además, `trig_01265tQ7YgpNUKWcyjcKnGu2` actualiza el reporte interino
 diariamente a las 17:30 ET y lo publica en jesus-site
 (`/pulso-mercado/research/exploratorio-cortos-5-dias`), hasta que la
 ventana de acciones cierre, momento en el que esa tarea se desactiva sola.
+
+El trigger que evaluaba Bitcoin el 2026-12-09
+(`trig_01CxwDhwEfYyDpgVWn3PADaA`, "Evaluar corto simulado de Bitcoin") se
+**eliminó el 2026-12-06**, junto con el retiro de esa pata — ver sección
+10.
 
 ## 9. Reproducibilidad
 
@@ -227,7 +242,33 @@ python scripts/seguimiento_cortos.py <ruta_salida.json>
 ```
 
 Recalcula todo desde cero contra Yahoo Finance en cada corrida (idempotente,
-no acumula estado propio). Reglas completas y timestamps exactos del
-pre-registro: `PREREGISTRO.md` y `BITCOIN_PREREGISTRO.md` en este mismo
-directorio — este documento los resume e interpreta, pero esos dos son la
-fuente primaria de lo que se fijó y cuándo.
+no acumula estado propio; ya no incluye Bitcoin desde el 2026-12-06).
+Reglas completas y timestamps exactos del pre-registro: `PREREGISTRO.md` y
+`BITCOIN_PREREGISTRO.md` en este mismo directorio — este documento los
+resume e interpreta, pero esos dos son la fuente primaria de lo que se
+fijó y cuándo.
+
+## 10. Bitcoin — último estado antes de retirarlo (2026-12-06)
+
+**Esta sección queda congelada**: no se actualiza más, porque la pata de
+Bitcoin dejó de seguirse desde el 2026-12-06, a pedido explícito del
+usuario. La ventana oficial no había cerrado (cerraba el 2026-12-09) —
+este es el estado a medio camino, no un resultado final.
+
+| Campo | Valor |
+|---|---|
+| Entrada | 49,003 USD (cierre barra 18:00 UTC del 2026-12-04) |
+| Último precio registrado | 45,864 USD (barra 13:00 UTC del 2026-12-06) |
+| Retorno del corto, bruto | +6.41% |
+| Retorno del corto, neto de costos | +6.21% |
+| Mayor movimiento adverso (alza contra el corto) | +1.25% — nunca cerca de activar el trailing stop |
+| Mayor baja a favor del corto | −16.58% (el 2026-12-05, antes de recuperar parte del terreno) |
+| Trailing stop (2.5× ATR14) | Abierto, nunca activado — distancia al stop 9.26% al momento del retiro |
+| Ventana oficial | NO cerrada (cerraba el 2026-12-09 18:00 UTC) |
+
+Para contexto: el corto llegó a estar +10.97% bruto el 2026-12-05 (la caída
+más fuerte fue entre las 18:00 y las 00:00 UTC del 12-04/12-05, de 49,003 a
+~43,900) y luego recuperó parte del terreno perdido hasta los 45,864 del
+retiro. Como con cualquier observación de n=1 sin cerrar su ventana, este
+número intermedio no es ni mejor ni peor evidencia que el que había un día
+antes — es simplemente dónde estaba el precio cuando se dejó de seguir.

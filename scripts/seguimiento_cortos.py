@@ -1,10 +1,16 @@
 """Seguimiento (exploratorio, sin rigor científico) de los cortos SIMULADOS fijados el
-2026-12-04: 3 acciones (DAN, BHF, WAFD) + grupo de control + SPY, y Bitcoin.
+2026-12-04: 3 acciones (DAN, BHF, WAFD) + grupo de control + SPY.
 
     python scripts/seguimiento_cortos.py /ruta/salida.json
 
-Reglas = experiments/EXPLORATORIO-cortos-5-dias/PREREGISTRO.md y BITCOIN_PREREGISTRO.md.
+Reglas = experiments/EXPLORATORIO-cortos-5-dias/PREREGISTRO.md.
 Es idempotente: recalcula todo desde Yahoo en cada corrida. Solo papel: no opera nada.
+
+NOTA (2026-12-06): la pata de Bitcoin (BITCOIN_PREREGISTRO.md) se retiró de este
+script a pedido explícito del usuario, con la ventana todavía abierta (no cerrada
+por su propio criterio de salida). Su último estado registrado antes de retirarla
+quedó documentado en README.md de este mismo directorio, junto con el motivo y la
+fecha exactos — no se borra el historial, solo se deja de seguir hacia adelante.
 """
 from __future__ import annotations
 
@@ -21,10 +27,6 @@ FECHA_ENTRADA = "2026-12-04"            # acciones: apertura oficial de este dí
 FECHA_SALIDA = "2026-12-10"             # acciones: cierre de este día (5 sesiones)
 COSTO_POR_LADO = 0.001
 NOMINAL = 1000.0
-BTC_ENTRADA = 49003.0                   # cierre de la barra de las 18:00 UTC del 2026-12-04
-BTC_ENTRADA_TS = pd.Timestamp("2026-12-04 18:00", tz="UTC")
-BTC_SALIDA_TS = pd.Timestamp("2026-12-09 18:00", tz="UTC")
-BTC_REFERENCIA_RETRO = 51812.0          # apertura 14:00 UTC del 12-04 (NO cuenta como prueba)
 
 
 # Trailing stop de cortos (AGREGADO el 2026-12-04 por pedido del usuario, DESPUÉS de la
@@ -141,55 +143,12 @@ def main(salida: Path):
     if spy:  # SPY comprado (largo) desde la misma apertura: mismo cálculo con signo contrario
         spy_long = {"entrada": spy["entrada"], "dias": [{"fecha": x["fecha"], "retorno_largo_pct": r(-x["retorno_corto_bruto_pct"]), "parcial": x["parcial"]} for x in spy["dias"]]}
 
-    # Bitcoin (barras de 1 hora, UTC)
-    h = yf.download("BTC-USD", period="10d", interval="1h", auto_adjust=False, progress=False, multi_level_index=False)
-    h.index = pd.to_datetime(h.index).tz_convert("UTC")
-    v = h.loc[BTC_ENTRADA_TS:]
-    horas = [{"ts": ts.strftime("%Y-%m-%dT%H:%MZ"), "cierre": r(row["Close"], 0), "retorno_corto_bruto_pct": r((BTC_ENTRADA - row["Close"]) / BTC_ENTRADA * 100)} for ts, row in v.iterrows()]
-    marcas = [x for x in horas if x["ts"].endswith("T18:00Z")]
-    ult = horas[-1] if horas else None
-    cerro = bool(len(v) and v.index[-1] >= BTC_SALIDA_TS)
-    btc = {
-        "entrada_precio": BTC_ENTRADA, "entrada_ts": "2026-12-04T18:00Z", "salida_ts": "2026-12-09T18:00Z",
-        "horas": horas, "marcas_diarias": marcas, "ultimo": ult,
-        "retorno_bruto_pct": ult["retorno_corto_bruto_pct"] if ult else None,
-        "retorno_neto_pct": r(ult["retorno_corto_bruto_pct"] - 2 * COSTO_POR_LADO * 100) if ult else None,
-        # extremos: solo barras POSTERIORES a la barra de entrada (la de las 18:00 UTC ya estaba
-        # casi completa cuando se fijó la entrada; sus máximos/mínimos son anteriores a ella)
-        "mayor_alza_contra_pct": r((float(v.iloc[1:]["High"].max()) / BTC_ENTRADA - 1) * 100) if len(v) > 1 else None,
-        "mayor_baja_pct": r((float(v.iloc[1:]["Low"].min()) / BTC_ENTRADA - 1) * 100) if len(v) > 1 else None,
-        "ventana_cerrada": cerro,
-        "referencia_retrospectiva": {
-            "entrada_precio": BTC_REFERENCIA_RETRO,
-            "retorno_corto_bruto_pct": r((BTC_REFERENCIA_RETRO - ult["cierre"]) / BTC_REFERENCIA_RETRO * 100) if ult else None,
-            "nota": "Entrada hipotética 'en la mañana' fijada DESPUÉS de que Bitcoin ya había caído: informativa, no cuenta como prueba.",
-        },
-    }
-    bd = yf.download("BTC-USD", period="60d", interval="1d", auto_adjust=False, progress=False, multi_level_index=False)
-    bd.index = pd.to_datetime(bd.index).tz_localize(None)
-    batr = atr_pct_serie(bd)  # ATR al cierre de cada día UTC completo; la barra de hoy aún no está completa
-    hoy_utc = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize()
-    batr_ok = batr[batr.index < hoy_utc].dropna()
-
-    def atr_btc(ts):  # último ATR de un día UTC ya cerrado antes de esa barra
-        t = ts.tz_convert("UTC").tz_localize(None).normalize()
-        x = batr_ok[batr_ok.index < t]
-        return float(x.iloc[-1]) if len(x) else float("nan")
-
-    btc_barras = [(ts.strftime("%Y-%m-%dT%H:%MZ"), float(x["Open"]), float(x["High"]), float(x["Close"]), atr_btc(ts)) for ts, x in v.iloc[1:].iterrows()]
-    btc_ini = atr_btc(BTC_ENTRADA_TS) if len(batr_ok) else 5.0
-    btc["stop"] = simular_stop(BTC_ENTRADA, btc_barras, btc_ini) if btc_barras else None
-    if btc["stop"] and btc["stop"]["estado"] == "abierta":
-        btc["stop"]["retorno_bruto_pct"], btc["stop"]["retorno_neto_pct"] = btc["retorno_bruto_pct"], btc["retorno_neto_pct"]
-
-    # Cartera combinada: $1,000 nominales por posición (3 acciones + Bitcoin), P&L en dólares.
+    # Cartera combinada: $1,000 nominales por posición (3 acciones), P&L en dólares.
+    # Bitcoin se retiró de aquí el 2026-12-06 (ver README.md de este experimento).
     pos = []
     for a in acciones:
         pos.append({"simbolo": a["simbolo"], "tipo": "accion", "entrada": a["entrada"], "ultimo": a["ultimo_precio"],
                     "sin_stop_neto_pct": a["retorno_neto_pct"], "stop": a["stop"]})
-    if ult:
-        pos.append({"simbolo": "BTC", "tipo": "bitcoin", "entrada": BTC_ENTRADA, "ultimo": ult["cierre"],
-                    "sin_stop_neto_pct": btc["retorno_neto_pct"], "stop": btc["stop"]})
     for p in pos:
         p["pnl_sin_stop_usd"] = r(NOMINAL * p["sin_stop_neto_pct"] / 100)
         p["pnl_con_stop_usd"] = r(NOMINAL * p["stop"]["retorno_neto_pct"] / 100)
@@ -211,10 +170,9 @@ def main(salida: Path):
         "costo_por_lado_pct": COSTO_POR_LADO * 100, "nominal_usd": NOMINAL,
         "acciones": {"entrada_fecha": FECHA_ENTRADA, "salida_fecha": FECHA_SALIDA, "ultima_fecha_con_datos": str(ultima_fecha), "ultima_barra_parcial": parcial,
                      "seleccion": acciones, "control": control, "spy_largo": spy_long},
-        "bitcoin": btc,
     }
     salida.write_text(json.dumps(out, indent=2, ensure_ascii=False))
-    print(f"ok -> {salida} | acciones={len(acciones)} control_n={control['n']} btc_horas={len(horas)} parcial={parcial}")
+    print(f"ok -> {salida} | acciones={len(acciones)} control_n={control['n']} parcial={parcial}")
 
 
 if __name__ == "__main__":

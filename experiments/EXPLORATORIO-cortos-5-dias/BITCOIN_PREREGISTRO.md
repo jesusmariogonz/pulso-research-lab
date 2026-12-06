@@ -1,3 +1,9 @@
+> **Retirado el 2026-12-06**, a pedido explícito del usuario, antes de que
+> la ventana cerrara (cerraba el 2026-12-09). Este documento NO se edita:
+> queda como la fuente primaria de lo que se pre-registró. El último
+> estado registrado antes de retirarlo está en la sección 10 de
+> `README.md` de este mismo directorio.
+
 # Experimento exploratorio — corto simulado de Bitcoin a 5 días
 
 **Etiqueta: EXPLORATORIO, solo papel.** Sin dinero real ni broker. Fijado el
