@@ -73,6 +73,9 @@ _EXP006 = ROOT / "experiments" / "EXP-006-strategy-dna" / "IMPLEMENTATION_SPEC.m
 for _n in ("regression", "bootstrap", "entry_features", "cash_drawdown"):
     MODULOS[f"strategy_dna_{_n}"] = {"spec": _EXP006, "destino": ROOT / "src" / "prl" / "strategy_dna" / f"{_n}.py", "test": ROOT / "tests" / "strategy_dna" / f"test_strategy_dna_{_n}.py"}
 
+_EXP008 = ROOT / "experiments" / "EXP-008-portfolio-architecture" / "IMPLEMENTATION_SPEC.md"
+MODULOS["portfolio_architecture_adapters"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "adapters.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_adapters.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "
