@@ -1,0 +1,10 @@
+{
+  "modulo": "portfolio_architecture_backtest",
+  "destino": "src/prl/portfolio_architecture/backtest.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 3263,
+  "modelo": "deepseek-flash"
+}
