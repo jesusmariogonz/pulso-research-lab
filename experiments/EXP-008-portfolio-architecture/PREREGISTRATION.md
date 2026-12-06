@@ -54,14 +54,15 @@ estrategia/universo por bucket: `PREREGISTRATION.md` de EXP-003, sección
 "Alcance". Fricción: **0.05% comisión + 0.05% slippage por lado**, idéntica
 a EXP-003 — no se re-litiga aquí.
 
-**Primer entregable del contrato de implementación** (antes de cualquier
-otra cosa): correr `src/backtesting/walk_forward.py` para los 3
-strategies/buckets con esos parámetros exactos, combinar sus series
-diarias de retorno al peso 13/10/7, y congelar el resultado como la serie
-P0 (guardada en este repositorio, nunca regenerada a mano). Ese mismo paso
-calcula el Max Drawdown histórico real de P0 — los umbrales de la sección 8
-de `PROPUESTA.md` se comparan contra ese número ahí, no se fijan como meta
-aquí.
+**Primer entregable del contrato de implementación — YA CORRIDO el
+2026-12-06, ver `RESULTADOS_P0.md` y `data/`.** Corrección sobre lo que
+decía esta sección: no se usó `src/backtesting/walk_forward.py` (no
+reproduce el esquema de ventanas de EXP-003), sino
+`research/2026-11-filtros-sizing-adr0033/harness.py` — el mismo harness
+que EXP-003 Capa 1 usó, sin modificarlo. P0 resultó: **CAGR 21.34%, Max
+DD 13.08%, Sharpe 1.37** (periodo 2022-09-23 a 2026-12-04). Detalle
+completo, comparación contra los 4 benchmarks en el mismo periodo exacto,
+y la comparación contra los umbrales de la sección 3: `RESULTADOS_P0.md`.
 
 **Benchmarks (todos ya definidos en código existente, ninguno inventado):**
 
@@ -177,3 +178,4 @@ de integrar.
 |---|---|
 | 2026-12-02 | `PROPUESTA.md` guardada como idea, sin pre-registro formal. |
 | 2026-12-06 | Pre-registro bloqueado (este documento): fuente canónica de P0 y benchmarks, inventario A-F, peso máximo (50%), presupuesto de búsqueda (146/292 combinaciones + 8 nombrados), ventanas walk-forward (idénticas a EXP-003 Capa 1) y fricción (idéntica a EXP-003), todos fijados antes de tocar datos. |
+| 2026-12-06 (mismo día, después) | Primer entregable corrido: P0 y los 4 benchmarks construidos y congelados con el harness real de EXP-003 (corrección: no `walk_forward.py` como decía la sección 1 original). Ver `RESULTADOS_P0.md`. |
