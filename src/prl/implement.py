@@ -76,6 +76,7 @@ for _n in ("regression", "bootstrap", "entry_features", "cash_drawdown"):
 _EXP008 = ROOT / "experiments" / "EXP-008-portfolio-architecture" / "IMPLEMENTATION_SPEC.md"
 MODULOS["portfolio_architecture_adapters"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "adapters.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_adapters.py"}
 MODULOS["portfolio_architecture_baseline"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "baseline.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_baseline.py"}
+MODULOS["portfolio_architecture_portfolios"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "portfolios.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_portfolios.py"}
 
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "

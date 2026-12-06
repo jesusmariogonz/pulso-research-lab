@@ -196,3 +196,73 @@ internamente, es intencional, no una duplicación a corregir.
   pares, o si alguna de las dos series filtradas tiene desviación
   estándar `0`, devuelve `float("nan")` (correlación indefinida, no
   `0.0`).
+
+## `prl.portfolio_architecture.portfolios`
+
+Genera combinaciones de pesos sobre las 4 candidatas A-D — no construye
+curvas ni calcula métricas (no importa `adapters` ni `baseline`). Recibe
+números ya calculados (volatilidades) como argumentos simples, nunca
+curvas. Tests en
+`tests/portfolio_architecture/test_portfolio_architecture_portfolios.py`.
+
+**Alcance de esta versión — qué SÍ cubre:**
+
+* `grilla_pesos`: la grilla completa de combinaciones (146 para A-D,
+  paso 10%, tope 50%).
+* `pesos_equal_weight` (P1).
+* `pesos_volatility_weight` (P2).
+
+**Qué NO cubre, documentado como pendiente, no omitido en silencio:**
+
+* **P3 (Risk Parity)** requiere una optimización real (igualar
+  contribución al riesgo de cada candidata, no una fórmula cerrada) —
+  queda para una adenda posterior de este archivo.
+* **P7 (Baseline + Regime Overlay)** depende del overlay E (modelo de
+  régimen de EXP-001), que no vive en este módulo — adenda posterior.
+* **P4 (Calmar Optimization), P5 (Sharpe Optimization), P6 (Minimum
+  Drawdown) y P8 (mejor combinación restringida por robustez)**: estos
+  NO son métodos de construcción de pesos independientes — son
+  **selecciones post-hoc** del mejor punto de `grilla_pesos()` según esa
+  métrica, calculada **solo con datos de TRAIN** (regla de OOS bloqueado
+  de `PREREGISTRATION.md`). Viven en `evaluation`/`exp008`, no aquí.
+
+* `grilla_pesos(candidatas: list[str], paso: float = 0.1, peso_maximo: float = 0.5) -> list[dict[str, float]]`:
+  `candidatas` es una lista de nombres (ej. `["A_time_series_momentum",
+  "B_trend_following", "C_momentum_breakout", "D_mean_reversion_rsi2"]`)
+  — el orden de esta lista determina el orden de iteración (ver abajo),
+  no se reordena. `ValueError` si `candidatas` tiene menos de 2
+  elementos, o si `1 / paso` o `peso_maximo / paso` no son enteros
+  dentro de `1e-9` (ej. `paso=0.1, peso_maximo=0.5` → ambos exactos:
+  `10` y `5`). Algoritmo determinista (debe producir exactamente este
+  orden, no uno equivalente distinto):
+  1. `unidades_totales = round(1 / paso)`, `unidades_max =
+     round(peso_maximo / paso)`.
+  2. `itertools.product(range(0, unidades_max + 1), repeat=len(candidatas) - 1)`
+     — una tupla de unidades para las primeras `len(candidatas) - 1`
+     candidatas (en el orden de `candidatas`), recorridas en el orden
+     que da `itertools.product`.
+  3. Para cada tupla, la unidad de la ÚLTIMA candidata =
+     `unidades_totales - sum(tupla)`. Si ese valor es negativo o mayor
+     que `unidades_max`, se descarta la combinación (no se agrega al
+     resultado).
+  4. Las combinaciones que sí pasan se agregan al resultado, en el
+     mismo orden en que las produjo el `itertools.product` del paso 2,
+     cada una como `{candidata: unidades[candidata] * paso for candidata in candidatas}`
+     (pesos ya en fracción, no en unidades — `0.3`, no `3`).
+  Con `candidatas` de 4 elementos, `paso=0.1`, `peso_maximo=0.5`, este
+  algoritmo produce **exactamente 146 combinaciones** (verificado por
+  fuerza bruta en `PREREGISTRATION.md` sección 3 — el test de este
+  módulo debe reproducir ese número exacto).
+
+* `pesos_equal_weight(candidatas: list[str]) -> dict[str, float]`:
+  `ValueError` si `candidatas` está vacía. Devuelve `{c: 1 / len(candidatas)
+  for c in candidatas}`.
+
+* `pesos_volatility_weight(volatilidades: dict[str, float]) -> dict[str, float]`:
+  ponderación por inversa de volatilidad (menor volatilidad → mayor
+  peso): `ValueError` si `volatilidades` está vacío, o si algún valor es
+  `<= 0`, `NaN` o `inf` (`f"volatilidad no positiva o indefinida para
+  '{clave}'"` — nombrando la clave problemática). Si no,
+  `inversas = {c: 1 / v for c, v in volatilidades.items()}`, devuelve
+  `{c: inversas[c] / sum(inversas.values()) for c in inversas}` (los
+  pesos resultantes suman `1.0` dentro de error de punto flotante).
