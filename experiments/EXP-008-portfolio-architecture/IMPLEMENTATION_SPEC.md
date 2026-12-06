@@ -390,3 +390,90 @@ anteriores, igual que en esos dos experimentos previos. No importa
   No se agrega ningún manejo especial de `NaN`/`ValueError` más allá de
   lo que esta fórmula ya produce naturalmente (mismo comportamiento que
   las dos copias existentes — no se endurece el contrato aquí).
+
+## `prl.portfolio_architecture.exp008` (orquestador)
+
+A diferencia de los 5 módulos anteriores, **este sí importa** a
+`prl.portfolio_architecture.{adapters, baseline, portfolios, backtest, evaluation}`
+— su trabajo es conectarlos con los datos reales ya congelados en
+`data/` (mismo patrón que `prl.growth_max.exp002`/
+`prl.reverse_winners.exp005`). Hace E/S (lee los 2 JSON de `data_dir`,
+escribe `run_dir/results.json`) y usa `json`/`pathlib` además de
+`pandas`/`numpy`. Debe ser **determinista**: mismas entradas → mismo
+`results.json` byte a byte. Tests en
+`tests/portfolio_architecture/test_portfolio_architecture_exp008.py`
+con fixtures JSON sintéticas pequeñas (nunca los datos reales de
+`data/` — eso se corre aparte, a mano, sobre el resultado ya
+mergeado).
+
+**Alcance de esta primera versión — declarado explícito, no un
+recorte en silencio:** evalúa la grilla de 146 combinaciones (A-D) +
+P1 (Equal Weight) + P2 (Volatility Weight) = hasta 148 configuraciones
+(menos si alguna de P1/P2 coincide exactamente con un punto de la
+grilla — ver recuento de `n_trials` abajo). El overlay E, P3 (Risk
+Parity), P7 (Baseline+Overlay) y las selecciones post-hoc P4/P5/P6/P8
+quedan para una iteración posterior de este mismo módulo.
+
+### `run(data_dir: Path, run_dir: Path) -> dict`
+
+Escribe `run_dir/results.json` (`NaN`/`NaT` → `null`) y lo devuelve.
+Pasos:
+
+1. **Cargar candidatas**: lee `data_dir/baseline_p0_full_period.json`.
+   Para cada una de las 4 claves de `candidatas_a_d_capital_pleno`
+   (`A_time_series_momentum`, `B_trend_following`,
+   `C_momentum_breakout`, `D_mean_reversion_rsi2`), convierte su
+   `["serie"]` con `adapters.serie_a_dataframe` → `curvas_candidatas:
+   dict[str, pd.DataFrame]` (se conserva, no solo los retornos: la
+   volatilidad individual del paso 2 se calcula sobre esta curva
+   directamente, **nunca** reconstruyendo una curva con
+   `adapters.equity_desde_retornos` a partir de los retornos — esos
+   retornos, al venir de `adapters.retornos_diarios`, traen `NaN` en la
+   primera fila por diseño, y `equity_desde_retornos` propaga ese `NaN`
+   para siempre vía `cumprod`; sería un `NaN` silencioso, no un error,
+   muy fácil de pasar por alto). Aparte, cada curva también se convierte
+   con `adapters.retornos_diarios` → `retornos_candidatas: dict[str,
+   pd.Series]`, que sí se usa para combinar (en `adapters.combinar_portafolio`
+   el `NaN` de la primera fila se descarta correctamente por el
+   `dropna()` tras alinear).
+2. **Grilla + nombrados**:
+   - `candidatas = ["A_time_series_momentum", "B_trend_following", "C_momentum_breakout", "D_mean_reversion_rsi2"]` (este orden exacto, no otro — determina el orden de `portfolios.grilla_pesos`).
+   - `grilla = portfolios.grilla_pesos(candidatas, paso=0.1, peso_maximo=0.5)` (146 elementos).
+   - `vol = {c: baseline.volatilidad_anualizada(curvas_candidatas[c]) for c in candidatas}` (sobre la curva original del paso 1, no un round-trip retornos→equity).
+   - `nombrados = [("P1_equal_weight", portfolios.pesos_equal_weight(candidatas)), ("P2_volatility_weight", portfolios.pesos_volatility_weight(vol))]`.
+   - `configuraciones`: la lista `[(f"grilla_{i:03d}", pesos) for i, pesos in enumerate(grilla)] + nombrados` — en ese orden exacto (grilla primero, en su propio orden, luego P1, luego P2).
+   - `n_trials = len(configuraciones)` (no se deduplica aunque P1/P2
+     coincidan por valor con un punto de la grilla — cada entrada de
+     `configuraciones` es un intento real, se cuenta tal cual).
+3. **Por cada configuración** (`nombre`, `pesos`):
+   - **Periodo completo**: `retornos_combinados =
+     adapters.combinar_portafolio(retornos_candidatas, pesos)`;
+     `curva = adapters.equity_desde_retornos(retornos_combinados, 100.0)`.
+     Métricas: `cagr`, `max_drawdown`, `volatilidad_anualizada`,
+     `sharpe`, `sortino`, `calmar`, `var_historico(nivel=0.95)`,
+     `cvar_historico(nivel=0.95)` — todas de `baseline`, sobre `curva`.
+   - **DSR**: `evaluation.deflated_sharpe_ratio(retornos_combinados, n_trials)`.
+   - **Walk-forward**: lee `data_dir/rolling_windows_por_candidata.json`.
+     Para cada una de las 5 ventanas (mismo índice de ventana en las 4
+     candidatas — ya verificado que comparten `train_start`/
+     `test_start`/`test_end` exactos, no se reconcilian si no
+     coincidieran: `ValueError` explícito si algún `test_start`/
+     `test_end` difiere entre candidatas para el mismo número de
+     ventana):
+     1. Para cada candidata, `adapters.serie_a_dataframe` +
+        `adapters.retornos_diarios` de su `curva_train_a_test`.
+     2. `adapters.combinar_portafolio(..., pesos)` → retornos
+        combinados de la ventana completa (train+test).
+     3. `backtest.dividir_train_oos(retornos_ventana, train_start, test_start, test_end)`
+        → `(train, oos)` (`train` no se usa en esta versión — está
+        disponible para una iteración futura que seleccione pesos
+        óptimos en TRAIN; aquí los pesos ya vienen fijos de la grilla).
+     4. `backtest.metricas_ventana(oos)`.
+   - `ventanas_positivas = backtest.ventanas_positivas(metricas_5_ventanas)`.
+   - `alguna_insuficiente = any(m["sharpe"] is None for m in metricas_5_ventanas)`.
+   - `aporte_max = backtest.aporte_maximo_pct(metricas_5_ventanas)`.
+   - `etiqueta = evaluation.etiqueta_walkforward(ventanas_positivas, 5, aporte_max, alguna_insuficiente)`.
+4. **Salida**: `{"n_trials": n_trials, "candidatas": candidatas, "configuraciones": [{"nombre": ..., "pesos": ..., "metricas_periodo_completo": {...}, "dsr": ..., "ventanas_oos": [...5 dicts...], "ventanas_positivas": ..., "aporte_maximo_ventana_pct": ..., "etiqueta_walkforward": ...} for cada configuración]}`.
+   Las configuraciones se escriben **en el mismo orden** en que se
+   procesaron (grilla, luego P1, luego P2) — nunca reordenadas por
+   ningún criterio de desempeño.

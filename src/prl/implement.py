@@ -79,6 +79,7 @@ MODULOS["portfolio_architecture_baseline"] = {"spec": _EXP008, "destino": ROOT /
 MODULOS["portfolio_architecture_portfolios"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "portfolios.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_portfolios.py"}
 MODULOS["portfolio_architecture_backtest"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "backtest.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_backtest.py"}
 MODULOS["portfolio_architecture_evaluation"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "evaluation.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_evaluation.py"}
+MODULOS["portfolio_architecture_exp008"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "exp008.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_exp008.py"}
 
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
