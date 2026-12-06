@@ -102,3 +102,97 @@ JSON. Tests en
   "razonable" sí lanza excepción en vez de devolver vacío, porque
   silenciosamente rebasar una curva vacía ocultaría un error de rango
   de fechas mal especificado, no una ausencia de datos esperada.
+
+## `prl.portfolio_architecture.baseline`
+
+Librería de métricas puras sobre una curva de equity ya construida
+(formato `["date", "equity"]` de `adapters.serie_a_dataframe`/
+`equity_desde_retornos`) — **no importa `adapters`** (esa composición,
+combinar candidatas → curva → métricas, vive en el orquestador
+`exp008.py`, el único módulo con permiso de importar a los demás 5).
+Cubre las métricas de retorno/riesgo/ajustadas-por-riesgo de la sección
+"Métricas obligatorias" de `PROPUESTA.md` que no dependen de agrupar por
+calendario (año/mes) ni de clasificar régimen de mercado — esas
+(mejor/peor año, tasa de aciertos mensual, desempeño por régimen) se
+dejan para una adenda posterior de este mismo archivo, antes de escribir
+`evaluation`, y se documentan ahí como pendientes, no se omiten en
+silencio. Tests en
+`tests/portfolio_architecture/test_portfolio_architecture_baseline.py`.
+
+Todas las funciones de esta sección, salvo donde se diga lo contrario,
+calculan primero `retornos = curva.set_index("date")["equity"].pct_change().dropna()`
+— **tienen prohibido importar o llamar a `adapters.retornos_diarios`**
+(sin imports entre módulos de bajo nivel): repiten esa única línea
+internamente, es intencional, no una duplicación a corregir.
+
+* `cagr(curva: pd.DataFrame) -> float`: `dias = (curva["date"].iloc[-1] - curva["date"].iloc[0]).days`,
+  `anios = dias / 365.25`. Si `anios <= 0` (curva de una sola fila o
+  fechas no estrictamente crecientes), devuelve `float("nan")` — no
+  `0.0` ni una excepción. Si no,
+  `(curva["equity"].iloc[-1] / curva["equity"].iloc[0]) ** (1 / anios) - 1`.
+  Resultado como fracción (`0.21` = 21%, no `21.0`) — distinto de
+  `resumen()` de `build_baseline.py`, que sí multiplica por 100; aquí
+  nunca se multiplica por 100, lo hace quien imprime/reporta.
+
+* `max_drawdown(curva: pd.DataFrame) -> float`: `peak =
+  curva["equity"].cummax()`, `dd = (peak - curva["equity"]) / peak`,
+  devuelve `dd.max()` como fracción positiva (`0.13` = 13% de caída,
+  nunca negativo). Si `curva` tiene una sola fila, devuelve `0.0` (no
+  hay caída posible con un solo punto — caso válido, no indefinido).
+
+* `volatilidad_anualizada(curva: pd.DataFrame) -> float`: retornos
+  diarios (ver regla de arriba); `retornos.std(ddof=1) *
+  np.sqrt(252)`. Si hay menos de 2 retornos, `float("nan")`.
+
+* `sharpe(curva: pd.DataFrame, rf_anual: float = 0.0) -> float`: `rf_diario
+  = rf_anual / 252` (simple, no compuesto — consistente con el resto del
+  proyecto, que tampoco compone la fricción por lado). `exceso =
+  retornos - rf_diario`. Si `retornos.std(ddof=1)` es `0` o hay menos de
+  2 retornos, devuelve `0.0` (sin volatilidad no hay Sharpe que calcular,
+  se declara neutral, no `inf` ni `NaN` — mismo criterio que
+  `build_baseline.py`). Si no,
+  `exceso.mean() / retornos.std(ddof=1) * np.sqrt(252)`.
+
+* `sortino(curva: pd.DataFrame, rf_anual: float = 0.0) -> float`:
+  `rf_diario = rf_anual / 252`, `exceso = retornos - rf_diario`.
+  Desviación a la baja: `downside = np.sqrt((exceso.clip(upper=0) ** 2).mean())`
+  (el promedio es sobre TODAS las observaciones, no solo las negativas —
+  así un periodo sin ninguna caída da `downside = 0`, no indefinido).
+  Si `downside == 0` o hay menos de 2 retornos, devuelve `0.0` (mismo
+  criterio que `sharpe`: sin riesgo a la baja no hay Sortino que
+  calcular). Si no, `exceso.mean() / downside * np.sqrt(252)`.
+
+* `calmar(curva: pd.DataFrame) -> float`: `cagr(curva) /
+  max_drawdown(curva)`. Si `max_drawdown(curva) == 0`, devuelve
+  `float("nan")` (indefinido de verdad — una curva sin ninguna caída no
+  tiene un Calmar finito que calcular, y forzar `0.0` o `inf` sería
+  inventar un número).
+
+* `var_historico(curva: pd.DataFrame, nivel: float = 0.95) -> float`:
+  retornos diarios (ver regla de arriba). `ValueError` si `nivel` no
+  está estrictamente entre `0` y `1`. VaR histórico = pérdida (positiva)
+  en el percentil `(1 - nivel)` de la distribución de retornos:
+  `-retornos.quantile(1 - nivel, interpolation="linear")` (el default de
+  pandas; se declara explícito para que el test sea reproducible aunque
+  cambie el default en otra versión). Si hay menos de 2 retornos,
+  `float("nan")`.
+
+* `cvar_historico(curva: pd.DataFrame, nivel: float = 0.95) -> float`:
+  mismas precondiciones que `var_historico` (mismo `ValueError`, mismo
+  caso `NaN` con <2 retornos). `umbral = retornos.quantile(1 - nivel,
+  interpolation="linear")`; `cola = retornos[retornos <= umbral]`;
+  devuelve `-cola.mean()` (positivo, igual convención que VaR). Si
+  `cola` queda vacía (no debería pasar con `nivel` válido y ≥2
+  retornos, pero se declara el caso): `float("nan")`.
+
+* `correlacion(retornos_a: pd.Series, retornos_b: pd.Series) -> float`:
+  ambas series ya en formato `retornos_diarios` (índice de fechas,
+  pueden traer `NaN` en la primera fila). Alinea por la intersección de
+  índices (`retornos_a.index.intersection(retornos_b.index)`), descarta
+  filas con `NaN` en cualquiera de las dos tras alinear (mismo patrón
+  que `adapters.combinar_portafolio`), y devuelve la correlación de
+  Pearson (`np.corrcoef` o `.corr()`, cualquiera es aceptable: deben
+  coincidir numéricamente). Si tras alinear y filtrar quedan menos de 2
+  pares, o si alguna de las dos series filtradas tiene desviación
+  estándar `0`, devuelve `float("nan")` (correlación indefinida, no
+  `0.0`).
