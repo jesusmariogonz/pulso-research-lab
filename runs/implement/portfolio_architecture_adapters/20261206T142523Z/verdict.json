@@ -1,0 +1,10 @@
+{
+  "modulo": "portfolio_architecture_adapters",
+  "destino": "src/prl/portfolio_architecture/adapters.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 14445,
+  "modelo": "deepseek-flash"
+}
