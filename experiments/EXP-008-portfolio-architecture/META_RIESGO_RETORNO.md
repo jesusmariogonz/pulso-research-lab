@@ -1,7 +1,8 @@
-# Meta de riesgo/retorno del portafolio — PROPUESTA para revisión del autor
+# Meta de riesgo/retorno del portafolio
 
-**Estado:** propuesta del 2026-12-08, **no es una decisión**. No cambia producción
-ni pesos. Nace de la pregunta del autor: ¿se puede consolidar una estrategia con
+**Estado:** propuesta del 2026-12-08 **con decisiones del autor registradas el
+mismo día (sección 8)**. No cambia producción ni pesos todavía: nada de lo
+decidido se activa hasta cumplir las compuertas de la sección 5. Nace de la pregunta del autor: ¿se puede consolidar una estrategia con
 al menos 5% mensual (≈60% anual)? La respuesta corta con la evidencia actual es no
 (ver sección 2); esta propuesta reemplaza la meta de retorno por una meta de
 riesgo/retorno que sí se puede verificar.
@@ -102,3 +103,37 @@ un resultado negativo de cualquier experimento.
    conservador?
 3. ¿Se permite alguna vez apalancamiento? (Recomendación: no, hasta cumplir las
    compuertas.)
+
+## 8. Decisiones del autor (2026-12-08) y qué implican
+
+1. **Meta adoptada: la ambiciosa** — retorno anual neto de 20%–25%, caída máxima
+   ≤ 12%, Sharpe ≥ 1.3, Calmar ≥ 1.5. Nota: es lo que la simulación mostró **sin
+   descuento** (la mejor combinación de la grilla dio 24%–26% con caída de 8%–9%);
+   la propuesta original la condicionaba a que el vivo la confirmara. Se adopta como
+   objetivo, pero **la meta base (12%–18%, caída ≤ 15%, Sharpe ≥ 1.0) queda como
+   piso de lectura**: si el vivo queda entre ambas, se informa así, no como fracaso.
+   Sigue sin ser una promesa de rendimiento.
+2. **Límites de drawdown aprobados:** revisión a **10%**, reducir riesgo a **15%**,
+   detener a **20%**.
+3. **Apalancamiento permitido, con tope bajo.** El autor no fijó la cifra; se
+   propone **tope de 1.5×** (a confirmar). Condiciones:
+   - **No se activa hoy.** Solo después de cumplir las compuertas de la sección 5
+     (6–12 meses de historia viva con la meta base cumplida).
+   - **Costo del préstamo incluido** en cualquier prueba antes de usarlo.
+   - **Freno automático:** el apalancamiento baja a 1.0× si el drawdown llega a
+     10% y no se vuelve a subir sin revisión humana.
+   - **Compatibilidad con la caída máxima:** el apalancamiento multiplica la caída
+     por el mismo factor. A 1.5×, una base con caída de 8% (grilla_006) llegaría a
+     ≈12% (en el límite de la meta), pero P0 (13%) llegaría a ≈20%, que **rompe**
+     los límites de 15% y 20%. Por eso el tope de 1.5× solo es compatible con
+     combinaciones de caída base ≤ 8%; con otras, el tope efectivo es menor.
+   - No se escribe código de apalancamiento ni se toca la cuenta de IBKR mientras
+     no se cumplan las compuertas y el autor lo autorice por escrito.
+
+## 9. Pendientes que se desprenden
+
+- Confirmar la cifra del tope (1.5× propuesto).
+- Medir en el vivo la caída por portafolio (hoy no existe una medición de
+  drawdown del conjunto de motores, solo por bucket).
+- Implementar los límites de 10%/15%/20% a nivel de portafolio (hoy existen por
+  bucket). Es trabajo de ingeniería aparte, no incluido aquí.
