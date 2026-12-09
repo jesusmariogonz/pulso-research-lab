@@ -1,0 +1,10 @@
+{
+  "modulo": "portfolio_optimizers_markowitz",
+  "destino": "src/prl/portfolio_optimizers/markowitz.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 14637,
+  "modelo": "deepseek-flash"
+}
