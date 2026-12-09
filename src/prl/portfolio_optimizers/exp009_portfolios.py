@@ -98,11 +98,14 @@ def _opt_monte_carlo(retornos: pd.DataFrame) -> dict[str, Any]:
 def _opt_cvar(retornos: pd.DataFrame) -> dict[str, Any]:
     activos = list(retornos.columns)
     mu = markowitz.retornos_esperados(retornos)
-    # Se usa el mínimo retorno esperado del universo como cota inferior.
-    # Cualquier cartera long-only con pesos que suman 1 lo satisface, de modo
-    # que la restricción nunca convierte la ventana en infactible. El
-    # optimizador sigue minimizando CVaR, no el retorno.
-    retorno_minimo = float(mu.min())
+    # PREREGISTRATION.md (STR-003): el retorno mínimo exigido es el que daría
+    # Equal Weight en esta misma ventana -- no el mínimo individual. Usar el
+    # mínimo individual vuelve la restricción casi siempre no vinculante y
+    # pierde la pregunta real del estudio ("¿se puede bajar el riesgo de cola
+    # sin sacrificar lo que ya daría un portafolio ingenuo diversificado?").
+    # mu.mean() == retorno anualizado de Equal Weight (promedio de los
+    # retornos anualizados de cada activo, por linealidad de la esperanza).
+    retorno_minimo = float(mu.mean())
     res = cvar.portafolio_min_cvar(
         retornos=retornos,
         retorno_minimo=retorno_minimo,
