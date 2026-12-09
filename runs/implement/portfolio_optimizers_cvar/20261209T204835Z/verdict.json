@@ -1,0 +1,10 @@
+{
+  "modulo": "portfolio_optimizers_cvar",
+  "destino": "src/prl/portfolio_optimizers/cvar.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 2,
+  "motivo": null,
+  "llamadas": 2,
+  "tokens_salida": 39500,
+  "modelo": "deepseek-flash"
+}
