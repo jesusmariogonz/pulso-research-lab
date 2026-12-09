@@ -148,6 +148,32 @@ de esto empieza sin confirmación:
    métricas (ver nota de implementación).
 3. **Datos fundamentales/sesgo de supervivencia**: autorizado investigar
    proveedores (costo, cobertura point-in-time) y presentarlos antes de
-   contratar nada. En curso — ver sección de proveedores más abajo.
+   contratar nada. Resultado de la investigación abajo.
 4. **Orden de implementación**: aprobado tal cual. En curso: paso 1
-   (consolidar `prl.stats`).
+   (consolidar `prl.stats`) y paso 2 (STR-007, ver
+   [`STR-007-stop-loss/PREREGISTRATION.md`](STR-007-stop-loss/PREREGISTRATION.md)).
+
+## Proveedores de datos investigados (STR-005 + sesgo de supervivencia)
+
+Ninguno de estos precios viene confirmado desde la página oficial
+vigente del proveedor (varios requieren cuenta/login o "contactar
+ventas") — esto es un mapa de candidatos para decidir cuál probar
+primero, no una cotización final.
+
+| Proveedor | Fundamentales point-in-time | Survivorship-free (delistadas) | Costo (sin confirmar oficialmente) | Notas |
+|---|---|---|---|---|
+| **EODHD** | Sí (producto separado) | **Sí, documentado oficialmente** | ~$20-60/mes por producto, ~$100/mes o ~$1,000/año el bundle (cifras de terceros) | Única marca con AMBAS piezas documentadas oficialmente — mejor punto de partida |
+| **Tiingo** | **Sí, explícito** ("As-Reported", ligado a fecha de filing) | No confirmado oficialmente | Plan bajo/gratuito + ~$50/mes sin confirmar | Fundamentales más claramente point-in-time de la lista |
+| **Norgate Data** | No (solo precios) | **Sí, confirmado** (bases "US Equities"/"US Equities Delisted") | Conflictivo entre fuentes ($35/mes a ~$780/año) | Estándar de facto de la comunidad quant para esto específicamente |
+| Sharadar (Nasdaq Data Link) | SF1 cubre fundamentales | SEP es survivorship-free | No encontrado (requiere contacto) | — |
+| Polygon.io (Massive.com) | Sí desde tier Advanced | Documentado | ~$199/mes (el más caro) | — |
+| SimFin+ | Sí | No confirmado | Por créditos, no confirmado | — |
+
+**Recomendación de la investigación**: empezar por **EODHD** (prueba
+modular, producto por producto, antes de comprometerse al bundle). Si
+sus fundamentales no resultan verdaderamente point-in-time al
+probarlos, la alternativa es **Norgate (precios/delistadas) + Tiingo
+(fundamentales as-reported)** — dos proveedores en vez de uno, pero
+cada pieza más sólida. Ninguna compra se hace sin que el usuario la
+apruebe explícitamente, con el precio ya verificado directamente en la
+fuente oficial.
