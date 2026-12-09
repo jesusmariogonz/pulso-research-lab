@@ -81,6 +81,13 @@ MODULOS["portfolio_architecture_backtest"] = {"spec": _EXP008, "destino": ROOT /
 MODULOS["portfolio_architecture_evaluation"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "evaluation.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_evaluation.py"}
 MODULOS["portfolio_architecture_exp008"] = {"spec": _EXP008, "destino": ROOT / "src" / "prl" / "portfolio_architecture" / "exp008.py", "test": ROOT / "tests" / "portfolio_architecture" / "test_portfolio_architecture_exp008.py"}
 
+_EXP009_PORT = ROOT / "experiments" / "EXP-009-institutional-strategies-lab" / "STR-001-002-003-portfolio-optimizers" / "IMPLEMENTATION_SPEC.md"
+MODULOS["portfolio_optimizers_markowitz"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "markowitz.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_markowitz.py"}
+MODULOS["portfolio_optimizers_monte_carlo"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "monte_carlo.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_monte_carlo.py"}
+MODULOS["portfolio_optimizers_cvar"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "cvar.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_cvar.py"}
+MODULOS["portfolio_optimizers_backtest"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "backtest.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_backtest.py"}
+MODULOS["portfolio_optimizers_exp009"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "exp009_portfolios.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_exp009.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "
