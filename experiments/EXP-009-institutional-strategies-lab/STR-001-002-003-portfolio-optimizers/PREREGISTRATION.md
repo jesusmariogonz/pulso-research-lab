@@ -97,7 +97,7 @@ optimizadores y contra Equal Weight).
 
 ### STR-002 — Monte Carlo (estilo Fintual, escenarios sintéticos)
 
-Reusa `prl.growth_max.evaluation.bootstrap_bloques` (bootstrap de
+Reusa `prl.growth_max.evaluation.bootstrap_bloques_retornos` (bootstrap de
 bloques móviles — YA genera "diferentes regímenes de mercado" al
 muestrear bloques de distintos períodos históricos reales, sin
 necesidad de inventar una simulación paramétrica nueva) para generar

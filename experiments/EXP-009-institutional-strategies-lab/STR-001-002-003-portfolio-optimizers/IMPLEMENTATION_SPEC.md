@@ -10,7 +10,7 @@ métricas OOS), `prl.portfolio_architecture.baseline` (cagr, sharpe,
 sortino, calmar, max_drawdown, cvar_historico, volatilidad_anualizada
 — para métricas sobre la curva de equity completa de cada
 optimizador), `prl.stats.deflated_sharpe_ratio` (DSR), `prl.growth_max.
-evaluation.bootstrap_bloques` (bootstrap de bloques para Monte Carlo).
+evaluation.bootstrap_bloques_retornos` (bootstrap de bloques para Monte Carlo).
 
 ## Módulo 1 — `markowitz.py`
 
@@ -61,9 +61,9 @@ def generar_escenarios(
     retornos: pd.DataFrame, n_escenarios: int = 1000, horizonte_dias: int = 126,
     tamano_bloque: int = 20, seed: int = 0,
 ) -> np.ndarray:
-    """Llama a `prl.growth_max.evaluation.bootstrap_bloques(retornos,
+    """Llama a `prl.growth_max.evaluation.bootstrap_bloques_retornos(retornos,
     tamano_bloque, n_escenarios, seed)` y recorta cada réplica a los
-    primeros `horizonte_dias` días (bootstrap_bloques ya genera
+    primeros `horizonte_dias` días (bootstrap_bloques_retornos ya genera
     réplicas de la misma longitud que `retornos`; si `horizonte_dias`
     es menor, recorta; si es mayor, lanza ValueError en vez de
     extrapolar). Devuelve el array tal cual (n_escenarios,
@@ -214,7 +214,7 @@ def run(data_dir: Path, run_dir: Path) -> dict:
 - No reimplementes `cagr`/`sharpe`/`sortino`/`calmar`/`max_drawdown`/
   `cvar_historico` de curva completa — ya existen en
   `prl.portfolio_architecture.baseline`, impórtalos.
-- No reimplementes `bootstrap_bloques` — ya existe en
+- No reimplementes `bootstrap_bloques_retornos` — ya existe en
   `prl.growth_max.evaluation`, impórtalo (nota: esa versión consume el
   RNG en un loop por réplica, no vectorizado — si el volumen de
   escenarios resulta lento en la práctica, es una limitación de
