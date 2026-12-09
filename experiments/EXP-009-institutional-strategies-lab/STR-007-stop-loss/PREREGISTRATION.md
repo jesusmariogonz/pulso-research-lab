@@ -118,6 +118,39 @@ no en la mesa con el mecanismo actual, no como una prueba estadística
 adicional (esos dos motores no son un experimento controlado, son
 producción con un solo camino de precios ya vivido).
 
+## Corrección de diseño #2, encontrada en implementación (antes de correr nada)
+
+Al leer `research/2026-11-filtros-sizing-adr0033/harness.py` para
+generalizarlo se encontró algo que afecta directamente cómo deben
+implementarse las variantes 2, 3 y 5: `simulate_bucket` cierra una
+posición si `stop_hit` (su propio recálculo de `stop_price` con
+ratchet) **O** `exit_signal` (`row["signal"]==-1`) — una condición OR.
+Para `trend_following` y `momentum_breakout`, la columna `signal` que
+trae cada fila **ya es** `signal=-1` exactamente cuando
+`close < stop_price.shift(1)` (la fórmula de stop ORIGINAL,
+trailing). Es decir, `exit_signal` no es independiente del stop para
+estas 2 estrategias — es el mismo mecanismo duplicado en dos columnas.
+
+Esto importa porque si una variante nueva (ej. "stop fijo en la
+entrada") solo cambia cómo se recalcula `pos["stop_price"]` pero sigue
+honrando `row["signal"]==-1` tal cual viene en los datos, la posición
+seguiría cerrándose por la fórmula de stop ORIGINAL (trailing) a
+través de la columna `signal`, sin que el código lo haga explícito —
+contaminando el experimento con el mecanismo que se quiere aislar.
+
+**Corrección**: para `trend_following` y `momentum_breakout`, en las
+variantes 2 (fijo), 3 (ATR sin ratchet), 4 (trailing, control) y 5
+(Chandelier), la salida **ignora por completo** la columna
+`signal==-1` original — depende solo del cálculo propio de `stop_hit`
+de cada variante. En la variante 4 esto da el mismo resultado que
+honrar `signal==-1` (porque replica la misma fórmula), pero se hace
+explícito en el código en vez de depender de la coincidencia. Solo en
+la variante 1 ("sin stop de precio") la salida es distinta: la
+reversión de `entry_condition` (de verdadera a falsa), no
+`signal==-1`. Para `time_series_momentum`, `signal==-1` SÍ es
+independiente del stop (viene de `return_252d<=0`) — ahí se honra
+siempre esa señal, además de la que corresponda a la variante de stop.
+
 ## Qué NO decide este estudio
 
 No cambia el stop de producción automáticamente aunque una variante
