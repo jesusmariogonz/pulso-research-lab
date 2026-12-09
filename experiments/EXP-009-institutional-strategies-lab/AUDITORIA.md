@@ -149,9 +149,33 @@ de esto empieza sin confirmación:
 3. **Datos fundamentales/sesgo de supervivencia**: autorizado investigar
    proveedores (costo, cobertura point-in-time) y presentarlos antes de
    contratar nada. Resultado de la investigación abajo.
-4. **Orden de implementación**: aprobado tal cual. En curso: paso 1
-   (consolidar `prl.stats`) y paso 2 (STR-007, ver
-   [`STR-007-stop-loss/PREREGISTRATION.md`](STR-007-stop-loss/PREREGISTRATION.md)).
+4. **Orden de implementación**: aprobado tal cual.
+
+## Corrección al paso 1 (consolidar `prl.stats`): no es un refactor seguro
+
+Al intentar moverlo, se encontró que lo que parecía duplicación
+literal entre `reverse_winners/evaluation.py`,
+`short_pressure/evaluation.py`, `growth_max/evaluation.py` y
+`portfolio_architecture/baseline.py` en realidad tiene diferencias de
+fórmula reales, no solo de estilo: `deflated_sharpe_ratio` maneja
+casos borde (`n<2`, `sd==0`) distinto en cada módulo;
+`bootstrap_bloques` consume el RNG en orden distinto entre
+`reverse_winners` (loop) y `short_pressure` (vectorizado) — misma
+semilla, **números distintos**; `comparacion_bootstrap` ni siquiera
+calcula lo mismo en los 3 módulos (medias vs. diferencias vs. CAGR).
+Fusionarlas habría exigido arbitrar cuál fórmula es "la correcta" y
+eso podría cambiar cifras ya publicadas en `RESULTADOS.md` de
+EXP-002/004/005/008 — exactamente lo que la regla de "no modificar
+experimentos existentes sin autorización" prohíbe. **Se decidió no
+tocar los 4 módulos existentes.**
+
+En su lugar: `prl.stats` se escribe **desde cero, hacia adelante, solo
+para EXP-009** (no es un refactor de lo viejo, es el estándar nuevo
+para lo que sigue) — usando las versiones más defensivas ya existentes
+como referencia (ej. las de `short_pressure`, que sí guardan contra
+`NaN`/`n<2`/`sd==0`) pero como código nuevo con sus propios tests,
+sin cambiar ni una línea de los 4 módulos existentes ni sus resultados
+publicados.
 
 ## Proveedores de datos investigados (STR-005 + sesgo de supervivencia)
 
