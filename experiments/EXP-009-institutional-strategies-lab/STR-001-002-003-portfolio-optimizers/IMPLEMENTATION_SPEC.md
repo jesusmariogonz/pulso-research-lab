@@ -187,26 +187,74 @@ def ventanas_walkforward(
     sentido)."""
 
 def run(data_dir: Path, run_dir: Path) -> dict:
-    """Orquesta todo: carga precios, genera ventanas, y para cada
-    ventana corre los 3 optimizadores (Markowitz, Monte Carlo, CVaR)
-    más Equal Weight y Growth60 (60% equal-weight {SPY,EFA,EEM} + 40%
-    equal-weight {TLT,IEF,LQD}) vía `backtest.rebalanceo_mensual` sobre
-    el tramo train_start..test_end (igual que el patrón de EXP-008:
-    simular desde train para llegar a test con posiciones orgánicas),
-    luego usa `portfolio_architecture.backtest.dividir_train_oos` +
-    `metricas_ventana` sobre el tramo test_start..test_end de los
-    retornos diarios de cada curva. Calcula Calmar OOS por ventana como
-    `(retorno_pct anualizado a 12 meses desde el retorno de 6 meses de
-    la ventana) / max_dd_pct` (si max_dd_pct es 0, Calmar es None, no
-    infinito). Promedia Calmar/Sharpe a través de las ventanas por
-    optimizador. DSR con `prl.stats.deflated_sharpe_ratio` sobre los
-    retornos diarios OOS concatenados de las 5-20 ventanas,
-    `n_trials=3` (solo los 3 optimizadores nuevos cuentan como
-    intentos). Escribe `run_dir/resultados.json` con, por optimizador:
-    pesos del último rebalanceo (para inspección), métricas por
-    ventana, métricas promedio, DSR, y si cumple el criterio de éxito
-    pre-registrado (3 condiciones de PREREGISTRATION.md). Determinista:
-    misma entrada, mismo resultado (semillas fijas en Monte Carlo)."""
+    """Orquesta todo: carga precios (rango amplio; el rango común real
+    lo determina el inner-join de `cargar_precios`), genera ventanas, y
+    para cada ventana corre los 3 optimizadores (Markowitz, Monte
+    Carlo, CVaR) más Equal Weight y Growth60 (60% equal-weight
+    {SPY,EFA,EEM} + 40% equal-weight {TLT,IEF,LQD}) vía
+    `backtest.rebalanceo_mensual`.
+
+    CORRECCIÓN DE DISEÑO (encontrada al implementar la referencia, antes
+    de correr nada): `rebalanceo_mensual` exige `ventana_meses` de
+    historia ANTES de su propio `fecha_inicio` para poder resolver el
+    primer rebalanceo — llamarla con `fecha_inicio=train_start` (como
+    decía una versión anterior de este contrato) SIEMPRE falla, porque
+    `train_start` es, por construcción, el borde inicial de los datos
+    disponibles para la ventana 1 (y solo `paso_meses` de historia
+    previa para las ventanas siguientes, nunca `ventana_meses`
+    completos). La llamada correcta es
+    `rebalanceo_mensual(precios, optimizador_fn, fecha_inicio=test_start,
+    fecha_fin=test_end, ventana_meses=36, ...)`: así la función mira
+    hacia atrás exactamente `[train_start, test_start)` para el primer
+    rebalanceo de cada ventana, sin necesitar "sembrar" posiciones
+    antes de test_start. La curva devuelta ya cubre únicamente
+    `test_start..test_end` — sus retornos diarios SON directamente la
+    serie OOS; no hace falta `dividir_train_oos` encima.
+
+    Calcula Calmar OOS por ventana como `(retorno_pct anualizado a 12
+    meses desde el retorno observado de la ventana) / max_dd_pct` (si
+    max_dd_pct es 0, Calmar es None, no infinito). Promedia
+    Calmar/Sharpe a través de las ventanas por candidato. DSR con
+    `prl.stats.deflated_sharpe_ratio` sobre los retornos diarios OOS
+    concatenados de todas las ventanas (reusa la MISMA serie ya
+    calculada para las métricas por ventana — no vuelvas a correr
+    `rebalanceo_mensual` una segunda vez solo para el DSR, es
+    exactamente el mismo resultado y duplicarlo es puro desperdicio de
+    cómputo), `n_trials=3` (solo los 3 optimizadores nuevos cuentan
+    como intentos; Equal Weight/Growth60 no llevan DSR ni
+    `cumple_criterio_exito`, son benchmarks fijos). Escribe
+    `run_dir/resultados.json` con la forma exacta:
+    `{"n_trials": 3, "ventanas": [{"window","train_start","test_start",
+    "test_end"}, ...], "candidatos": {"markowitz": {...}, "monte_carlo":
+    {...}, "cvar": {...}, "equal_weight": {...}, "growth60": {...}}}`,
+    donde cada candidato trae `pesos_ultimo_rebalanceo` (dict activo→peso,
+    recalculado sobre la ventana de retornos `[test_end_global - 36m,
+    test_end_global)` de la ÚLTIMA ventana walk-forward — no es un
+    valor que `rebalanceo_mensual` expone, se recalcula llamando de
+    nuevo al mismo `optimizador_fn` con esa ventana exacta), 
+    `metricas_ventanas` (lista de `{"window","cagr","max_dd_pct",
+    "sharpe","calmar","n_observaciones"}`) y `metricas_promedio`
+    (`{"cagr","max_dd_pct","sharpe","calmar"}`, promedio simple
+    ignorando `None`); los 3 optimizadores además traen `"dsr"` (float
+    o None) y `"cumple_criterio_exito"` (bool: Calmar promedio mayor
+    que el de `equal_weight`, ≥65% de ventanas con Sharpe>0, y DSR>0.80
+    — las 3 condiciones de PREREGISTRATION.md a la vez).
+
+    `UNIVERSO` (los 65 tickers) y `MC_N_ESCENARIOS` (1000, usado dentro
+    de la llamada a Monte Carlo) deben ser constantes de MÓDULO
+    (atributos de nivel de módulo, no valores cerrados dentro de una
+    función) para que un test pueda sobrescribirlas con
+    `monkeypatch.setattr` — es la única forma de probar `run()` de
+    principio a fin sin exigir los 65 tickers reales ni 1000 escenarios
+    Monte Carlo por rebalanceo en cada corrida de pytest. `PESO_MAXIMO`
+    (0.15) también debe ser constante de módulo por la misma razón
+    (nota: con un universo de prueba más chico que 1/0.15≈6.67 activos,
+    0.15 es infactible — cualquier test que reduzca el universo necesita
+    al menos 7 activos, o monkeypatchear también `PESO_MAXIMO`).
+
+    Determinista: misma entrada, mismo resultado exacto (semilla fija
+    en la generación de escenarios Monte Carlo, mismo valor cada vez
+    que se llama `run()` con los mismos datos de entrada)."""
 ```
 
 ## Qué NO implementar aquí
