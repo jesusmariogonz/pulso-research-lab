@@ -25,7 +25,7 @@ ni código ya existente, siguiendo la regla explícita del usuario.
 | **STR-006** Trend Following (SMA, rupturas) | Sustancial: EXP-002 (`trend_signal`, `breakout_signal` Donchian), EXP-005 (`distancia_sma`, `cruce_sma`), EXP-003 (buckets `mediano_plazo`/`riesgo_alto` de producción) | Funciones ya existen y testeadas | **Validado en producción** (EXP-003, 7 capas): DSR≈0 y placebo en la mediana en ambos buckets; **`riesgo_alto` REJECTED explícitamente por sesgo de supervivencia confirmado** (26.21% con universo curado a mano vs. 11.57% con muestra neutral S&P 500 — ver `research/exp-003-validacion-motor-produccion/SINTESIS-FINAL.md`) | Nada que repetir con el mismo diseño — cualquier variante nueva de Trend Following debe partir reconociendo este resultado negativo, no ignorarlo | **ALREADY RESEARCHED Y VALIDADO (negativamente) — no repetir sin resolver primero el sesgo de supervivencia del universo** |
 | **STR-007** Volatility-adjusted stop loss | Parcial: ATR ya se calcula en `reverse_winners/features.py:atr()` y se usa operativamente en TODAS las estrategias de producción (`atr_stop_multiple`) y en el piloto Mean Reversion (ADR 0044). **Pero nunca se aisló el efecto del stop solo**: ADR 0007 combinó trailing stop + inversión de cash ocioso en un único cambio medido junto (+0.23%→+17.75%); no hay comparación limpia stop-vs-sin-stop ni Chandelier Exit en ningún lado | ATR existe; no existe módulo comparativo | Ninguno aislado | Diseñar y correr la comparación A/B limpia (fijo / ATR / trailing / Chandelier / sin stop) que el programa pide — es la pieza más barata y mejor acotada de las 9 | **PARTIALLY RESEARCHED — buen primer candidato: código base ya existe, sin bloqueo de datos** |
 | **STR-008** Combined/multi-factor ranking | Precedente de diseño (no de código): EXP-002 ya construyó un `composite_score()` ponderado combinando momentum+trend+breakout+reversión+overlay macro (**REJECTED** en su conjunto) | Patrón reusable, código no (fue para ETFs/macro, no acciones individuales + fundamentales) | Corrido en EXP-002 (rechazado) | Es un experimento nuevo por diseño — pero dado que STR-004 y STR-006 individuales YA mostraron evidencia débil (DSR ambiguo / DSR≈0), combinar factores débiles sin resolver eso primero arriesga sobreoptimización pura | **NOT STARTED — dejar al final, después de validar los factores individuales** |
-| **STR-009** "EXP-005 Modelo B" | **El término "Modelo B" no existe en ningún repo** — grep exhaustivo (`-i "modelo b\|modelo_b\|model b"`) sobre pulso-research-lab, algo_trading_platform y jesus-site no encontró ninguna coincidencia real. Lo que sí existe es EXP-005 Reverse Winners completo: `PREREGISTRATION.md`, `RESULTADOS.md` (**INCONCLUSIVE**, DSR 0.534 vs. umbral 0.95), `FORWARD_VALIDATION*.md`, paper portfolio en vivo ya sincronizado a jesus-site (`lib/exp005-snapshot.json`, página `/pulso-mercado/trading` sección EXP-005) | Completa | Completa (incluye forward validation en curso) | Nada — es candidato de referencia, no de rehacer. **Pendiente real: confirmar con el usuario qué quiso decir con "Modelo B"** antes de asumir que es EXP-005 completo | **ALREADY RESEARCHED / ALREADY IMPLEMENTED bajo el nombre EXP-005 — nombre "Modelo B" sin resolver** |
+| **STR-009** Comparación contra motores existentes | **Resuelto con el usuario (2026-12-09): "Modelo B" no es una entidad del repo — se refiere a comparar cada estrategia nueva de EXP-009 contra el motor IBKR en vivo, el motor Paper simulado y los benchmarks pasivos.** Los tres ya producen snapshots públicos en jesus-site (`lib/trading-snapshot-vivo.json`, `lib/paper-trading-snapshot.json`, benchmarks de `lib/trading/public-snapshot.js`) | N/A — es un requisito de comparación, no una estrategia a implementar | N/A | Incorporar IBKR-en-vivo y Paper-simulado como columnas de comparación adicionales en cada backtest/forward-test de EXP-009, junto a S&P 500/Nasdaq 100/benchmark apropiado (sección 8 del programa) | **Resuelto — no es una estrategia nueva, es un requisito de reporte transversal** |
 
 ## Infraestructura reutilizable (no reconstruir)
 
@@ -138,16 +138,16 @@ de esto empieza sin confirmación:
    Risk Analysis, Forward Testing, Experiment Log) en paralelo, una vez
    que haya al menos 2-3 estrategias con resultados reales que mostrar.
 
-## Decisiones que requieren al usuario antes de empezar
+## Decisiones resueltas con el usuario (2026-12-09)
 
-1. ¿Qué quiso decir con "EXP-005 Modelo B"? No existe ese término en
-   ningún repo.
-2. ¿Confirma usar **EXP-009** como identificador (006/007/008 ya están
-   tomados)?
-3. ¿Autoriza el costo recurrente de un proveedor de datos fundamentales
-   point-in-time para STR-005 (y, de preferencia, el mismo para
-   resolver el sesgo de supervivencia)? Si no, STR-005 queda bloqueado
-   indefinidamente y STR-004/006/008 siguen corriendo sobre un universo
-   con sesgo conocido.
-4. ¿Aprueba el orden de implementación propuesto arriba, o prioriza
-   distinto?
+1. **ID**: confirmado **EXP-009**.
+2. **"Modelo B"**: no es EXP-005 ni ninguna entidad del repo — es un
+   requisito de reporte: comparar cada estrategia nueva contra el
+   motor IBKR en vivo, el motor Paper simulado y los benchmarks
+   pasivos. Incorporado arriba en STR-009 y en la sección 8 de
+   métricas (ver nota de implementación).
+3. **Datos fundamentales/sesgo de supervivencia**: autorizado investigar
+   proveedores (costo, cobertura point-in-time) y presentarlos antes de
+   contratar nada. En curso — ver sección de proveedores más abajo.
+4. **Orden de implementación**: aprobado tal cual. En curso: paso 1
+   (consolidar `prl.stats`).
