@@ -1,0 +1,10 @@
+{
+  "modulo": "portfolio_optimizers_exp009",
+  "destino": "src/prl/portfolio_optimizers/exp009_portfolios.py",
+  "estado": "FALLIDO",
+  "iteraciones": 1,
+  "motivo": "ChunkedEncodingError: Response ended prematurely",
+  "llamadas": 0,
+  "tokens_salida": 0,
+  "modelo": "deepseek-flash"
+}
