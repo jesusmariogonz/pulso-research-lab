@@ -1,0 +1,153 @@
+# EXP-009 — Institutional Investment Strategies Research & Validation Engine
+
+## Auditoría previa (obligatoria antes de investigar o programar)
+
+El usuario pidió este programa bajo el nombre "EXP-006", pero ese ID ya
+está tomado por [Strategy DNA](../EXP-006-strategy-dna/PROPUESTA.md)
+(cerrado 2026-12-03). Los siguientes (007, 008) también existen. **El
+siguiente ID libre es EXP-009** — este documento y todo lo que siga usa
+ese identificador hasta que el usuario confirme o pida otro.
+
+Antes de investigar o programar nada nuevo, se auditaron a fondo los
+tres repositorios del proyecto (`pulso-research-lab`,
+`algo_trading_platform`, `jesus-site`) para no duplicar investigación
+ni código ya existente, siguiendo la regla explícita del usuario.
+
+## Matriz de auditoría (consolidada, los dos repos de código)
+
+| Estrategia | Investigación existente | Implementación | Backtesting/Validación | Pendiente real | Estado |
+|---|---|---|---|---|---|
+| **STR-001** Markowitz (media-varianza) | Ninguna. Sin precedente en ningún repo | Ninguna — `allocation.py` es un split fijo 13/10/7, sin covarianza ni optimización | Ninguno | Todo: retornos, covarianza, frontera eficiente, restricciones, rebalanceo | **NOT STARTED** |
+| **STR-002** Monte Carlo portfolio (Fintual) | Parcial — EXP-002 (growth_max) ya pre-registró y corrió Monte Carlo de mercados sintéticos vía block bootstrap (`evaluation.py: bootstrap_bloques`, `comparacion_bootstrap`, `probabilidad_perdida`) | Existe para escenarios de UNA estrategia/portafolio fijo, no para optimizar pesos entre activos. `algo_trading_platform/src/backtesting/monte_carlo.py` es Monte Carlo de *secuencia de trades* (remuestreo), otro propósito distinto | Corrido en EXP-002 (**REJECTED** — no superó 60/40) | Generación de escenarios por activo con covarianza, optimización de pesos sobre esos escenarios, pruebas de estabilidad | **PARTIALLY RESEARCHED** |
+| **STR-003** CVaR optimization | Ninguna como optimizador | La MÉTRICA ya existe en 2 lugares: `prl.portfolio_architecture.baseline.cvar_historico` (EXP-008) y de forma distinta en `algo_trading_platform/stress_test.py` (peor ventana real, no CVaR paramétrico) | Ninguno que optimice por CVaR | El optimizador completo (minimizar CVaR sujeto a restricciones) — la métrica se reusa, no se reconstruye | **PARTIALLY RESEARCHED** |
+| **STR-004** Momentum (3/6/12m, ranking) | Sustancial y repetida: EXP-002 (`ts_momentum_signal`), EXP-005 (`momentum()`, `fuerza_relativa()` como *baseline obligatorio*), EXP-003 (bucket `largo_plazo` de producción = time-series momentum + filtro cross-sectional, ADR 0034) | Funciones reutilizables ya testeadas en 3 lugares | **Validado en producción** (EXP-003, 7 capas): DSR ambiguo, **placebo REJECTED** en la configuración corregida | Nada que repetir; a lo sumo un ranking multi-horizonte dedicado con filtros de liquidez explícitos (STR-004 tal cual no existe aislado, pero su evidencia ya es débil) | **ALREADY RESEARCHED — no repetir sin razón nueva** |
+| **STR-005** Quality & Value (fundamentales) | Ninguna | **Ninguna — bloqueo real de datos.** Ningún repo tiene balance sheet, income statement ni ratios (P/E, P/B, ROE, ROIC, EV/EBITDA) en ningún catálogo. Solo hay precios OHLCV y macro FRED | Ninguno | Todo, y antes: decidir y contratar un proveedor de datos fundamentales point-in-time | **NOT STARTED — bloqueado por infraestructura de datos (costo real)** |
+| **STR-006** Trend Following (SMA, rupturas) | Sustancial: EXP-002 (`trend_signal`, `breakout_signal` Donchian), EXP-005 (`distancia_sma`, `cruce_sma`), EXP-003 (buckets `mediano_plazo`/`riesgo_alto` de producción) | Funciones ya existen y testeadas | **Validado en producción** (EXP-003, 7 capas): DSR≈0 y placebo en la mediana en ambos buckets; **`riesgo_alto` REJECTED explícitamente por sesgo de supervivencia confirmado** (26.21% con universo curado a mano vs. 11.57% con muestra neutral S&P 500 — ver `research/exp-003-validacion-motor-produccion/SINTESIS-FINAL.md`) | Nada que repetir con el mismo diseño — cualquier variante nueva de Trend Following debe partir reconociendo este resultado negativo, no ignorarlo | **ALREADY RESEARCHED Y VALIDADO (negativamente) — no repetir sin resolver primero el sesgo de supervivencia del universo** |
+| **STR-007** Volatility-adjusted stop loss | Parcial: ATR ya se calcula en `reverse_winners/features.py:atr()` y se usa operativamente en TODAS las estrategias de producción (`atr_stop_multiple`) y en el piloto Mean Reversion (ADR 0044). **Pero nunca se aisló el efecto del stop solo**: ADR 0007 combinó trailing stop + inversión de cash ocioso en un único cambio medido junto (+0.23%→+17.75%); no hay comparación limpia stop-vs-sin-stop ni Chandelier Exit en ningún lado | ATR existe; no existe módulo comparativo | Ninguno aislado | Diseñar y correr la comparación A/B limpia (fijo / ATR / trailing / Chandelier / sin stop) que el programa pide — es la pieza más barata y mejor acotada de las 9 | **PARTIALLY RESEARCHED — buen primer candidato: código base ya existe, sin bloqueo de datos** |
+| **STR-008** Combined/multi-factor ranking | Precedente de diseño (no de código): EXP-002 ya construyó un `composite_score()` ponderado combinando momentum+trend+breakout+reversión+overlay macro (**REJECTED** en su conjunto) | Patrón reusable, código no (fue para ETFs/macro, no acciones individuales + fundamentales) | Corrido en EXP-002 (rechazado) | Es un experimento nuevo por diseño — pero dado que STR-004 y STR-006 individuales YA mostraron evidencia débil (DSR ambiguo / DSR≈0), combinar factores débiles sin resolver eso primero arriesga sobreoptimización pura | **NOT STARTED — dejar al final, después de validar los factores individuales** |
+| **STR-009** "EXP-005 Modelo B" | **El término "Modelo B" no existe en ningún repo** — grep exhaustivo (`-i "modelo b\|modelo_b\|model b"`) sobre pulso-research-lab, algo_trading_platform y jesus-site no encontró ninguna coincidencia real. Lo que sí existe es EXP-005 Reverse Winners completo: `PREREGISTRATION.md`, `RESULTADOS.md` (**INCONCLUSIVE**, DSR 0.534 vs. umbral 0.95), `FORWARD_VALIDATION*.md`, paper portfolio en vivo ya sincronizado a jesus-site (`lib/exp005-snapshot.json`, página `/pulso-mercado/trading` sección EXP-005) | Completa | Completa (incluye forward validation en curso) | Nada — es candidato de referencia, no de rehacer. **Pendiente real: confirmar con el usuario qué quiso decir con "Modelo B"** antes de asumir que es EXP-005 completo | **ALREADY RESEARCHED / ALREADY IMPLEMENTED bajo el nombre EXP-005 — nombre "Modelo B" sin resolver** |
+
+## Infraestructura reutilizable (no reconstruir)
+
+- **Validación estadística**: `deflated_sharpe_ratio`, bootstrap por
+  bloques, placebo aleatorio/circular, leave-one-out/leave-one-group-out
+  y PBO ya existen — **casi idénticos, duplicados en 4 módulos**
+  (`prl.reverse_winners.evaluation`, `prl.short_pressure.evaluation`,
+  `prl.growth_max.evaluation`, y las métricas descriptivas en
+  `prl.portfolio_architecture.baseline`). Antes de escribir una quinta
+  copia para EXP-009, **consolidar en un módulo común** (`prl.stats` o
+  similar) — es trabajo de refactor, no de investigación nueva, y
+  reduce el riesgo de que las 5 copias diverjan con el tiempo.
+- **Walk-forward de 7 capas** (look-ahead, slippage/comisión,
+  survivorship, DSR+PBO, leave-one-group-out, perturbación de
+  parámetros, ejecución realista): ya construido y corrido en
+  `algo_trading_platform/research/exp-003-validacion-motor-produccion/`
+  — es la metodología más rigurosa que ya existe en el proyecto y
+  debería generalizarse a un harness reutilizable, no reescribirse.
+- **Monte Carlo de secuencia de trades** (robustez de un backtest ya
+  corrido, no optimización de portafolio):
+  `algo_trading_platform/src/backtesting/monte_carlo.py`, reusable para
+  la sección 9 (forward validation) de cualquier estrategia nueva.
+- **Métricas descriptivas** (CAGR, Sharpe, Sortino, Calmar, VaR, CVaR,
+  volatilidad anualizada, correlación): ya implementadas y testeadas en
+  `prl.portfolio_architecture.baseline` (EXP-008) — cubren directamente
+  la mayoría de lo que pide la sección 8 del programa.
+- **Dashboard**: `EquityChart`/`StatCard`/`DonutAsignacion`
+  (`components/TradingPublicoExplorer.js`), curva underwater/drawdown
+  ya construida (`components/research/Curvas.js:88`), y el patrón
+  standalone de reporte por experimento (`ExpCortosReporte.js`,
+  `PilotoMeanReversionReporte.js`) — todos reusables tal cual.
+
+## Qué falta construir de cero (confirmado, no hay nada parecido)
+
+- **Optimizadores** de Markowitz, CVaR y Monte Carlo multi-activo
+  (STR-001/002/003) — las métricas existen, los optimizadores no.
+- **Datos fundamentales point-in-time** (bloquea STR-005 por completo).
+- **Universo libre de sesgo de supervivencia** (constituyentes
+  históricos, incluyendo empresas delistadas/adquiridas) — confirmado
+  como NO resuelto en ninguno de los dos repos; el propio
+  `equity_universe.py` lo declara explícitamente, y EXP-003 ya
+  encontró un caso material (`riesgo_alto` REJECTED por esto). Esto
+  afecta a CUALQUIER estrategia nueva sobre acciones individuales
+  (STR-004/005/006/008), no solo a las nuevas.
+- **Panel de Risk Analysis** (CVaR, concentración, correlación, stress
+  testing como bloque visual) y **Experiment Log tabular**
+  (fecha/estrategia/versión/parámetros/hipótesis/resultado/decisión) —
+  cero precedente en jesus-site, hay que diseñarlos desde cero.
+- **Histograma de distribución de retornos** y **comparación
+  simultánea contra múltiples benchmarks** en un mismo gráfico — no
+  existen en ningún componente actual.
+
+## Riesgos técnicos
+
+1. **Sesgo de supervivencia no resuelto** es el riesgo más serio y ya
+   se materializó una vez (EXP-003, `riesgo_alto`). Cualquier resultado
+   positivo nuevo en STR-004/005/006/008 sobre el universo actual
+   (constituyentes de HOY) es sospechoso hasta que se corrija con datos
+   point-in-time.
+2. **Infraestructura estadística duplicada 4 veces** — si se agrega una
+   quinta copia para EXP-009 en vez de consolidar, el riesgo de que
+   diverjan (y de que un bug se corrija en una copia y no en las otras)
+   crece.
+3. **STR-008 combina factores ya débiles** (STR-004 DSR ambiguo, STR-006
+   DSR≈0): el propio programa exige que "cada factor debe demostrar
+   valor incremental fuera de muestra" — es la regla correcta, pero
+   ejecutarla con rigor real (y no terminar combinando ruido) es el
+   mayor riesgo de sobreoptimización del programa completo. Por eso se
+   recomienda dejarlo al final.
+4. **"Modelo B" sin definición** — proceder asumiendo que es EXP-005
+   completo podría no ser lo que el usuario pidió.
+
+## Costos potenciales
+
+- **Proveedor de datos fundamentales point-in-time** (STR-005) —
+  costo recurrente nuevo, no presupuestado hoy en ningún repo. Requiere
+  decisión explícita del usuario (cuál proveedor, qué costo).
+- **Universo histórico libre de sesgo de supervivencia** — con
+  frecuencia viene del mismo tipo de proveedor que los fundamentales
+  (ej. point-in-time constituents); podría resolverse junto con el
+  punto anterior en una sola decisión de proveedor.
+- **Ciclo DeepSeek-TDD** por cada módulo nuevo (optimizadores de
+  Markowitz/CVaR/Monte Carlo, ranking combinado): mismo patrón de
+  costo que los 6 módulos de EXP-008 — no es dinero, es tiempo/tokens
+  de sesión, multiplicado por cuántos módulos nuevos se autoricen.
+- Todo lo demás (dashboard, consolidación de `prl.stats`, STR-007) no
+  tiene costo nuevo: son refactors y backtests sobre datos que ya se
+  descargan hoy.
+
+## Plan de implementación propuesto (pendiente de autorización)
+
+Orden recomendado, de menor a mayor riesgo/costo, respetando que nada
+de esto empieza sin confirmación:
+
+1. **Consolidar `prl.stats`** (refactor, cero investigación nueva,
+   reduce riesgo para todo lo que sigue).
+2. **STR-007** (stop loss aislado) — más barato, usa código ya
+   existente, sin bloqueo de datos, responde una pregunta real que
+   nunca se aisló limpiamente.
+3. **STR-001/002/003** (optimizadores de portafolio sobre el universo
+   ETF/índice que EXP-002 ya usó) — sin bloqueo de datos nuevos,
+   comparables directo contra Equal Weight y contra el propio EXP-002.
+4. **Resolver sesgo de supervivencia + decidir proveedor de
+   fundamentales** — un solo punto de decisión que desbloquea STR-005
+   y hace confiable cualquier resultado nuevo de STR-004/006/008.
+5. **STR-005** (Quality & Value), una vez resuelto el punto 4.
+6. **STR-008** (combinado) al final, solo si STR-004/005/006/007 por
+   separado dieron evidencia que vale la pena combinar.
+7. **Dashboard de EXP-009** (Overview, Strategy Research, Backtesting,
+   Risk Analysis, Forward Testing, Experiment Log) en paralelo, una vez
+   que haya al menos 2-3 estrategias con resultados reales que mostrar.
+
+## Decisiones que requieren al usuario antes de empezar
+
+1. ¿Qué quiso decir con "EXP-005 Modelo B"? No existe ese término en
+   ningún repo.
+2. ¿Confirma usar **EXP-009** como identificador (006/007/008 ya están
+   tomados)?
+3. ¿Autoriza el costo recurrente de un proveedor de datos fundamentales
+   point-in-time para STR-005 (y, de preferencia, el mismo para
+   resolver el sesgo de supervivencia)? Si no, STR-005 queda bloqueado
+   indefinidamente y STR-004/006/008 siguen corriendo sobre un universo
+   con sesgo conocido.
+4. ¿Aprueba el orden de implementación propuesto arriba, o prioriza
+   distinto?
