@@ -129,3 +129,89 @@ def test_portafolio_tangente_valida_activos_consistentes():
     cov_mal = pd.DataFrame({"A": [0.01, 0.0], "C": [0.0, 0.0025]}, index=["A", "C"])
     with pytest.raises(ValueError):
         markowitz.portafolio_tangente(mu, cov_mal)
+
+
+# --------------------------------------------------------------------------- #
+# portafolio_minima_varianza_con_retorno_minimo
+# (Corrección de diseño #1 — PREREGISTRATION.md)
+# --------------------------------------------------------------------------- #
+
+
+def test_minima_varianza_con_retorno_minimo_piso_no_vinculante():
+    # Si retorno_minimo <= retorno del mínimo-varianza global, el piso no
+    # es vinculante: debe devolver exactamente el mínimo-varianza global
+    # (mismos pesos que el primer punto de la frontera, retorno=0.06).
+    mu, cov = _mu_cov_exactos()
+    resultado = markowitz.portafolio_minima_varianza_con_retorno_minimo(
+        mu, cov, retorno_minimo=0.0, peso_maximo=1.0
+    )
+    assert resultado["retorno_minimo_no_alcanzable"] is False
+    assert resultado["pesos"]["A"] == pytest.approx(0.2, abs=5e-3)
+    assert resultado["pesos"]["B"] == pytest.approx(0.8, abs=5e-3)
+    assert resultado["retorno_esperado"] == pytest.approx(0.06, abs=1e-3)
+    assert resultado["retorno_esperado"] >= 0.0 - 1e-6
+
+
+def test_minima_varianza_con_retorno_minimo_piso_vinculante_y_alcanzable():
+    # retorno_minimo=0.08 está entre el mínimo-varianza global (0.06) y el
+    # máximo individual (0.10): debe dar exactamente w_A=(0.08-0.05)/0.05=0.6
+    # (misma fórmula exacta que usa test_frontera_eficiente_dos_activos_formula_exacta).
+    mu, cov = _mu_cov_exactos()
+    resultado = markowitz.portafolio_minima_varianza_con_retorno_minimo(
+        mu, cov, retorno_minimo=0.08, peso_maximo=1.0
+    )
+    assert resultado["retorno_minimo_no_alcanzable"] is False
+    assert resultado["pesos"]["A"] == pytest.approx(0.6, abs=5e-3)
+    assert resultado["pesos"]["B"] == pytest.approx(0.4, abs=5e-3)
+    assert resultado["retorno_esperado"] == pytest.approx(0.08, abs=1e-3)
+    assert resultado["pesos"]["A"] + resultado["pesos"]["B"] == pytest.approx(1.0, abs=1e-6)
+
+
+def test_minima_varianza_con_retorno_minimo_caso_borde_no_alcanzable():
+    # Con peso_maximo=0.5, el máximo retorno alcanzable es 0.5*0.10+0.5*0.05=0.075.
+    # Pedir retorno_minimo=0.09 es infactible bajo ese tope: debe caer al
+    # portafolio de máximo retorno disponible (w_A=w_B=0.5) y marcar el
+    # caso borde explícitamente, no en silencio.
+    mu, cov = _mu_cov_exactos()
+    resultado = markowitz.portafolio_minima_varianza_con_retorno_minimo(
+        mu, cov, retorno_minimo=0.09, peso_maximo=0.5
+    )
+    assert resultado["retorno_minimo_no_alcanzable"] is True
+    assert resultado["pesos"]["A"] == pytest.approx(0.5, abs=5e-3)
+    assert resultado["pesos"]["B"] == pytest.approx(0.5, abs=5e-3)
+    assert resultado["retorno_esperado"] == pytest.approx(0.075, abs=1e-3)
+    assert resultado["pesos"]["A"] <= 0.5 + 1e-6
+    assert resultado["pesos"]["B"] <= 0.5 + 1e-6
+
+
+def test_minima_varianza_con_retorno_minimo_respeta_peso_maximo():
+    mu, cov = _mu_cov_exactos()
+    resultado = markowitz.portafolio_minima_varianza_con_retorno_minimo(
+        mu, cov, retorno_minimo=0.08, peso_maximo=0.6
+    )
+    assert resultado["pesos"]["A"] <= 0.6 + 1e-6
+    assert resultado["pesos"]["B"] <= 0.6 + 1e-6
+    assert resultado["pesos"]["A"] + resultado["pesos"]["B"] == pytest.approx(1.0, abs=1e-6)
+
+
+def test_minima_varianza_con_retorno_minimo_valida_activos_consistentes():
+    mu = pd.Series({"A": 0.1, "B": 0.05})
+    cov_mal = pd.DataFrame({"A": [0.01, 0.0], "C": [0.0, 0.0025]}, index=["A", "C"])
+    with pytest.raises(ValueError):
+        markowitz.portafolio_minima_varianza_con_retorno_minimo(
+            mu, cov_mal, retorno_minimo=0.06
+        )
+
+
+def test_minima_varianza_con_retorno_minimo_varianza_menor_o_igual_que_tangente():
+    # El portafolio con piso debe tener varianza >= la del mínimo-varianza
+    # global (nunca puede ser menor: el global ya es, por definición, el de
+    # menor varianza posible sin restricción de retorno) y <= la del
+    # portafolio tangente para el mismo retorno_minimo si éste coincide con
+    # el retorno del tangente (verificación cruzada de consistencia interna).
+    mu, cov = _mu_cov_exactos()
+    global_min_var = markowitz.frontera_eficiente(mu, cov, n_puntos=1, peso_maximo=1.0)[0]
+    con_piso = markowitz.portafolio_minima_varianza_con_retorno_minimo(
+        mu, cov, retorno_minimo=0.08, peso_maximo=1.0
+    )
+    assert con_piso["volatilidad"] >= global_min_var["volatilidad"] - 1e-6

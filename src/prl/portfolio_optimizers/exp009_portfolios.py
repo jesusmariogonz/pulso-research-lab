@@ -69,11 +69,17 @@ def _opt_markowitz(retornos: pd.DataFrame) -> dict[str, Any]:
     activos = list(retornos.columns)
     mu = markowitz.retornos_esperados(retornos)
     cov = markowitz.matriz_covarianza(retornos)
-    res = markowitz.portafolio_tangente(
+    # Corrección de diseño #1 (PREREGISTRATION.md): deja de usar el
+    # portafolio tangente (máximo Sharpe, sin ancla de retorno) y pasa a
+    # mínima varianza sujeta a retorno mínimo = retorno de Equal Weight en
+    # esta ventana -- mismo criterio que ya usaba _opt_cvar (ver su
+    # comentario sobre por qué mu.mean() == retorno de Equal Weight).
+    retorno_minimo = float(mu.mean())
+    res = markowitz.portafolio_minima_varianza_con_retorno_minimo(
         mu=mu,
         cov=cov,
+        retorno_minimo=retorno_minimo,
         peso_maximo=PESO_MAXIMO,
-        tasa_libre_riesgo=0.0,
     )
     return {"pesos": _pesos_ordenados(res["pesos"], activos)}
 
@@ -87,10 +93,21 @@ def _opt_monte_carlo(retornos: pd.DataFrame) -> dict[str, Any]:
         tamano_bloque=_MC_TAMANO_BLOQUE,
         seed=_MC_SEED,
     )
+    # Corrección de diseño #1 (PREREGISTRATION.md): cada uno de los
+    # escenarios optimiza mínima varianza sujeto al mismo piso de retorno
+    # que Markowitz/CVaR (retorno de Equal Weight en la ventana), evaluado
+    # con el mu anualizado REAL de la ventana -- no la media de cada
+    # escenario sintético -- para que los escenarios compartan la misma
+    # ancla y sean promediables.
+    mu = markowitz.retornos_esperados(retornos)
+    retorno_minimo = float(mu.mean())
+    mu_anual = mu.loc[activos].to_numpy(dtype=float)
     res = monte_carlo.pesos_monte_carlo(
         escenarios,
         activos=activos,
         peso_maximo=PESO_MAXIMO,
+        mu_anual=mu_anual,
+        retorno_minimo=retorno_minimo,
     )
     return {"pesos": _pesos_ordenados(res["pesos"], activos)}
 
