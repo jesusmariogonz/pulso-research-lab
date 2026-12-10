@@ -250,6 +250,120 @@ def frontera_eficiente(
     return puntos
 
 
+def portafolio_minima_varianza_con_retorno_minimo(
+    mu: pd.Series,
+    cov: pd.DataFrame,
+    retorno_minimo: float,
+    peso_maximo: float = 0.15,
+) -> dict:
+    """Portafolio long-only de mínima varianza sujeto a retorno >= piso.
+
+    Reutiliza el mismo optimizador de mínima varianza con restricción de
+    retorno (`_optimizar_min_varianza`) que construye cada punto de
+    `frontera_eficiente`, pero resuelve directamente para el objetivo de
+    retorno pedido (`retorno_minimo`) en vez de discretizar la frontera en
+    `n_puntos` tramos y elegir el más cercano: así el piso exigido queda
+    exactamente en el punto de la frontera (hasta la tolerancia numérica
+    de SLSQP), no en el punto de grilla más cercano.
+
+    Casos:
+    - Si `retorno_minimo` es menor o igual al retorno del portafolio de
+      mínima varianza GLOBAL (el piso no es vinculante), se devuelve ese
+      portafolio de mínima varianza global sin forzar el retorno hacia
+      arriba -- es, por definición, el de menor varianza que ya cumple
+      el piso.
+    - Si `retorno_minimo` es alcanzable bajo `peso_maximo` pero por
+      encima del mínimo-varianza global, se resuelve el punto exacto de
+      la frontera con ese retorno objetivo (restricción vinculante).
+    - Caso borde: si ni el portafolio de máximo retorno disponible bajo
+      `peso_maximo` alcanza `retorno_minimo`, la restricción es
+      infactible bajo el tope de concentración. Se devuelve entonces el
+      portafolio de máximo retorno disponible (la mejor aproximación
+      long-only posible) y se marca explícitamente
+      `retorno_minimo_no_alcanzable=True` en el resultado -- documentado,
+      nunca silencioso.
+    """
+    activos, mu_vals, cov_vals = _validar_y_alinear(mu, cov)
+    n_activos = len(activos)
+
+    if not _capacidad_factible(n_activos, peso_maximo):
+        raise ValueError(
+            "No existe portafolio factible: peso_maximo * n_activos < 1.0."
+        )
+
+    retorno_minimo = float(retorno_minimo)
+
+    w_global = _optimizar_min_varianza(
+        mu_vals=mu_vals,
+        cov_vals=cov_vals,
+        peso_maximo=peso_maximo,
+        retorno_objetivo=None,
+    )
+    if w_global is None:
+        raise ValueError(
+            "El optimizador no encontró un portafolio de mínima varianza "
+            "factible (sin restricción de retorno)."
+        )
+    retorno_min_varianza = float(np.dot(w_global, mu_vals))
+
+    retorno_minimo_no_alcanzable = False
+
+    if retorno_minimo <= retorno_min_varianza + 1e-9:
+        # Piso no vinculante: el mínimo-varianza global ya lo cumple.
+        w = w_global
+    else:
+        retorno_maximo_factible = _retorno_maximo_bajo_bounds(mu_vals, peso_maximo)
+
+        if retorno_minimo > retorno_maximo_factible + 1e-9:
+            # Caso borde documentado: ningún portafolio long-only bajo
+            # peso_maximo alcanza retorno_minimo. Usamos el de máximo
+            # retorno disponible.
+            retorno_minimo_no_alcanzable = True
+            w = _optimizar_min_varianza(
+                mu_vals=mu_vals,
+                cov_vals=cov_vals,
+                peso_maximo=peso_maximo,
+                retorno_objetivo=retorno_maximo_factible,
+            )
+            if w is None:
+                # Construcción directa (misma asignación greedy que usa
+                # _retorno_maximo_bajo_bounds para calcular ese retorno):
+                # tope a los activos de mayor mu hasta sumar 1.
+                orden = np.argsort(mu_vals)[::-1]
+                w = np.zeros(n_activos, dtype=float)
+                restante = 1.0
+                for idx in orden:
+                    if restante <= 1e-15:
+                        break
+                    asignado = min(float(peso_maximo), restante)
+                    w[idx] = asignado
+                    restante -= asignado
+        else:
+            w = _optimizar_min_varianza(
+                mu_vals=mu_vals,
+                cov_vals=cov_vals,
+                peso_maximo=peso_maximo,
+                retorno_objetivo=retorno_minimo,
+            )
+            if w is None:
+                raise ValueError(
+                    "El optimizador no encontró un portafolio factible para "
+                    "retorno_minimo, aunque la frontera indica que debería "
+                    "serlo."
+                )
+
+    retorno_logrado = float(np.dot(w, mu_vals))
+    varianza = float(w @ cov_vals @ w)
+    volatilidad = math.sqrt(max(varianza, 0.0))
+
+    return {
+        "pesos": {activo: float(w[i]) for i, activo in enumerate(activos)},
+        "retorno_esperado": retorno_logrado,
+        "volatilidad": float(volatilidad),
+        "retorno_minimo_no_alcanzable": retorno_minimo_no_alcanzable,
+    }
+
+
 def portafolio_tangente(
     mu: pd.Series,
     cov: pd.DataFrame,

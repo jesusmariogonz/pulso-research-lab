@@ -7,6 +7,7 @@ import pandas as pd
 import pytest
 
 from prl.portfolio_optimizers import exp009_portfolios as exp009
+from prl.portfolio_optimizers import markowitz
 
 
 # --------------------------------------------------------------------------- #
@@ -184,6 +185,67 @@ def test_run_estructura_y_pesos_benchmarks_exactos(tmp_path, monkeypatch):
         assert pesos_g60[t] == pytest.approx(0.20, abs=1e-9)
     for t in ["TLT", "IEF", "LQD"]:
         assert pesos_g60[t] == pytest.approx(0.4 / 3.0, abs=1e-9)
+
+
+# --------------------------------------------------------------------------- #
+# Corrección de diseño #1 (PREREGISTRATION.md): _opt_markowitz y
+# _opt_monte_carlo deben usar la restricción de retorno mínimo = retorno de
+# Equal Weight de la ventana, no el portafolio tangente / mínima varianza
+# pura sin ancla de retorno.
+# --------------------------------------------------------------------------- #
+
+
+def _retornos_con_artefacto_cash_like(n=800, seed=0):
+    # Diseñado para reproducir el artefacto documentado en RESULTADOS.md:
+    # un activo "cash-like" (CASH) con retorno bajo pero varianza mínima, y
+    # otros activos con retorno mucho mayor pero más volátiles. Sin piso de
+    # retorno, mínima varianza pura concentra todo en CASH.
+    rng = np.random.default_rng(seed)
+    idx = pd.date_range("2015-01-01", periods=n, freq="B")
+    cash = rng.normal(0.0001 / 252, np.sqrt(0.0001 / 252), n)
+    riesgo_a = rng.normal(0.12 / 252, np.sqrt(0.04 / 252), n)
+    riesgo_b = rng.normal(0.10 / 252, np.sqrt(0.03 / 252), n)
+    return pd.DataFrame({"CASH": cash, "A": riesgo_a, "B": riesgo_b}, index=idx)
+
+
+def test_opt_markowitz_respeta_piso_de_retorno_equal_weight():
+    retornos = _retornos_con_artefacto_cash_like()
+    exp009.PESO_MAXIMO, peso_max_anterior = 0.6, exp009.PESO_MAXIMO
+    try:
+        res = exp009._opt_markowitz(retornos)
+    finally:
+        exp009.PESO_MAXIMO = peso_max_anterior
+
+    mu = markowitz.retornos_esperados(retornos)
+    retorno_equal_weight = float(mu.mean())
+    pesos = res["pesos"]
+    retorno_logrado = sum(pesos[a] * float(mu[a]) for a in pesos)
+
+    # El piso debe ser vinculante aquí: CASH por sí solo (mínima varianza
+    # pura) no alcanzaría el retorno de Equal Weight.
+    assert retorno_logrado >= retorno_equal_weight - 1e-6
+    # Y el artefacto documentado (concentrar casi todo en CASH) ya no debe
+    # ocurrir: con el piso vinculante, CASH no puede ser ~100% del portafolio.
+    assert pesos["CASH"] < 0.9
+
+
+def test_opt_monte_carlo_respeta_piso_de_retorno_equal_weight():
+    retornos = _retornos_con_artefacto_cash_like(seed=1)
+    exp009.PESO_MAXIMO, peso_max_anterior = 0.6, exp009.PESO_MAXIMO
+    exp009.MC_N_ESCENARIOS, mc_n_anterior = 15, exp009.MC_N_ESCENARIOS
+    try:
+        res = exp009._opt_monte_carlo(retornos)
+    finally:
+        exp009.PESO_MAXIMO = peso_max_anterior
+        exp009.MC_N_ESCENARIOS = mc_n_anterior
+
+    mu = markowitz.retornos_esperados(retornos)
+    retorno_equal_weight = float(mu.mean())
+    pesos = res["pesos"]
+    retorno_logrado = sum(pesos[a] * float(mu[a]) for a in pesos)
+
+    assert retorno_logrado >= retorno_equal_weight - 1e-6
+    assert pesos["CASH"] < 0.9
 
 
 def test_run_es_determinista(tmp_path, monkeypatch):
