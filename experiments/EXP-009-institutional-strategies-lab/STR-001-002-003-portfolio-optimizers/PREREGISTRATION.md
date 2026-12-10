@@ -177,3 +177,60 @@ resultado negativo válido, igual que STR-007.
   candidatos de investigación sobre un universo de ETFs, separados por
   completo de los 3 buckets de acciones individuales de
   `algo_trading_platform`.
+
+## Corrección de diseño #1 (2026-12-10, antes de re-correr — ver `RESULTADOS.md` para el resultado original)
+
+La corrida original (documentada en `RESULTADOS.md`) encontró que
+Markowitz y Monte Carlo "cumplían" las 3 condiciones del criterio de
+éxito mediante un artefacto: sin restricción de retorno mínimo, ambos
+convergen a la solución de esquina de mínima varianza pura —
+concentrando el tope de 15% en instrumentos cash-like/FX (SHY, BIL,
+BNDX, UUP) con CAGR real de 1.78%-2.43%, contra 8.66% de Equal Weight.
+El Calmar "ganaba" solo porque el denominador (drawdown) colapsaba más
+que el numerador (retorno) — no porque la cartera fuera mejor. CVaR, el
+único de los 3 que ya tenía una restricción de retorno mínimo (= Equal
+Weight de la ventana), no sufrió este artefacto.
+
+**Se corrige el diseño para que los 3 optimizadores sean comparables
+bajo la misma restricción de retorno**, antes de volver a correr nada:
+
+1. **Markowitz** deja de seleccionar el portafolio de máximo Sharpe
+   (tangency, sin ancla de retorno) y pasa a seleccionar, **sobre la
+   misma frontera eficiente ya construida**, el portafolio de **mínima
+   varianza sujeto a retorno esperado ≥ retorno de Equal Weight en esa
+   ventana** — exactamente la misma estructura de restricción que ya
+   usa CVaR (objetivo distinto — varianza en vez de CVaR — pero misma
+   restricción de rendimiento). Si ningún punto de la frontera alcanza
+   ese retorno mínimo, se usa el portafolio de máximo retorno disponible
+   en la frontera (documentado como caso borde, no silencioso).
+2. **Monte Carlo** aplica la misma restricción **dentro de cada
+   escenario**: en vez de mínima varianza pura por escenario, cada uno
+   de los 1,000 escenarios optimiza mínima varianza sujeto al mismo
+   retorno mínimo (Equal Weight de la ventana, no del escenario — para
+   que los 1,000 escenarios compartan la misma ancla y sean
+   promediables). El peso final sigue siendo el promedio de los pesos
+   por escenario, y se reporta la misma prueba de estabilidad
+   (desviación por activo) que antes.
+3. **CVaR no cambia** — ya tenía esta restricción desde la corrida
+   original.
+4. **Monte Carlo corre con los 1,000 escenarios pre-registrados
+   originalmente**, no los 50 de la corrida anterior — se vectoriza
+   `pesos_minima_varianza_por_escenario` (resolver los 1,000 escenarios
+   en paralelo en vez de uno por uno) para que sea viable en el tiempo
+   de esta sesión. Esto es una corrección operativa (velocidad), no de
+   metodología.
+
+**Lo que NO cambia**: universo (65 ETFs), ventana 2013-07-18 a
+2026-11-12, ~20 ventanas walk-forward, costos, rebalanceo mensual,
+`peso_máximo=15%`, benchmarks, fórmula DSR (`n_trials=3`), y el
+criterio de éxito de la sección anterior (Calmar > Equal Weight, ≥65%
+ventanas con Sharpe>0, DSR>0.80) — se evalúa igual, solo que ahora los
+3 optimizadores comparten la misma restricción de retorno y la
+comparación de Calmar entre ellos es significativa.
+
+**Compromiso explícito**: esta es la metodología final. Se corre una
+sola vez con este diseño y se reporta el resultado que salga —
+positivo, negativo o mixto — sin ajustar ningún parámetro después de
+ver el resultado. Si ninguno cumple el criterio incluso con esta
+corrección, es un resultado negativo válido y se documenta como tal,
+igual que la corrida original.
