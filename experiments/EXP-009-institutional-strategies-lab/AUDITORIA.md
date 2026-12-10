@@ -21,10 +21,10 @@ ni código ya existente, siguiendo la regla explícita del usuario.
 | **STR-002** Monte Carlo portfolio (Fintual) | **Completado el 2026-12-09** — mismo documento. Bootstrap de bloques ya existente (`growth_max.evaluation.bootstrap_bloques_retornos`) + mínima varianza promediada sobre escenarios | `prl.portfolio_optimizers.monte_carlo`, cero cambios a producción | Hecho, con limitación operativa declarada: corrido con 50 escenarios (no 1,000 — hubiera tomado ~20.7h; medido en ~0.62s/escenario). **Mismo artefacto que Markowitz**: Calmar 5.52 vs. CAGR solo 1.78% (vs. 8.66% Equal Weight) — misma concentración en cash-like/FX. No se recomienda | Igual que STR-001: restricción de retorno mínimo | **RESEARCHED — mismo hallazgo de diseño que STR-001** |
 | **STR-003** CVaR optimization | **Completado el 2026-12-09** — mismo documento. Formulación LP exacta de Rockafellar-Uryasev (óptimo global), con restricción de retorno mínimo = retorno de Equal Weight en cada ventana (SÍ implementada, a diferencia de STR-001/002) | `prl.portfolio_optimizers.cvar`, cero cambios a producción | Hecho. Resultado más honesto que los otros dos (no colapsa a cash-puro) pero **no cumple el criterio**: Calmar 3.15 apenas supera el de Equal Weight y DSR 0.848>0.80, pero solo 62% de ventanas con Sharpe>0 (umbral 65%) — falla por margen estrecho | Nada — resultado negativo válido | **RESEARCHED — resultado negativo, sin cambio recomendado** |
 | **STR-004** Momentum (3/6/12m, ranking) | Sustancial y repetida: EXP-002 (`ts_momentum_signal`), EXP-005 (`momentum()`, `fuerza_relativa()` como *baseline obligatorio*), EXP-003 (bucket `largo_plazo` de producción = time-series momentum + filtro cross-sectional, ADR 0034) | Funciones reutilizables ya testeadas en 3 lugares | **Validado en producción** (EXP-003, 7 capas): DSR ambiguo, **placebo REJECTED** en la configuración corregida | Nada que repetir; a lo sumo un ranking multi-horizonte dedicado con filtros de liquidez explícitos (STR-004 tal cual no existe aislado, pero su evidencia ya es débil) | **ALREADY RESEARCHED — no repetir sin razón nueva** |
-| **STR-005** Quality & Value (fundamentales) | Ninguna | **Ninguna — bloqueo real de datos.** Ningún repo tiene balance sheet, income statement ni ratios (P/E, P/B, ROE, ROIC, EV/EBITDA) en ningún catálogo. Solo hay precios OHLCV y macro FRED | Ninguno | Todo, y antes: decidir y contratar un proveedor de datos fundamentales point-in-time | **NOT STARTED — bloqueado por infraestructura de datos (costo real)** |
+| **STR-005** Quality & Value (fundamentales) | Ninguna | **Ninguna — bloqueo real de datos.** Ningún repo tiene balance sheet, income statement ni ratios (P/E, P/B, ROE, ROIC, EV/EBITDA) en ningún catálogo. Solo hay precios OHLCV y macro FRED | Ninguno | Nada ejecutable sin gasto — proveedores investigados (EODHD $99.99/mes, Norgate+Tiingo ~$930/año+infra Windows, Sharadar $29/mes) y el usuario decidió explícitamente no contratar ninguno (2026-12-10) | **BLOQUEADO INDEFINIDAMENTE POR DECISIÓN DEL USUARIO — no se gasta dinero; no hay ruta gratuita conocida** |
 | **STR-006** Trend Following (SMA, rupturas) | Sustancial: EXP-002 (`trend_signal`, `breakout_signal` Donchian), EXP-005 (`distancia_sma`, `cruce_sma`), EXP-003 (buckets `mediano_plazo`/`riesgo_alto` de producción) | Funciones ya existen y testeadas | **Validado en producción** (EXP-003, 7 capas): DSR≈0 y placebo en la mediana en ambos buckets; **`riesgo_alto` REJECTED explícitamente por sesgo de supervivencia confirmado** (26.21% con universo curado a mano vs. 11.57% con muestra neutral S&P 500 — ver `research/exp-003-validacion-motor-produccion/SINTESIS-FINAL.md`) | Nada que repetir con el mismo diseño — cualquier variante nueva de Trend Following debe partir reconociendo este resultado negativo, no ignorarlo | **ALREADY RESEARCHED Y VALIDADO (negativamente) — no repetir sin resolver primero el sesgo de supervivencia del universo** |
 | **STR-007** Volatility-adjusted stop loss | **Completado el 2026-12-09** — ver [`STR-007-stop-loss/RESULTADOS.md`](STR-007-stop-loss/RESULTADOS.md). Comparación A/B limpia corrida (sin stop / fijo / ATR sin ratchet / trailing con ratchet=control / Chandelier Exit) × 3 estrategias de producción, walk-forward de 5 ventanas | Código nuevo en `algo_trading_platform/research/2026-12-str007-stop-loss/`, cero cambios a producción | Hecho. **Resultado: ninguna de las 12 variantes nuevas supera al mecanismo actual** (trailing ATR con ratchet) con los 3 criterios pre-registrados a la vez. DSR bajo en TODA la comparación (incluido el control) — poca potencia estadística con 5 ventanas, no necesariamente que el mecanismo actual sea insuperable. Dos pistas sin confirmar: Chandelier en `riesgo_alto` (DSR 0.535, el más alto de los 15) y ATR-sin-ratchet en `mediano_plazo` (DSR 0.405) | Nada — no se recomienda ningún cambio al mecanismo de producción | **RESEARCHED — resultado negativo documentado, sin cambio recomendado** |
-| **STR-008** Combined/multi-factor ranking | Precedente de diseño (no de código): EXP-002 ya construyó un `composite_score()` ponderado combinando momentum+trend+breakout+reversión+overlay macro (**REJECTED** en su conjunto) | Patrón reusable, código no (fue para ETFs/macro, no acciones individuales + fundamentales) | Corrido en EXP-002 (rechazado) | Es un experimento nuevo por diseño — pero dado que STR-004 y STR-006 individuales YA mostraron evidencia débil (DSR ambiguo / DSR≈0), combinar factores débiles sin resolver eso primero arriesga sobreoptimización pura | **NOT STARTED — dejar al final, después de validar los factores individuales** |
+| **STR-008** Combined/multi-factor ranking | Precedente de diseño (no de código): EXP-002 ya construyó un `composite_score()` ponderado combinando momentum+trend+breakout+reversión+overlay macro (**REJECTED** en su conjunto) | Patrón reusable, código no (fue para ETFs/macro, no acciones individuales + fundamentales) | Corrido en EXP-002 (rechazado) | Dependía de que STR-004/005/006 individuales dieran evidencia que valiera combinar — STR-005 quedó bloqueado por decisión de no gastar (2026-12-10) y STR-004/006 ya muestran evidencia débil/negativa en EXP-003. No hay base para empezarlo | **NOT STARTED — sin justificación para empezar, no por falta de dato sino por falta de evidencia individual que combinar** |
 | **STR-009** Comparación contra motores existentes | **Resuelto con el usuario (2026-12-09): "Modelo B" no es una entidad del repo — se refiere a comparar cada estrategia nueva de EXP-009 contra el motor IBKR en vivo, el motor Paper simulado y los benchmarks pasivos.** Los tres ya producen snapshots públicos en jesus-site (`lib/trading-snapshot-vivo.json`, `lib/paper-trading-snapshot.json`, benchmarks de `lib/trading/public-snapshot.js`) | N/A — es un requisito de comparación, no una estrategia a implementar | N/A | Incorporar IBKR-en-vivo y Paper-simulado como columnas de comparación adicionales en cada backtest/forward-test de EXP-009, junto a S&P 500/Nasdaq 100/benchmark apropiado (sección 8 del programa) | **Resuelto — no es una estrategia nueva, es un requisito de reporte transversal** |
 
 ## Infraestructura reutilizable (no reconstruir)
@@ -201,3 +201,51 @@ probarlos, la alternativa es **Norgate (precios/delistadas) + Tiingo
 cada pieza más sólida. Ninguna compra se hace sin que el usuario la
 apruebe explícitamente, con el precio ya verificado directamente en la
 fuente oficial.
+
+### Precios oficiales confirmados (2026-12-09, segunda vuelta)
+
+Verificado directo en la página de pricing vigente de cada proveedor
+(no estimados de terceros):
+
+- **EODHD**: ALL-IN-ONE (fundamentales+EOD+intraday+dividends/splits)
+  **$99.99/mes ó $999.90/año**. Su documentación técnica de
+  fundamentales **no menciona en ningún lugar** el concepto de
+  point-in-time/restatements — solo lo documentan para la membresía
+  histórica del S&P 500, no para fundamentales de empresas. Delistadas
+  antes de 2018 traen solo precio, sin fundamentales. **No se confirma
+  point-in-time real.**
+- **Norgate (Platinum, el tier mínimo con delistadas) + Tiingo
+  (Power)**: ~$930/año combinado, sin contar un posible add-on de
+  fundamentales de Tiingo cuyo precio no es público. Además, **Norgate
+  no es una API en la nube** — requiere una máquina Windows dedicada
+  corriendo su software "Norgate Data Updater" 24/7, incompatible con
+  este entorno Linux/cloud sin infraestructura adicional.
+- **Sharadar (sharadar.com/subscribe)**: **el más barato con precio
+  público real** — Fundamentals $19/mes, Prices $9/mes, Investors
+  $19/mes, **Bundle de los tres $29/mes**. Su FAQ confirma
+  explícitamente que la vista As-Reported (ARQ/ARY/ART) es point-in-time
+  y no se reescribe con restatements — la única confirmación oficial
+  real de las tres. El precio público está bajo "Personal Use License";
+  uso comercial requiere contactar `contact@sharadar.com`.
+
+### Decisión final (2026-12-10): no se contrata ningún proveedor de pago
+
+El usuario decidió explícitamente no gastar dinero en esto ("no quiero
+gastar, saltemos todo lo que tenga costo"). Con esa instrucción:
+
+- **STR-005 (Quality & Value) queda bloqueado indefinidamente** — no
+  hay ruta gratuita conocida a fundamentales point-in-time confiables.
+  No se investigan más proveedores de pago salvo que el usuario cambie
+  esta decisión explícitamente.
+- **El sesgo de supervivencia en el universo de acciones individuales
+  (STR-004/006/008) queda sin resolver** por el mismo motivo — ningún
+  proveedor gratuito confirmado cubre constituyentes históricos +
+  delistadas de forma confiable.
+- **STR-008 (combinado)** ya dependía de que STR-004/005/006
+  individuales dieran evidencia que valiera combinar — con STR-005
+  bloqueado y STR-004/006 ya evidenciados como débiles/negativos en
+  EXP-003, no hay base para iniciarlo. Queda **NOT STARTED, sin
+  bloqueo de dato nuevo por resolver, sino sin justificación para
+  empezar**.
+- Los pasos 4-6 del plan de implementación (sección anterior) quedan
+  **cerrados sin ejecutar** por esta decisión, no pendientes de datos.
