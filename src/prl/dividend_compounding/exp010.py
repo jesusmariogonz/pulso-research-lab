@@ -737,3 +737,114 @@ def run(
         json.dump(_jsonable(resultado), f, indent=2, ensure_ascii=False)
 
     return resultado
+
+
+# --------------------------------------------------------------------------- #
+# main()/CLI (escrito a mano -- orquestación de archivos, NO parte del ciclo
+# DeepSeek-TDD: arma los argumentos reales (universo de pagadores elegibles,
+# precios `close` sin ajustar, dividendos ya congelados y benchmarks
+# `adj_close` ya en el catálogo) y llama a `run()`, que sigue siendo puro
+# (no toca el disco salvo para escribir results.json). Fechas de split
+# tomadas literal de PREREGISTRATION.md ("Periodo y split"), fijadas por
+# cobertura real antes de correr nada -- no se cambian aquí.
+# --------------------------------------------------------------------------- #
+
+ROOT = Path(__file__).resolve().parents[3]
+
+_BENCHMARKS = ("SPY", "VOO", "VIG", "SCHD", "DGRO")
+
+_FECHA_INICIO = pd.Timestamp("2010-01-01")
+_FECHA_DISCOVERY_FIN = pd.Timestamp("2016-12-31")
+_FECHA_VALIDATION_FIN = pd.Timestamp("2020-12-31")
+_FECHA_FIN = pd.Timestamp("2026-12-10")
+
+
+def _cargar_universo_pagadores(data_dir: Path) -> list[str]:
+    """Universo S&P 1500 (EXP-004/005) filtrado a símbolos con al menos
+    un pago de dividendo registrado (`data/raw/dividends_manifest.json`)
+    y con parquet de precios disponible -- reduce ~1,502 a ~1,112 por
+    costo/tiempo, sin cambiar el criterio real de elegibilidad
+    (`pagador_elegible`, min_anios=5), que sigue aplicándose dinámicamente
+    por fecha dentro de `grid.seleccionar_cartera`. Un símbolo sin pagos
+    nunca podría pasar ese filtro de todos modos."""
+    universo_path = data_dir / "universes" / "sp1500_short_pressure.txt"
+    simbolos = sorted(set(universo_path.read_text().split()))
+
+    manifiesto = json.loads((data_dir / "raw" / "dividends_manifest.json").read_text(encoding="utf-8"))
+    con_pagos = {
+        s for s, info in manifiesto.get("series", {}).items() if info.get("n_pagos", 0) > 0
+    }
+
+    return [
+        s for s in simbolos
+        if s in con_pagos and (data_dir / "raw" / f"{s}.parquet").exists()
+    ]
+
+
+def _cargar_precios_close(data_dir: Path, simbolos: list[str]) -> pd.DataFrame:
+    """Precio `close` SIN ajustar de cada símbolo (ver nota de
+    `reinversion.simular_cartera`: `adj_close` ya absorbe el dividendo y
+    duplicaría su efecto aquí). Une por fecha (outer join): un símbolo sin
+    historia todavía en una fecha queda en `nan`, nunca se inventa un
+    precio ni se recorta la historia de los demás."""
+    series: dict[str, pd.Series] = {}
+    for symbol in simbolos:
+        df = pd.read_parquet(data_dir / "raw" / f"{symbol}.parquet", columns=["close"])
+        idx = df.index if isinstance(df.index, pd.DatetimeIndex) else pd.to_datetime(df.index)
+        serie = pd.Series(df["close"].to_numpy(dtype=float), index=idx, name=symbol)
+        series[symbol] = serie[~serie.index.duplicated(keep="last")]
+
+    precios = pd.concat(series.values(), axis=1, join="outer").sort_index()
+    precios.columns = list(series.keys())
+    return precios
+
+
+def _cargar_dividendos_universo(simbolos: list[str]) -> dict[str, pd.DataFrame]:
+    """Historia de dividendos ya congelada vía
+    `prl.data.dividends.cargar_dividendos` -- DataFrame vacío, no
+    excepción, para un símbolo sin pagos."""
+    from prl.data.dividends import cargar_dividendos
+
+    return {symbol: cargar_dividendos(symbol) for symbol in simbolos}
+
+
+def _cargar_benchmarks_adj_close(data_dir: Path) -> dict[str, pd.Series]:
+    """`adj_close` de SPY/VOO/VIG/SCHD/DGRO ya en el catálogo
+    (`data/catalog.yaml`, `data/raw/<symbol>.parquet`)."""
+    benchmarks: dict[str, pd.Series] = {}
+    for symbol in _BENCHMARKS:
+        df = pd.read_parquet(data_dir / "raw" / f"{symbol}.parquet", columns=["adj_close"])
+        idx = df.index if isinstance(df.index, pd.DatetimeIndex) else pd.to_datetime(df.index)
+        benchmarks[symbol] = pd.Series(df["adj_close"].to_numpy(dtype=float), index=idx, name=symbol)
+    return benchmarks
+
+
+def main(argv: list[str] | None = None) -> int:
+    data_dir = ROOT / "data"
+
+    simbolos = _cargar_universo_pagadores(data_dir)
+    precios = _cargar_precios_close(data_dir, simbolos)
+    dividendos = _cargar_dividendos_universo(simbolos)
+    benchmarks_adj_close = _cargar_benchmarks_adj_close(data_dir)
+
+    resultado = run(
+        universo=simbolos,
+        precios=precios,
+        dividendos=dividendos,
+        benchmarks_adj_close=benchmarks_adj_close,
+        fecha_inicio=_FECHA_INICIO,
+        fecha_discovery_fin=_FECHA_DISCOVERY_FIN,
+        fecha_validation_fin=_FECHA_VALIDATION_FIN,
+        fecha_fin=_FECHA_FIN,
+    )
+
+    print(
+        f"etiqueta={resultado.get('etiqueta')} "
+        f"variante_ganadora={resultado.get('variante_ganadora', {}).get('id')} "
+        f"n_variantes_discovery={len(resultado.get('variantes_discovery', []))}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

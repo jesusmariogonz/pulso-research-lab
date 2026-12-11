@@ -1,0 +1,1567 @@
+{
+  "variantes_discovery": [
+    {
+      "id": "dg_mom_M_total",
+      "variante": {
+        "id": "dg_mom_M_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.14512971823619503,
+        "max_drawdown": 0.2071011038843429,
+        "sharpe": 0.8723570182963275,
+        "sortino": 1.242302243674219,
+        "calmar": 0.7007674778848294,
+        "volatilidad_anualizada": 0.17242242959834106
+      },
+      "metricas_validation": {
+        "cagr": 0.08371427664626752,
+        "max_drawdown": 0.42091339234293146,
+        "sharpe": 0.46655815843031245,
+        "sortino": 0.6341591777012301,
+        "calmar": 0.19888717766923142,
+        "volatilidad_anualizada": 0.22926997697014367
+      },
+      "calmar_validation": 0.19888717766923142,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_mom_M_efectivo",
+      "variante": {
+        "id": "dg_mom_M_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.14490678536941992,
+        "max_drawdown": 0.2068280832285166,
+        "sharpe": 0.8720295794224964,
+        "sortino": 1.241748743917804,
+        "calmar": 0.7006146511028575,
+        "volatilidad_anualizada": 0.1722247639579328
+      },
+      "metricas_validation": {
+        "cagr": 0.08392562066872,
+        "max_drawdown": 0.4197857929391891,
+        "sharpe": 0.46788560289093356,
+        "sortino": 0.635943895713906,
+        "calmar": 0.19992487139953688,
+        "volatilidad_anualizada": 0.22880528268826644
+      },
+      "calmar_validation": 0.19992487139953688,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_mom_M_condicional",
+      "variante": {
+        "id": "dg_mom_M_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.14512926797129166,
+        "max_drawdown": 0.2071011038843429,
+        "sharpe": 0.8723555604861464,
+        "sortino": 1.2423006310310873,
+        "calmar": 0.7007653037539584,
+        "volatilidad_anualizada": 0.17242222637384577
+      },
+      "metricas_validation": {
+        "cagr": 0.08371529902563091,
+        "max_drawdown": 0.42091214828628937,
+        "sharpe": 0.466562402347061,
+        "sortino": 0.6341651836064636,
+        "calmar": 0.19889019446568873,
+        "volatilidad_anualizada": 0.2292698522871978
+      },
+      "calmar_validation": 0.19889019446568873,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_mom_Q_total",
+      "variante": {
+        "id": "dg_mom_Q_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16508450065154778,
+        "max_drawdown": 0.18069531428953775,
+        "sharpe": 1.008024961419587,
+        "sortino": 1.4442363039011912,
+        "calmar": 0.9136069814573281,
+        "volatilidad_anualizada": 0.16514104696558435
+      },
+      "metricas_validation": {
+        "cagr": 0.012737443745728383,
+        "max_drawdown": 0.500142400711034,
+        "sharpe": 0.17053885542627525,
+        "sortino": 0.22198029923239954,
+        "calmar": 0.02546763427299911,
+        "volatilidad_anualizada": 0.22409455952079127
+      },
+      "calmar_validation": 0.02546763427299911,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_mom_Q_efectivo",
+      "variante": {
+        "id": "dg_mom_Q_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16483058051001742,
+        "max_drawdown": 0.18034196881954878,
+        "sharpe": 1.0090875799725703,
+        "sortino": 1.4458997206652167,
+        "calmar": 0.9139890264531151,
+        "volatilidad_anualizada": 0.16467462682080475
+      },
+      "metricas_validation": {
+        "cagr": 0.013290348992098577,
+        "max_drawdown": 0.49785022828335507,
+        "sharpe": 0.17265879953942842,
+        "sortino": 0.22476560518752595,
+        "calmar": 0.026695476344211454,
+        "volatilidad_anualizada": 0.22290216874678664
+      },
+      "calmar_validation": 0.026695476344211454,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_mom_Q_condicional",
+      "variante": {
+        "id": "dg_mom_Q_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16504478721715277,
+        "max_drawdown": 0.18069531428953708,
+        "sharpe": 1.0078611516282507,
+        "sortino": 1.4439989311157198,
+        "calmar": 0.9133872002496606,
+        "volatilidad_anualizada": 0.16513267258744355
+      },
+      "metricas_validation": {
+        "cagr": 0.0127555809294142,
+        "max_drawdown": 0.5000952589072475,
+        "sharpe": 0.17060866725400284,
+        "sortino": 0.22207551005166232,
+        "calmar": 0.02550630245382905,
+        "volatilidad_anualizada": 0.22406109016428613
+      },
+      "calmar_validation": 0.02550630245382905,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_mom_S_total",
+      "variante": {
+        "id": "dg_mom_S_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.17863662022577786,
+        "max_drawdown": 0.2029055528124325,
+        "sharpe": 1.1020335857569703,
+        "sortino": 1.5908423293679912,
+        "calmar": 0.8803929599251085,
+        "volatilidad_anualizada": 0.16092643738783818
+      },
+      "metricas_validation": {
+        "cagr": 0.03644259893118784,
+        "max_drawdown": 0.48175030539520536,
+        "sharpe": 0.2695951415311784,
+        "sortino": 0.3640164963584118,
+        "calmar": 0.07564623939634463,
+        "volatilidad_anualizada": 0.25251441232957395
+      },
+      "calmar_validation": 0.07564623939634463,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_mom_S_efectivo",
+      "variante": {
+        "id": "dg_mom_S_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.1779318576697848,
+        "max_drawdown": 0.20237797651663827,
+        "sharpe": 1.1035568197021384,
+        "sortino": 1.5927490661268897,
+        "calmar": 0.8792056365637017,
+        "volatilidad_anualizada": 0.16003205153980582
+      },
+      "metricas_validation": {
+        "cagr": 0.03620135967670035,
+        "max_drawdown": 0.47904204614494056,
+        "sharpe": 0.2687818197826263,
+        "sortino": 0.36269043053968664,
+        "calmar": 0.07557031782080179,
+        "volatilidad_anualizada": 0.2504641554909145
+      },
+      "calmar_validation": 0.07557031782080179,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_mom_S_condicional",
+      "variante": {
+        "id": "dg_mom_S_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.17853051488507976,
+        "max_drawdown": 0.20290555281243244,
+        "sharpe": 1.1016235455981462,
+        "sortino": 1.5902554458193114,
+        "calmar": 0.8798700302209809,
+        "volatilidad_anualizada": 0.16090080873138732
+      },
+      "metricas_validation": {
+        "cagr": 0.036431790487002846,
+        "max_drawdown": 0.4816936009939622,
+        "sharpe": 0.26955472640469674,
+        "sortino": 0.3639669401024233,
+        "calmar": 0.07563270596044207,
+        "volatilidad_anualizada": 0.2524751447208045
+      },
+      "calmar_validation": 0.07563270596044207,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_mom_A_total",
+      "variante": {
+        "id": "dg_mom_A_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.1243931274183061,
+        "max_drawdown": 0.269651766054227,
+        "sharpe": 0.8052569799462937,
+        "sortino": 1.1426510967843546,
+        "calmar": 0.46131026411779785,
+        "volatilidad_anualizada": 0.16190943207527145
+      },
+      "metricas_validation": {
+        "cagr": 0.029122565327476257,
+        "max_drawdown": 0.47034426516375594,
+        "sharpe": 0.24129264978464793,
+        "sortino": 0.32605981678904106,
+        "calmar": 0.06191755164132147,
+        "volatilidad_anualizada": 0.2469615935128684
+      },
+      "calmar_validation": 0.06191755164132147,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "dg_mom_A_efectivo",
+      "variante": {
+        "id": "dg_mom_A_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.12341991002238406,
+        "max_drawdown": 0.266513388839456,
+        "sharpe": 0.8081574820041957,
+        "sortino": 1.1462574081369492,
+        "calmar": 0.4630908434274966,
+        "volatilidad_anualizada": 0.15984539016867594
+      },
+      "metricas_validation": {
+        "cagr": 0.028699946785664787,
+        "max_drawdown": 0.46805487920013167,
+        "sharpe": 0.23953785908784178,
+        "sortino": 0.32337736090407015,
+        "calmar": 0.06131748233179558,
+        "volatilidad_anualizada": 0.2444806586815423
+      },
+      "calmar_validation": 0.06131748233179558,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "dg_mom_A_condicional",
+      "variante": {
+        "id": "dg_mom_A_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.12422179693987156,
+        "max_drawdown": 0.2696028043083933,
+        "sharpe": 0.8048603511639278,
+        "sortino": 1.1420501969508536,
+        "calmar": 0.46075854907568664,
+        "volatilidad_anualizada": 0.16177220292619918
+      },
+      "metricas_validation": {
+        "cagr": 0.029077786455448562,
+        "max_drawdown": 0.47029440212298174,
+        "sharpe": 0.24111328070639151,
+        "sortino": 0.32582395392811364,
+        "calmar": 0.06182890190524687,
+        "volatilidad_anualizada": 0.24691122187721934
+      },
+      "calmar_validation": 0.06182890190524687,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "dg_nomom_M_total",
+      "variante": {
+        "id": "dg_nomom_M_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.1686898283829692,
+        "max_drawdown": 0.22551924711630547,
+        "sharpe": 0.9510762196228707,
+        "sortino": 1.3560738093002966,
+        "calmar": 0.7480063477507619,
+        "volatilidad_anualizada": 0.18121795055495668
+      },
+      "metricas_validation": {
+        "cagr": 0.0959430332287885,
+        "max_drawdown": 0.44919487269219605,
+        "sharpe": 0.47905525077102706,
+        "sortino": 0.663457395187636,
+        "calmar": 0.21358888772208226,
+        "volatilidad_anualizada": 0.2656015707422295
+      },
+      "calmar_validation": 0.21358888772208226,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_nomom_M_efectivo",
+      "variante": {
+        "id": "dg_nomom_M_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.16834163197102714,
+        "max_drawdown": 0.22533259934526823,
+        "sharpe": 0.9502942782005763,
+        "sortino": 1.3547418126168125,
+        "calmar": 0.7470806818905236,
+        "volatilidad_anualizada": 0.1810146975071228
+      },
+      "metricas_validation": {
+        "cagr": 0.09617828903466896,
+        "max_drawdown": 0.4483199692729931,
+        "sharpe": 0.4802108243342925,
+        "sortino": 0.6650207263377961,
+        "calmar": 0.21453045955243547,
+        "volatilidad_anualizada": 0.26516597334390685
+      },
+      "calmar_validation": 0.21453045955243547,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_nomom_M_condicional",
+      "variante": {
+        "id": "dg_nomom_M_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.16870271225747047,
+        "max_drawdown": 0.22551924711630536,
+        "sharpe": 0.9511403882956982,
+        "sortino": 1.3561690107376687,
+        "calmar": 0.7480634775730103,
+        "volatilidad_anualizada": 0.18121717151521027
+      },
+      "metricas_validation": {
+        "cagr": 0.09594360808952307,
+        "max_drawdown": 0.44919487269219593,
+        "sharpe": 0.4790572982206896,
+        "sortino": 0.6634603719711355,
+        "calmar": 0.2135901674800883,
+        "volatilidad_anualizada": 0.2656014807004043
+      },
+      "calmar_validation": 0.2135901674800883,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "dg_nomom_Q_total",
+      "variante": {
+        "id": "dg_nomom_Q_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16616008900078527,
+        "max_drawdown": 0.20668723423120738,
+        "sharpe": 0.950044066941341,
+        "sortino": 1.357412103079183,
+        "calmar": 0.8039204241076299,
+        "volatilidad_anualizada": 0.1786418946556925
+      },
+      "metricas_validation": {
+        "cagr": 0.09807686340227284,
+        "max_drawdown": 0.44647455316027196,
+        "sharpe": 0.4951244904600292,
+        "sortino": 0.6870167518491191,
+        "calmar": 0.219669548259934,
+        "volatilidad_anualizada": 0.2553833194397448
+      },
+      "calmar_validation": 0.219669548259934,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_nomom_Q_efectivo",
+      "variante": {
+        "id": "dg_nomom_Q_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16561451632594038,
+        "max_drawdown": 0.2063848959968141,
+        "sharpe": 0.9495440885070159,
+        "sortino": 1.3564688352793697,
+        "calmar": 0.8024546347059085,
+        "volatilidad_anualizada": 0.1781505646524592
+      },
+      "metricas_validation": {
+        "cagr": 0.09813427467439495,
+        "max_drawdown": 0.4447223747227283,
+        "sharpe": 0.4963156829821026,
+        "sortino": 0.6887087077607144,
+        "calmar": 0.22066412722224482,
+        "volatilidad_anualizada": 0.25431974593198353
+      },
+      "calmar_validation": 0.22066412722224482,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_nomom_Q_condicional",
+      "variante": {
+        "id": "dg_nomom_Q_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.16612814690520827,
+        "max_drawdown": 0.20668723423120758,
+        "sharpe": 0.9499259681284404,
+        "sortino": 1.3572402853608507,
+        "calmar": 0.8037658809608508,
+        "volatilidad_anualizada": 0.17863371188516508
+      },
+      "metricas_validation": {
+        "cagr": 0.09809379563506204,
+        "max_drawdown": 0.44642482840210435,
+        "sharpe": 0.4952094624063438,
+        "sortino": 0.6871513295192769,
+        "calmar": 0.21973194453850328,
+        "volatilidad_anualizada": 0.2553556526652559
+      },
+      "calmar_validation": 0.21973194453850328,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "dg_nomom_S_total",
+      "variante": {
+        "id": "dg_nomom_S_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.17349741992114898,
+        "max_drawdown": 0.21305611697132842,
+        "sharpe": 1.0360428895107694,
+        "sortino": 1.4865932434430449,
+        "calmar": 0.8143273349175749,
+        "volatilidad_anualizada": 0.16810050192885675
+      },
+      "metricas_validation": {
+        "cagr": 0.062217529498873825,
+        "max_drawdown": 0.44622771816917717,
+        "sharpe": 0.36847903116321834,
+        "sortino": 0.5032254286110035,
+        "calmar": 0.13942999720892607,
+        "volatilidad_anualizada": 0.2482791985974191
+      },
+      "calmar_validation": 0.13942999720892607,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_nomom_S_efectivo",
+      "variante": {
+        "id": "dg_nomom_S_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.17230005987331376,
+        "max_drawdown": 0.212840235491629,
+        "sharpe": 1.0344305231223,
+        "sortino": 1.483662645096929,
+        "calmar": 0.8095276697816391,
+        "volatilidad_anualizada": 0.16723499280528492
+      },
+      "metricas_validation": {
+        "cagr": 0.061755187068568196,
+        "max_drawdown": 0.4444419379217919,
+        "sharpe": 0.36753311184308274,
+        "sortino": 0.5016426227829005,
+        "calmar": 0.13894995453699785,
+        "volatilidad_anualizada": 0.24657575723213862
+      },
+      "calmar_validation": 0.13894995453699785,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_nomom_S_condicional",
+      "variante": {
+        "id": "dg_nomom_S_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.17340343164205407,
+        "max_drawdown": 0.21306461444842192,
+        "sharpe": 1.0357184628771074,
+        "sortino": 1.48614740616155,
+        "calmar": 0.8138537320753986,
+        "volatilidad_anualizada": 0.16807096316609138
+      },
+      "metricas_validation": {
+        "cagr": 0.06220189404136178,
+        "max_drawdown": 0.44617797123712327,
+        "sharpe": 0.3684362947857097,
+        "sortino": 0.503171830914942,
+        "calmar": 0.13941049996012536,
+        "volatilidad_anualizada": 0.24824220639410374
+      },
+      "calmar_validation": 0.13941049996012536,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "dg_nomom_A_total",
+      "variante": {
+        "id": "dg_nomom_A_total",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.1065744432568414,
+        "max_drawdown": 0.25230808625573287,
+        "sharpe": 0.7094705770301196,
+        "sortino": 0.9913581272568635,
+        "calmar": 0.4223980485065403,
+        "volatilidad_anualizada": 0.16107450421045397
+      },
+      "metricas_validation": {
+        "cagr": 0.047134913424464076,
+        "max_drawdown": 0.44509606410816277,
+        "sharpe": 0.3121289098719329,
+        "sortino": 0.42388143360731967,
+        "calmar": 0.1058982930323325,
+        "volatilidad_anualizada": 0.2436584471994847
+      },
+      "calmar_validation": 0.1058982930323325,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "dg_nomom_A_efectivo",
+      "variante": {
+        "id": "dg_nomom_A_efectivo",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.105147626153548,
+        "max_drawdown": 0.24934660348997884,
+        "sharpe": 0.7083621167784114,
+        "sortino": 0.9890536087615868,
+        "calmar": 0.4216926345971817,
+        "volatilidad_anualizada": 0.15904532830263773
+      },
+      "metricas_validation": {
+        "cagr": 0.046647835153924566,
+        "max_drawdown": 0.44340572013080953,
+        "sharpe": 0.31084070720081386,
+        "sortino": 0.42178739256599745,
+        "calmar": 0.10520350332910217,
+        "volatilidad_anualizada": 0.24138071077203938
+      },
+      "calmar_validation": 0.10520350332910217,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "dg_nomom_A_condicional",
+      "variante": {
+        "id": "dg_nomom_A_condicional",
+        "criterio_seleccion": "dividend_growth",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.10640488771304546,
+        "max_drawdown": 0.25219371676171204,
+        "sharpe": 0.7090888346336358,
+        "sortino": 0.990770175124058,
+        "calmar": 0.42191728279092405,
+        "volatilidad_anualizada": 0.1609069742131105
+      },
+      "metricas_validation": {
+        "cagr": 0.04708628933611747,
+        "max_drawdown": 0.4450462155164205,
+        "sharpe": 0.31194889081141874,
+        "sortino": 0.4236405365692292,
+        "calmar": 0.10580089818644951,
+        "volatilidad_anualizada": 0.2436156281731308
+      },
+      "calmar_validation": 0.10580089818644951,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_mom_M_total",
+      "variante": {
+        "id": "yn_mom_M_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.18636060021391043,
+        "max_drawdown": 0.14504316125666158,
+        "sharpe": 1.243441604455361,
+        "sortino": 1.817971845814007,
+        "calmar": 1.2848630614451062,
+        "volatilidad_anualizada": 0.14603286351834077
+      },
+      "metricas_validation": {
+        "cagr": 0.08378659198123284,
+        "max_drawdown": 0.43653150673206165,
+        "sharpe": 0.4624714014589714,
+        "sortino": 0.6239616559253118,
+        "calmar": 0.19193710119224028,
+        "volatilidad_anualizada": 0.23442462898634156
+      },
+      "calmar_validation": 0.19193710119224028,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_mom_M_efectivo",
+      "variante": {
+        "id": "yn_mom_M_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.18593759913987062,
+        "max_drawdown": 0.1450366093693478,
+        "sharpe": 1.2434808418506413,
+        "sortino": 1.8179381658890692,
+        "calmar": 1.2820045914501836,
+        "volatilidad_anualizada": 0.1457026209851543
+      },
+      "metricas_validation": {
+        "cagr": 0.08421241354474884,
+        "max_drawdown": 0.4347277222444735,
+        "sharpe": 0.4649425255966385,
+        "sortino": 0.6275049965560872,
+        "calmar": 0.19371300525755555,
+        "volatilidad_anualizada": 0.23357915498537898
+      },
+      "calmar_validation": 0.19371300525755555,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_mom_M_condicional",
+      "variante": {
+        "id": "yn_mom_M_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.18622106015936524,
+        "max_drawdown": 0.14515540779897185,
+        "sharpe": 1.2432456475508105,
+        "sortino": 1.8177407115162123,
+        "calmar": 1.282908180846186,
+        "volatilidad_anualizada": 0.145951658399116
+      },
+      "metricas_validation": {
+        "cagr": 0.08420677610251093,
+        "max_drawdown": 0.4352888256713099,
+        "sharpe": 0.46456802855356244,
+        "sortino": 0.6270774653225878,
+        "calmar": 0.1934503509770686,
+        "volatilidad_anualizada": 0.23394121419238684
+      },
+      "calmar_validation": 0.1934503509770686,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_mom_Q_total",
+      "variante": {
+        "id": "yn_mom_Q_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.15767099494551418,
+        "max_drawdown": 0.16757663299289818,
+        "sharpe": 1.0541667854288301,
+        "sortino": 1.5171136056438779,
+        "calmar": 0.9408889063440975,
+        "volatilidad_anualizada": 0.14952177048296783
+      },
+      "metricas_validation": {
+        "cagr": -0.022078406416665586,
+        "max_drawdown": 0.5269467197305174,
+        "sharpe": 0.0296242975641875,
+        "sortino": 0.037261890311314584,
+        "calmar": -0.04189874533796618,
+        "volatilidad_anualizada": 0.23843614567557458
+      },
+      "calmar_validation": -0.04189874533796618,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_mom_Q_efectivo",
+      "variante": {
+        "id": "yn_mom_Q_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.15706926681608646,
+        "max_drawdown": 0.16692708154882396,
+        "sharpe": 1.056512062392119,
+        "sortino": 1.520802562367155,
+        "calmar": 0.9409453838090722,
+        "volatilidad_anualizada": 0.14856175920349673
+      },
+      "metricas_validation": {
+        "cagr": -0.019046860246421438,
+        "max_drawdown": 0.5191933816426861,
+        "sharpe": 0.03910698247775881,
+        "sortino": 0.049268570758580564,
+        "calmar": -0.036685483520916044,
+        "volatilidad_anualizada": 0.2345528977885958
+      },
+      "calmar_validation": -0.036685483520916044,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_mom_Q_condicional",
+      "variante": {
+        "id": "yn_mom_Q_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.15739667245630828,
+        "max_drawdown": 0.1674596399976551,
+        "sharpe": 1.0542072198139925,
+        "sortino": 1.5172874992060685,
+        "calmar": 0.9399081023852212,
+        "volatilidad_anualizada": 0.14925292840647886
+      },
+      "metricas_validation": {
+        "cagr": -0.020535839886329232,
+        "max_drawdown": 0.5234642563136083,
+        "sharpe": 0.03470129671266447,
+        "sortino": 0.043682987498026134,
+        "calmar": -0.039230644000315805,
+        "volatilidad_anualizada": 0.23678710290816576
+      },
+      "calmar_validation": -0.039230644000315805,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_mom_S_total",
+      "variante": {
+        "id": "yn_mom_S_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.15748482443594547,
+        "max_drawdown": 0.17824385127085682,
+        "sharpe": 1.081046668388456,
+        "sortino": 1.5589687792359859,
+        "calmar": 0.88353580397359,
+        "volatilidad_anualizada": 0.14504304476262458
+      },
+      "metricas_validation": {
+        "cagr": 0.042327329082306075,
+        "max_drawdown": 0.543828883784736,
+        "sharpe": 0.2908484411713738,
+        "sortino": 0.39159185228380783,
+        "calmar": 0.07783207244847355,
+        "volatilidad_anualizada": 0.2808640021803248
+      },
+      "calmar_validation": 0.07783207244847355,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_mom_S_efectivo",
+      "variante": {
+        "id": "yn_mom_S_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.15575294481052349,
+        "max_drawdown": 0.17724689996837803,
+        "sharpe": 1.0811580445699562,
+        "sortino": 1.558785844842554,
+        "calmar": 0.8787343803378834,
+        "volatilidad_anualizada": 0.14342678761861744
+      },
+      "metricas_validation": {
+        "cagr": 0.04249755653119469,
+        "max_drawdown": 0.5347900244538467,
+        "sharpe": 0.29164769674233876,
+        "sortino": 0.3918851024927058,
+        "calmar": 0.07946587368490136,
+        "volatilidad_anualizada": 0.27340072510969554
+      },
+      "calmar_validation": 0.07946587368490136,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_mom_S_condicional",
+      "variante": {
+        "id": "yn_mom_S_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.1566679604425698,
+        "max_drawdown": 0.17770517432033037,
+        "sharpe": 1.0787130191772254,
+        "sortino": 1.5555629529678652,
+        "calmar": 0.8816173251104158,
+        "volatilidad_anualizada": 0.1446490928018823
+      },
+      "metricas_validation": {
+        "cagr": 0.04228716716299652,
+        "max_drawdown": 0.5393413844171374,
+        "sharpe": 0.29078762935930874,
+        "sortino": 0.3909914723171948,
+        "calmar": 0.07840519638354096,
+        "volatilidad_anualizada": 0.2773889971053217
+      },
+      "calmar_validation": 0.07840519638354096,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_mom_A_total",
+      "variante": {
+        "id": "yn_mom_A_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.11379627041838436,
+        "max_drawdown": 0.16260893066253646,
+        "sharpe": 0.8879696925027091,
+        "sortino": 1.2623679628865483,
+        "calmar": 0.699815624853635,
+        "volatilidad_anualizada": 0.13106210682436792
+      },
+      "metricas_validation": {
+        "cagr": 0.00165885175009306,
+        "max_drawdown": 0.5438288837847362,
+        "sharpe": 0.14328847111315002,
+        "sortino": 0.18899477784611457,
+        "calmar": 0.0030503193183642734,
+        "volatilidad_anualizada": 0.26786714841646386
+      },
+      "calmar_validation": 0.0030503193183642734,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_mom_A_efectivo",
+      "variante": {
+        "id": "yn_mom_A_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.11191484707432231,
+        "max_drawdown": 0.15680665322011444,
+        "sharpe": 0.8984182487703445,
+        "sortino": 1.27697435759939,
+        "calmar": 0.7137123634494252,
+        "volatilidad_anualizada": 0.12708299872496237
+      },
+      "metricas_validation": {
+        "cagr": -0.0002043381023123514,
+        "max_drawdown": 0.5347900244538466,
+        "sharpe": 0.13167083113474257,
+        "sortino": 0.17283201158613737,
+        "calmar": -0.00038209034007511886,
+        "volatilidad_anualizada": 0.2587152417221063
+      },
+      "calmar_validation": -0.00038209034007511886,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_mom_A_condicional",
+      "variante": {
+        "id": "yn_mom_A_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": true,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.11275650303429319,
+        "max_drawdown": 0.16216930005379027,
+        "sharpe": 0.8849839675165099,
+        "sortino": 1.2581027717542688,
+        "calmar": 0.6953011636412857,
+        "volatilidad_anualizada": 0.13034200724629114
+      },
+      "metricas_validation": {
+        "cagr": 2.1085751533256314e-05,
+        "max_drawdown": 0.5393413844171373,
+        "sharpe": 0.1351032040998316,
+        "sortino": 0.1777120431452575,
+        "calmar": 3.909537102561404e-05,
+        "volatilidad_anualizada": 0.26375008586822973
+      },
+      "calmar_validation": 3.909537102561404e-05,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_nomom_M_total",
+      "variante": {
+        "id": "yn_nomom_M_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.1640373765271148,
+        "max_drawdown": 0.2643871693350397,
+        "sharpe": 0.9811991265569472,
+        "sortino": 1.4239930975724628,
+        "calmar": 0.620443786813427,
+        "volatilidad_anualizada": 0.16946687485442927
+      },
+      "metricas_validation": {
+        "cagr": 0.12798942047707795,
+        "max_drawdown": 0.5586295873889168,
+        "sharpe": 0.5346459894976543,
+        "sortino": 0.773863136428822,
+        "calmar": 0.22911321449211386,
+        "volatilidad_anualizada": 0.3239103551478956
+      },
+      "calmar_validation": 0.22911321449211386,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_nomom_M_efectivo",
+      "variante": {
+        "id": "yn_nomom_M_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.1632944440327173,
+        "max_drawdown": 0.26389179535351365,
+        "sharpe": 0.9797561608044381,
+        "sortino": 1.4216073321808829,
+        "calmar": 0.6187931830694678,
+        "volatilidad_anualizada": 0.1689806491064757
+      },
+      "metricas_validation": {
+        "cagr": 0.12882010257543408,
+        "max_drawdown": 0.5566993007096048,
+        "sharpe": 0.5374977698168663,
+        "sortino": 0.7783987104059495,
+        "calmar": 0.23139979233175192,
+        "volatilidad_anualizada": 0.3229911671665699
+      },
+      "calmar_validation": 0.23139979233175192,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_nomom_M_condicional",
+      "variante": {
+        "id": "yn_nomom_M_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "M",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 84,
+      "metricas_discovery": {
+        "cagr": 0.16347335605360636,
+        "max_drawdown": 0.2641436740243153,
+        "sharpe": 0.9794063647456491,
+        "sortino": 1.4212359397562286,
+        "calmar": 0.6188804507904213,
+        "volatilidad_anualizada": 0.16924332087378255
+      },
+      "metricas_validation": {
+        "cagr": 0.128595154539348,
+        "max_drawdown": 0.5575111901996322,
+        "sharpe": 0.5365720205221295,
+        "sortino": 0.7771655652711056,
+        "calmar": 0.23065932451203527,
+        "volatilidad_anualizada": 0.32345321867288435
+      },
+      "calmar_validation": 0.23065932451203527,
+      "n_senales_validation": 48
+    },
+    {
+      "id": "yn_nomom_Q_total",
+      "variante": {
+        "id": "yn_nomom_Q_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.14829842550439443,
+        "max_drawdown": 0.2511497731578526,
+        "sharpe": 0.931687721915356,
+        "sortino": 1.353158452821784,
+        "calmar": 0.59047803882023,
+        "volatilidad_anualizada": 0.16263122891459258
+      },
+      "metricas_validation": {
+        "cagr": 0.09897692620456389,
+        "max_drawdown": 0.5562801495176509,
+        "sharpe": 0.4509152781645653,
+        "sortino": 0.6407083333465543,
+        "calmar": 0.1779264032527253,
+        "volatilidad_anualizada": 0.33596922531615553
+      },
+      "calmar_validation": 0.1779264032527253,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_nomom_Q_efectivo",
+      "variante": {
+        "id": "yn_nomom_Q_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.14772963472250078,
+        "max_drawdown": 0.24917062148303454,
+        "sharpe": 0.933865407673999,
+        "sortino": 1.356482254848204,
+        "calmar": 0.592885444693404,
+        "volatilidad_anualizada": 0.16152997937217706
+      },
+      "metricas_validation": {
+        "cagr": 0.10165592086161124,
+        "max_drawdown": 0.5492934316014083,
+        "sharpe": 0.459367736606157,
+        "sortino": 0.6549524030948929,
+        "calmar": 0.18506669662013597,
+        "volatilidad_anualizada": 0.3320194837718976
+      },
+      "calmar_validation": 0.18506669662013597,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_nomom_Q_condicional",
+      "variante": {
+        "id": "yn_nomom_Q_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "Q",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 28,
+      "metricas_discovery": {
+        "cagr": 0.14804640169611472,
+        "max_drawdown": 0.24993266975642142,
+        "sharpe": 0.9317120153488105,
+        "sortino": 1.3532488793127126,
+        "calmar": 0.5923451377540891,
+        "volatilidad_anualizada": 0.16234055203897133
+      },
+      "metricas_validation": {
+        "cagr": 0.10022043315889917,
+        "max_drawdown": 0.5538547283651126,
+        "sharpe": 0.4546445744101368,
+        "sortino": 0.6468556383975336,
+        "calmar": 0.1809507584321493,
+        "volatilidad_anualizada": 0.3346614940258022
+      },
+      "calmar_validation": 0.1809507584321493,
+      "n_senales_validation": 16
+    },
+    {
+      "id": "yn_nomom_S_total",
+      "variante": {
+        "id": "yn_nomom_S_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.15804868583318932,
+        "max_drawdown": 0.23891197768164685,
+        "sharpe": 1.032910084147518,
+        "sortino": 1.5018921920042854,
+        "calmar": 0.6615352121181264,
+        "volatilidad_anualizada": 0.15348388805679336
+      },
+      "metricas_validation": {
+        "cagr": 0.025091090593923893,
+        "max_drawdown": 0.5708734645116442,
+        "sharpe": 0.23540722967771754,
+        "sortino": 0.3156931364411824,
+        "calmar": 0.04395210524522831,
+        "volatilidad_anualizada": 0.29599835203640984
+      },
+      "calmar_validation": 0.04395210524522831,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_nomom_S_efectivo",
+      "variante": {
+        "id": "yn_nomom_S_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.15598387537955394,
+        "max_drawdown": 0.2375369861757517,
+        "sharpe": 1.0318433867905699,
+        "sortino": 1.4998245683723141,
+        "calmar": 0.6566719477704526,
+        "volatilidad_anualizada": 0.1516398885508601
+      },
+      "metricas_validation": {
+        "cagr": 0.024626914356543184,
+        "max_drawdown": 0.5616428306394198,
+        "sharpe": 0.23198718267434765,
+        "sortino": 0.3105368857457331,
+        "calmar": 0.04384799914298898,
+        "volatilidad_anualizada": 0.2879175253231794
+      },
+      "calmar_validation": 0.04384799914298898,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_nomom_S_condicional",
+      "variante": {
+        "id": "yn_nomom_S_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "S",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 14,
+      "metricas_discovery": {
+        "cagr": 0.1572815722373988,
+        "max_drawdown": 0.23799502317041407,
+        "sharpe": 1.031105526022921,
+        "sortino": 1.4992047147441159,
+        "calmar": 0.6608607614654985,
+        "volatilidad_anualizada": 0.15304416456679873
+      },
+      "metricas_validation": {
+        "cagr": 0.024527856894138722,
+        "max_drawdown": 0.5672568160599727,
+        "sharpe": 0.23280777539253997,
+        "sortino": 0.3118505377154163,
+        "calmar": 0.04323942207429648,
+        "volatilidad_anualizada": 0.2928337782390618
+      },
+      "calmar_validation": 0.04323942207429648,
+      "n_senales_validation": 8
+    },
+    {
+      "id": "yn_nomom_A_total",
+      "variante": {
+        "id": "yn_nomom_A_total",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "total"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.12669012861294204,
+        "max_drawdown": 0.1728589749006131,
+        "sharpe": 0.9161632920761743,
+        "sortino": 1.319887812890917,
+        "calmar": 0.7329103315913086,
+        "volatilidad_anualizada": 0.14107434044762757
+      },
+      "metricas_validation": {
+        "cagr": 0.02149159765638431,
+        "max_drawdown": 0.5708734645116441,
+        "sharpe": 0.2210246468259866,
+        "sortino": 0.2920775066168325,
+        "calmar": 0.03764686746259853,
+        "volatilidad_anualizada": 0.2845062721417599
+      },
+      "calmar_validation": 0.03764686746259853,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_nomom_A_efectivo",
+      "variante": {
+        "id": "yn_nomom_A_efectivo",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "efectivo"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.1237067144750914,
+        "max_drawdown": 0.17176039019672576,
+        "sharpe": 0.9199621777162805,
+        "sortino": 1.3249239110353308,
+        "calmar": 0.720228420146251,
+        "volatilidad_anualizada": 0.13699150962611545
+      },
+      "metricas_validation": {
+        "cagr": 0.017750145627288383,
+        "max_drawdown": 0.5616428306394199,
+        "sharpe": 0.2052211743581579,
+        "sortino": 0.2699350167971782,
+        "calmar": 0.03160397437474662,
+        "volatilidad_anualizada": 0.2743456936632281
+      },
+      "calmar_validation": 0.03160397437474662,
+      "n_senales_validation": 4
+    },
+    {
+      "id": "yn_nomom_A_condicional",
+      "variante": {
+        "id": "yn_nomom_A_condicional",
+        "criterio_seleccion": "yield_naive",
+        "filtro_momentum": false,
+        "frecuencia_rebalanceo": "A",
+        "modo_reinversion": "condicional"
+      },
+      "n_senales": 7,
+      "metricas_discovery": {
+        "cagr": 0.12527507048027564,
+        "max_drawdown": 0.17321528112994578,
+        "sharpe": 0.9115241010180198,
+        "sortino": 1.3130574469545495,
+        "calmar": 0.7232333640719292,
+        "volatilidad_anualizada": 0.14029230935411138
+      },
+      "metricas_validation": {
+        "cagr": 0.019365944440918215,
+        "max_drawdown": 0.5672568160599726,
+        "sharpe": 0.21265544597818642,
+        "sortino": 0.2803995723130431,
+        "calmar": 0.03413964168016409,
+        "volatilidad_anualizada": 0.28059160479694395
+      },
+      "calmar_validation": 0.03413964168016409,
+      "n_senales_validation": 4
+    }
+  ],
+  "variante_ganadora": {
+    "id": "yn_nomom_M_efectivo",
+    "criterio_seleccion": "yield_naive",
+    "filtro_momentum": false,
+    "frecuencia_rebalanceo": "M",
+    "modo_reinversion": "efectivo"
+  },
+  "metricas_locked_test": {
+    "variante_ganadora": {
+      "cagr": 0.06325891766862823,
+      "max_drawdown": 0.23666844210298063,
+      "sharpe": 0.39435139714374046,
+      "sortino": 0.5769721751555016,
+      "calmar": 0.26728919625499803,
+      "volatilidad_anualizada": 0.21390398515698472
+    },
+    "baseline_buy_and_hold_universo": {
+      "cagr": 0.09641720675551291,
+      "max_drawdown": 0.22449332790895926,
+      "sharpe": 0.6172059775179456,
+      "sortino": 0.9023333502929682,
+      "calmar": 0.4294880727796677,
+      "volatilidad_anualizada": 0.1741273047628677
+    },
+    "baseline_high_yield_naive": {
+      "cagr": 0.07860371141786437,
+      "max_drawdown": 0.29006178119328285,
+      "sharpe": 0.4666883430500699,
+      "sortino": 0.6811001139408289,
+      "calmar": 0.2709895495176827,
+      "volatilidad_anualizada": 0.20966100903690257
+    },
+    "SPY": {
+      "cagr": 0.1407679784763014,
+      "max_drawdown": 0.2449638885379867,
+      "sharpe": 0.8632227750678652,
+      "sortino": 1.2512183214836223,
+      "calmar": 0.5746478769440028,
+      "volatilidad_anualizada": 0.16270554682477947
+    },
+    "VOO": {
+      "cagr": 0.12741809209487753,
+      "max_drawdown": 0.24520713052153634,
+      "sharpe": 0.7906208892782997,
+      "sortino": 1.1368775690990083,
+      "calmar": 0.5196345303004413,
+      "volatilidad_anualizada": 0.16342404168600297
+    },
+    "VIG": {
+      "cagr": 0.11183154114104177,
+      "max_drawdown": 0.20388333462732053,
+      "sharpe": 0.8158755161104422,
+      "sortino": 1.1830862572072125,
+      "calmar": 0.5485075145816075,
+      "volatilidad_anualizada": 0.13702552848621838
+    },
+    "SCHD": {
+      "cagr": 0.1217713327216956,
+      "max_drawdown": 0.16844315508349478,
+      "sharpe": 0.8603650016125208,
+      "sortino": 1.2617451396978543,
+      "calmar": 0.7229224165347375,
+      "volatilidad_anualizada": 0.14049625740533556
+    },
+    "DGRO": {
+      "cagr": 0.12219927841209999,
+      "max_drawdown": 0.1931297663035858,
+      "sharpe": 0.9047991217441107,
+      "sortino": 1.3158074528501047,
+      "calmar": 0.6327314569418144,
+      "volatilidad_anualizada": 0.13285057891693777
+    },
+    "benchmarks": {
+      "SPY": {
+        "cagr": 0.1407679784763014,
+        "max_drawdown": 0.2449638885379867,
+        "sharpe": 0.8632227750678652,
+        "sortino": 1.2512183214836223,
+        "calmar": 0.5746478769440028,
+        "volatilidad_anualizada": 0.16270554682477947
+      },
+      "VOO": {
+        "cagr": 0.12741809209487753,
+        "max_drawdown": 0.24520713052153634,
+        "sharpe": 0.7906208892782997,
+        "sortino": 1.1368775690990083,
+        "calmar": 0.5196345303004413,
+        "volatilidad_anualizada": 0.16342404168600297
+      },
+      "VIG": {
+        "cagr": 0.11183154114104177,
+        "max_drawdown": 0.20388333462732053,
+        "sharpe": 0.8158755161104422,
+        "sortino": 1.1830862572072125,
+        "calmar": 0.5485075145816075,
+        "volatilidad_anualizada": 0.13702552848621838
+      },
+      "SCHD": {
+        "cagr": 0.1217713327216956,
+        "max_drawdown": 0.16844315508349478,
+        "sharpe": 0.8603650016125208,
+        "sortino": 1.2617451396978543,
+        "calmar": 0.7229224165347375,
+        "volatilidad_anualizada": 0.14049625740533556
+      },
+      "DGRO": {
+        "cagr": 0.12219927841209999,
+        "max_drawdown": 0.1931297663035858,
+        "sharpe": 0.9047991217441107,
+        "sortino": 1.3158074528501047,
+        "calmar": 0.6327314569418144,
+        "volatilidad_anualizada": 0.13285057891693777
+      }
+    }
+  },
+  "dsr": 0.09617221267711912,
+  "bootstrap": {
+    "baseline_buy_and_hold_universo": {
+      "fraccion_replicas_a_favor": 0.337,
+      "n_replicas": 1000
+    },
+    "baseline_high_yield_naive": {
+      "fraccion_replicas_a_favor": 0.244,
+      "n_replicas": 1000
+    },
+    "SPY": {
+      "fraccion_replicas_a_favor": 0.202,
+      "n_replicas": 1000
+    },
+    "VOO": {
+      "fraccion_replicas_a_favor": 0.213,
+      "n_replicas": 1000
+    },
+    "VIG": {
+      "fraccion_replicas_a_favor": 0.298,
+      "n_replicas": 1000
+    },
+    "SCHD": {
+      "fraccion_replicas_a_favor": 0.254,
+      "n_replicas": 1000
+    },
+    "DGRO": {
+      "fraccion_replicas_a_favor": 0.247,
+      "n_replicas": 1000
+    }
+  },
+  "placebo": {
+    "percentil": 0.0,
+    "valor_real": 8.038487561179975e-05,
+    "n_placebos": 1000
+  },
+  "etiqueta": "REJECTED",
+  "cobertura_real": {
+    "2010": 0.5116906474820144,
+    "2011": 0.5170863309352518,
+    "2012": 0.5287769784172662,
+    "2013": 0.539568345323741,
+    "2014": 0.5413669064748201,
+    "2015": 0.5710431654676259,
+    "2016": 0.6106115107913669,
+    "2017": 0.6447841726618705,
+    "2018": 0.6807553956834532,
+    "2019": 0.7194244604316546,
+    "2020": 0.7428057553956835,
+    "2021": 0.7491007194244604,
+    "2022": 0.7320143884892086,
+    "2023": 0.7526978417266187,
+    "2024": 0.7679856115107914,
+    "2025": 0.7796762589928058,
+    "2026": 0.8066546762589928
+  }
+}
