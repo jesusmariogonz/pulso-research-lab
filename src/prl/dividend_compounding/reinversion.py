@@ -157,18 +157,11 @@ def simular_cartera(
                 # Todo el efectivo se destinó al target re-normalizado.
                 cash = 0.0
 
-        # 2. Valor de mercado de las posiciones (acciones actuales al close),
-        #    calculado ANTES de procesar los dividendos del día.
-        valor_posiciones = 0.0
-        for symbol, acciones in holdings.items():
-            if acciones <= 0:
-                continue
-            precio = _precio_disponible(precios_ff, symbol, fecha)
-            if precio is None:
-                continue
-            valor_posiciones += acciones * precio
-
-        # 3. Dividendos con ex_date == fecha para símbolos holded.
+        # 2. Dividendos con ex_date == fecha para símbolos holded — se
+        #    procesan ANTES de valuar la posición del día (bug corregido:
+        #    la versión original valuaba con las acciones pre-dividendo y
+        #    nunca recalculaba tras la reinversión en modo "total"/
+        #    "condicional", subvaluando el equity ese mismo día).
         dividendos_dia = 0.0
         for symbol in list(holdings.keys()):
             acciones = holdings.get(symbol, 0.0)
@@ -204,6 +197,18 @@ def simular_cartera(
                         cash += recibido
                 else:
                     cash += recibido
+
+        # 3. Valor de mercado de las posiciones, calculado DESPUÉS de
+        #    procesar los dividendos del día (holdings ya reflejan
+        #    cualquier reinversión del paso anterior).
+        valor_posiciones = 0.0
+        for symbol, acciones in holdings.items():
+            if acciones <= 0:
+                continue
+            precio = _precio_disponible(precios_ff, symbol, fecha)
+            if precio is None:
+                continue
+            valor_posiciones += acciones * precio
 
         # 4. Equity total del día.
         equity = valor_posiciones + cash
