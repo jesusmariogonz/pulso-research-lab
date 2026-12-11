@@ -1,12 +1,16 @@
 # EXP-010 — Dividend Compounding Engine
 
-**Estado:** `DRAFT` — registrado, **no bloqueado todavía**. A
-diferencia del resto de experimentos de este laboratorio, este
-pre-registro no se congela con un commit de "LOCKED" hasta que el
-usuario confirme el recorte de alcance que exige `AUDITORIA.md` (la
-decisión de no gastar dinero del 2026-12-10 bloquea H3 y partes de
-DIV-01/02/03/05/06 — ver esa sección antes de leer esta). Nada de lo
-descrito aquí se ejecuta todavía.
+**Estado:** `LOCKED` (alcance H1/H2/H4) — el usuario confirmó el 2026-12-11
+el ID (EXP-010) y el recorte de alcance: se procede con H1, H2 y H4
+(y las partes técnicas, libres de fundamentales, de H5/H6/DIV-04/05/06).
+**H3 y las partes de DIV-01/02/03/05/06 que dependen de Payout
+Ratio/FCF/ROIC/Debt/Interest Coverage quedan bloqueadas** — se cotizó
+el costo de desbloquearlas (EODHD $99.99/mes, Norgate+Tiingo ~$930/año,
+Sharadar $29/mes — la única con point-in-time confirmado) y el usuario
+no autorizó ningún gasto; la decisión de no gastar del 2026-12-10 sigue
+vigente. Desde este commit, cualquier cambio a las reglas de H1/H2/H4
+se registra en el *Registro de cambios* como nueva versión; lo decidido
+después de ver resultados es exploratorio y no mueve la etiqueta final.
 
 ## Pregunta de investigación
 
@@ -222,4 +226,5 @@ en el catálogo, igual que los demás.
 
 | Fecha | Cambio | Commit |
 |---|---|---|
-| 2026-12-11 | Pre-registro inicial (DRAFT), traduciendo la propuesta completa del usuario ("Dividend Compounding Engine") a la convención real del laboratorio, con el recorte de alcance que exige la decisión de no gastar dinero del 2026-12-10 hecho explícito. Pendiente de LOCK hasta que el usuario confirme el ID (EXP-010) y el recorte. | (este commit) |
+| 2026-12-11 | Pre-registro inicial (DRAFT), traduciendo la propuesta completa del usuario ("Dividend Compounding Engine") a la convención real del laboratorio, con el recorte de alcance que exige la decisión de no gastar dinero del 2026-12-10 hecho explícito. Pendiente de LOCK hasta que el usuario confirme el ID (EXP-010) y el recorte. | (commit anterior) |
+| 2026-12-11 | **LOCK.** Usuario confirmó ID (EXP-010) y alcance: proceder con H1/H2/H4; H3 y las partes fundamentales-dependientes de DIV-01/02/03/05/06 quedan bloqueadas (se cotizó el desbloqueo — EODHD/Norgate+Tiingo/Sharadar — sin autorización de gasto). | (este commit) |
