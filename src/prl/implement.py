@@ -88,6 +88,14 @@ MODULOS["portfolio_optimizers_cvar"] = {"spec": _EXP009_PORT, "destino": ROOT / 
 MODULOS["portfolio_optimizers_backtest"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "backtest.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_backtest.py"}
 MODULOS["portfolio_optimizers_exp009"] = {"spec": _EXP009_PORT, "destino": ROOT / "src" / "prl" / "portfolio_optimizers" / "exp009_portfolios.py", "test": ROOT / "tests" / "portfolio_optimizers" / "test_portfolio_optimizers_exp009.py"}
 
+_EXP010 = ROOT / "experiments" / "EXP-010-dividend-compounding-engine" / "IMPLEMENTATION_SPEC.md"
+MODULOS["dividend_compounding_reinversion"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "reinversion.py", "test": ROOT / "tests" / "dividend_compounding" / "test_reinversion.py"}
+MODULOS["dividend_compounding_features"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "features.py", "test": ROOT / "tests" / "dividend_compounding" / "test_features.py"}
+MODULOS["dividend_compounding_grid"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "grid.py", "test": ROOT / "tests" / "dividend_compounding" / "test_grid.py"}
+MODULOS["dividend_compounding_baselines"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "baselines.py", "test": ROOT / "tests" / "dividend_compounding" / "test_baselines.py"}
+MODULOS["dividend_compounding_evaluation"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "evaluation.py", "test": ROOT / "tests" / "dividend_compounding" / "test_evaluation.py"}
+MODULOS["dividend_compounding_exp010"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "exp010.py", "test": ROOT / "tests" / "dividend_compounding" / "test_exp010.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "

@@ -225,13 +225,17 @@ def curva_high_yield_naive(
     cartera` con `modo_reinversion="total"` para que sea comparable en
     mecánica con las variantes de la grilla."""
 
-def curva_benchmark_adj_close(symbol: str, fecha_inicio: pd.Timestamp, fecha_fin: pd.Timestamp, capital_inicial: float = 100_000.0) -> pd.DataFrame:
+def curva_benchmark_adj_close(adj_close: pd.Series, fecha_inicio: pd.Timestamp, fecha_fin: pd.Timestamp, capital_inicial: float = 100_000.0) -> pd.DataFrame:
     """VIG/SCHD/DGRO/SPY/VOO: compra-y-mantén usando `adj_close` (ya
     incorpora el ajuste por dividendo del propio ETF — retorno total
     correcto sin necesidad del motor de reinversión discreta, que es
-    para acciones individuales). `nan` en las fechas anteriores a la
-    primera fecha real disponible del símbolo (ej. DGRO desde
-    2014-06) — no se extrapola historia que no existe."""
+    para acciones individuales). Recibe la serie `adj_close` YA
+    CARGADA por el llamador (el orquestador lee `data/raw/<symbol>.
+    parquet`; este módulo es puro, no toca el disco — mismo principio
+    que `reinversion.simular_cartera`, que tampoco lee archivos).
+    `nan` en las fechas de `[fecha_inicio, fecha_fin]` anteriores al
+    primer índice real de `adj_close` (ej. DGRO desde 2014-06) — no se
+    extrapola ni se rellena historia que no existe."""
 ```
 
 ## Módulo 5: `evaluation` → `src/prl/dividend_compounding/evaluation.py`
@@ -287,6 +291,10 @@ def cobertura_real_dividendos(dividendos: dict[str, pd.DataFrame], universo: lis
     actualización de PREREGISTRATION.md ANTES de llamar a `run()`."""
 
 def run(
+    universo: list[str],
+    precios: pd.DataFrame,                      # index=date, columns=symbols, columna 'close' por symbol (sin ajustar)
+    dividendos: dict[str, pd.DataFrame],         # symbol -> ['ex_date','monto']
+    benchmarks_adj_close: dict[str, pd.Series],  # "SPY"/"VOO"/"VIG"/"SCHD"/"DGRO" -> adj_close
     fecha_inicio: pd.Timestamp,
     fecha_discovery_fin: pd.Timestamp,
     fecha_validation_fin: pd.Timestamp,
@@ -295,11 +303,22 @@ def run(
     friccion_por_lado: float = 0.0005,
     capital_inicial: float = 100_000.0,
     seed: int = 0,
+    run_dir: Path | None = None,
 ) -> dict:
-    """Orquestador: carga universo (`data/universes/sp1500_short_pressure.txt`),
-    precios (`data/raw/<symbol>.parquet`, columna `close` para la
-    mecánica de reinversión y `adj_close` para baselines/benchmarks),
-    dividendos (`prl.data.dividends.cargar_dividendos`). Corre las 48
+    """Orquestador PURO — recibe todos los datos ya cargados por el
+    llamador (igual principio que `reinversion.simular_cartera` y
+    `baselines.curva_benchmark_adj_close`: este módulo no toca el
+    disco salvo para escribir `results.json` en `run_dir`, que es el
+    único efecto secundario permitido). La carga real desde
+    `data/universes/sp1500_short_pressure.txt`,
+    `data/raw/<symbol>.parquet` (columnas `close`/`adj_close`) y
+    `prl.data.dividends.cargar_dividendos` vive en un `main()`/CLI
+    separado en el mismo archivo, que arma estos argumentos y llama a
+    `run()` — así `run()` se puede probar con datos sintéticos
+    pequeños sin red ni archivos reales, mismo patrón que el resto del
+    laboratorio. Si `run_dir` es `None`, usa
+    `runs/EXP-010-dividend-compounding-engine/<timestamp UTC>/` (nunca
+    sobrescribe una corrida anterior). Corre las 48
     variantes de `grid.construir_grilla()` vía `reinversion.simular_
     cartera` + `grid.seleccionar_cartera` en cada fecha de `grid.
     fechas_rebalanceo` dentro de [fecha_inicio, fecha_discovery_fin]
@@ -313,15 +332,24 @@ def run(
     placebo de la variante ganadora en el locked test contra los 2
     baselines + 5 benchmarks (VIG/SCHD/DGRO/SPY/VOO). Aplica los
     criterios de éxito de `PREREGISTRATION.md` (sección "Criterios de
-    éxito") y asigna `VALIDATED`/`REJECTED`/`INCONCLUSIVE`. Escribe
-    `runs/EXP-010-dividend-compounding-engine/<fecha>/results.json`
-    con: fecha, hash del manifiesto de precios y de dividendos
-    usados, cobertura real (de `cobertura_real_dividendos`), las 48
-    variantes con sus métricas de discovery/validation, la variante
-    ganadora, sus métricas de locked-test, el resultado de
-    DSR/bootstrap/placebo, y la etiqueta final. Nunca sobrescribe un
-    `results.json` de una corrida anterior — usa el timestamp UTC de
-    la corrida como subcarpeta."""
+    éxito") y asigna la etiqueta final. Devuelve (y guarda tal cual en
+    `results.json`) un dict con, AL MENOS, estas claves exactas:
+    `"variantes_discovery"` (lista de las variantes que sobrevivieron
+    discovery, cada una con su `id` y sus métricas — longitud <= 48),
+    `"variante_ganadora"` (el dict de la variante elegida en
+    validation, el mismo formato que devuelve `grid.construir_grilla`),
+    `"metricas_locked_test"` (dict: métricas de la variante ganadora en
+    el locked test, más las de los 2 baselines y los 5 benchmarks, para
+    poder comparar todo en una sola tabla), `"dsr"`, `"bootstrap"`,
+    `"placebo"` (resultados de `evaluation` sobre la variante ganadora
+    en locked test), `"etiqueta"` (`"VALIDATED"`/`"REJECTED"`/
+    `"INCONCLUSIVE"`), `"cobertura_real"` (el dict de
+    `cobertura_real_dividendos`). Escribe este mismo dict, como JSON,
+    en `<run_dir>/results.json` (creando `run_dir` si no existe); si
+    `run_dir` es `None`, usa
+    `runs/EXP-010-dividend-compounding-engine/<timestamp UTC>/`. Nunca
+    sobrescribe un `results.json` de una corrida anterior — cada
+    corrida con su propio `run_dir`/timestamp."""
 ```
 
 ## Orden de implementación (cada uno depende del anterior)
