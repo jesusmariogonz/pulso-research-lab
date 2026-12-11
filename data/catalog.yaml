@@ -13,6 +13,10 @@ series:
   - {id: IXIC,  source: yahoo, symbol: "^IXIC", role: equity_index,   notes: "Nasdaq Composite, precio. Desde 1990."}
   - {id: QQQ,   source: yahoo, symbol: "QQQ",   role: equity_etf,     notes: "Desde 1999-03."}
   - {id: DIA,   source: yahoo, symbol: "DIA",   role: equity_etf,     notes: "Dow, desde 1998."}
+  - {id: VOO,   source: yahoo, symbol: "VOO",   role: equity_etf,     notes: "S&P 500, desde 2010-09. Benchmark EXP-010. Usar adj_close para retorno total."}
+  - {id: VIG,   source: yahoo, symbol: "VIG",   role: dividend_etf,   notes: "Dividend Growth (Vanguard, exige 10 años de incrementos), desde 2006-04. Benchmark EXP-010."}
+  - {id: SCHD,  source: yahoo, symbol: "SCHD",  role: dividend_etf,   notes: "Dividend Equity (Schwab, screening por calidad+yield), desde 2011-10. Benchmark EXP-010."}
+  - {id: DGRO,  source: yahoo, symbol: "DGRO",  role: dividend_etf,   notes: "Dividend Growth (iShares, exige 5 años de incrementos), desde 2014-06. Benchmark EXP-010 — historia corta, limita el periodo de prueba comparable contra este benchmark específico."}
   - {id: IWM,   source: yahoo, symbol: "IWM",   role: equity_etf,     notes: "Small caps, desde 2000-05."}
   - {id: RSP,   source: yahoo, symbol: "RSP",   role: breadth_proxy,  notes: "S&P 500 igual ponderado, desde 2003-05. RSP/SPY es un proxy de amplitud, NO amplitud real."}
   - {id: EFA,   source: yahoo, symbol: "EFA",   role: equity_intl,    notes: "Desarrollados ex-EE.UU., desde 2001-08."}
