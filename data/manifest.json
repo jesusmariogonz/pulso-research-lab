@@ -1,8 +1,8 @@
 {
-  "generado_utc": "2026-12-10T22:19:58.533334+00:00",
+  "generado_utc": "2026-12-11T05:11:58.137930+00:00",
   "librerias": {
-    "pandas": "3.1.2",
-    "python": "3.11.18"
+    "pandas": "3.0.5",
+    "python": "3.13.18"
   },
   "series": {
     "GSPC": {
@@ -22470,6 +22470,62 @@
       "ultima_fecha": "2026-12-10",
       "sha256": "b37fc940fbbb67df6c4e0db93f6e9a5a4de46415ea9a455aeac083d10c374ee3",
       "notas": "EXP-004 (Short Pressure Reversal). S&P 500+400+600 ACTUALES (ver data/universes/sp1500_short_pressure_manifest.json para fuentes/hashes). Elimina selección manual con hindsight; NO elimina sesgo de supervivencia completo.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 0
+      }
+    },
+    "VOO": {
+      "source": "yahoo",
+      "symbol": "VOO",
+      "role": "equity_etf",
+      "filas": 4089,
+      "primera_fecha": "2010-09-09",
+      "ultima_fecha": "2026-12-10",
+      "sha256": "27b5608944faecce48ff74721bf848d8a51b6b4ee4b85685fa6463e41351c509",
+      "notas": "S&P 500, desde 2010-09. Benchmark EXP-010. Usar adj_close para retorno total.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 0
+      }
+    },
+    "VIG": {
+      "source": "yahoo",
+      "symbol": "VIG",
+      "role": "dividend_etf",
+      "filas": 5186,
+      "primera_fecha": "2006-05-02",
+      "ultima_fecha": "2026-12-10",
+      "sha256": "12611453fe2f04d5ba20f72732cc6329410cc3c7b7e926c0bed202fcd49812e0",
+      "notas": "Dividend Growth (Vanguard, exige 10 años de incrementos), desde 2006-04. Benchmark EXP-010.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 0
+      }
+    },
+    "SCHD": {
+      "source": "yahoo",
+      "symbol": "SCHD",
+      "role": "dividend_etf",
+      "filas": 3807,
+      "primera_fecha": "2011-10-20",
+      "ultima_fecha": "2026-12-10",
+      "sha256": "b1b584f8e301080879f7205fa180f2da35b22461c0121a66f0c7c34a11715a00",
+      "notas": "Dividend Equity (Schwab, screening por calidad+yield), desde 2011-10. Benchmark EXP-010.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 0
+      }
+    },
+    "DGRO": {
+      "source": "yahoo",
+      "symbol": "DGRO",
+      "role": "dividend_etf",
+      "filas": 3144,
+      "primera_fecha": "2014-06-12",
+      "ultima_fecha": "2026-12-10",
+      "sha256": "fe69dc48938d98baf2e17f834c728755e31da92901d594152600e5880ae35529",
+      "notas": "Dividend Growth (iShares, exige 5 años de incrementos), desde 2014-06. Benchmark EXP-010 — historia corta, limita el periodo de prueba comparable contra este benchmark específico.",
       "hallazgos": {
         "errores": 0,
         "avisos": 0

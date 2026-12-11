@@ -72,6 +72,39 @@ encima de SPY.
 | **DIV-05** Dividend Growth + Momentum | Dividend Growth + Dividend Quality + Relative Strength + Momentum + SMA + Drawdown | Dividend Growth + todo lo técnico (RS, momentum, SMA, drawdown) | El componente de Dividend Quality (fundamentales) |
 | **DIV-06** Dividend Rotation | Rotación periódica por mejores características, rebalanceos mensual/trimestral/semestral/anual | Rotación usando Dividend Growth + técnico, en las 4 frecuencias | Rotación por fundamentales |
 
+## Periodo y split (decidido por cobertura real, antes de correr nada)
+
+Medido directo sobre la descarga real de dividendos (1,502 símbolos del
+universo, 1,112 con al menos un pago, 0 fallidas —
+`data/raw/dividends_manifest.json`): fracción del universo que ya
+cumple `pagador_elegible(min_anios=5)` por año de corte:
+
+| Año de corte | Elegibles | % del universo |
+|---|---|---|
+| 2012 | 588 | 39.1% |
+| 2016 | 679 | 45.2% |
+| 2018 | 757 | 50.4% |
+| 2020 | 826 | 55.0% |
+| 2022 | 814 | 54.2% |
+| 2024 | 854 | 56.9% |
+| 2026 | 897 | 59.7% |
+
+Con esto, y verificando que el periodo final cubra el inicio real de
+los 5 benchmarks (VIG 2006-04, SCHD 2011-10, **DGRO 2014-06 — el más
+corto**, SPY/VOO desde antes de 2010):
+
+* **Discovery**: 2010-01-01 → 2016-12-31 (7 años) — 588-679 nombres
+  elegibles, suficiente para carteras de 20 holdings con margen amplio.
+* **Validation**: 2017-01-01 → 2020-12-31 (4 años, incluye la caída y
+  recuperación COVID — régimen distinto).
+* **Locked test**: 2021-01-01 → 2026-12-10 (~5.9 años, incluye el bear
+  market 2022 y el rally 2023-2026 — otro régimen distinto) — **cubierto
+  por completo por los 5 benchmarks, incluido DGRO** (2014-06 < 2021-01).
+
+Elegido por cobertura real verificada antes de correr nada, mismo
+principio que EXP-005 con el S&P 1500 — no arbitrario, no elegido
+buscando el mejor resultado.
+
 ## Universo
 
 **Punto de partida: el S&P 1500 ya construido para EXP-004/EXP-005**
