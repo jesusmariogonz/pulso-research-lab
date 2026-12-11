@@ -119,11 +119,16 @@ def test_dividendo_modo_total_compra_mas_acciones_mismo_symbol():
     )
     fila_div = curva.loc[curva["date"] == fecha_div].iloc[0]
     fila_antes = curva.loc[curva["date"] == precios.index[2]].iloc[0]
-    # Precio constante: en modo "total" todo el dividendo se reinvierte
-    # inmediatamente al mismo precio -> equity no cambia por el pago en sí
-    # (es solo una recomposición acciones<->dividendo al mismo valor).
-    assert fila_div["equity"] == pytest.approx(fila_antes["equity"], rel=1e-6)
-    assert fila_div["dividendos_recibidos_dia"] > 0
+    acciones_iniciales = 100_000.0 / 10.0
+    efectivo_recibido = acciones_iniciales * 0.50
+    # Precio sintético CONSTANTE a propósito (no modela la caída real del
+    # precio en la fecha ex-dividendo): con precio fijo, el efectivo del
+    # dividendo es riqueza genuinamente nueva en esta simulación, y en
+    # modo "total" se reinvierte de inmediato al mismo precio -> el
+    # equity sube por el monto del dividendo y el efectivo vuelve a 0
+    # (no queda ni un peso sin invertir).
+    assert fila_div["equity"] == pytest.approx(fila_antes["equity"] + efectivo_recibido, rel=1e-6)
+    assert fila_div["dividendos_recibidos_dia"] == pytest.approx(efectivo_recibido, rel=1e-6)
     assert fila_div["efectivo"] == pytest.approx(0.0, abs=1e-6)
 
 

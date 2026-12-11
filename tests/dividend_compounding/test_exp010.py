@@ -31,12 +31,12 @@ def test_cobertura_real_dividendos_devuelve_fraccion_por_anio():
 
 def test_run_smoke_end_to_end_sobre_universo_pequeno_sintetico(tmp_path, monkeypatch):
     symbols = [f"S{i}" for i in range(15)]
-    idx = pd.bdate_range("2010-01-01", periods=2000)
+    idx = pd.bdate_range("2010-01-01", periods=4500)  # ~17.9 años, cubre hasta ~2027
     rng = np.random.default_rng(0)
     precios = pd.DataFrame(
         {s: 50.0 + np.cumsum(rng.normal(0.0002, 0.01, len(idx))) for s in symbols}, index=idx
     )
-    dividendos = _dividendos_consistentes(symbols, 2010, 2026)
+    dividendos = _dividendos_consistentes(symbols, 2010, 2028)
     benchmarks_adj_close = {
         bm: pd.Series(50.0 + np.cumsum(rng.normal(0.0002, 0.008, len(idx))), index=idx)
         for bm in ("SPY", "VOO", "VIG", "SCHD", "DGRO")

@@ -110,11 +110,14 @@ def pagos_anuales(dividendos: pd.DataFrame, hasta: pd.Timestamp) -> pd.Series:
     hay pagos elegibles."""
 
 def dividend_growth_rate(dividendos: pd.DataFrame, fecha_corte: pd.Timestamp, anios: int) -> float:
-    """CAGR del dividendo anual total entre el año (fecha_corte.year - anios)
-    y (fecha_corte.year - 1) (años calendario COMPLETOS más recientes
-    antes de fecha_corte — nunca el año en curso, que estaría
-    incompleto y sesgaría a la baja). `nan` si no hay registro de pago
-    en ambos extremos o si el extremo inicial es <= 0."""
+    """CAGR del dividendo anual total entre el año `fin = fecha_corte.year - 1`
+    (el último año calendario COMPLETO antes de fecha_corte — nunca el
+    año en curso, que estaría incompleto y sesgaría a la baja) y el
+    año `inicio = fin - anios` (ej. `anios=1` compara `fin` contra el
+    año inmediatamente anterior — una tasa interanual de 1 año;
+    `anios=5` compara `fin` contra 5 años antes). CAGR =
+    `(pago[fin] / pago[inicio]) ** (1 / anios) - 1`. `nan` si no hay
+    registro de pago en `inicio` o en `fin`, o si `pago[inicio] <= 0`."""
 
 def anios_consecutivos_incremento(dividendos: pd.DataFrame, fecha_corte: pd.Timestamp) -> int:
     """Cuenta hacia atrás, en años calendario completos antes de
@@ -148,11 +151,24 @@ def pagador_elegible(dividendos: pd.DataFrame, fecha_corte: pd.Timestamp, min_an
 
 Reusa literal, vía import, de `prl.reverse_winners.features`: `momentum`,
 `distancia_sma`, `rsi`, `volatilidad_realizada`, `drawdown_previo`,
-`fuerza_relativa` — no se reimplementan. El módulo nuevo solo agrega
-`calcular_features_dividendo_simbolo(dividendos, precios_symbol, fecha_corte) -> dict`
-que combina las 6 funciones de arriba con, al menos, `momentum(precio, 60)`
-y `fuerza_relativa(precio_symbol, precio_spy, 60)` ya existentes (importadas),
-en un solo dict de features por (symbol, fecha_corte).
+`fuerza_relativa` — no se reimplementan (todas devuelven `pd.Series`
+alineadas al índice de `precio`; para un valor puntual en `fecha_corte`
+usar `.asof(fecha_corte)`, que tolera que `fecha_corte` no sea
+exactamente un día de trading).
+
+```python
+def calcular_features_dividendo_simbolo(
+    dividendos: pd.DataFrame, precio_symbol: pd.Series, fecha_corte: pd.Timestamp, precio_spy: pd.Series,
+) -> dict:
+    """Combina las funciones de arriba en un dict con, AL MENOS, estas
+    claves exactas: `"dividend_growth_rate_5y"` (=
+    `dividend_growth_rate(dividendos, fecha_corte, anios=5)`),
+    `"anios_consecutivos_incremento"`, `"pagador_elegible"` (bool,
+    `min_anios=5`), `"dividend_yield_historico"` (usando
+    `precio_symbol.asof(fecha_corte)`), `"recorte_o_suspension"` (bool),
+    `"momentum_60"` (= `momentum(precio_symbol, 60).asof(fecha_corte)`),
+    `"fuerza_relativa_60"` (= `fuerza_relativa(precio_symbol, precio_spy, 60).asof(fecha_corte)`)."""
+```
 
 ## Módulo 3: `grid` → `src/prl/dividend_compounding/grid.py`
 
