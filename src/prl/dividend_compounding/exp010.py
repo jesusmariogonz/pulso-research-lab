@@ -200,6 +200,13 @@ def _resolver_run_dir(run_dir: Path | None) -> Path:
     return candidato
 
 
+_BENCHMARKS_DIVIDENDO = ("VIG", "SCHD", "DGRO")
+_UMBRAL_DSR_VALIDACION = 0.95
+_UMBRAL_DSR_RECHAZO = 0.5
+_UMBRAL_BOOTSTRAP_CONSISTENTE = 0.95
+_UMBRAL_PLACEBO_DISTINGUE = 0.95
+
+
 def _evaluar_etiqueta(
     metricas_winner: dict,
     metricas_locked: dict,
@@ -207,43 +214,133 @@ def _evaluar_etiqueta(
     bootstrap: Any,
     placebo: Any,
 ) -> str:
-    calmar = _safe_float(
+    """Aplica los criterios de "Criterios de éxito" de PREREGISTRATION.md.
+
+    Corrección sobre la primera versión generada: esa versión solo
+    miraba el bootstrap contra SPY para decidir VALIDATED, pero el
+    pre-registro exige explícitamente superar a VIG/SCHD/DGRO ("no
+    solo a SPY") -- SPY no es ninguno de los 3 benchmarks de
+    dividendos. También ignoraba el placebo por completo al decidir la
+    etiqueta, pese a que REJECTED incluye "el placebo no lo distingue
+    del azar". Aquí:
+
+    - VALIDATED exige, a la vez: Calmar del locked test > Calmar de
+      VIG, SCHD **y** DGRO; DSR >= 0.95 (mismo umbral que EXP-005);
+      bootstrap >= 0.95 de réplicas a favor contra los 3 benchmarks de
+      dividendos; y que el placebo distinga el resultado del azar
+      (percentil >= 0.95).
+    - REJECTED si no supera a los 3 benchmarks de dividendos, o el DSR
+      cae bajo el umbral de rechazo (0.5, mismo criterio que EXP-004),
+      o el placebo no distingue el resultado del azar.
+    - INCONCLUSIVE en cualquier otro caso intermedio (o si falta algún
+      dato para decidir con certeza).
+    """
+    calmar_winner = _safe_float(
         _get_metric(metricas_winner, ["calmar", "Calmar", "calmar_ratio"]),
         float("nan"),
     )
     dsr_valor = _safe_float(dsr, float("nan"))
 
-    fraccion_spy = float("nan")
+    calmars_benchmarks: dict[str, float] = {}
+    for bm in _BENCHMARKS_DIVIDENDO:
+        m_bm = None
+        if isinstance(metricas_locked, dict):
+            m_bm = metricas_locked.get(bm)
+            if not isinstance(m_bm, dict):
+                anidado = metricas_locked.get("benchmarks")
+                if isinstance(anidado, dict):
+                    m_bm = anidado.get(bm)
+        calmars_benchmarks[bm] = _safe_float(
+            _get_metric(m_bm if isinstance(m_bm, dict) else {}, ["calmar", "Calmar", "calmar_ratio"]),
+            float("nan"),
+        )
+
+    fracciones_bootstrap: dict[str, float] = {}
     if isinstance(bootstrap, dict):
-        for clave in ("SPY", "spy", "benchmark_SPY", "benchmark_spy"):
-            if clave in bootstrap and isinstance(bootstrap[clave], dict):
-                fraccion_spy = _safe_float(
-                    bootstrap[clave].get("fraccion_replicas_a_favor"),
-                    float("nan"),
-                )
-                break
-        if not math.isfinite(fraccion_spy):
-            for clave, valor in bootstrap.items():
-                if "spy" in str(clave).lower() and isinstance(valor, dict):
-                    fraccion_spy = _safe_float(
-                        valor.get("fraccion_replicas_a_favor"),
-                        float("nan"),
-                    )
-                    break
+        for bm in _BENCHMARKS_DIVIDENDO:
+            info = bootstrap.get(bm)
+            fracciones_bootstrap[bm] = _safe_float(
+                info.get("fraccion_replicas_a_favor") if isinstance(info, dict) else None,
+                float("nan"),
+            )
+
+    percentil_placebo = float("nan")
+    if isinstance(placebo, dict):
+        percentil_placebo = _safe_float(placebo.get("percentil"), float("nan"))
+
+    calmars_validos = [v for v in calmars_benchmarks.values() if math.isfinite(v)]
+    tiene_los_3_calmars = len(calmars_validos) == len(_BENCHMARKS_DIVIDENDO)
+    supera_los_3_benchmarks = (
+        math.isfinite(calmar_winner)
+        and tiene_los_3_calmars
+        and all(calmar_winner > v for v in calmars_validos)
+    )
+
+    boot_validos = [v for v in fracciones_bootstrap.values() if math.isfinite(v)]
+    bootstrap_consistente = (
+        len(boot_validos) == len(_BENCHMARKS_DIVIDENDO)
+        and all(v >= _UMBRAL_BOOTSTRAP_CONSISTENTE for v in boot_validos)
+    )
+
+    placebo_distingue = (
+        math.isfinite(percentil_placebo)
+        and percentil_placebo >= _UMBRAL_PLACEBO_DISTINGUE
+    )
 
     if (
-        math.isfinite(calmar)
-        and calmar > 0.0
+        supera_los_3_benchmarks
         and math.isfinite(dsr_valor)
-        and dsr_valor >= 0.95
-        and (not math.isfinite(fraccion_spy) or fraccion_spy >= 0.95)
+        and dsr_valor >= _UMBRAL_DSR_VALIDACION
+        and bootstrap_consistente
+        and placebo_distingue
     ):
         return "VALIDATED"
-    if (math.isfinite(calmar) and calmar > 0.0) or (
-        math.isfinite(dsr_valor) and dsr_valor >= 0.95
-    ):
-        return "INCONCLUSIVE"
-    return "REJECTED"
+
+    no_supera_benchmarks = (
+        math.isfinite(calmar_winner)
+        and tiene_los_3_calmars
+        and not all(calmar_winner > v for v in calmars_validos)
+    )
+    dsr_bajo_rechazo = math.isfinite(dsr_valor) and dsr_valor < _UMBRAL_DSR_RECHAZO
+    placebo_no_distingue = (
+        math.isfinite(percentil_placebo)
+        and percentil_placebo < _UMBRAL_PLACEBO_DISTINGUE
+    )
+
+    if no_supera_benchmarks or dsr_bajo_rechazo or placebo_no_distingue:
+        return "REJECTED"
+
+    return "INCONCLUSIVE"
+
+
+def _retornos_forward_por_fecha(
+    precios: pd.DataFrame,
+    simbolos: list[str],
+    fecha: pd.Timestamp,
+    fecha_siguiente: pd.Timestamp,
+) -> dict[str, float]:
+    """Retorno simple de `close` de cada symbol entre `fecha` y
+    `fecha_siguiente` (p1/p0 - 1, usando `asof` para tolerar que no
+    sean exactamente días de trading). Usado solo para el placebo
+    (diagnóstico: "¿un candidato cualquiera habría rendido similar?"),
+    no para la mecánica de la cartera real (eso lo hace
+    `reinversion.simular_cartera`). Un symbol sin precio válido en
+    alguna de las dos fechas se omite, no se inventa."""
+    salida: dict[str, float] = {}
+    for symbol in simbolos:
+        if symbol not in precios.columns:
+            continue
+        serie = precios[symbol]
+        p0 = serie.asof(fecha)
+        p1 = serie.asof(fecha_siguiente)
+        try:
+            p0f, p1f = float(p0), float(p1)
+        except (TypeError, ValueError):
+            continue
+        if not (np.isfinite(p0f) and np.isfinite(p1f)) or p0f <= 0.0:
+            continue
+        salida[symbol] = p1f / p0f - 1.0
+    return salida
 
 
 def cobertura_real_dividendos(
@@ -551,20 +648,69 @@ def run(
         except Exception as exc:
             bootstrap[nombre] = {"error": str(exc)}
 
+    # Placebo real: "¿elegir n_senales candidatos al azar, de entre los
+    # que SÍ eran elegibles cada fecha de rebalanceo del locked test,
+    # habría rendido tan bien como lo que realmente eligió la
+    # variante ganadora?" (mismo principio que el placebo de
+    # EXP-004/005: un pool de candidatos reales, no la propia curva de
+    # equity de la cartera). Corrección sobre la primera versión
+    # generada: esa versión pasaba retornos_pool=retornos_winner (los
+    # retornos DIARIOS de la propia curva de equity de la cartera
+    # ganadora) y valor_real=Calmar (un ratio, no un retorno) -- dos
+    # escalas incompatibles: la distribución placebo resultante (medias
+    # de ~n_senales retornos diarios) queda centrada cerca de 0 con
+    # desviación minúscula, mientras que un Calmar típico (varias
+    # unidades) siempre cae muy por encima de esa distribución, así
+    # que el placebo "distinguía del azar" siempre, sin medir nada real.
+    fechas_locked_orden = sorted(pesos_locked.keys())
+    retornos_seleccion: list[float] = []
+    pool_retornos: list[float] = []
+    for i, fecha_reb in enumerate(fechas_locked_orden):
+        fecha_sig = (
+            fechas_locked_orden[i + 1] if i + 1 < len(fechas_locked_orden) else fecha_fin
+        )
+        if fecha_sig <= fecha_reb:
+            continue
+        elegibles_fecha = [
+            s
+            for s in universo
+            if (dividendos.get(s) is not None and not dividendos[s].empty)
+            and pagador_elegible(dividendos[s], fecha_reb, min_anios=5)
+            and not features.recorte_o_suspension(dividendos[s], fecha_reb)
+        ]
+        forward = _retornos_forward_por_fecha(precios, elegibles_fecha, fecha_reb, fecha_sig)
+        pool_retornos.extend(forward.values())
+        for symbol in pesos_locked.get(fecha_reb, {}):
+            if symbol in forward:
+                retornos_seleccion.append(forward[symbol])
+
+    valor_real_placebo = (
+        float(np.mean(retornos_seleccion)) if retornos_seleccion else float("nan")
+    )
+    n_senales_placebo = len(retornos_seleccion)
+
     try:
-        valor_real = _safe_float(
-            _get_metric(metricas_winner, ["calmar", "Calmar", "calmar_ratio"]),
-            float("nan"),
-        )
-        if not math.isfinite(valor_real):
-            valor_real = _safe_float(_calmar_de_curva(curva_locked), 0.0)
-        placebo = evaluation.placebo_variante(
-            retornos_pool=retornos_winner,
-            n_senales=max(int(len(pesos_locked)), 1),
-            valor_real=valor_real,
-            n_placebos=1000,
-            seed=seed,
-        )
+        if (
+            n_senales_placebo > 0
+            and len(pool_retornos) >= n_senales_placebo
+            and math.isfinite(valor_real_placebo)
+        ):
+            placebo = evaluation.placebo_variante(
+                retornos_pool=pd.Series(pool_retornos, dtype=float),
+                n_senales=n_senales_placebo,
+                valor_real=valor_real_placebo,
+                n_placebos=1000,
+                seed=seed,
+            )
+        else:
+            placebo = {
+                "percentil": None,
+                "valor_real": valor_real_placebo if math.isfinite(valor_real_placebo) else None,
+                "n_placebos": 0,
+                "n_senales": n_senales_placebo,
+                "n_pool": len(pool_retornos),
+                "nota": "pool de candidatos insuficiente o sin selecciones reales en el locked test",
+            }
     except Exception as exc:
         placebo = {"error": str(exc)}
 
