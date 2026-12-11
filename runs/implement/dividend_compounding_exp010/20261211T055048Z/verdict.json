@@ -1,0 +1,10 @@
+{
+  "modulo": "dividend_compounding_exp010",
+  "destino": "src/prl/dividend_compounding/exp010.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 4,
+  "motivo": null,
+  "llamadas": 4,
+  "tokens_salida": 116926,
+  "modelo": "deepseek-flash"
+}
