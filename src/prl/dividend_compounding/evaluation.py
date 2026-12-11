@@ -292,6 +292,16 @@ def _extraer_medias_bootstrap(resultado: Any) -> tuple[np.ndarray, np.ndarray] |
 
     if isinstance(resultado, np.ndarray):
         arr = np.asarray(resultado, dtype=float)
+        # Forma real de prl.stats.bootstrap_bloques: (n_replicas,
+        # n_observaciones, n_columnas) — cada réplica es una serie
+        # remuestreada completa, no una media por columna. Hay que
+        # promediar sobre las observaciones (axis=1) para obtener la
+        # media por réplica/columna que pide el contrato. Promediar
+        # sobre el eje equivocado (o no promediar) produce una
+        # comparación que no es el bootstrap pedido.
+        if arr.ndim == 3 and arr.shape[2] >= 2:
+            medias = arr.mean(axis=1)  # (n_replicas, n_columnas)
+            return medias[:, 0].ravel(), medias[:, 1].ravel()
         if arr.ndim == 2 and arr.shape[1] >= 2:
             return arr[:, 0].ravel(), arr[:, 1].ravel()
         return None
