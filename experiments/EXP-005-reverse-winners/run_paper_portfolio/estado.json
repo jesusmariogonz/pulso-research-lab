@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 0.0,
+  "efectivo": 412.07696509899785,
   "fecha_inicio": "2026-11-13",
   "historial_diario": [
     {
@@ -116,6 +116,12 @@
       "drawdown_pct": -8.492000699160807,
       "equity": 1014.5657856015988,
       "fecha": "2026-12-10"
+    },
+    {
+      "cumulative_return_pct": 2.0401075988102146,
+      "drawdown_pct": -7.965691063860314,
+      "equity": 1020.4010759881021,
+      "fecha": "2026-12-11"
     }
   ],
   "pico_equity": 1108.718137598157,
@@ -126,7 +132,7 @@
       "entry_price": 1.2300000190734863,
       "entry_step": 8515,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.722100019454956
+      "ultimo_precio_conocido": 0.7397000193595886
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -139,26 +145,10 @@
     {
       "dolares_invertidos": 16.666666666666668,
       "entry_fecha": "2026-11-27",
-      "entry_price": 322.0400085449219,
-      "entry_step": 8515,
-      "ticker": "AMAT",
-      "ultimo_precio_conocido": 296.8999938964844
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
       "entry_price": 424.5400085449219,
       "entry_step": 8515,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 407.45001220703125
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 95.77999877929688,
-      "entry_step": 8515,
-      "ticker": "AVAV",
-      "ultimo_precio_conocido": 139.83999633789062
+      "ultimo_precio_conocido": 420.2799987792969
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -166,15 +156,7 @@
       "entry_price": 2.944999933242798,
       "entry_step": 8515,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 2.950000047683716
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 12.760000228881836,
-      "entry_step": 8515,
-      "ticker": "CDE",
-      "ultimo_precio_conocido": 12.59000015258789
+      "ultimo_precio_conocido": 2.8499999046325684
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -182,7 +164,7 @@
       "entry_price": 5.150000095367432,
       "entry_step": 8515,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 5.130000114440918
+      "ultimo_precio_conocido": 4.585000038146973
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -190,23 +172,7 @@
       "entry_price": 180.4199981689453,
       "entry_step": 8515,
       "ticker": "DY",
-      "ultimo_precio_conocido": 169.89999389648438
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 74.38999938964844,
-      "entry_step": 8515,
-      "ticker": "FORM",
-      "ultimo_precio_conocido": 72.80000305175781
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 15.0,
-      "entry_step": 8515,
-      "ticker": "HIMS",
-      "ultimo_precio_conocido": 13.319999694824219
+      "ultimo_precio_conocido": 172.72999572753906
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -214,23 +180,7 @@
       "entry_price": 26.110000610351562,
       "entry_step": 8515,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 24.6299991607666
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 59.58000183105469,
-      "entry_step": 8515,
-      "ticker": "KLIC",
-      "ultimo_precio_conocido": 55.209999084472656
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 30.90999984741211,
-      "entry_step": 8515,
-      "ticker": "KRMN",
-      "ultimo_precio_conocido": 35.34000015258789
+      "ultimo_precio_conocido": 25.850000381469727
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -238,7 +188,7 @@
       "entry_price": 85.43000030517578,
       "entry_step": 8515,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 74.25
+      "ultimo_precio_conocido": 70.94000244140625
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -246,7 +196,7 @@
       "entry_price": 192.69000244140625,
       "entry_step": 8515,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 177.8699951171875
+      "ultimo_precio_conocido": 182.14999389648438
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -254,7 +204,7 @@
       "entry_price": 5.590000152587891,
       "entry_step": 8515,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 5.079999923706055
+      "ultimo_precio_conocido": 4.639999866485596
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -262,7 +212,7 @@
       "entry_price": 44.83000183105469,
       "entry_step": 8515,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 42.41999816894531
+      "ultimo_precio_conocido": 43.599998474121094
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -270,7 +220,7 @@
       "entry_price": 150.49000549316406,
       "entry_step": 8515,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 125.56999969482422
+      "ultimo_precio_conocido": 127.52999877929688
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -278,7 +228,7 @@
       "entry_price": 74.18000030517578,
       "entry_step": 8515,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 68.25
+      "ultimo_precio_conocido": 70.06999969482422
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -286,7 +236,7 @@
       "entry_price": 107.12999725341797,
       "entry_step": 8515,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 96.76000213623047
+      "ultimo_precio_conocido": 97.18000030517578
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -294,15 +244,7 @@
       "entry_price": 8.305000305175781,
       "entry_step": 8515,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.78000020980835
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 21.0,
-      "entry_step": 8515,
-      "ticker": "SEDG",
-      "ultimo_precio_conocido": 19.260000228881836
+      "ultimo_precio_conocido": 8.029999732971191
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -310,15 +252,7 @@
       "entry_price": 23.760000228881836,
       "entry_step": 8515,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 22.3700008392334
-    },
-    {
-      "dolares_invertidos": 16.666666666666668,
-      "entry_fecha": "2026-11-27",
-      "entry_price": 97.36000061035156,
-      "entry_step": 8515,
-      "ticker": "SMTC",
-      "ultimo_precio_conocido": 99.37999725341797
+      "ultimo_precio_conocido": 21.579999923706055
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -326,7 +260,7 @@
       "entry_price": 85.36000061035156,
       "entry_step": 8515,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 85.43000030517578
+      "ultimo_precio_conocido": 85.58999633789062
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -334,7 +268,7 @@
       "entry_price": 38.04999923706055,
       "entry_step": 8515,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 36.22999954223633
+      "ultimo_precio_conocido": 36.529998779296875
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -342,7 +276,7 @@
       "entry_price": 63.15999984741211,
       "entry_step": 8515,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 59.75
+      "ultimo_precio_conocido": 61.279998779296875
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -350,7 +284,7 @@
       "entry_price": 36.290000915527344,
       "entry_step": 8515,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 32.90999984741211
+      "ultimo_precio_conocido": 34.79999923706055
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -358,7 +292,7 @@
       "entry_price": 131.1699981689453,
       "entry_step": 8515,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 122.94000244140625
+      "ultimo_precio_conocido": 127.33000183105469
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -366,7 +300,7 @@
       "entry_price": 0.8718000054359436,
       "entry_step": 8521,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.722100019454956
+      "ultimo_precio_conocido": 0.7397000193595886
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -374,7 +308,7 @@
       "entry_price": 39.70000076293945,
       "entry_step": 8521,
       "ticker": "ACMR",
-      "ultimo_precio_conocido": 37.810001373291016
+      "ultimo_precio_conocido": 38.20000076293945
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -387,26 +321,10 @@
     {
       "dolares_invertidos": 11.931000733197846,
       "entry_fecha": "2026-12-07",
-      "entry_price": 6.46999979019165,
-      "entry_step": 8521,
-      "ticker": "ALHC",
-      "ultimo_precio_conocido": 6.300000190734863
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 312.05999755859375,
-      "entry_step": 8521,
-      "ticker": "AMAT",
-      "ultimo_precio_conocido": 296.8999938964844
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
       "entry_price": 428.69000244140625,
       "entry_step": 8521,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 407.45001220703125
+      "ultimo_precio_conocido": 420.2799987792969
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -414,15 +332,7 @@
       "entry_price": 31.6299991607666,
       "entry_step": 8521,
       "ticker": "AMKR",
-      "ultimo_precio_conocido": 29.979999542236328
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 99.58999633789062,
-      "entry_step": 8521,
-      "ticker": "AVAV",
-      "ultimo_precio_conocido": 139.83999633789062
+      "ultimo_precio_conocido": 30.549999237060547
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -430,15 +340,7 @@
       "entry_price": 2.7100000381469727,
       "entry_step": 8521,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 2.950000047683716
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 13.420000076293945,
-      "entry_step": 8521,
-      "ticker": "CDE",
-      "ultimo_precio_conocido": 12.59000015258789
+      "ultimo_precio_conocido": 2.8499999046325684
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -446,7 +348,7 @@
       "entry_price": 4.730000019073486,
       "entry_step": 8521,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 5.130000114440918
+      "ultimo_precio_conocido": 4.585000038146973
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -454,23 +356,7 @@
       "entry_price": 98.55000305175781,
       "entry_step": 8521,
       "ticker": "COIN",
-      "ultimo_precio_conocido": 100.58999633789062
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 4.099999904632568,
-      "entry_step": 8521,
-      "ticker": "DCH",
-      "ultimo_precio_conocido": 3.890000104904175
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 75.95999908447266,
-      "entry_step": 8521,
-      "ticker": "DOCN",
-      "ultimo_precio_conocido": 75.81999969482422
+      "ultimo_precio_conocido": 97.52999877929688
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -478,39 +364,7 @@
       "entry_price": 177.5,
       "entry_step": 8521,
       "ticker": "DY",
-      "ultimo_precio_conocido": 169.89999389648438
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 312.7099914550781,
-      "entry_step": 8521,
-      "ticker": "FN",
-      "ultimo_precio_conocido": 325.79998779296875
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 76.47000122070312,
-      "entry_step": 8521,
-      "ticker": "FORM",
-      "ultimo_precio_conocido": 72.80000305175781
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 14.489999771118164,
-      "entry_step": 8521,
-      "ticker": "HIMS",
-      "ultimo_precio_conocido": 13.319999694824219
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 69.08999633789062,
-      "entry_step": 8521,
-      "ticker": "HOOD",
-      "ultimo_precio_conocido": 69.19999694824219
+      "ultimo_precio_conocido": 172.72999572753906
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -518,23 +372,7 @@
       "entry_price": 26.219999313354492,
       "entry_step": 8521,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 24.6299991607666
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 58.7599983215332,
-      "entry_step": 8521,
-      "ticker": "KLIC",
-      "ultimo_precio_conocido": 55.209999084472656
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 29.799999237060547,
-      "entry_step": 8521,
-      "ticker": "KRMN",
-      "ultimo_precio_conocido": 35.34000015258789
+      "ultimo_precio_conocido": 25.850000381469727
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -542,7 +380,7 @@
       "entry_price": 74.58999633789062,
       "entry_step": 8521,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 74.25
+      "ultimo_precio_conocido": 70.94000244140625
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -550,15 +388,7 @@
       "entry_price": 190.4199981689453,
       "entry_step": 8521,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 177.8699951171875
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 3.7699999809265137,
-      "entry_step": 8521,
-      "ticker": "LUMN",
-      "ultimo_precio_conocido": 4.300000190734863
+      "ultimo_precio_conocido": 182.14999389648438
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -566,15 +396,7 @@
       "entry_price": 4.75,
       "entry_step": 8521,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 5.079999923706055
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 678.1199951171875,
-      "entry_step": 8521,
-      "ticker": "MU",
-      "ultimo_precio_conocido": 709.77001953125
+      "ultimo_precio_conocido": 4.639999866485596
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -582,7 +404,7 @@
       "entry_price": 42.599998474121094,
       "entry_step": 8521,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 42.41999816894531
+      "ultimo_precio_conocido": 43.599998474121094
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -590,7 +412,7 @@
       "entry_price": 130.8699951171875,
       "entry_step": 8521,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 125.56999969482422
+      "ultimo_precio_conocido": 127.52999877929688
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -598,15 +420,7 @@
       "entry_price": 71.91000366210938,
       "entry_step": 8521,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 68.25
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 178.14999389648438,
-      "entry_step": 8521,
-      "ticker": "ONTO",
-      "ultimo_precio_conocido": 167.99000549316406
+      "ultimo_precio_conocido": 70.06999969482422
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -614,15 +428,7 @@
       "entry_price": 94.80000305175781,
       "entry_step": 8521,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 96.76000213623047
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 33.86000061035156,
-      "entry_step": 8521,
-      "ticker": "PDFS",
-      "ultimo_precio_conocido": 33.18000030517578
+      "ultimo_precio_conocido": 97.18000030517578
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -630,7 +436,7 @@
       "entry_price": 40.709999084472656,
       "entry_step": 8521,
       "ticker": "PENG",
-      "ultimo_precio_conocido": 39.0099983215332
+      "ultimo_precio_conocido": 35.86000061035156
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -638,15 +444,7 @@
       "entry_price": 9.75,
       "entry_step": 8521,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.78000020980835
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 21.3799991607666,
-      "entry_step": 8521,
-      "ticker": "SEDG",
-      "ultimo_precio_conocido": 19.260000228881836
+      "ultimo_precio_conocido": 8.029999732971191
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -654,15 +452,7 @@
       "entry_price": 23.079999923706055,
       "entry_step": 8521,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 22.3700008392334
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 101.16000366210938,
-      "entry_step": 8521,
-      "ticker": "SMTC",
-      "ultimo_precio_conocido": 99.37999725341797
+      "ultimo_precio_conocido": 21.579999923706055
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -670,7 +460,7 @@
       "entry_price": 90.83000183105469,
       "entry_step": 8521,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 85.43000030517578
+      "ultimo_precio_conocido": 85.58999633789062
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -678,15 +468,7 @@
       "entry_price": 37.220001220703125,
       "entry_step": 8521,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 36.22999954223633
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 221.80999755859375,
-      "entry_step": 8521,
-      "ticker": "TER",
-      "ultimo_precio_conocido": 211.44000244140625
+      "ultimo_precio_conocido": 36.529998779296875
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -694,7 +476,7 @@
       "entry_price": 60.2400016784668,
       "entry_step": 8521,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 59.75
+      "ultimo_precio_conocido": 61.279998779296875
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -702,7 +484,7 @@
       "entry_price": 35.16999816894531,
       "entry_step": 8521,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 32.90999984741211
+      "ultimo_precio_conocido": 34.79999923706055
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -710,23 +492,7 @@
       "entry_price": 131.80999755859375,
       "entry_step": 8521,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 122.94000244140625
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 174.77000427246094,
-      "entry_step": 8521,
-      "ticker": "VRT",
-      "ultimo_precio_conocido": 170.4600067138672
-    },
-    {
-      "dolares_invertidos": 11.931000733197846,
-      "entry_fecha": "2026-12-07",
-      "entry_price": 23.389999389648438,
-      "entry_step": 8521,
-      "ticker": "VSH",
-      "ultimo_precio_conocido": 23.170000076293945
+      "ultimo_precio_conocido": 127.33000183105469
     }
   ],
   "posiciones_cerradas": [
@@ -1359,6 +1125,606 @@
       "ticker": "WDC",
       "ultimo_precio_conocido": 316.14068603515625,
       "valor_salida": 18.037765561413003
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 322.0400085449219,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 309.8699951171875,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.6298396216214606,
+      "pnl_pct": -0.037790377297287736,
+      "precio_referencia": 309.8699951171875,
+      "ticker": "AMAT",
+      "ultimo_precio_conocido": 309.8699951171875,
+      "valor_salida": 16.036827045045207
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 95.77999877929688,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 135.82000732421875,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 6.967357321505247,
+      "pnl_pct": 0.4180414392903149,
+      "precio_referencia": 135.82000732421875,
+      "ticker": "AVAV",
+      "ultimo_precio_conocido": 135.82000732421875,
+      "valor_salida": 23.634023988171915
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 12.760000228881836,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 12.670000076293945,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.11755505613050943,
+      "pnl_pct": -0.007053303367830499,
+      "precio_referencia": 12.670000076293945,
+      "ticker": "CDE",
+      "ultimo_precio_conocido": 12.670000076293945,
+      "valor_salida": 16.54911161053616
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 74.38999938964844,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 76.66999816894531,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.5108210776546365,
+      "pnl_pct": 0.030649264659278197,
+      "precio_referencia": 76.66999816894531,
+      "ticker": "FORM",
+      "ultimo_precio_conocido": 76.66999816894531,
+      "valor_salida": 17.177487744321304
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 15.0,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 12.90999984741211,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -2.3222223917643223,
+      "pnl_pct": -0.13933334350585935,
+      "precio_referencia": 12.90999984741211,
+      "ticker": "HIMS",
+      "ultimo_precio_conocido": 12.90999984741211,
+      "valor_salida": 14.344444274902346
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 59.58000183105469,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 57.86000061035156,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.48114612505394305,
+      "pnl_pct": -0.028868767503236525,
+      "precio_referencia": 57.86000061035156,
+      "ticker": "KLIC",
+      "ultimo_precio_conocido": 57.86000061035156,
+      "valor_salida": 16.185520541612725
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 30.90999984741211,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 34.369998931884766,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 1.865630918555496,
+      "pnl_pct": 0.11193785511332965,
+      "precio_referencia": 34.369998931884766,
+      "ticker": "KRMN",
+      "ultimo_precio_conocido": 34.369998931884766,
+      "valor_salida": 18.532297585222164
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 21.0,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 19.06999969482422,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -1.5317462739490324,
+      "pnl_pct": -0.09190477643694195,
+      "precio_referencia": 19.06999969482422,
+      "ticker": "SEDG",
+      "ultimo_precio_conocido": 19.06999969482422,
+      "valor_salida": 15.134920392717635
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 16.666666666666668,
+      "entry_fecha": "2026-11-27",
+      "entry_price": 97.36000061035156,
+      "entry_step": 8515,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 104.19999694824219,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 1.1709114446402644,
+      "pnl_pct": 0.07025468667841595,
+      "precio_referencia": 104.19999694824219,
+      "ticker": "SMTC",
+      "ultimo_precio_conocido": 104.19999694824219,
+      "valor_salida": 17.837578111306932
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 6.46999979019165,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 6.519999980926514,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.09220283333270629,
+      "pnl_pct": 0.007728005000968041,
+      "precio_referencia": 6.519999980926514,
+      "ticker": "ALHC",
+      "ultimo_precio_conocido": 6.519999980926514,
+      "valor_salida": 12.023203566530553
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 312.05999755859375,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 309.8699951171875,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.08373043946210146,
+      "pnl_pct": -0.00701788905511691,
+      "precio_referencia": 309.8699951171875,
+      "ticker": "AMAT",
+      "ultimo_precio_conocido": 309.8699951171875,
+      "valor_salida": 11.847270293735745
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 99.58999633789062,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 135.82000732421875,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 4.340398669913261,
+      "pnl_pct": 0.36379166902874793,
+      "precio_referencia": 135.82000732421875,
+      "ticker": "AVAV",
+      "ultimo_precio_conocido": 135.82000732421875,
+      "valor_salida": 16.271399403111108
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 13.420000076293945,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 12.670000076293945,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.6667846869617549,
+      "pnl_pct": -0.055886735896883755,
+      "precio_referencia": 12.670000076293945,
+      "ticker": "CDE",
+      "ultimo_precio_conocido": 12.670000076293945,
+      "valor_salida": 11.264216046236092
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 4.099999904632568,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 4.119999885559082,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.058199949426477104,
+      "pnl_pct": 0.004878044241882984,
+      "precio_referencia": 4.119999885559082,
+      "ticker": "DCH",
+      "ultimo_precio_conocido": 4.119999885559082,
+      "valor_salida": 11.989200682624324
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 75.95999908447266,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 74.01000213623047,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.3062850881993615,
+      "pnl_pct": -0.025671366136717055,
+      "precio_referencia": 74.01000213623047,
+      "ticker": "DOCN",
+      "ultimo_precio_conocido": 74.01000213623047,
+      "valor_salida": 11.624715644998485
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 312.7099914550781,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 332.8999938964844,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.7703205542323968,
+      "pnl_pct": 0.06456462215185277,
+      "precio_referencia": 332.8999938964844,
+      "ticker": "FN",
+      "ultimo_precio_conocido": 332.8999938964844,
+      "valor_salida": 12.701321287430243
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 76.47000122070312,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 76.66999816894531,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.031203919158155458,
+      "pnl_pct": 0.0026153647842239724,
+      "precio_referencia": 76.66999816894531,
+      "ticker": "FORM",
+      "ultimo_precio_conocido": 76.66999816894531,
+      "valor_salida": 11.962204652356002
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 14.489999771118164,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 12.90999984741211,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -1.300964840990801,
+      "pnl_pct": -0.10904071419347783,
+      "precio_referencia": 12.90999984741211,
+      "ticker": "HIMS",
+      "ultimo_precio_conocido": 12.90999984741211,
+      "valor_salida": 10.630035892207045
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 69.08999633789062,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 67.12999725341797,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.33846796574637494,
+      "pnl_pct": -0.028368782578697904,
+      "precio_referencia": 67.12999725341797,
+      "ticker": "HOOD",
+      "ultimo_precio_conocido": 67.12999725341797,
+      "valor_salida": 11.592532767451472
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 58.7599983215332,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 57.86000061035156,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.18274121270778743,
+      "pnl_pct": -0.015316503350746857,
+      "precio_referencia": 57.86000061035156,
+      "ticker": "KLIC",
+      "ultimo_precio_conocido": 57.86000061035156,
+      "valor_salida": 11.748259520490059
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 29.799999237060547,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 34.369998931884766,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 1.8296869498524178,
+      "pnl_pct": 0.15335569838340035,
+      "precio_referencia": 34.369998931884766,
+      "ticker": "KRMN",
+      "ultimo_precio_conocido": 34.369998931884766,
+      "valor_salida": 13.760687683050264
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 3.7699999809265137,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 4.260000228881836,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 1.5507144157028154,
+      "pnl_pct": 0.12997354122927618,
+      "precio_referencia": 4.260000228881836,
+      "ticker": "LUMN",
+      "ultimo_precio_conocido": 4.260000228881836,
+      "valor_salida": 13.481715148900662
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 678.1199951171875,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 756.75,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 1.3834345730301987,
+      "pnl_pct": 0.11595293672062312,
+      "precio_referencia": 756.75,
+      "ticker": "MU",
+      "ultimo_precio_conocido": 756.75,
+      "valor_salida": 13.314435306228045
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 178.14999389648438,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 172.3300018310547,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.38977452696515513,
+      "pnl_pct": -0.03266905565436873,
+      "precio_referencia": 172.3300018310547,
+      "ticker": "ONTO",
+      "ultimo_precio_conocido": 172.3300018310547,
+      "valor_salida": 11.541226206232691
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 33.86000061035156,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 34.220001220703125,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.12685078170799002,
+      "pnl_pct": 0.01063203201010876,
+      "precio_referencia": 34.220001220703125,
+      "ticker": "PDFS",
+      "ultimo_precio_conocido": 34.220001220703125,
+      "valor_salida": 12.057851514905837
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 21.3799991607666,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 19.06999969482422,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -1.2890835548965,
+      "pnl_pct": -0.10804488103916066,
+      "precio_referencia": 19.06999969482422,
+      "ticker": "SEDG",
+      "ultimo_precio_conocido": 19.06999969482422,
+      "valor_salida": 10.641917178301346
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 101.16000366210938,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 104.19999694824219,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.3585425149539869,
+      "pnl_pct": 0.03005133626019707,
+      "precio_referencia": 104.19999694824219,
+      "ticker": "SMTC",
+      "ultimo_precio_conocido": 104.19999694824219,
+      "valor_salida": 12.289543248151833
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 221.80999755859375,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 225.77000427246094,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.21300592185497358,
+      "pnl_pct": 0.017853147998079244,
+      "precio_referencia": 225.77000427246094,
+      "ticker": "TER",
+      "ultimo_precio_conocido": 225.77000427246094,
+      "valor_salida": 12.14400665505282
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 174.77000427246094,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 172.2899932861328,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": -0.169302581523608,
+      "pnl_pct": -0.014190140903480586,
+      "precio_referencia": 172.2899932861328,
+      "ticker": "VRT",
+      "ultimo_precio_conocido": 172.2899932861328,
+      "valor_salida": 11.761698151674238
+    },
+    {
+      "decidida_fecha": "2026-12-11",
+      "diferencia_vs_referencia_pct": 0.0,
+      "dolares_invertidos": 11.931000733197846,
+      "entry_fecha": "2026-12-07",
+      "entry_price": 23.389999389648438,
+      "entry_step": 8521,
+      "exit_fecha": "2026-12-11",
+      "exit_motivo": "ya_no_califica",
+      "exit_price": 23.520000457763672,
+      "exit_price_estimado": false,
+      "exit_step": 8525,
+      "exit_tipo": "rebalanceo_viernes_cierre",
+      "pnl": 0.06631222229470346,
+      "pnl_pct": 0.005557976550130572,
+      "precio_referencia": 23.520000457763672,
+      "ticker": "VSH",
+      "ultimo_precio_conocido": 23.520000457763672,
+      "valor_salida": 11.99731295549255
     }
   ],
   "rebalanceos": [
@@ -1430,6 +1796,63 @@
         "VCYT",
         "VRT",
         "WDC"
+      ],
+      "salidas_programadas": [],
+      "salidas_ya_pendientes": []
+    },
+    {
+      "ejecucion": "cierre_mismo_dia",
+      "fecha": "2026-12-11",
+      "mantenidas": [
+        "ABR",
+        "ACMR",
+        "AGNT",
+        "AMD",
+        "AMKR",
+        "CCOI",
+        "CLSK",
+        "COIN",
+        "DY",
+        "ICHR",
+        "LEU",
+        "LRCX",
+        "MARA",
+        "MXL",
+        "NVDA",
+        "NXT",
+        "ORCL",
+        "PENG",
+        "QDEL",
+        "SMCI",
+        "SNDK",
+        "SNEX",
+        "TTMI",
+        "UCTT",
+        "VICR"
+      ],
+      "n_califican_hoy": 35,
+      "salidas_ejecutadas": [
+        "ALHC",
+        "AMAT",
+        "AVAV",
+        "CDE",
+        "DCH",
+        "DOCN",
+        "FN",
+        "FORM",
+        "HIMS",
+        "HOOD",
+        "KLIC",
+        "KRMN",
+        "LUMN",
+        "MU",
+        "ONTO",
+        "PDFS",
+        "SEDG",
+        "SMTC",
+        "TER",
+        "VRT",
+        "VSH"
       ],
       "salidas_programadas": [],
       "salidas_ya_pendientes": []
