@@ -156,24 +156,40 @@ candidato con ventaja real.
   repo; EXP-004 asumió cortos sin restricción de disponibilidad,
   limitación ya declarada ahí, heredada aquí si no se resuelve.
 
-## Qué decidir antes de pre-registrar (preguntas abiertas para el usuario)
+## Decisiones resueltas con el usuario (2026-12-12)
 
-1. **¿Aceptar el límite real de ~2 años de historia** (ruta 100%
-   gratuita) **o pagar por más años** (Starter $29/mes = 5 años mas
-   inútil para producción por el rezago de 15 min; Developer $79/mes =
-   10 años) — dado que ya existe una decisión vigente de no gastar en
-   datos (2026-12-10), ¿se mantiene para este programa o se evalúa
-   aparte, porque aquí sí hay una ruta gratuita parcial, a diferencia
-   de los fundamentales?
-2. **¿Investigar los 5 candidatos en paralelo o en secuencia**, dejando
-   el selector de régimen (E) para el final, una vez que A-D tengan
-   resultado real? (Recomendado arriba, pendiente de confirmación.)
-3. **Universo inicial**: el programa propone SPY/QQQ/IWM/TQQQ/GLD +
-   "acciones de alta liquidez" — ¿se fija una lista cerrada desde el
-   pre-registro (antes de ver resultados), o se reutiliza algún
-   subconjunto ya construido (ej. los componentes más líquidos del
-   S&P 1500 de EXP-004/005)?
-4. **Apalancamiento de TQQQ**: el programa dice "en simulación" — ¿se
-   excluye de la Fase 3 (paper trading) y Fase 4 (producción) por
-   defecto, o solo se decide eso si TQQQ llega a tener un resultado que
-   lo justifique?
+1. **Presupuesto de datos**: se acepta la ruta 100% gratuita (Massive
+   Stocks Basic, ~2 años de historia, EOD) — no se paga por más años.
+   Limitación declarada: 2 años cubre pocos regímenes de mercado; el
+   resultado final debe decir explícitamente cuántos regímenes
+   distintos cayeron dentro de esa ventana, no asumir que fue
+   suficiente.
+2. **Construcción**: los 5 candidatos (A-E) se construyen en paralelo,
+   no en secuencia — decisión explícita del usuario, contra la
+   recomendación por defecto de esta auditoría. Mitigación de diseño
+   (no cambia la decisión, la hace más segura): los 5 se construyen
+   como estudios independientes y comparables (mismo universo, mismos
+   datos, mismos costos, misma validación), cada uno con su propio
+   pre-registro de criterios de éxito — nunca como un sistema
+   entrelazado donde un bug en uno contamine la lectura de otro. El
+   candidato E (selector de régimen) puede programarse en paralelo,
+   pero su prueba real solo puede correr una vez que A-D ya produjeron
+   señales reales sobre las que elegir — es una dependencia técnica de
+   datos, no una preferencia de orden.
+3. **Universo de acciones individuales**: se reutiliza el universo de
+   1,502 símbolos ya construido en EXP-004 (`data/universes/
+   sp1500_short_pressure.txt`). Regla de selección fijada aquí, antes
+   de ver ningún resultado: **Top 20 por volumen en dólares promedio
+   (precio de cierre × volumen) de los 60 días hábiles previos a la
+   fecha de inicio real del backtest** (la fecha exacta se fija al
+   construir los datos intradía, con el mismo criterio de "cobertura
+   real medida" que usó EXP-005/010 — no una fecha arbitraria elegida
+   hoy). Se calcula con los datos diarios YA existentes en
+   `data/manifest.json` — no requiere datos intradía para esta
+   selección. Universo final: SPY, QQQ, IWM, TQQQ, GLD + esos 20
+   símbolos = 25 instrumentos.
+4. **TQQQ**: se investiga en Fase 1 (backtest) y Fase 2 (validación)
+   igual que el resto, pero **queda excluido por defecto de Fase 3
+   (paper trading) y Fase 4 (producción)** — solo entra a esas fases si
+   el usuario lo autoriza explícitamente después de ver su resultado en
+   backtest/validación.
