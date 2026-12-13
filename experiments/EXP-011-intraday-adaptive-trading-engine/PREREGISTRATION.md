@@ -86,6 +86,28 @@ resultado.
   distintos. El resultado final debe reportar explícitamente qué
   regímenes (alcista/bajista/lateral, alta/baja volatilidad) cayeron
   dentro de la ventana real, no asumir cobertura suficiente.
+- **Frontera real determinada empíricamente** (bisección directa contra
+  la API, 2026-12-13, no solo de la documentación de marketing que dice
+  "2 años"): `NOT_AUTHORIZED` en 2024-12-01, `OK` en 2025-02-01. Se usó
+  **2025-01-01** como inicio de la descarga real — dentro de la zona
+  confirmada, con margen conservador.
+- **Descarga real completada y congelada** (`data/raw_intradia/`,
+  manifiesto `manifest_intradia.json`, commiteado — los parquet no se
+  versionan, mismo patrón que `data/raw/`): los 25 instrumentos cubren
+  **2025-01-02 → 2026-12-11** sin ningún corte por plan (`motivo_corte:
+  None` en los 25). Única excepción real: **SNDK empieza el
+  2025-02-24** (no el 2025-01-02 de los demás) — consistente con su
+  spin-off de Western Digital en 2025, no un error de descarga.
+- **Hallazgo nuevo, no anticipado en el diseño**: las velas descargadas
+  **incluyen pre-market/after-hours** (la primera barra del día
+  aparece ~04:00 ET, antes de la apertura regular de 09:30 ET) — Massive
+  no separa sesión regular de extendida en el campo crudo. Esto explica
+  que el conteo de velas de 15 min (24,000-31,300 según símbolo) sea muy
+  superior a las ~26 velas/día que daría solo la sesión regular
+  (6.5h × 4). **Decisión pendiente para cuando se construyan los
+  candidatos A-E**: si se filtra a solo sesión regular (9:30-16:00 ET)
+  o se usa todo el día — no se decide aquí, queda declarado como
+  pregunta abierta de diseño de features, no de datos.
 - **Rate limit**: 5 llamadas/min en el tier gratuito — la descarga
   inicial de 25 símbolos × ~2 años de barras de 1 minuto deberá
   medirse en tiempo real (mismo principio que EXP-009/010: medir antes

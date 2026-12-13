@@ -1,0 +1,212 @@
+{
+  "generado_utc": "2026-12-13T03:59:30.379446+00:00",
+  "fuente": "Massive (Polygon.io), tier gratuito Stocks Basic — Minute Aggregates, end-of-day",
+  "rango_solicitado": {
+    "inicio": "2025-01-01",
+    "fin": "2026-12-13"
+  },
+  "rate_limit_respetado": "13.0s entre llamadas (~4.6/min, límite real 5/min)",
+  "universo_n": 25,
+  "series": {
+    "SPY": {
+      "filas_1min": 428798,
+      "filas_15min": 31301,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "39da9fc6f5b801b36ed44be6b64646ee763d6500deeee3176dcf20d1befe44e2"
+    },
+    "QQQ": {
+      "filas_1min": 445502,
+      "filas_15min": 31289,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9f8ec4cc1c1105f89b8508e521e5661b5703d5e1ee631c020c7bc11d8e749d74"
+    },
+    "IWM": {
+      "filas_1min": 373777,
+      "filas_15min": 31241,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "e85eada3c8bffa24e57d76a960ac5f7773983bcccd48e8ceaaa65c29ca74f611"
+    },
+    "TQQQ": {
+      "filas_1min": 462457,
+      "filas_15min": 31291,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "30d39aeb69082a9089e6bc40ed55c6e7678c08fe9971b6f84b97ac403ee233cc"
+    },
+    "GLD": {
+      "filas_1min": 349488,
+      "filas_15min": 30925,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "41d01b3c9c7373815daa46ad10b093d3c83db05bc1ddb622df42f04e06b00057"
+    },
+    "NVDA": {
+      "filas_1min": 465215,
+      "filas_15min": 31291,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ed5150eec63bed80b7505671ee0e53d3891d306cb730a6a8c67a2cfa3b946370"
+    },
+    "MU": {
+      "filas_1min": 400354,
+      "filas_15min": 31177,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a1f6c2ffcf7ce1a8c7b3d7f1a251c3cb3e9712f78c788629f4c2e1ad9eedbdb7"
+    },
+    "AMD": {
+      "filas_1min": 403081,
+      "filas_15min": 31264,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a856ab591a482ac522f81dbc3db7892fbe2ec44798e0badcdf16d3664841d173"
+    },
+    "AAPL": {
+      "filas_1min": 381388,
+      "filas_15min": 31210,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2a35fdb14cfc48e4e64cdb92f759d171d8c12d31a088d67ed5fb513414f09607"
+    },
+    "TSLA": {
+      "filas_1min": 458124,
+      "filas_15min": 31291,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "0b3e525ac1aca01f116bf583c667a1f3f084378f2f78d554c583639643ec00dc"
+    },
+    "META": {
+      "filas_1min": 349449,
+      "filas_15min": 30698,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "6206dd90023bef44c3095079caa2e4b063a45d9bffe133d8303c2a194d3e8ffc"
+    },
+    "MSFT": {
+      "filas_1min": 359132,
+      "filas_15min": 30817,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "69ba07246c99ca11e8375073f39692b45def2b20c70a58f633cc3bae7b9062b8"
+    },
+    "SNDK": {
+      "filas_1min": 309451,
+      "filas_15min": 24717,
+      "primera_fecha": "2025-02-24 05:45:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "eee3f122c91f426510116d8fdf257026ae20f897ae4135c80ecd898dcb065134"
+    },
+    "AMZN": {
+      "filas_1min": 383892,
+      "filas_15min": 31254,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "03943d83752227573f51f4d7eaf6cf9684f4ea5bbbf662b8bd7652e846cd827f"
+    },
+    "GOOGL": {
+      "filas_1min": 380026,
+      "filas_15min": 31218,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a699d5974dc7873d0544a77a4d950200528c9566ae6c7fd348371157ce198077"
+    },
+    "INTC": {
+      "filas_1min": 438375,
+      "filas_15min": 31290,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5639fe4742f269fe22bfe203ccc775e3ec6c40a3756d5486b6a8a2c45d834930"
+    },
+    "AVGO": {
+      "filas_1min": 370200,
+      "filas_15min": 31072,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2f7098ef40aef7e46d345d00682c5ac6b46b4b5c2200751daa1e4d6cd425ad5b"
+    },
+    "GOOG": {
+      "filas_1min": 358920,
+      "filas_15min": 31150,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "1e6ebceeb2cdc9b17336f4943c90aeafc34e1cc35367c38839576be0b4740ac8"
+    },
+    "MRVL": {
+      "filas_1min": 338142,
+      "filas_15min": 30639,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "0f617a2a61e82f4990bf00f0a29daaac293ca44b144fc9e4d0f25990c0c3b24d"
+    },
+    "ORCL": {
+      "filas_1min": 348109,
+      "filas_15min": 29887,
+      "primera_fecha": "2025-01-02 04:30:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "d48c86cd5414dbc20eeff2a7f7509def82db9c99606b450c8136686b8e258e14"
+    },
+    "PLTR": {
+      "filas_1min": 415916,
+      "filas_15min": 31267,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "22b733e9d40e57706338cf4e2f2b5fe1c283451439d80b87b333f49b14e52abc"
+    },
+    "LITE": {
+      "filas_1min": 258005,
+      "filas_15min": 24488,
+      "primera_fecha": "2025-01-02 07:15:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "25993e20f21f9231eecb5708b828a5f15c20b7c4fe1f978f8298522e0a7f6b78"
+    },
+    "BE": {
+      "filas_1min": 297690,
+      "filas_15min": 28802,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f4d8afea453eedcc38012fb8d3dfaa41e9db4463726b01bf325400fe832712f1"
+    },
+    "LLY": {
+      "filas_1min": 227370,
+      "filas_15min": 23916,
+      "primera_fecha": "2025-01-02 04:45:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "39d7686b7c34a3ce5d6a249c8102712c6276700ecb55fa602f3709e7f98358b2"
+    },
+    "DELL": {
+      "filas_1min": 263598,
+      "filas_15min": 27565,
+      "primera_fecha": "2025-01-02 04:00:00-05:00",
+      "ultima_fecha": "2026-12-11 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b63bd933e4a7b2947194fc34035d6c7fff3f2c8dd050e78b35ce136119e29aee"
+    }
+  }
+}
