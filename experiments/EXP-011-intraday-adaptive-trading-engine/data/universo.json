@@ -1,0 +1,164 @@
+{
+  "generado_utc": "2026-12-13T02:59:36.430552+00:00",
+  "regla": "5 ETFs fijos + Top 20 por volumen en dólares promedio (cierre × volumen) de las últimas 60 sesiones disponibles en data/raw, dentro del universo de EXP-004 (sp1500_short_pressure.txt). Fijada en PREREGISTRATION.md antes de calcular este resultado.",
+  "fecha_corte": "2026-12-11",
+  "etfs_fijos": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TQQQ",
+    "GLD"
+  ],
+  "top_20_acciones": [
+    {
+      "symbol": "NVDA",
+      "volumen_dolares_promedio_60s": 37259766998.544556,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "MU",
+      "volumen_dolares_promedio_60s": 26612261675.317993,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "AMD",
+      "volumen_dolares_promedio_60s": 15657675780.336151,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "AAPL",
+      "volumen_dolares_promedio_60s": 14756193969.836222,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "TSLA",
+      "volumen_dolares_promedio_60s": 13859689775.59082,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "META",
+      "volumen_dolares_promedio_60s": 13726039133.30068,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "MSFT",
+      "volumen_dolares_promedio_60s": 13035387484.796347,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "SNDK",
+      "volumen_dolares_promedio_60s": 12698926834.531149,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "AMZN",
+      "volumen_dolares_promedio_60s": 11034182412.643408,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "GOOGL",
+      "volumen_dolares_promedio_60s": 10590178832.628378,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "INTC",
+      "volumen_dolares_promedio_60s": 9568265295.130978,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "AVGO",
+      "volumen_dolares_promedio_60s": 9178083094.766388,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "GOOG",
+      "volumen_dolares_promedio_60s": 6862040921.606903,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "MRVL",
+      "volumen_dolares_promedio_60s": 5047487372.29749,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "ORCL",
+      "volumen_dolares_promedio_60s": 4305493446.579425,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "PLTR",
+      "volumen_dolares_promedio_60s": 4177366690.741984,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "LITE",
+      "volumen_dolares_promedio_60s": 3990961684.728597,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "BE",
+      "volumen_dolares_promedio_60s": 3803753651.206487,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "LLY",
+      "volumen_dolares_promedio_60s": 3690558244.1326904,
+      "ultimo_dato": "2026-12-11"
+    },
+    {
+      "symbol": "DELL",
+      "volumen_dolares_promedio_60s": 3433205203.4198,
+      "ultimo_dato": "2026-12-11"
+    }
+  ],
+  "universo_final_25": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TQQQ",
+    "GLD",
+    "NVDA",
+    "MU",
+    "AMD",
+    "AAPL",
+    "TSLA",
+    "META",
+    "MSFT",
+    "SNDK",
+    "AMZN",
+    "GOOGL",
+    "INTC",
+    "AVGO",
+    "GOOG",
+    "MRVL",
+    "ORCL",
+    "PLTR",
+    "LITE",
+    "BE",
+    "LLY",
+    "DELL"
+  ],
+  "candidatos_evaluados": 1483,
+  "candidatos_sin_datos_suficientes": 19,
+  "simbolos_sin_datos_suficientes_muestra": [
+    "ACA",
+    "AES",
+    "BLFS",
+    "CWEN-A",
+    "DV",
+    "HLX",
+    "HZO",
+    "INDV",
+    "ITGR",
+    "LEG",
+    "LXP",
+    "OGN",
+    "PCRX",
+    "QRVO",
+    "RAMP",
+    "TCBI",
+    "TECH",
+    "VAL",
+    "VYLR"
+  ]
+}

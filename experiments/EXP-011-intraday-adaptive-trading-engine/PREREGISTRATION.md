@@ -50,16 +50,22 @@ supuesto del diseño principal.
 
 ## Universo (fijado antes de ver ningún resultado — ver `AUDITORIA.md`)
 
-**25 instrumentos:**
+**25 instrumentos, ya congelados** (`data/universo.json`,
+`scripts/construir_universo.py` — reproducible, corrido el 2026-12-13
+sobre los precios diarios ya existentes, corte real 2026-12-11):
+
 - **5 ETFs** (fijos, sin selección): SPY, QQQ, IWM, TQQQ, GLD.
-- **20 acciones individuales**: Top 20 por volumen en dólares promedio
-  (cierre × volumen) de los 60 días hábiles previos al inicio real del
-  backtest, dentro del universo de 1,502 símbolos ya construido en
-  EXP-004 (`data/universes/sp1500_short_pressure.txt`). Se calcula con
-  los datos diarios ya existentes — no requiere datos intradía. La
-  lista exacta de 20 símbolos y la fecha de corte se congelan en el
-  manifiesto de datos de este experimento, antes de descargar ninguna
-  vela intradía.
+- **20 acciones individuales** (Top 20 por volumen en dólares promedio
+  de las 60 sesiones hábiles previas, dentro del universo de 1,502
+  símbolos de EXP-004): NVDA, MU, AMD, AAPL, TSLA, META, MSFT, SNDK,
+  AMZN, GOOGL, INTC, AVGO, GOOG, MRVL, ORCL, PLTR, LITE, BE, LLY, DELL.
+
+Nota declarada, no corregida post-hoc (la regla era mecánica y se fijó
+antes de correr esto): GOOGL y GOOG son dos clases de acciones de la
+misma empresa (Alphabet) y ambas califican — se mantienen las dos
+porque excluir una de las dos después de ver el resultado violaría la
+misma regla de "no elegir después de ver quién calificó" que motivó
+fijar el criterio de antemano.
 
 **TQQQ**: investigado en Fases 1-2 (backtest, validación) igual que el
 resto. **Excluido por defecto de Fase 3 (paper trading) y Fase 4
