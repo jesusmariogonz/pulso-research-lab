@@ -11,6 +11,9 @@
 > 2026-12-04 al 2026-12-06 — se deja sin reescribir, con esta nota como
 > única corrección, para no simular que Bitcoin nunca estuvo.
 
+> **Continuación 2026-12-14:** el experimento siguió con una cohorte 2 (RH, FIS, FLG; 5,000 MXN de papel),
+> documentada en `../EXPLORATORIO-cortos-cohorte-2/README.md`. Esta cohorte 1 quedó cerrada el 2026-12-10 y no se modifica.
+
 **Etiqueta: EXPLORATORIO, solo papel.** No es un experimento pre-registrado
 con el mismo rigor que EXP-001...EXP-008 de este repositorio (no hay grilla
 de variantes, no hay corrección por múltiples pruebas, no hay DSR/placebo):
