@@ -21,8 +21,9 @@ Misma que la cohorte 1: ¿las acciones que cumplen señales técnicas bajistas y
 | 2026-12-14 (rutina) | — | Seguimiento diario 22:07 UTC lun–vie; el viernes 12-18 escribe `RESULTADO.md` |
 
 ## Decisiones tomadas (y quién las tomó)
-1. **Capital:** 5,000 MXN pedidos por el usuario → US$250 a 20.00 MXN/USD (cierre del 12-11: 19.9995, redondeado por mí);
-   3 posiciones de US$83.33. Tipo de cambio fijo: no se modela el peso.
+1. **Capital:** inicialmente 5,000 MXN → US$250 (commit `4c760d3`); **cambiado el 12-14 antes de la apertura, a pedido del usuario,** a lo que quedó en
+   efectivo al cierre de la cohorte 1: 3,000 MXN × 1.1338 = 3,401.40 MXN ≈ US$170.07 a 20.00 (re-denominación: la cohorte 1 se simuló en USD).
+   3 posiciones de ≈ US$56.69. Tipo de cambio fijo: no se modela el peso. Ver la adenda del `PREREGISTRO.md`.
 2. **Una sola cohorte** (elegido por el usuario); sin repetir cada semana por ahora.
 3. **Filtro reconstruido (mío):** el filtro de la cohorte 1 se definió en un chat y no quedó en código. Los umbrales de
    `scripts/seleccion_cortos.py` son una reconstrucción hecha el 12-14; esta cohorte **no es estrictamente comparable**

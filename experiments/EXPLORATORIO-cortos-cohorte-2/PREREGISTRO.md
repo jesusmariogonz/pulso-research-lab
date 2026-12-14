@@ -41,3 +41,11 @@ permiten (es papel; en un broker real una posición tan chica quizá no sería v
 3 acciones en 5 sesiones **no permiten concluir nada estadístico**. Se reporta retorno de cada corto y
 del promedio (bruto/neto, con y sin stop), control y SPY, y el mayor movimiento adverso. La referencia previa
 sigue siendo que el filtro bajista no mostró poder predictivo en pruebas históricas con sesgo de supervivencia.
+
+## Adenda 2026-12-14 (ANTES de la apertura, a pedido del usuario): el capital es el efectivo final de la cohorte 1
+El pre-registro original (commit `4c760d3`, se conserva en el historial) fijaba **5,000 MXN = US$250**. El usuario pidió que la
+serie use como capital **lo que quedó en efectivo al final de la semana anterior**. La cohorte 1 se simuló con $1,000 por acción
+($3,000 nominales) y terminó con **+13.38% neto (+$401.40)**; el usuario la había pensado en pesos (1,000 MXN por acción), y como el
+retorno es el mismo en %, se re-expresa en pesos: 3,000 MXN × 1.1338 = **3,401.40 MXN ≈ US$170.07 a 20.00 MXN/USD**, repartidos en
+3 cortos de ≈ US$56.69. Cambia SOLO el tamaño; la selección (RH, FIS, FLG), el filtro, el stop, los costos y las fechas no cambian.
+Es una re-denominación (la cohorte 1 realmente se simuló en dólares), no una cifra observada en pesos.
