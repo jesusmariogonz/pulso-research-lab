@@ -1,4 +1,7 @@
-"""Serie SEMANAL de cortos exploratorios (solo papel, sin rigor científico), 5,000 MXN de papel por cohorte.
+"""Serie SEMANAL de cortos exploratorios (solo papel, sin rigor científico). CAPITAL COMPUESTO (cambio del 2026-12-14):
+la cohorte 2 arranca con 5,000 MXN = US$250; cada cohorte siguiente entra con TODO el efectivo en que terminó la anterior
+(capital previo + P&L neto con stop, ya cerradas las posiciones). La simulación es en USD; los MXN son referencia al tipo de
+cambio fijo de cada cohorte (el movimiento del peso NO forma parte del P&L).
 
     python scripts/cortos_semanal.py fijar [--hoy YYYY-MM-DD] [--seco]   # lunes antes de la apertura
     python scripts/cortos_semanal.py seguir <salida.json>                # a diario, tras el cierre
@@ -97,6 +100,23 @@ def fijar(hoy, seco):
         lp = pd.read_csv(previa[-1]["dir"] / previa[-1]["lista"])
         ex |= set(lp[lp.grupo == "seleccion"].simbolo)
     corte = (entrada - dt.timedelta(days=1)).isoformat()
+    capital_usd = 250.0
+    if previa:
+        pv = previa[-1]
+        lp2 = pd.read_csv(pv["dir"] / pv["lista"])
+        sy = sorted(set(lp2[lp2.grupo.isin(["seleccion", "control"])].simbolo) | {"SPY"})
+        dd = yf.download(sy, period="120d", interval="1d", auto_adjust=False, progress=False, group_by="ticker", threads=True)
+        dat = {}
+        for z in sy:
+            try:
+                q = dd[z].dropna(subset=["Close"]); q.index = pd.to_datetime(q.index).tz_localize(None); dat[z] = q
+            except KeyError:
+                pass
+        hp = seguir_cohorte(pv, dat, pd.Timestamp.now(tz="America/New_York"))
+        if hp["estado"] != "cerrada":
+            print(f"ABORTO: la cohorte previa {pv['id']} no está cerrada (estado={hp['estado']}); no se fija la nueva para no inventar el capital"); return
+        capital_usd = round(hp["capital_usd"] + hp["cartera"]["pnl_con_stop_usd"], 2)
+        print(f"capital previo {hp['capital_usd']} + P&L {hp['cartera']['pnl_con_stop_usd']} = {capital_usd} USD")
     fx_df = yf.download("MXN=X", start=(entrada - dt.timedelta(days=10)).isoformat(), end=entrada.isoformat(), progress=False, auto_adjust=False)
     fx = round(float(fx_df["Close"].dropna().iloc[-1].squeeze()), 2)
     simbolos = [x.strip() for x in sel.UNIVERSO.read_text().split() if x.strip() and x.strip() not in ex]
@@ -117,17 +137,17 @@ def fijar(hoy, seco):
     d = SEMANALES / str(entrada)
     d.mkdir(parents=True, exist_ok=True)
     df.to_csv(d / "lista_fijada.csv", index=False)
-    cfg = {"id": str(entrada), "entrada": str(entrada), "salida": str(salida), "capital_mxn": 5000.0, "fx_mxn_usd": fx,
+    cfg = {"id": str(entrada), "entrada": str(entrada), "salida": str(salida), "capital_usd": capital_usd, "capital_mxn": round(capital_usd * fx, 2), "fx_mxn_usd": fx,
            "lista": "lista_fijada.csv", "fijada_utc": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%MZ"), "datos_hasta": str(spy.index[-1].date())}
     (d / "config.json").write_text(json.dumps(cfg, indent=2))
-    nom = 5000.0 / fx / len(elegidas)
+    nom = capital_usd / len(elegidas)
     (d / "PREREGISTRO.md").write_text(f"""# Cortos exploratorios semanales — cohorte {entrada}
 
 **EXPLORATORIO, solo papel, sin fundamento científico.** Reglas = `../../EXPLORATORIO-cortos-cohorte-2/PREREGISTRO.md`
-(léase ahí el diseño, costos y limitaciones). Generado automáticamente por `scripts/cortos_semanal.py fijar`, con
+(diseño, costos y limitaciones), con el capital compuesto de `../README.md`. Generado automáticamente por `scripts/cortos_semanal.py fijar`, con
 datos hasta el cierre del {spy.index[-1].date()} y ANTES de la apertura del {entrada}.
 
-- Capital: 5,000 MXN de papel = US${5000.0 / fx:,.2f} a {fx:.2f} MXN/USD (último cierre de MXN=X antes de la entrada; fijo).
+- Capital COMPUESTO: US${capital_usd:,.2f} = todo el efectivo con que terminó la cohorte anterior (capital + P&L neto con stop), ≈ {capital_usd * fx:,.0f} MXN a {fx:.2f} MXN/USD (referencia; el tipo de cambio no afecta el P&L).
 - Selección: las {len(elegidas)} acciones con 4 de 4 criterios y peor rendimiento a 126 sesiones contra SPY: **{', '.join(elegidas)}**
   ({len(cuatro)} cumplieron 4/4; {len(cuatro) - len(elegidas)} van al control). US${nom:,.2f} por posición.
 - Excluidas: posiciones abiertas de EXP-005, de los motores de paper, del motor en vivo y de los pilotos, y las elegidas de la cohorte anterior.
@@ -162,8 +182,9 @@ def seguir_cohorte(c, datos_cache, ahora):
     elegidas = list(lista[lista.grupo == "seleccion"].simbolo)
     ctrl = list(lista[lista.grupo == "control"].simbolo)
     fx = c["fx_mxn_usd"]
-    nom = c["capital_mxn"] / fx / len(elegidas)
-    base = {"id": c["id"], "entrada_fecha": c["entrada"], "salida_fecha": c["salida"], "capital_mxn": c["capital_mxn"], "fx_mxn_usd": fx,
+    cap = c.get("capital_usd") or c["capital_mxn"] / fx
+    nom = cap / len(elegidas)
+    base = {"id": c["id"], "entrada_fecha": c["entrada"], "salida_fecha": c["salida"], "capital_usd": r(cap), "capital_mxn": r(cap * fx), "fx_mxn_usd": fx,
             "nominal_por_posicion_usd": r(nom), "control_n": len(ctrl), "k_atr": K_ATR, "costo_por_lado_pct": COSTO * 100,
             "dir": c["dir"].name if c["dir"] == C2 else f"{c['dir'].parent.name}/{c['dir'].name}"}
     datos = datos_cache
@@ -204,7 +225,7 @@ def resultado_md(h):
     return f"""# Resultado — cohorte {h['id']} (cifras automáticas)
 
 EXPLORATORIO, solo papel, sin fundamento científico; 3 acciones y 5 sesiones no permiten concluir nada estadístico.
-Entrada apertura {h['entrada_fecha']} · salida cierre {h['salida_fecha']} · {h['capital_mxn']:,.0f} MXN = US${k['nominal_total_usd']} a {h['fx_mxn_usd']} MXN/USD. Neto de costos 0.1% por lado (no incluye préstamo, dividendos ni tipo de cambio).
+Entrada apertura {h['entrada_fecha']} · salida cierre {h['salida_fecha']} · capital de entrada US${h['capital_usd']} (≈{h['capital_mxn']:,.0f} MXN a {h['fx_mxn_usd']}); efectivo final US${h['capital_usd'] + k['pnl_con_stop_usd']:.2f}, que es el capital de la cohorte siguiente. Neto de costos 0.1% por lado (no incluye préstamo, dividendos ni tipo de cambio).
 
 | Acción | Entrada | Último | Neto sin stop | Neto con stop | Stop | Mayor alza en contra |
 |---|---|---|---|---|---|---|
@@ -248,7 +269,9 @@ def seguir(salida):
                 "pnl_total_con_stop_usd": r(sum(h["cartera"]["pnl_con_stop_usd"] for h in cerradas)),
                 "pnl_total_con_stop_mxn": r(sum(h["cartera"]["pnl_con_stop_mxn"] for h in cerradas)),
                 "promedio_spy_largo_pct": r(sum(spys) / len(spys)) if spys else None,
-                "nota": "Cohortes semanales independientes de 5,000 MXN de papel cada una (sin reinvertir). 1 observación por semana: no hay significancia estadística."}
+                "capital_inicial_usd": r(cerradas[0]["capital_usd"]), "capital_actual_usd": r(cerradas[-1]["capital_usd"] + cerradas[-1]["cartera"]["pnl_con_stop_usd"]),
+                "retorno_compuesto_pct": r((cerradas[-1]["capital_usd"] + cerradas[-1]["cartera"]["pnl_con_stop_usd"]) / cerradas[0]["capital_usd"] * 100 - 100),
+                "nota": "Capital compuesto: cada cohorte entra con el efectivo final de la anterior. 1 observación por semana: no hay significancia estadística."}
     out = {"etiqueta": "EXPLORATORIO — simulación en papel, sin dinero ni broker, sin fundamento científico",
            "generado": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%MZ"), "cohortes": cohortes, "acumulado": acum}
     Path(salida).write_text(json.dumps(out, indent=2, ensure_ascii=False))
