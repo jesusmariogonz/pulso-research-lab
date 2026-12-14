@@ -122,6 +122,11 @@ series:
   - {id: TIP,   source: yahoo, symbol: "TIP",   role: bond_tips,  notes: "Treasury TIPS, desde ~2003-12."}
   - {id: EMB,   source: yahoo, symbol: "EMB",   role: bond_em,    notes: "Deuda soberana EM en USD. Desde ~2007-12. Historia corta: no cubre 2000-01, incluye 2008."}
   - {id: BNDX,  source: yahoo, symbol: "BNDX",  role: bond_global, notes: "Agregado global ex-US, cobertura de divisa. Desde ~2013-06. Historia corta."}
+  - {id: BND,   source: yahoo, symbol: "BND",   role: bond_etf,    notes: "Bonos agregados EE.UU. (Vanguard Total Bond Market), desde 2007-04. Benchmark EXP-013 (Modelo B, Rate Adaptive)."}
+  - {id: VT,    source: yahoo, symbol: "VT",    role: equity_global, notes: "Acciones mundial total (Vanguard Total World), desde 2008-06. Universo EXP-013, fase posterior."}
+  - {id: VWO,   source: yahoo, symbol: "VWO",   role: equity_intl, notes: "Emergentes (Vanguard FTSE Emerging Markets), desde 2005-03. Universo EXP-013, fase posterior."}
+  - {id: DFII10, source: fred, symbol: "DFII10", role: real_yield, notes: "Tasa real TIPS 10 años. Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time (no se revisa después)."}
+  - {id: T10YIE, source: fred, symbol: "T10YIE", role: inflation_expectations, notes: "Breakeven de inflación 10 años (DGS10 - DFII10, publicado por FRED). Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time."}
   - {id: MBB,   source: yahoo, symbol: "MBB",   role: bond_mbs,   notes: "Hipotecarios (MBS) de agencia. Desde ~2007-03."}
 
   # Commodities
