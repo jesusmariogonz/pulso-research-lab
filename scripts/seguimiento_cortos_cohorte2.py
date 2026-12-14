@@ -67,7 +67,10 @@ def main(salida):
     ultima = max(d.index[-1] for d in datos.values()).date()
     parcial = (ultima == ahora.date()) and ((ahora.hour, ahora.minute) < (16, 30))
     if str(ultima) < ENTRADA:
-        out = {"estado": "sin_datos_aun", "generado": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%MZ")}
+        out = {"estado": "sin_datos_aun", "generado": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%MZ"),
+               "entrada_fecha": ENTRADA, "salida_fecha": SALIDA, "capital_mxn": MXN_TOTAL, "fx_mxn_usd": FX,
+               "nominal_por_posicion_usd": r(NOMINAL_USD), "control_n": len(ctrl), "k_atr": K_ATR, "costo_por_lado_pct": COSTO * 100,
+               "plan": [{"simbolo": s, "cierre_previo": r(datos[s]["Close"].iloc[-1]) if s in datos else None} for s in sel]}
         salida.write_text(json.dumps(out, indent=2)); print("aun sin datos de la ventana"); return
     pos = []
     for s in sel:
