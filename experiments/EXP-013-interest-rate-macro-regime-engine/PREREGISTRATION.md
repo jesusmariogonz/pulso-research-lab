@@ -52,17 +52,16 @@ repetir el sobreajuste de ADR 0033 (ver `AUDITORIA.md`, sección 1).
 | `DGS10`, `DGS2`, `T10Y2Y` | FRED, ya en catálogo | Yield de mercado — **sin vintage**, correcto así (no se revisan después) | 1962/1976 → hoy |
 | `DFII10` (tasa real), `T10YIE` (breakeven inflación) | FRED, **nuevos, agregados hoy a `catalog.yaml`** | Yield de mercado — sin vintage | 2003-01-02 → hoy (confirmado en vivo) |
 | `FEDFUNDS` | FRED, ya en catálogo (`fred_vintage`) | **Point-in-time real** (vintages ALFRED, ya construido en EXP-002) | 1954-07 → hoy |
-| Tasa objetivo Banxico (`SF61745`), CETES 28d (`SF60633`) | Banxico SIE API, **nuevo** — pendiente token (ver abajo) | Yield/tasa de mercado — mismo criterio que arriba, sin vintage | Por confirmar al descargar |
+| Tasa objetivo Banxico (`SF61745`) | Banxico SIE API, **descargada y congelada** | Yield/tasa de mercado — sin vintage | **2008-01-21 → hoy, 6,807 filas (diaria)** |
+| CETES 28d (`SF60633`) | Banxico SIE API, **descargada y congelada** | Tasa de mercado (subasta semanal) — sin vintage | **2006-09-19 → hoy, 1,056 filas** |
+| INPC México (`SP1`) | Banxico SIE API, **descargada y congelada** | Estadística con rezago, **sin tratamiento point-in-time** (Banxico no tiene un servicio de vintages equivalente a ALFRED confirmado) — limitación declarada, igual categoría que CPI/UNEMP de EE.UU. pero sin el vintage que esas sí tienen | **1990-01-01 → hoy, 443 filas (mensual)** |
 | `USSLIND` | — | **Excluida — serie descontinuada en 2020-02, confirmado en vivo** | N/A |
 
-**Bloqueo real declarado**: la descarga de México no puede empezar
-hasta que el usuario agregue el token de Banxico (`Bmx-Token`) en las
-Network secrets del entorno — gratis, registro propio en
-`banxico.org.mx/SieAPIRest/service/v1/token`, sin tarjeta. INEGI queda
-**diferido**: la página de documentación de su API que se tenía
-registrada ya no existe (movida o retirada por INEGI) — se investigará
-de nuevo solo si Banxico no redistribuye el INPC mexicano en su propio
-catálogo (se revisará en cuanto haya token).
+**Resuelto**: el token de Banxico ya se agregó (`Bmx-Token`, Network
+secrets) y las 3 series de México se descargaron y congelaron
+(`data/raw_mexico/`, manifiesto `manifest_mexico.json`, módulo
+`prl.data.banxico`). **INEGI ya no es necesario** — Banxico redistribuye
+su propio INPC (serie `SP1`), confirmado con una descarga real.
 
 ## Universo de activos — Fase 1 (narrow, decisión de esta auditoría)
 
