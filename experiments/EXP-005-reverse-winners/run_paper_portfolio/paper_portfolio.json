@@ -25,19 +25,19 @@
     "comision_pct_por_lado": 0.05,
     "compra_total_usd": 1.96,
     "desde": "2026-12-05",
-    "equity_neto_actual": 1002.14,
+    "equity_neto_actual": 985.3,
     "modelo": "Mismo modelo que el motor de paper trading del sitio (0.05% de comisión + 0.05% de slippage por lado). Se contabiliza aparte: equity y P&L del motor siguen siendo brutos.",
     "realizados_usd": 2.92,
-    "retorno_neto_pct": 0.21,
+    "retorno_neto_pct": -1.47,
     "slippage_pct_por_lado": 0.05,
     "total_pct_por_lado": 0.1,
-    "venta_estimada_abiertas_usd": 1.01,
+    "venta_estimada_abiertas_usd": 0.99,
     "venta_total_usd": 0.96
   },
-  "drawdown_pct": -9.35,
+  "drawdown_pct": -10.87,
   "efectivo": 0.0,
   "ejecucion_salidas": "cierre_mismo_dia",
-  "equity_actual": 1005.06,
+  "equity_actual": 988.22,
   "experimento": "EXP-005",
   "fecha_cambio_de_regla": "2026-12-04",
   "fecha_cambio_ejecucion_salidas": "2026-12-05",
@@ -210,13 +210,21 @@
       "equity": 1005.06,
       "equity_neto": 1002.14,
       "fecha": "2026-12-14"
+    },
+    {
+      "cumulative_return_neto_pct": -1.47,
+      "cumulative_return_pct": -1.18,
+      "drawdown_pct": -10.87,
+      "equity": 988.22,
+      "equity_neto": 985.3,
+      "fecha": "2026-12-15"
     }
   ],
   "horizonte_sesiones": null,
   "n_posiciones_abiertas": 81,
   "n_posiciones_cerradas": 60,
   "nombre": "Reverse Winners — Paper Portfolio",
-  "pnl_no_realizado_total": -55.29,
+  "pnl_no_realizado_total": -72.13,
   "pnl_realizado_neto_total": 58.49,
   "pnl_realizado_total": 60.35,
   "posiciones_abiertas": [
@@ -226,12 +234,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 1.23,
-      "pnl_neto_si_vendiera_hoy_usd": -7.57,
-      "retorno_no_realizado_pct": -45.28,
+      "pnl_neto_si_vendiera_hoy_usd": -8.23,
+      "retorno_no_realizado_pct": -49.22,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.67
+      "ultimo_precio_conocido": 0.62
     },
     {
       "costo_compra_usd": 0.02,
@@ -239,12 +247,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 2.87,
-      "pnl_neto_si_vendiera_hoy_usd": -3.34,
-      "retorno_no_realizado_pct": -19.86,
+      "pnl_neto_si_vendiera_hoy_usd": -4.09,
+      "retorno_no_realizado_pct": -24.39,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AGNT",
-      "ultimo_precio_conocido": 2.3
+      "ultimo_precio_conocido": 2.17
     },
     {
       "costo_compra_usd": 0.02,
@@ -252,25 +260,25 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 424.54,
-      "pnl_neto_si_vendiera_hoy_usd": -0.66,
-      "retorno_no_realizado_pct": -3.78,
+      "pnl_neto_si_vendiera_hoy_usd": -0.38,
+      "retorno_no_realizado_pct": -2.06,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 408.5
+      "ultimo_precio_conocido": 415.79
     },
     {
       "costo_compra_usd": 0.02,
-      "costo_venta_estimado_usd": 0.02,
+      "costo_venta_estimado_usd": 0.01,
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 2.94,
-      "pnl_neto_si_vendiera_hoy_usd": -1.67,
-      "retorno_no_realizado_pct": -9.85,
+      "pnl_neto_si_vendiera_hoy_usd": -2.8,
+      "retorno_no_realizado_pct": -16.64,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 2.65
+      "ultimo_precio_conocido": 2.45
     },
     {
       "costo_compra_usd": 0.02,
@@ -278,12 +286,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 5.15,
-      "pnl_neto_si_vendiera_hoy_usd": -2.94,
-      "retorno_no_realizado_pct": -17.48,
+      "pnl_neto_si_vendiera_hoy_usd": -2.62,
+      "retorno_no_realizado_pct": -15.53,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.25
+      "ultimo_precio_conocido": 4.35
     },
     {
       "costo_compra_usd": 0.02,
@@ -291,12 +299,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 180.42,
-      "pnl_neto_si_vendiera_hoy_usd": -0.72,
-      "retorno_no_realizado_pct": -4.14,
+      "pnl_neto_si_vendiera_hoy_usd": -0.95,
+      "retorno_no_realizado_pct": -5.48,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DY",
-      "ultimo_precio_conocido": 172.95
+      "ultimo_precio_conocido": 170.53
     },
     {
       "costo_compra_usd": 0.02,
@@ -304,12 +312,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 26.11,
-      "pnl_neto_si_vendiera_hoy_usd": -0.28,
-      "retorno_no_realizado_pct": -1.49,
+      "pnl_neto_si_vendiera_hoy_usd": -0.8,
+      "retorno_no_realizado_pct": -4.63,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 25.72
+      "ultimo_precio_conocido": 24.9
     },
     {
       "costo_compra_usd": 0.02,
@@ -317,25 +325,25 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 85.43,
-      "pnl_neto_si_vendiera_hoy_usd": -2.74,
-      "retorno_no_realizado_pct": -16.26,
+      "pnl_neto_si_vendiera_hoy_usd": -3.09,
+      "retorno_no_realizado_pct": -18.33,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 71.54
+      "ultimo_precio_conocido": 69.77
     },
     {
       "costo_compra_usd": 0.02,
-      "costo_venta_estimado_usd": 0.02,
+      "costo_venta_estimado_usd": 0.01,
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 192.69,
-      "pnl_neto_si_vendiera_hoy_usd": -1.61,
-      "retorno_no_realizado_pct": -9.45,
+      "pnl_neto_si_vendiera_hoy_usd": -1.88,
+      "retorno_no_realizado_pct": -11.12,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 174.49
+      "ultimo_precio_conocido": 171.27
     },
     {
       "costo_compra_usd": 0.02,
@@ -343,12 +351,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 5.59,
-      "pnl_neto_si_vendiera_hoy_usd": -3.64,
-      "retorno_no_realizado_pct": -21.65,
+      "pnl_neto_si_vendiera_hoy_usd": -3.85,
+      "retorno_no_realizado_pct": -22.9,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.38
+      "ultimo_precio_conocido": 4.31
     },
     {
       "costo_compra_usd": 0.02,
@@ -356,12 +364,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 44.83,
-      "pnl_neto_si_vendiera_hoy_usd": -0.86,
-      "retorno_no_realizado_pct": -4.97,
+      "pnl_neto_si_vendiera_hoy_usd": -0.69,
+      "retorno_no_realizado_pct": -3.93,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 42.6
+      "ultimo_precio_conocido": 43.07
     },
     {
       "costo_compra_usd": 0.02,
@@ -369,12 +377,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 150.49,
-      "pnl_neto_si_vendiera_hoy_usd": -3.01,
-      "retorno_no_realizado_pct": -17.86,
+      "pnl_neto_si_vendiera_hoy_usd": -3.49,
+      "retorno_no_realizado_pct": -20.78,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.62
+      "ultimo_precio_conocido": 119.22
     },
     {
       "costo_compra_usd": 0.02,
@@ -382,12 +390,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 74.18,
-      "pnl_neto_si_vendiera_hoy_usd": -0.45,
-      "retorno_no_realizado_pct": -2.52,
+      "pnl_neto_si_vendiera_hoy_usd": -0.92,
+      "retorno_no_realizado_pct": -5.3,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 72.31
+      "ultimo_precio_conocido": 70.25
     },
     {
       "costo_compra_usd": 0.02,
@@ -395,12 +403,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 107.13,
-      "pnl_neto_si_vendiera_hoy_usd": -1.36,
-      "retorno_no_realizado_pct": -7.96,
+      "pnl_neto_si_vendiera_hoy_usd": 0.15,
+      "retorno_no_realizado_pct": 1.11,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 98.6
+      "ultimo_precio_conocido": 108.32
     },
     {
       "costo_compra_usd": 0.02,
@@ -408,12 +416,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 8.31,
-      "pnl_neto_si_vendiera_hoy_usd": -1.89,
-      "retorno_no_realizado_pct": -11.14,
+      "pnl_neto_si_vendiera_hoy_usd": -1.87,
+      "retorno_no_realizado_pct": -11.02,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.38
+      "ultimo_precio_conocido": 7.39
     },
     {
       "costo_compra_usd": 0.02,
@@ -421,12 +429,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 23.76,
-      "pnl_neto_si_vendiera_hoy_usd": -1.83,
-      "retorno_no_realizado_pct": -10.77,
+      "pnl_neto_si_vendiera_hoy_usd": -1.9,
+      "retorno_no_realizado_pct": -11.24,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 21.2
+      "ultimo_precio_conocido": 21.09
     },
     {
       "costo_compra_usd": 0.02,
@@ -434,25 +442,25 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 85.36,
-      "pnl_neto_si_vendiera_hoy_usd": 0.13,
-      "retorno_no_realizado_pct": 0.98,
+      "pnl_neto_si_vendiera_hoy_usd": -0.64,
+      "retorno_no_realizado_pct": -3.64,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 86.2
+      "ultimo_precio_conocido": 82.25
     },
     {
       "costo_compra_usd": 0.02,
-      "costo_venta_estimado_usd": 0.02,
+      "costo_venta_estimado_usd": 0.01,
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 38.05,
-      "pnl_neto_si_vendiera_hoy_usd": -1.07,
-      "retorno_no_realizado_pct": -6.23,
+      "pnl_neto_si_vendiera_hoy_usd": -1.73,
+      "retorno_no_realizado_pct": -10.17,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 35.68
+      "ultimo_precio_conocido": 34.18
     },
     {
       "costo_compra_usd": 0.02,
@@ -460,12 +468,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 63.16,
-      "pnl_neto_si_vendiera_hoy_usd": -0.88,
-      "retorno_no_realizado_pct": -5.08,
+      "pnl_neto_si_vendiera_hoy_usd": -1.1,
+      "retorno_no_realizado_pct": -6.43,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 59.95
+      "ultimo_precio_conocido": 59.1
     },
     {
       "costo_compra_usd": 0.02,
@@ -473,12 +481,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 36.29,
-      "pnl_neto_si_vendiera_hoy_usd": -0.81,
-      "retorno_no_realizado_pct": -4.66,
+      "pnl_neto_si_vendiera_hoy_usd": -1.11,
+      "retorno_no_realizado_pct": -6.45,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 34.6
+      "ultimo_precio_conocido": 33.95
     },
     {
       "costo_compra_usd": 0.02,
@@ -486,12 +494,12 @@
       "dolares_invertidos": 16.67,
       "entry_fecha": "2026-11-27",
       "entry_price": 131.17,
-      "pnl_neto_si_vendiera_hoy_usd": -0.91,
-      "retorno_no_realizado_pct": -5.26,
+      "pnl_neto_si_vendiera_hoy_usd": -0.59,
+      "retorno_no_realizado_pct": -3.34,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 124.27
+      "ultimo_precio_conocido": 126.79
     },
     {
       "costo_compra_usd": 0.01,
@@ -499,12 +507,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 0.87,
-      "pnl_neto_si_vendiera_hoy_usd": -2.74,
-      "retorno_no_realizado_pct": -22.8,
+      "pnl_neto_si_vendiera_hoy_usd": -3.4,
+      "retorno_no_realizado_pct": -28.36,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.67
+      "ultimo_precio_conocido": 0.62
     },
     {
       "costo_compra_usd": 0.01,
@@ -512,12 +520,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 39.7,
-      "pnl_neto_si_vendiera_hoy_usd": -1.03,
-      "retorno_no_realizado_pct": -8.44,
+      "pnl_neto_si_vendiera_hoy_usd": -1.1,
+      "retorno_no_realizado_pct": -9.07,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ACMR",
-      "ultimo_precio_conocido": 36.35
+      "ultimo_precio_conocido": 36.1
     },
     {
       "costo_compra_usd": 0.01,
@@ -525,12 +533,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 2.38,
-      "pnl_neto_si_vendiera_hoy_usd": -0.42,
-      "retorno_no_realizado_pct": -3.36,
+      "pnl_neto_si_vendiera_hoy_usd": -1.08,
+      "retorno_no_realizado_pct": -8.82,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AGNT",
-      "ultimo_precio_conocido": 2.3
+      "ultimo_precio_conocido": 2.17
     },
     {
       "costo_compra_usd": 0.01,
@@ -538,12 +546,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 428.69,
-      "pnl_neto_si_vendiera_hoy_usd": -0.59,
-      "retorno_no_realizado_pct": -4.71,
+      "pnl_neto_si_vendiera_hoy_usd": -0.38,
+      "retorno_no_realizado_pct": -3.01,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 408.5
+      "ultimo_precio_conocido": 415.79
     },
     {
       "costo_compra_usd": 0.01,
@@ -551,12 +559,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 31.63,
-      "pnl_neto_si_vendiera_hoy_usd": -0.75,
-      "retorno_no_realizado_pct": -6.1,
+      "pnl_neto_si_vendiera_hoy_usd": -1.03,
+      "retorno_no_realizado_pct": -8.44,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AMKR",
-      "ultimo_precio_conocido": 29.7
+      "ultimo_precio_conocido": 28.96
     },
     {
       "costo_compra_usd": 0.01,
@@ -564,12 +572,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 2.71,
-      "pnl_neto_si_vendiera_hoy_usd": -0.27,
-      "retorno_no_realizado_pct": -2.03,
+      "pnl_neto_si_vendiera_hoy_usd": -1.15,
+      "retorno_no_realizado_pct": -9.41,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 2.65
+      "ultimo_precio_conocido": 2.45
     },
     {
       "costo_compra_usd": 0.01,
@@ -577,12 +585,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 4.73,
-      "pnl_neto_si_vendiera_hoy_usd": -1.23,
-      "retorno_no_realizado_pct": -10.15,
+      "pnl_neto_si_vendiera_hoy_usd": -0.98,
+      "retorno_no_realizado_pct": -8.03,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.25
+      "ultimo_precio_conocido": 4.35
     },
     {
       "costo_compra_usd": 0.01,
@@ -590,12 +598,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 98.55,
-      "pnl_neto_si_vendiera_hoy_usd": -0.49,
-      "retorno_no_realizado_pct": -3.92,
+      "pnl_neto_si_vendiera_hoy_usd": -1.02,
+      "retorno_no_realizado_pct": -8.37,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "COIN",
-      "ultimo_precio_conocido": 94.69
+      "ultimo_precio_conocido": 90.3
     },
     {
       "costo_compra_usd": 0.01,
@@ -603,12 +611,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 177.5,
-      "pnl_neto_si_vendiera_hoy_usd": -0.33,
-      "retorno_no_realizado_pct": -2.56,
+      "pnl_neto_si_vendiera_hoy_usd": -0.49,
+      "retorno_no_realizado_pct": -3.93,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DY",
-      "ultimo_precio_conocido": 172.95
+      "ultimo_precio_conocido": 170.53
     },
     {
       "costo_compra_usd": 0.01,
@@ -616,12 +624,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 26.22,
-      "pnl_neto_si_vendiera_hoy_usd": -0.25,
-      "retorno_no_realizado_pct": -1.91,
+      "pnl_neto_si_vendiera_hoy_usd": -0.62,
+      "retorno_no_realizado_pct": -5.03,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 25.72
+      "ultimo_precio_conocido": 24.9
     },
     {
       "costo_compra_usd": 0.01,
@@ -629,12 +637,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 74.59,
-      "pnl_neto_si_vendiera_hoy_usd": -0.51,
-      "retorno_no_realizado_pct": -4.09,
+      "pnl_neto_si_vendiera_hoy_usd": -0.79,
+      "retorno_no_realizado_pct": -6.46,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 71.54
+      "ultimo_precio_conocido": 69.77
     },
     {
       "costo_compra_usd": 0.01,
@@ -642,12 +650,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 190.42,
-      "pnl_neto_si_vendiera_hoy_usd": -1.02,
-      "retorno_no_realizado_pct": -8.37,
+      "pnl_neto_si_vendiera_hoy_usd": -1.22,
+      "retorno_no_realizado_pct": -10.06,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 174.49
+      "ultimo_precio_conocido": 171.27
     },
     {
       "costo_compra_usd": 0.01,
@@ -655,12 +663,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 4.75,
-      "pnl_neto_si_vendiera_hoy_usd": -0.95,
-      "retorno_no_realizado_pct": -7.79,
+      "pnl_neto_si_vendiera_hoy_usd": -1.13,
+      "retorno_no_realizado_pct": -9.26,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.38
+      "ultimo_precio_conocido": 4.31
     },
     {
       "costo_compra_usd": 0.01,
@@ -668,12 +676,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 42.6,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.11,
+      "retorno_no_realizado_pct": 1.1,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 42.6
+      "ultimo_precio_conocido": 43.07
     },
     {
       "costo_compra_usd": 0.01,
@@ -681,12 +689,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 130.87,
-      "pnl_neto_si_vendiera_hoy_usd": -0.68,
-      "retorno_no_realizado_pct": -5.54,
+      "pnl_neto_si_vendiera_hoy_usd": -1.08,
+      "retorno_no_realizado_pct": -8.9,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.62
+      "ultimo_precio_conocido": 119.22
     },
     {
       "costo_compra_usd": 0.01,
@@ -694,12 +702,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 71.91,
-      "pnl_neto_si_vendiera_hoy_usd": 0.04,
-      "retorno_no_realizado_pct": 0.56,
+      "pnl_neto_si_vendiera_hoy_usd": -0.3,
+      "retorno_no_realizado_pct": -2.31,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 72.31
+      "ultimo_precio_conocido": 70.25
     },
     {
       "costo_compra_usd": 0.01,
@@ -707,12 +715,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 94.8,
-      "pnl_neto_si_vendiera_hoy_usd": 0.45,
-      "retorno_no_realizado_pct": 4.01,
+      "pnl_neto_si_vendiera_hoy_usd": 1.68,
+      "retorno_no_realizado_pct": 14.26,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 98.6
+      "ultimo_precio_conocido": 108.32
     },
     {
       "costo_compra_usd": 0.01,
@@ -720,12 +728,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 40.71,
-      "pnl_neto_si_vendiera_hoy_usd": -1.56,
-      "retorno_no_realizado_pct": -12.85,
+      "pnl_neto_si_vendiera_hoy_usd": -1.6,
+      "retorno_no_realizado_pct": -13.24,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "PENG",
-      "ultimo_precio_conocido": 35.48
+      "ultimo_precio_conocido": 35.32
     },
     {
       "costo_compra_usd": 0.01,
@@ -733,12 +741,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 9.75,
-      "pnl_neto_si_vendiera_hoy_usd": -2.92,
-      "retorno_no_realizado_pct": -24.31,
+      "pnl_neto_si_vendiera_hoy_usd": -2.91,
+      "retorno_no_realizado_pct": -24.21,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.38
+      "ultimo_precio_conocido": 7.39
     },
     {
       "costo_compra_usd": 0.01,
@@ -746,12 +754,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 23.08,
-      "pnl_neto_si_vendiera_hoy_usd": -0.99,
-      "retorno_no_realizado_pct": -8.15,
+      "pnl_neto_si_vendiera_hoy_usd": -1.05,
+      "retorno_no_realizado_pct": -8.62,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 21.2
+      "ultimo_precio_conocido": 21.09
     },
     {
       "costo_compra_usd": 0.01,
@@ -759,12 +767,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 90.83,
-      "pnl_neto_si_vendiera_hoy_usd": -0.63,
-      "retorno_no_realizado_pct": -5.1,
+      "pnl_neto_si_vendiera_hoy_usd": -1.15,
+      "retorno_no_realizado_pct": -9.45,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 86.2
+      "ultimo_precio_conocido": 82.25
     },
     {
       "costo_compra_usd": 0.01,
@@ -772,12 +780,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 37.22,
-      "pnl_neto_si_vendiera_hoy_usd": -0.52,
-      "retorno_no_realizado_pct": -4.14,
+      "pnl_neto_si_vendiera_hoy_usd": -1.0,
+      "retorno_no_realizado_pct": -8.17,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 35.68
+      "ultimo_precio_conocido": 34.18
     },
     {
       "costo_compra_usd": 0.01,
@@ -785,12 +793,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 60.24,
-      "pnl_neto_si_vendiera_hoy_usd": -0.08,
-      "retorno_no_realizado_pct": -0.48,
+      "pnl_neto_si_vendiera_hoy_usd": -0.25,
+      "retorno_no_realizado_pct": -1.89,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 59.95
+      "ultimo_precio_conocido": 59.1
     },
     {
       "costo_compra_usd": 0.01,
@@ -798,12 +806,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 35.17,
-      "pnl_neto_si_vendiera_hoy_usd": -0.22,
-      "retorno_no_realizado_pct": -1.62,
+      "pnl_neto_si_vendiera_hoy_usd": -0.44,
+      "retorno_no_realizado_pct": -3.47,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 34.6
+      "ultimo_precio_conocido": 33.95
     },
     {
       "costo_compra_usd": 0.01,
@@ -811,12 +819,12 @@
       "dolares_invertidos": 11.93,
       "entry_fecha": "2026-12-07",
       "entry_price": 131.81,
-      "pnl_neto_si_vendiera_hoy_usd": -0.71,
-      "retorno_no_realizado_pct": -5.72,
+      "pnl_neto_si_vendiera_hoy_usd": -0.48,
+      "retorno_no_realizado_pct": -3.81,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 124.27
+      "ultimo_precio_conocido": 126.79
     },
     {
       "costo_compra_usd": 0.01,
@@ -824,12 +832,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 0.67,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.87,
+      "retorno_no_realizado_pct": -7.19,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.67
+      "ultimo_precio_conocido": 0.62
     },
     {
       "costo_compra_usd": 0.01,
@@ -837,12 +845,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 36.35,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.1,
+      "retorno_no_realizado_pct": -0.69,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ACMR",
-      "ultimo_precio_conocido": 36.35
+      "ultimo_precio_conocido": 36.1
     },
     {
       "costo_compra_usd": 0.01,
@@ -850,12 +858,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 4.88,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.31,
+      "retorno_no_realizado_pct": -2.46,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AESI",
-      "ultimo_precio_conocido": 4.88
+      "ultimo_precio_conocido": 4.76
     },
     {
       "costo_compra_usd": 0.01,
@@ -863,12 +871,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 408.5,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.19,
+      "retorno_no_realizado_pct": 1.78,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 408.5
+      "ultimo_precio_conocido": 415.79
     },
     {
       "costo_compra_usd": 0.01,
@@ -876,12 +884,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 29.7,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.32,
+      "retorno_no_realizado_pct": -2.49,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "AMKR",
-      "ultimo_precio_conocido": 29.7
+      "ultimo_precio_conocido": 28.96
     },
     {
       "costo_compra_usd": 0.01,
@@ -889,12 +897,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 176.65,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.08,
+      "retorno_no_realizado_pct": 0.85,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "BE",
-      "ultimo_precio_conocido": 176.65
+      "ultimo_precio_conocido": 178.16
     },
     {
       "costo_compra_usd": 0.01,
@@ -902,12 +910,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 2.65,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.91,
+      "retorno_no_realizado_pct": -7.53,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 2.65
+      "ultimo_precio_conocido": 2.45
     },
     {
       "costo_compra_usd": 0.01,
@@ -915,12 +923,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 4.25,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.25,
+      "retorno_no_realizado_pct": 2.35,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.25
+      "ultimo_precio_conocido": 4.35
     },
     {
       "costo_compra_usd": 0.01,
@@ -928,12 +936,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 38.49,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.1,
+      "retorno_no_realizado_pct": -0.65,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "COHU",
-      "ultimo_precio_conocido": 38.49
+      "ultimo_precio_conocido": 38.24
     },
     {
       "costo_compra_usd": 0.01,
@@ -941,12 +949,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 94.69,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.57,
+      "retorno_no_realizado_pct": -4.64,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "COIN",
-      "ultimo_precio_conocido": 94.69
+      "ultimo_precio_conocido": 90.3
     },
     {
       "costo_compra_usd": 0.01,
@@ -954,12 +962,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 3.78,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.49,
+      "retorno_no_realizado_pct": -3.97,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DCH",
-      "ultimo_precio_conocido": 3.78
+      "ultimo_precio_conocido": 3.63
     },
     {
       "costo_compra_usd": 0.01,
@@ -967,12 +975,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 298.61,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.04,
+      "retorno_no_realizado_pct": -0.1,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DELL",
-      "ultimo_precio_conocido": 298.61
+      "ultimo_precio_conocido": 298.3
     },
     {
       "costo_compra_usd": 0.01,
@@ -980,12 +988,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 7.8,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -1.03,
+      "retorno_no_realizado_pct": -8.59,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DFH",
-      "ultimo_precio_conocido": 7.8
+      "ultimo_precio_conocido": 7.13
     },
     {
       "costo_compra_usd": 0.01,
@@ -993,12 +1001,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 172.95,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.19,
+      "retorno_no_realizado_pct": -1.4,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "DY",
-      "ultimo_precio_conocido": 172.95
+      "ultimo_precio_conocido": 170.53
     },
     {
       "costo_compra_usd": 0.01,
@@ -1006,12 +1014,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 25.72,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.4,
+      "retorno_no_realizado_pct": -3.19,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 25.72
+      "ultimo_precio_conocido": 24.9
     },
     {
       "costo_compra_usd": 0.01,
@@ -1019,12 +1027,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 51.86,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.15,
+      "retorno_no_realizado_pct": -1.04,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "INTC",
-      "ultimo_precio_conocido": 51.86
+      "ultimo_precio_conocido": 51.32
     },
     {
       "costo_compra_usd": 0.01,
@@ -1032,12 +1040,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 10.74,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.33,
+      "retorno_no_realizado_pct": -2.61,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LBRT",
-      "ultimo_precio_conocido": 10.74
+      "ultimo_precio_conocido": 10.46
     },
     {
       "costo_compra_usd": 0.01,
@@ -1045,12 +1053,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 71.54,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.31,
+      "retorno_no_realizado_pct": -2.47,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 71.54
+      "ultimo_precio_conocido": 69.77
     },
     {
       "costo_compra_usd": 0.01,
@@ -1058,12 +1066,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 4.38,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.21,
+      "retorno_no_realizado_pct": -1.6,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.38
+      "ultimo_precio_conocido": 4.31
     },
     {
       "costo_compra_usd": 0.01,
@@ -1071,12 +1079,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 34.0,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.31,
+      "retorno_no_realizado_pct": -2.41,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MP",
-      "ultimo_precio_conocido": 34.0
+      "ultimo_precio_conocido": 33.18
     },
     {
       "costo_compra_usd": 0.01,
@@ -1084,12 +1092,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 42.6,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.11,
+      "retorno_no_realizado_pct": 1.1,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 42.6
+      "ultimo_precio_conocido": 43.07
     },
     {
       "costo_compra_usd": 0.01,
@@ -1097,12 +1105,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 123.62,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.44,
+      "retorno_no_realizado_pct": -3.56,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.62
+      "ultimo_precio_conocido": 119.22
     },
     {
       "costo_compra_usd": 0.01,
@@ -1110,12 +1118,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 72.31,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.36,
+      "retorno_no_realizado_pct": -2.85,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 72.31
+      "ultimo_precio_conocido": 70.25
     },
     {
       "costo_compra_usd": 0.01,
@@ -1123,12 +1131,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 165.67,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.06,
+      "retorno_no_realizado_pct": -0.31,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ONTO",
-      "ultimo_precio_conocido": 165.67
+      "ultimo_precio_conocido": 165.15
     },
     {
       "costo_compra_usd": 0.01,
@@ -1136,12 +1144,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 35.48,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.08,
+      "retorno_no_realizado_pct": -0.45,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "PENG",
-      "ultimo_precio_conocido": 35.48
+      "ultimo_precio_conocido": 35.32
     },
     {
       "costo_compra_usd": 0.01,
@@ -1149,12 +1157,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 18.75,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.21,
+      "retorno_no_realizado_pct": 2.03,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "PLAB",
-      "ultimo_precio_conocido": 18.75
+      "ultimo_precio_conocido": 19.13
     },
     {
       "costo_compra_usd": 0.01,
@@ -1162,12 +1170,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 7.38,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.01,
+      "retorno_no_realizado_pct": 0.14,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.38
+      "ultimo_precio_conocido": 7.39
     },
     {
       "costo_compra_usd": 0.01,
@@ -1175,12 +1183,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 58.07,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.37,
+      "retorno_no_realizado_pct": -2.91,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "RH",
-      "ultimo_precio_conocido": 58.07
+      "ultimo_precio_conocido": 56.38
     },
     {
       "costo_compra_usd": 0.01,
@@ -1188,12 +1196,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 25.89,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.78,
+      "retorno_no_realizado_pct": -6.45,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "ROCK",
-      "ultimo_precio_conocido": 25.89
+      "ultimo_precio_conocido": 24.22
     },
     {
       "costo_compra_usd": 0.01,
@@ -1201,12 +1209,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 22.65,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.01,
+      "retorno_no_realizado_pct": 0.09,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SDGR",
-      "ultimo_precio_conocido": 22.65
+      "ultimo_precio_conocido": 22.67
     },
     {
       "costo_compra_usd": 0.01,
@@ -1214,12 +1222,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 21.2,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.08,
+      "retorno_no_realizado_pct": -0.52,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 21.2
+      "ultimo_precio_conocido": 21.09
     },
     {
       "costo_compra_usd": 0.01,
@@ -1227,12 +1235,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 35.68,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.52,
+      "retorno_no_realizado_pct": -4.2,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 35.68
+      "ultimo_precio_conocido": 34.18
     },
     {
       "costo_compra_usd": 0.01,
@@ -1240,12 +1248,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 59.95,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.19,
+      "retorno_no_realizado_pct": -1.42,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 59.95
+      "ultimo_precio_conocido": 59.1
     },
     {
       "costo_compra_usd": 0.01,
@@ -1253,12 +1261,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 34.6,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": -0.24,
+      "retorno_no_realizado_pct": -1.88,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 34.6
+      "ultimo_precio_conocido": 33.95
     },
     {
       "costo_compra_usd": 0.01,
@@ -1266,12 +1274,12 @@
       "dolares_invertidos": 11.77,
       "entry_fecha": "2026-12-14",
       "entry_price": 124.27,
-      "pnl_neto_si_vendiera_hoy_usd": -0.02,
-      "retorno_no_realizado_pct": 0.0,
+      "pnl_neto_si_vendiera_hoy_usd": 0.21,
+      "retorno_no_realizado_pct": 2.03,
       "salida_decidida_fecha": null,
       "salida_programada": false,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 124.27
+      "ultimo_precio_conocido": 126.79
     }
   ],
   "posiciones_cerradas": [
@@ -2609,8 +2617,8 @@
     }
   ],
   "regla_salida": "rebalanceo_viernes",
-  "retorno_acumulado_pct": 0.51,
-  "ultima_actualizacion": "2026-12-15T11:50:55.644854+00:00",
+  "retorno_acumulado_pct": -1.18,
+  "ultima_actualizacion": "2026-12-15T22:42:25.897275+00:00",
   "ultimo_rebalanceo": "2026-12-11",
   "win_rate_pct": 71.7
 }
