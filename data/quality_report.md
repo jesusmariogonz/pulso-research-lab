@@ -1,6 +1,6 @@
 # Reporte de calidad de datos
 
-Generado (UTC): 2026-12-14T22:21:19.344309+00:00
+Generado (UTC): 2026-12-15T10:03:48.102207+00:00
 
 Series descargadas: **1612** · fallidas: **18**
 
@@ -15,14 +15,14 @@ Series descargadas: **1612** · fallidas: **18**
 | RSP | yahoo | 2003-05-01 | 2026-12-14 | 5944 | 0 | 0 |
 | XLU | yahoo | 1998-12-22 | 2026-12-14 | 7037 | 0 | 0 |
 | XLB | yahoo | 1998-12-22 | 2026-12-14 | 7037 | 0 | 0 |
-| VIX | yahoo | 1990-01-02 | 2026-12-14 | 9309 | 0 | 1 |
+| VIX | yahoo | 1990-01-02 | 2026-12-15 | 9310 | 0 | 1 |
 | VIX3M | yahoo | 2006-07-17 | 2026-12-14 | 5136 | 0 | 1 |
 | VXN | yahoo | 2001-01-23 | 2026-12-14 | 6512 | 0 | 2 |
 | IEF | yahoo | 2002-07-30 | 2026-12-14 | 6134 | 0 | 0 |
 | BIL | yahoo | 2007-05-30 | 2026-12-14 | 4918 | 0 | 1 |
 | TNX | yahoo | 1990-01-02 | 2026-12-14 | 9275 | 0 | 0 |
 | IRX | yahoo | 1990-01-02 | 2026-12-14 | 9275 | 0 | 1 |
-| DXY | yahoo | 1990-01-01 | 2026-12-14 | 9415 | 0 | 0 |
+| DXY | yahoo | 1990-01-01 | 2026-12-15 | 9416 | 0 | 0 |
 | BAA10Y | fred | 1986-01-02 | 2026-12-11 | 10236 | 0 | 0 |
 | AAA10Y | fred | 1983-01-03 | 2026-12-11 | 10983 | 0 | 0 |
 | DGS10 | fred | 1962-01-02 | 2026-12-11 | 16221 | 0 | 0 |
@@ -633,7 +633,7 @@ Series descargadas: **1612** · fallidas: **18**
 | F | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | FA | yahoo | 2021-06-23 | 2026-12-14 | 1376 | 0 | 0 |
 | FAF | yahoo | 2010-05-28 | 2026-12-14 | 4162 | 0 | 0 |
-| FANG | yahoo | 2012-10-12 | 2026-12-14 | 3562 | 0 | 2 |
+| FANG | yahoo | 2012-10-12 | 2026-12-14 | 3562 | 0 | 1 |
 | FAST | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | FBIN | yahoo | 2011-09-16 | 2026-12-14 | 3833 | 0 | 0 |
 | FBK | yahoo | 2016-09-16 | 2026-12-14 | 2575 | 0 | 0 |
@@ -651,7 +651,7 @@ Series descargadas: **1612** · fallidas: **18**
 | FE | yahoo | 1997-11-10 | 2026-12-14 | 7318 | 0 | 0 |
 | FELE | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | FERG | yahoo | 2010-01-05 | 2026-12-14 | 4262 | 0 | 2 |
-| FFBC | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
+| FFBC | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | FFIN | yahoo | 1993-11-01 | 2026-12-14 | 8336 | 0 | 2 |
 | FFIV | yahoo | 1999-06-04 | 2026-12-14 | 6925 | 0 | 1 |
 | FG | yahoo | 2022-11-22 | 2026-12-14 | 1018 | 0 | 1 |
@@ -800,7 +800,7 @@ Series descargadas: **1612** · fallidas: **18**
 | HUBS | yahoo | 2014-10-09 | 2026-12-14 | 3063 | 0 | 0 |
 | HUM | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | HWC | yahoo | 1991-06-04 | 2026-12-14 | 8947 | 0 | 1 |
-| HWKN | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
+| HWKN | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | HWM | yahoo | 2016-11-01 | 2026-12-14 | 2543 | 0 | 1 |
 | HXL | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | HZN | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
@@ -821,7 +821,7 @@ Series descargadas: **1612** · fallidas: **18**
 | IIPR | yahoo | 2016-12-01 | 2026-12-14 | 2522 | 0 | 0 |
 | ILMN | yahoo | 2000-07-28 | 2026-12-14 | 6634 | 0 | 1 |
 | INCY | yahoo | 1993-11-04 | 2026-12-14 | 8333 | 0 | 1 |
-| INDB | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 3 |
+| INDB | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | INGR | yahoo | 1997-12-11 | 2026-12-14 | 7296 | 0 | 0 |
 | INSP | yahoo | 2018-05-03 | 2026-12-14 | 2166 | 0 | 1 |
 | INSW | yahoo | 2016-11-16 | 2026-12-14 | 2532 | 0 | 1 |
@@ -910,7 +910,7 @@ Series descargadas: **1612** · fallidas: **18**
 | LCII | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | LDOS | yahoo | 2006-10-17 | 2026-12-14 | 5071 | 0 | 0 |
 | LEA | yahoo | 2009-11-09 | 2026-12-14 | 4300 | 0 | 0 |
-| LECO | yahoo | 1994-04-07 | 2026-12-14 | 8227 | 0 | 3 |
+| LECO | yahoo | 1994-04-07 | 2026-12-14 | 8227 | 0 | 2 |
 | LEN | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | LEU | yahoo | 1998-07-23 | 2026-12-14 | 7143 | 0 | 2 |
 | LFST | yahoo | 2021-06-10 | 2026-12-14 | 1385 | 0 | 1 |
@@ -1211,7 +1211,7 @@ Series descargadas: **1612** · fallidas: **18**
 | PRDO | yahoo | 1998-01-29 | 2026-12-14 | 7264 | 0 | 1 |
 | PRG | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | PRGO | yahoo | 1991-12-17 | 2026-12-14 | 8810 | 0 | 1 |
-| PRGS | yahoo | 1991-07-30 | 2026-12-14 | 8908 | 0 | 2 |
+| PRGS | yahoo | 1991-07-30 | 2026-12-14 | 8908 | 0 | 1 |
 | PRI | yahoo | 2010-04-01 | 2026-12-14 | 4202 | 0 | 0 |
 | PRIM | yahoo | 2008-08-06 | 2026-12-14 | 4618 | 0 | 2 |
 | PRK | yahoo | 1990-08-31 | 2026-12-14 | 9137 | 0 | 2 |
@@ -1545,7 +1545,7 @@ Series descargadas: **1612** · fallidas: **18**
 | VYLR | yahoo | 2026-10-01 | 2026-12-14 | 52 | 0 | 0 |
 | VYX | yahoo | 1996-12-11 | 2026-12-14 | 7549 | 0 | 1 |
 | VZ | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 0 |
-| WAB | yahoo | 1995-06-16 | 2026-12-14 | 7926 | 0 | 1 |
+| WAB | yahoo | 1995-06-16 | 2026-12-14 | 7926 | 0 | 2 |
 | WABC | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 1 |
 | WAFD | yahoo | 1990-01-02 | 2026-12-14 | 9306 | 0 | 2 |
 | WAL | yahoo | 2005-07-01 | 2026-12-14 | 5397 | 0 | 1 |
@@ -1621,24 +1621,24 @@ Series descargadas: **1612** · fallidas: **18**
 
 ## Series que NO se pudieron descargar
 
-- **ROKU**: RuntimeError: ROKU: el dato más reciente es del 2026-11-06 (38 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **ACA**: RuntimeError: ACA: el dato más reciente es del 2026-10-22 (53 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **AES**: RuntimeError: AES: el dato más reciente es del 2026-12-04 (10 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **BLFS**: RuntimeError: BLFS: el dato más reciente es del 2026-10-05 (70 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **ROKU**: RuntimeError: ROKU: el dato más reciente es del 2026-11-06 (39 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **ACA**: RuntimeError: ACA: el dato más reciente es del 2026-10-22 (54 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **AES**: RuntimeError: AES: el dato más reciente es del 2026-12-04 (11 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **BLFS**: RuntimeError: BLFS: el dato más reciente es del 2026-10-05 (71 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
 - **CWEN-A**: RuntimeError: Yahoo no devolvió datos para CWEN-A
-- **DV**: RuntimeError: DV: el dato más reciente es del 2026-11-27 (17 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **HLX**: RuntimeError: HLX: el dato más reciente es del 2026-09-01 (104 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **HZO**: RuntimeError: HZO: el dato más reciente es del 2026-11-30 (14 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **INDV**: RuntimeError: INDV: el dato más reciente es del 2026-11-02 (42 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **ITGR**: RuntimeError: ITGR: el dato más reciente es del 2026-11-16 (28 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **LEG**: RuntimeError: LEG: el dato más reciente es del 2026-08-26 (110 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **LXP**: RuntimeError: LXP: el dato más reciente es del 2026-10-30 (45 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **PCRX**: RuntimeError: PCRX: el dato más reciente es del 2026-11-18 (26 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **QRVO**: RuntimeError: QRVO: el dato más reciente es del 2026-10-02 (73 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **RAMP**: RuntimeError: RAMP: el dato más reciente es del 2026-10-30 (45 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **TCBI**: RuntimeError: TCBI: el dato más reciente es del 2026-12-08 (6 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **TECH**: RuntimeError: TECH: el dato más reciente es del 2026-12-01 (13 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
-- **VAL**: RuntimeError: VAL: el dato más reciente es del 2026-12-01 (13 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **DV**: RuntimeError: DV: el dato más reciente es del 2026-11-27 (18 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **HLX**: RuntimeError: HLX: el dato más reciente es del 2026-09-01 (105 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **HZO**: RuntimeError: HZO: el dato más reciente es del 2026-11-30 (15 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **INDV**: RuntimeError: INDV: el dato más reciente es del 2026-11-02 (43 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **ITGR**: RuntimeError: ITGR: el dato más reciente es del 2026-11-16 (29 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **LEG**: RuntimeError: LEG: el dato más reciente es del 2026-08-26 (111 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **LXP**: RuntimeError: LXP: el dato más reciente es del 2026-10-30 (46 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **PCRX**: RuntimeError: PCRX: el dato más reciente es del 2026-11-18 (27 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **QRVO**: RuntimeError: QRVO: el dato más reciente es del 2026-10-02 (74 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **RAMP**: RuntimeError: RAMP: el dato más reciente es del 2026-10-30 (46 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **TCBI**: RuntimeError: TCBI: el dato más reciente es del 2026-12-08 (7 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **TECH**: RuntimeError: TECH: el dato más reciente es del 2026-12-01 (14 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
+- **VAL**: RuntimeError: VAL: el dato más reciente es del 2026-12-01 (14 días de atraso) — Yahoo respondió sin error pero con datos viejos, probable truncamiento silencioso en CI, no se congela una serie desactualizada sin avisar
 
 ## Hallazgos por serie
 
@@ -3560,7 +3560,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 2021-02-05 (+32%), 2021-08-27 (+30%), 2022-02-04 (+36%)
 
 ### C
-- [aviso] `RETORNOS_EXTREMOS` — 7 días con |retorno| > 25%: 2008-11-20 (-26%), 2008-11-24 (+58%), 2009-01-21 (+31%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2008-11-20 (-26%), 2008-11-24 (+58%), 2009-01-21 (+31%)
 
 ### CARG
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2020-02-14 (-27%), 2022-02-25 (+44%), 2022-08-09 (-26%)
@@ -3605,7 +3605,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-04-08 (+29%), 2022-05-11 (-26%)
 
 ### GS
-- [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-11-24 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-10-13 (+25%), 2008-11-24 (+26%)
 
 ### HD
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-10-12 (-29%)
@@ -3810,7 +3810,7 @@ Series descargadas: **1612** · fallidas: **18**
 
 ### ADAM
 - [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 2008-09-19 (+28%), 2008-10-07 (+32%), 2009-03-20 (+25%)
-- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
+- [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### ADC
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-12-01 (-29%), 2008-12-02 (+29%)
@@ -3932,7 +3932,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### AMKR
-- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1998-10-22 (+39%), 2002-06-25 (-30%), 2002-06-26 (+34%)
+- [aviso] `RETORNOS_EXTREMOS` — 12 días con |retorno| > 25%: 1998-10-22 (+39%), 1999-02-11 (+25%), 2002-06-25 (-30%)
 
 ### AMN
 - [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2015-10-22 (-26%), 2024-11-08 (-29%), 2026-01-14 (+28%)
@@ -3944,7 +3944,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2019-07-10 (-36%), 2019-12-12 (+45%), 2020-05-11 (+28%)
 
 ### AMT
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-11-06 (-35%), 2002-07-16 (+25%), 2002-08-07 (-29%)
+- [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2001-11-06 (-35%), 2002-08-07 (-29%), 2002-10-23 (+27%)
 
 ### AMTM
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2024-09-30 (+26%)
@@ -4062,7 +4062,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2009-03-10 (-34%), 2017-12-06 (+26%), 2021-01-14 (+30%)
 
 ### AVNT
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2002-12-18 (-50%), 2020-03-18 (-32%), 2020-03-19 (+32%)
+- [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2002-12-18 (-50%), 2002-12-19 (+25%), 2020-03-18 (-32%)
 
 ### AVT
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-02-24 (+29%)
@@ -4160,7 +4160,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 8 cierres idénticos (posible dato rancio)
 
 ### BKNG
-- [aviso] `RETORNOS_EXTREMOS` — 19 días con |retorno| > 25%: 1999-04-19 (-26%), 1999-04-26 (+37%), 2000-09-27 (-42%)
+- [aviso] `RETORNOS_EXTREMOS` — 20 días con |retorno| > 25%: 1999-04-19 (-26%), 1999-04-26 (+37%), 2000-09-27 (-42%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### BKR
@@ -4213,7 +4213,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2008-10-09 (-31%), 2008-11-24 (+38%), 2009-02-27 (+26%)
 
 ### BXMT
-- [aviso] `RETORNOS_EXTREMOS` — 13 días con |retorno| > 25%: 1997-01-10 (+28%), 1997-07-23 (+28%), 2008-10-10 (+42%)
+- [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1997-01-10 (+28%), 1997-07-23 (+28%), 1999-12-31 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 22 cierres idénticos (posible dato rancio)
 
 ### BYD
@@ -4293,7 +4293,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-09-17 (-32%), 2020-03-12 (-31%), 2020-03-18 (-27%)
 
 ### CCOI
-- [aviso] `RETORNOS_EXTREMOS` — 27 días con |retorno| > 25%: 2002-02-06 (-37%), 2002-10-16 (-29%), 2002-11-08 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 29 días con |retorno| > 25%: 2002-02-06 (-37%), 2002-10-16 (-29%), 2002-11-08 (+26%)
 
 ### CCS
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-16 (-33%), 2020-03-18 (-28%)
@@ -4353,7 +4353,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2016-08-03 (-29%), 2020-03-16 (-43%), 2020-03-18 (-53%)
 
 ### CHRD
-- [aviso] `RETORNOS_EXTREMOS` — 19 días con |retorno| > 25%: 2014-11-28 (-27%), 2016-11-30 (+28%), 2019-08-07 (-31%)
+- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2014-11-28 (-27%), 2016-11-30 (+28%), 2019-08-07 (-31%)
 
 ### CHTR
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2026-04-24 (-25%)
@@ -4443,7 +4443,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 1999-03-31 (+37%)
 
 ### COO
-- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1992-11-02 (-27%), 1993-06-07 (+71%), 1993-09-30 (+67%)
+- [aviso] `RETORNOS_EXTREMOS` — 12 días con |retorno| > 25%: 1992-11-02 (-27%), 1993-06-07 (+71%), 1993-09-30 (+67%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 10 cierres idénticos (posible dato rancio)
 
 ### COP
@@ -4477,7 +4477,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 73 cierres idénticos (posible dato rancio)
 
 ### CRK
-- [aviso] `RETORNOS_EXTREMOS` — 24 días con |retorno| > 25%: 1991-02-07 (+26%), 1991-07-23 (-27%), 1993-01-26 (+26%)
+- [aviso] `RETORNOS_EXTREMOS` — 23 días con |retorno| > 25%: 1991-02-07 (+26%), 1991-07-23 (-27%), 1993-01-26 (+26%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### CRL
@@ -4517,7 +4517,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### CTSH
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 1998-09-01 (+25%), 1999-12-21 (+29%), 1999-12-22 (+29%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 1999-12-21 (+29%), 1999-12-22 (+29%)
 
 ### CUBI
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2012-10-31 (+30%)
@@ -4571,7 +4571,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-07-16 (+27%), 2020-03-18 (-26%)
 
 ### DAN
-- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2008-10-23 (-29%), 2008-11-19 (-44%), 2008-11-20 (+28%)
+- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2008-10-23 (-29%), 2008-11-19 (-44%), 2008-11-20 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 20 cierres idénticos (posible dato rancio)
 
 ### DAR
@@ -4729,14 +4729,14 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2002-07-16 (-38%), 2009-03-10 (+47%), 2012-03-21 (+27%)
 
 ### EGBN
-- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2009-06-26 (+34%), 2019-07-18 (-27%)
+- [aviso] `RETORNOS_EXTREMOS` — 4 días con |retorno| > 25%: 2000-04-03 (+25%), 2001-02-16 (+25%), 2009-06-26 (+34%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 28 cierres idénticos (posible dato rancio)
 
 ### EGP
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### EHC
-- [aviso] `RETORNOS_EXTREMOS` — 15 días con |retorno| > 25%: 1998-09-30 (-28%), 1999-09-10 (-28%), 2002-08-27 (-44%)
+- [aviso] `RETORNOS_EXTREMOS` — 16 días con |retorno| > 25%: 1998-09-30 (-28%), 1999-09-10 (-28%), 2002-08-27 (-44%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### EIX
@@ -4850,10 +4850,9 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### F
-- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 2008-11-19 (-25%), 2008-11-26 (+30%), 2008-11-28 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2008-11-26 (+30%), 2008-11-28 (+25%)
 
 ### FANG
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-09 (-45%), 2020-11-09 (+31%)
 
 ### FAST
@@ -4895,7 +4894,6 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 73 cierres idénticos (posible dato rancio)
 
 ### FFBC
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 8 cierres idénticos (posible dato rancio)
 
 ### FFIN
@@ -5052,7 +5050,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### GIII
-- [aviso] `RETORNOS_EXTREMOS` — 21 días con |retorno| > 25%: 1990-09-24 (-26%), 1991-08-13 (+33%), 1994-03-04 (+37%)
+- [aviso] `RETORNOS_EXTREMOS` — 22 días con |retorno| > 25%: 1990-09-24 (-26%), 1991-08-13 (+33%), 1994-03-04 (+37%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 9 cierres idénticos (posible dato rancio)
 
 ### GILD
@@ -5099,7 +5097,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2001-09-17 (-26%), 2008-11-26 (+42%), 2008-12-01 (-27%)
 
 ### GPK
-- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1999-11-02 (+29%), 2000-01-03 (+42%), 2000-03-10 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1999-11-02 (+29%), 2000-01-03 (+42%), 2000-03-10 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### GRBK
@@ -5176,7 +5174,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### HL
-- [aviso] `RETORNOS_EXTREMOS` — 12 días con |retorno| > 25%: 2000-11-20 (+25%), 2000-11-27 (+30%), 2001-01-04 (+25%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 2000-11-27 (+30%), 2001-05-16 (+27%), 2001-05-18 (+28%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### HLIT
@@ -5247,14 +5245,13 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 9 cierres idénticos (posible dato rancio)
 
 ### HWKN
-- [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 1991-01-24 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 14 cierres idénticos (posible dato rancio)
 
 ### HWM
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2020-03-24 (+26%)
 
 ### HXL
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 1993-12-08 (-60%), 1993-12-31 (+28%), 1994-08-31 (+28%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 1993-12-08 (-60%), 1993-12-13 (+25%), 1993-12-31 (+28%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### HZN
@@ -5308,8 +5305,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1994-11-07 (+26%), 1999-09-13 (-34%), 1999-10-04 (-28%)
 
 ### INDB
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
-- [aviso] `RETORNOS_EXTREMOS` — 35 días con |retorno| > 25%: 1990-07-31 (+33%), 1990-09-14 (+27%), 1990-09-19 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 28 días con |retorno| > 25%: 1990-07-31 (+33%), 1990-08-01 (-25%), 1990-09-14 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 17 cierres idénticos (posible dato rancio)
 
 ### INSP
@@ -5345,7 +5341,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 1995-07-18 (-25%), 1996-05-31 (-32%), 1996-09-11 (-28%)
 
 ### IVT
-- [aviso] `RETORNOS_EXTREMOS` — 18 días con |retorno| > 25%: 2014-12-18 (-27%), 2015-02-11 (-43%), 2015-03-30 (+43%)
+- [aviso] `RETORNOS_EXTREMOS` — 17 días con |retorno| > 25%: 2014-12-18 (-27%), 2015-02-11 (-43%), 2015-03-30 (+43%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 302 cierres idénticos (posible dato rancio)
 
 ### IVZ
@@ -5466,7 +5462,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### LAD
-- [aviso] `RETORNOS_EXTREMOS` — 5 días con |retorno| > 25%: 2008-02-21 (-32%), 2008-10-27 (-28%), 2008-10-29 (+123%)
+- [aviso] `RETORNOS_EXTREMOS` — 6 días con |retorno| > 25%: 2008-02-21 (-32%), 2008-10-27 (-28%), 2008-10-29 (+122%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### LAMR
@@ -5483,7 +5479,6 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 13 cierres idénticos (posible dato rancio)
 
 ### LECO
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 1995-06-13 (-48%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
@@ -5616,7 +5611,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### MCRI
-- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1994-01-06 (+27%), 1996-08-22 (+39%), 1997-04-29 (+32%)
+- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 1994-01-06 (+27%), 1996-08-22 (+39%), 1997-04-29 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 12 cierres idénticos (posible dato rancio)
 
 ### MD
@@ -5994,7 +5989,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 20 cierres idénticos (posible dato rancio)
 
 ### PATK
-- [aviso] `RETORNOS_EXTREMOS` — 30 días con |retorno| > 25%: 1990-09-11 (+26%), 1990-10-16 (+26%), 1990-10-19 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 29 días con |retorno| > 25%: 1990-09-11 (+26%), 1990-10-16 (+26%), 1990-10-19 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 12 cierres idénticos (posible dato rancio)
 
 ### PAYC
@@ -6129,7 +6124,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### PR
-- [aviso] `RETORNOS_EXTREMOS` — 10 días con |retorno| > 25%: 2019-09-16 (+32%), 2020-03-09 (-63%), 2020-03-17 (-33%)
+- [aviso] `RETORNOS_EXTREMOS` — 11 días con |retorno| > 25%: 2019-09-16 (+32%), 2020-03-09 (-63%), 2020-03-12 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 10 cierres idénticos (posible dato rancio)
 
 ### PRDO
@@ -6143,7 +6138,6 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 1994-05-10 (-30%), 2018-12-21 (-29%), 2025-11-05 (-25%)
 
 ### PRGS
-- [aviso] `CIERRE_FUERA_DEL_RANGO` — 1 filas con close fuera de [low, high]
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 1996-03-26 (-25%), 1998-06-17 (+28%)
 
 ### PRIM
@@ -6267,7 +6261,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### RGLD
-- [aviso] `RETORNOS_EXTREMOS` — 54 días con |retorno| > 25%: 1990-10-23 (-27%), 1990-10-24 (+50%), 1990-10-30 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 56 días con |retorno| > 25%: 1990-10-23 (-27%), 1990-10-24 (+50%), 1990-10-25 (-25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 61 cierres idénticos (posible dato rancio)
 
 ### RH
@@ -6319,7 +6313,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-10-13 (+26%)
 
 ### RRC
-- [aviso] `RETORNOS_EXTREMOS` — 9 días con |retorno| > 25%: 1990-04-10 (-67%), 1990-04-25 (+33%), 1990-05-22 (+40%)
+- [aviso] `RETORNOS_EXTREMOS` — 14 días con |retorno| > 25%: 1990-04-10 (-67%), 1990-04-16 (+25%), 1990-04-25 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 68 cierres idénticos (posible dato rancio)
 
 ### RRR
@@ -6349,7 +6343,7 @@ Series descargadas: **1612** · fallidas: **18**
 
 ### SAFE
 - [error] `PRECIO_NO_POSITIVO` — 994 precios <= 0
-- [aviso] `RETORNOS_EXTREMOS` — 38 días con |retorno| > 25%: 1993-12-06 (-126%), 1994-01-20 (+27%), 1994-08-01 (-26%)
+- [aviso] `RETORNOS_EXTREMOS` — 37 días con |retorno| > 25%: 1993-12-06 (-126%), 1994-01-20 (+27%), 1994-08-01 (-26%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 48 cierres idénticos (posible dato rancio)
 
 ### SAFT
@@ -6375,7 +6369,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2008-11-26 (+28%)
 
 ### SBRA
-- [aviso] `RETORNOS_EXTREMOS` — 25 días con |retorno| > 25%: 2002-08-21 (-33%), 2002-11-18 (-34%), 2002-11-21 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 24 días con |retorno| > 25%: 2002-08-21 (-33%), 2002-11-18 (-34%), 2002-11-21 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 7 cierres idénticos (posible dato rancio)
 
 ### SBSI
@@ -6449,7 +6443,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### SIRI
-- [aviso] `RETORNOS_EXTREMOS` — 28 días con |retorno| > 25%: 1995-01-06 (+100%), 1996-03-01 (+28%), 1996-04-30 (+27%)
+- [aviso] `RETORNOS_EXTREMOS` — 29 días con |retorno| > 25%: 1995-01-06 (+100%), 1996-03-01 (+28%), 1996-04-30 (+27%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### SITM
@@ -6824,7 +6818,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-01-06 (-39%)
 
 ### URI
-- [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2007-11-14 (-31%), 2008-09-18 (+31%)
+- [aviso] `RETORNOS_EXTREMOS` — 3 días con |retorno| > 25%: 1998-08-31 (-25%), 2007-11-14 (-31%), 2008-09-18 (+31%)
 
 ### USB
 - [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 1992-04-20 (+29%)
@@ -6957,6 +6951,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RETORNOS_EXTREMOS` — 2 días con |retorno| > 25%: 2020-03-16 (-29%), 2020-03-19 (+27%)
 
 ### WAB
+- [aviso] `RETORNOS_EXTREMOS` — 1 días con |retorno| > 25%: 2000-12-27 (+25%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 5 cierres idénticos (posible dato rancio)
 
 ### WABC
@@ -7061,7 +7056,7 @@ Series descargadas: **1612** · fallidas: **18**
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 6 cierres idénticos (posible dato rancio)
 
 ### WT
-- [aviso] `RETORNOS_EXTREMOS` — 83 días con |retorno| > 25%: 1996-05-23 (+25%), 1996-06-28 (+26%), 1998-07-07 (+33%)
+- [aviso] `RETORNOS_EXTREMOS` — 81 días con |retorno| > 25%: 1996-05-23 (+25%), 1996-06-28 (+26%), 1998-07-07 (+33%)
 - [aviso] `RACHA_DE_PRECIOS_IDENTICOS` — racha máxima de 46 cierres idénticos (posible dato rancio)
 
 ### WTRG
