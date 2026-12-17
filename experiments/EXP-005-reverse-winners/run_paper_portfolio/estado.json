@@ -140,9 +140,15 @@
       "drawdown_pct": -4.858628761085204,
       "equity": 1054.8496392854447,
       "fecha": "2026-12-16"
+    },
+    {
+      "cumulative_return_pct": 15.03581828686289,
+      "drawdown_pct": 0.0,
+      "equity": 1150.358182868629,
+      "fecha": "2026-12-17"
     }
   ],
-  "pico_equity": 1108.718137598157,
+  "pico_equity": 1150.358182868629,
   "posiciones_abiertas": [
     {
       "dolares_invertidos": 16.666666666666668,
@@ -150,7 +156,7 @@
       "entry_price": 1.2300000190734863,
       "entry_step": 8515,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.6159999966621399
+      "ultimo_precio_conocido": 0.7939000129699707
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -158,7 +164,7 @@
       "entry_price": 2.869999885559082,
       "entry_step": 8515,
       "ticker": "AGNT",
-      "ultimo_precio_conocido": 2.125
+      "ultimo_precio_conocido": 2.3450000286102295
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -166,7 +172,7 @@
       "entry_price": 424.5400085449219,
       "entry_step": 8515,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 454.45001220703125
+      "ultimo_precio_conocido": 507.17999267578125
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -174,7 +180,7 @@
       "entry_price": 2.944999933242798,
       "entry_step": 8515,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 3.3550000190734863
+      "ultimo_precio_conocido": 3.759999990463257
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -182,7 +188,7 @@
       "entry_price": 5.150000095367432,
       "entry_step": 8515,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.460000038146973
+      "ultimo_precio_conocido": 5.074999809265137
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -190,7 +196,7 @@
       "entry_price": 180.4199981689453,
       "entry_step": 8515,
       "ticker": "DY",
-      "ultimo_precio_conocido": 173.80999755859375
+      "ultimo_precio_conocido": 180.8699951171875
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -198,7 +204,7 @@
       "entry_price": 26.110000610351562,
       "entry_step": 8515,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 29.510000228881836
+      "ultimo_precio_conocido": 32.849998474121094
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -206,7 +212,7 @@
       "entry_price": 85.43000030517578,
       "entry_step": 8515,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 69.16000366210938
+      "ultimo_precio_conocido": 74.11000061035156
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -214,7 +220,7 @@
       "entry_price": 192.69000244140625,
       "entry_step": 8515,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 184.8699951171875
+      "ultimo_precio_conocido": 199.64999389648438
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -222,7 +228,7 @@
       "entry_price": 5.590000152587891,
       "entry_step": 8515,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.349999904632568
+      "ultimo_precio_conocido": 4.699999809265137
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -230,7 +236,7 @@
       "entry_price": 44.83000183105469,
       "entry_step": 8515,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 48.25
+      "ultimo_precio_conocido": 54.81999969482422
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -238,7 +244,7 @@
       "entry_price": 150.49000549316406,
       "entry_step": 8515,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.27999877929688
+      "ultimo_precio_conocido": 137.77000427246094
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -246,7 +252,7 @@
       "entry_price": 74.18000030517578,
       "entry_step": 8515,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 73.12000274658203
+      "ultimo_precio_conocido": 75.52999877929688
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -254,7 +260,7 @@
       "entry_price": 107.12999725341797,
       "entry_step": 8515,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 112.41999816894531
+      "ultimo_precio_conocido": 120.01000213623047
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -262,7 +268,7 @@
       "entry_price": 8.305000305175781,
       "entry_step": 8515,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.610000133514404
+      "ultimo_precio_conocido": 7.690000057220459
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -270,7 +276,7 @@
       "entry_price": 23.760000228881836,
       "entry_step": 8515,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 23.040000915527344
+      "ultimo_precio_conocido": 25.440000534057617
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -278,7 +284,7 @@
       "entry_price": 85.36000061035156,
       "entry_step": 8515,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 92.01000213623047
+      "ultimo_precio_conocido": 96.55000305175781
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -286,7 +292,7 @@
       "entry_price": 38.04999923706055,
       "entry_step": 8515,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 34.7400016784668
+      "ultimo_precio_conocido": 37.22999954223633
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -294,7 +300,7 @@
       "entry_price": 63.15999984741211,
       "entry_step": 8515,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 66.16999816894531
+      "ultimo_precio_conocido": 74.08999633789062
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -302,7 +308,7 @@
       "entry_price": 36.290000915527344,
       "entry_step": 8515,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 38.02000045776367
+      "ultimo_precio_conocido": 41.15999984741211
     },
     {
       "dolares_invertidos": 16.666666666666668,
@@ -310,7 +316,7 @@
       "entry_price": 131.1699981689453,
       "entry_step": 8515,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 137.00999450683594
+      "ultimo_precio_conocido": 146.64999389648438
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -318,7 +324,7 @@
       "entry_price": 0.8718000054359436,
       "entry_step": 8521,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.6159999966621399
+      "ultimo_precio_conocido": 0.7939000129699707
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -326,7 +332,7 @@
       "entry_price": 39.70000076293945,
       "entry_step": 8521,
       "ticker": "ACMR",
-      "ultimo_precio_conocido": 38.470001220703125
+      "ultimo_precio_conocido": 41.38999938964844
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -334,7 +340,7 @@
       "entry_price": 2.380000114440918,
       "entry_step": 8521,
       "ticker": "AGNT",
-      "ultimo_precio_conocido": 2.125
+      "ultimo_precio_conocido": 2.3450000286102295
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -342,7 +348,7 @@
       "entry_price": 428.69000244140625,
       "entry_step": 8521,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 454.45001220703125
+      "ultimo_precio_conocido": 507.17999267578125
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -350,7 +356,7 @@
       "entry_price": 31.6299991607666,
       "entry_step": 8521,
       "ticker": "AMKR",
-      "ultimo_precio_conocido": 30.979999542236328
+      "ultimo_precio_conocido": 33.560001373291016
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -358,7 +364,7 @@
       "entry_price": 2.7100000381469727,
       "entry_step": 8521,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 3.3550000190734863
+      "ultimo_precio_conocido": 3.759999990463257
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -366,7 +372,7 @@
       "entry_price": 4.730000019073486,
       "entry_step": 8521,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.460000038146973
+      "ultimo_precio_conocido": 5.074999809265137
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -374,7 +380,7 @@
       "entry_price": 98.55000305175781,
       "entry_step": 8521,
       "ticker": "COIN",
-      "ultimo_precio_conocido": 86.56999969482422
+      "ultimo_precio_conocido": 92.87000274658203
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -382,7 +388,7 @@
       "entry_price": 177.5,
       "entry_step": 8521,
       "ticker": "DY",
-      "ultimo_precio_conocido": 173.80999755859375
+      "ultimo_precio_conocido": 180.8699951171875
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -390,7 +396,7 @@
       "entry_price": 26.219999313354492,
       "entry_step": 8521,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 29.510000228881836
+      "ultimo_precio_conocido": 32.849998474121094
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -398,7 +404,7 @@
       "entry_price": 74.58999633789062,
       "entry_step": 8521,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 69.16000366210938
+      "ultimo_precio_conocido": 74.11000061035156
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -406,7 +412,7 @@
       "entry_price": 190.4199981689453,
       "entry_step": 8521,
       "ticker": "LRCX",
-      "ultimo_precio_conocido": 184.8699951171875
+      "ultimo_precio_conocido": 199.64999389648438
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -414,7 +420,7 @@
       "entry_price": 4.75,
       "entry_step": 8521,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.349999904632568
+      "ultimo_precio_conocido": 4.699999809265137
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -422,7 +428,7 @@
       "entry_price": 42.599998474121094,
       "entry_step": 8521,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 48.25
+      "ultimo_precio_conocido": 54.81999969482422
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -430,7 +436,7 @@
       "entry_price": 130.8699951171875,
       "entry_step": 8521,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.27999877929688
+      "ultimo_precio_conocido": 137.77000427246094
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -438,7 +444,7 @@
       "entry_price": 71.91000366210938,
       "entry_step": 8521,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 73.12000274658203
+      "ultimo_precio_conocido": 75.52999877929688
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -446,7 +452,7 @@
       "entry_price": 94.80000305175781,
       "entry_step": 8521,
       "ticker": "ORCL",
-      "ultimo_precio_conocido": 112.41999816894531
+      "ultimo_precio_conocido": 120.01000213623047
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -454,7 +460,7 @@
       "entry_price": 40.709999084472656,
       "entry_step": 8521,
       "ticker": "PENG",
-      "ultimo_precio_conocido": 37.95000076293945
+      "ultimo_precio_conocido": 43.290000915527344
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -462,7 +468,7 @@
       "entry_price": 9.75,
       "entry_step": 8521,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.610000133514404
+      "ultimo_precio_conocido": 7.690000057220459
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -470,7 +476,7 @@
       "entry_price": 23.079999923706055,
       "entry_step": 8521,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 23.040000915527344
+      "ultimo_precio_conocido": 25.440000534057617
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -478,7 +484,7 @@
       "entry_price": 90.83000183105469,
       "entry_step": 8521,
       "ticker": "SNDK",
-      "ultimo_precio_conocido": 92.01000213623047
+      "ultimo_precio_conocido": 96.55000305175781
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -486,7 +492,7 @@
       "entry_price": 37.220001220703125,
       "entry_step": 8521,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 34.7400016784668
+      "ultimo_precio_conocido": 37.22999954223633
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -494,7 +500,7 @@
       "entry_price": 60.2400016784668,
       "entry_step": 8521,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 66.16999816894531
+      "ultimo_precio_conocido": 74.08999633789062
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -502,7 +508,7 @@
       "entry_price": 35.16999816894531,
       "entry_step": 8521,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 38.02000045776367
+      "ultimo_precio_conocido": 41.15999984741211
     },
     {
       "dolares_invertidos": 11.931000733197846,
@@ -510,7 +516,7 @@
       "entry_price": 131.80999755859375,
       "entry_step": 8521,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 137.00999450683594
+      "ultimo_precio_conocido": 146.64999389648438
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -518,7 +524,7 @@
       "entry_price": 0.6729999780654907,
       "entry_step": 8526,
       "ticker": "ABR",
-      "ultimo_precio_conocido": 0.6159999966621399
+      "ultimo_precio_conocido": 0.7939000129699707
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -526,7 +532,7 @@
       "entry_price": 36.349998474121094,
       "entry_step": 8526,
       "ticker": "ACMR",
-      "ultimo_precio_conocido": 38.470001220703125
+      "ultimo_precio_conocido": 41.38999938964844
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -534,7 +540,7 @@
       "entry_price": 4.880000114440918,
       "entry_step": 8526,
       "ticker": "AESI",
-      "ultimo_precio_conocido": 5.505000114440918
+      "ultimo_precio_conocido": 5.800000190734863
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -542,7 +548,7 @@
       "entry_price": 408.5,
       "entry_step": 8526,
       "ticker": "AMD",
-      "ultimo_precio_conocido": 454.45001220703125
+      "ultimo_precio_conocido": 507.17999267578125
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -550,7 +556,7 @@
       "entry_price": 29.700000762939453,
       "entry_step": 8526,
       "ticker": "AMKR",
-      "ultimo_precio_conocido": 30.979999542236328
+      "ultimo_precio_conocido": 33.560001373291016
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -558,7 +564,7 @@
       "entry_price": 176.64999389648438,
       "entry_step": 8526,
       "ticker": "BE",
-      "ultimo_precio_conocido": 191.93499755859375
+      "ultimo_precio_conocido": 212.2100067138672
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -566,7 +572,7 @@
       "entry_price": 2.6549999713897705,
       "entry_step": 8526,
       "ticker": "CCOI",
-      "ultimo_precio_conocido": 3.3550000190734863
+      "ultimo_precio_conocido": 3.759999990463257
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -574,7 +580,7 @@
       "entry_price": 4.25,
       "entry_step": 8526,
       "ticker": "CLSK",
-      "ultimo_precio_conocido": 4.460000038146973
+      "ultimo_precio_conocido": 5.074999809265137
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -582,7 +588,7 @@
       "entry_price": 38.4900016784668,
       "entry_step": 8526,
       "ticker": "COHU",
-      "ultimo_precio_conocido": 41.2400016784668
+      "ultimo_precio_conocido": 43.709999084472656
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -590,7 +596,7 @@
       "entry_price": 94.69000244140625,
       "entry_step": 8526,
       "ticker": "COIN",
-      "ultimo_precio_conocido": 86.56999969482422
+      "ultimo_precio_conocido": 92.87000274658203
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -598,7 +604,7 @@
       "entry_price": 3.7799999713897705,
       "entry_step": 8526,
       "ticker": "DCH",
-      "ultimo_precio_conocido": 3.6500000953674316
+      "ultimo_precio_conocido": 3.740000009536743
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -606,7 +612,7 @@
       "entry_price": 298.6099853515625,
       "entry_step": 8526,
       "ticker": "DELL",
-      "ultimo_precio_conocido": 322.67999267578125
+      "ultimo_precio_conocido": 349.760009765625
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -614,7 +620,7 @@
       "entry_price": 7.800000190734863,
       "entry_step": 8526,
       "ticker": "DFH",
-      "ultimo_precio_conocido": 6.460000038146973
+      "ultimo_precio_conocido": 7.190000057220459
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -622,7 +628,7 @@
       "entry_price": 172.9499969482422,
       "entry_step": 8526,
       "ticker": "DY",
-      "ultimo_precio_conocido": 173.80999755859375
+      "ultimo_precio_conocido": 180.8699951171875
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -630,7 +636,7 @@
       "entry_price": 25.719999313354492,
       "entry_step": 8526,
       "ticker": "ICHR",
-      "ultimo_precio_conocido": 29.510000228881836
+      "ultimo_precio_conocido": 32.849998474121094
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -638,7 +644,7 @@
       "entry_price": 51.86000061035156,
       "entry_step": 8526,
       "ticker": "INTC",
-      "ultimo_precio_conocido": 53.650001525878906
+      "ultimo_precio_conocido": 58.59000015258789
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -646,7 +652,7 @@
       "entry_price": 10.739999771118164,
       "entry_step": 8526,
       "ticker": "LBRT",
-      "ultimo_precio_conocido": 11.3100004196167
+      "ultimo_precio_conocido": 12.140000343322754
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -654,7 +660,7 @@
       "entry_price": 71.54000091552734,
       "entry_step": 8526,
       "ticker": "LEU",
-      "ultimo_precio_conocido": 69.16000366210938
+      "ultimo_precio_conocido": 74.11000061035156
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -662,7 +668,7 @@
       "entry_price": 4.380000114440918,
       "entry_step": 8526,
       "ticker": "MARA",
-      "ultimo_precio_conocido": 4.349999904632568
+      "ultimo_precio_conocido": 4.699999809265137
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -670,7 +676,7 @@
       "entry_price": 34.0,
       "entry_step": 8526,
       "ticker": "MP",
-      "ultimo_precio_conocido": 32.49610137939453
+      "ultimo_precio_conocido": 33.20000076293945
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -678,7 +684,7 @@
       "entry_price": 42.599998474121094,
       "entry_step": 8526,
       "ticker": "MXL",
-      "ultimo_precio_conocido": 48.25
+      "ultimo_precio_conocido": 54.81999969482422
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -686,7 +692,7 @@
       "entry_price": 123.62000274658203,
       "entry_step": 8526,
       "ticker": "NVDA",
-      "ultimo_precio_conocido": 123.27999877929688
+      "ultimo_precio_conocido": 137.77000427246094
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -694,7 +700,7 @@
       "entry_price": 72.30999755859375,
       "entry_step": 8526,
       "ticker": "NXT",
-      "ultimo_precio_conocido": 73.12000274658203
+      "ultimo_precio_conocido": 75.52999877929688
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -702,7 +708,7 @@
       "entry_price": 165.6699981689453,
       "entry_step": 8526,
       "ticker": "ONTO",
-      "ultimo_precio_conocido": 175.45399475097656
+      "ultimo_precio_conocido": 194.25999450683594
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -710,7 +716,7 @@
       "entry_price": 35.47999954223633,
       "entry_step": 8526,
       "ticker": "PENG",
-      "ultimo_precio_conocido": 37.95000076293945
+      "ultimo_precio_conocido": 43.290000915527344
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -718,7 +724,7 @@
       "entry_price": 18.75,
       "entry_step": 8526,
       "ticker": "PLAB",
-      "ultimo_precio_conocido": 19.290000915527344
+      "ultimo_precio_conocido": 19.90999984741211
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -726,7 +732,7 @@
       "entry_price": 7.380000114440918,
       "entry_step": 8526,
       "ticker": "QDEL",
-      "ultimo_precio_conocido": 7.610000133514404
+      "ultimo_precio_conocido": 7.690000057220459
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -734,7 +740,7 @@
       "entry_price": 58.06999969482422,
       "entry_step": 8526,
       "ticker": "RH",
-      "ultimo_precio_conocido": 59.0099983215332
+      "ultimo_precio_conocido": 59.90999984741211
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -742,7 +748,7 @@
       "entry_price": 25.889999389648438,
       "entry_step": 8526,
       "ticker": "ROCK",
-      "ultimo_precio_conocido": 23.850000381469727
+      "ultimo_precio_conocido": 25.510000228881836
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -750,7 +756,7 @@
       "entry_price": 22.649999618530273,
       "entry_step": 8526,
       "ticker": "SDGR",
-      "ultimo_precio_conocido": 23.59000015258789
+      "ultimo_precio_conocido": 25.799999237060547
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -758,7 +764,7 @@
       "entry_price": 21.200000762939453,
       "entry_step": 8526,
       "ticker": "SMCI",
-      "ultimo_precio_conocido": 23.040000915527344
+      "ultimo_precio_conocido": 25.440000534057617
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -766,7 +772,7 @@
       "entry_price": 35.68000030517578,
       "entry_step": 8526,
       "ticker": "SNEX",
-      "ultimo_precio_conocido": 34.7400016784668
+      "ultimo_precio_conocido": 37.22999954223633
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -774,7 +780,7 @@
       "entry_price": 59.95000076293945,
       "entry_step": 8526,
       "ticker": "TTMI",
-      "ultimo_precio_conocido": 66.16999816894531
+      "ultimo_precio_conocido": 74.08999633789062
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -782,7 +788,7 @@
       "entry_price": 34.599998474121094,
       "entry_step": 8526,
       "ticker": "UCTT",
-      "ultimo_precio_conocido": 38.02000045776367
+      "ultimo_precio_conocido": 41.15999984741211
     },
     {
       "dolares_invertidos": 11.773627574257082,
@@ -790,7 +796,7 @@
       "entry_price": 124.2699966430664,
       "entry_step": 8526,
       "ticker": "VICR",
-      "ultimo_precio_conocido": 137.00999450683594
+      "ultimo_precio_conocido": 146.64999389648438
     }
   ],
   "posiciones_cerradas": [
