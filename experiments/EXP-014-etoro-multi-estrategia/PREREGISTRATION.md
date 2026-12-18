@@ -85,8 +85,24 @@ mezclan: cada experimento sabe contra qué cuenta opera y por qué.
   duplicados (histórico: 81 posiciones sobre 60 símbolos).
 - **Salidas**: solo el viernes (o jueves si el viernes es feriado
   NYSE) — ese día se recalcula la selección y se vende al cierre del
-  mismo día lo que ya no califica. Entre semana no se vende nada: sin
-  stop, sin salida por tiempo.
+  mismo día lo que ya no califica. Entre semana no se vende nada salvo
+  que el stop se active (ver siguiente punto): sin salida por tiempo.
+- **Stop (regla nueva, 2026-12-18, reemplaza "sin stop" de forma
+  permanente)**: trailing basado en ATR(14), multiplicador **2**,
+  recalculado cada día de mercado — no es el `stopLossType: "trailing"`
+  nativo de eToro (ese fija la distancia del día de entrada y no
+  vuelve a calcular el ATR). Mecánica: `stop_hoy = max(stop_ayer,
+  máximo_precio_desde_entrada × (1 − 2×ATR14_hoy / precio))` — el stop
+  nunca retrocede, solo sube. Se actualiza vía `PATCH
+  /api/v2/trading/demo/positions/{positionId}` con `stopLossType:
+  "fixed"` (fijo hasta la siguiente actualización manual/diaria, nunca
+  el trailing nativo). Decisión del usuario tras ver que un stop por
+  % fijo ya había dañado el rendimiento de este bucket antes (ver
+  propuesta original en `docs/propuestas/exp005-motor-de-produccion.md`
+  de `algo_trading_platform`) y que 2.5×ATR daba distancias de 12-32%
+  (demasiado ancho); 2×ATR da 9-27%, el punto elegido. **Pendiente**:
+  la tarea programada diaria (todavía no construida) debe recalcular
+  este stop cada día para cada posición abierta, no solo al entrar.
 - **Costos**: 0.05% comisión + 0.05% slippage por lado, reportados
   aparte (equity/P&L bruto vs. neto).
 - **Datos**: no se procesa un día antes de las 16:30 ET, ni una fecha

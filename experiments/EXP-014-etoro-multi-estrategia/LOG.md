@@ -120,3 +120,69 @@ desatendida de esta misma fecha.
 hoy (Cortos: no es lunes de fijación; mezcla EXP-008: cero señales en
 B/C/D). Falta construir la tarea programada que repita este proceso
 automáticamente cada día de mercado.
+
+## 2026-12-18 — Stop-loss ATR(2x) aplicado a las 14 posiciones de EXP-005
+
+Por pedido explícito del usuario ("Hay que ponerle stop a Todo"),
+respondido vía pregunta sobre método (**ATR dinámico, como Cortos**) y
+alcance (**permanente**), se decidió reemplazar la regla original de
+EXP-005 ("sin stop, sin salida por tiempo") por un stop dinámico
+basado en ATR(14), multiplicador **2**, que nunca retrocede. El
+pre-registro (`PREREGISTRATION.md`) quedó actualizado con la regla
+permanente; esta entrada documenta la ejecución puntual de hoy.
+
+Antes de fijar el multiplicador se compararon tres opciones con datos
+reales (ATR14 calculado de `data/raw/*.parquet`, release
+`data-2026-12-17`):
+
+| Multiplicador | Rango de distancia al stop |
+|---|---|
+| 1.0x ATR | 4.8% – 13.0% |
+| 1.5x ATR | 7.2% – 19.5% |
+| 2.0x ATR (elegido) | 9.4% – 26.6% |
+| 2.5x ATR (descartado primero) | 12% – 32.5% |
+
+2.5x se descartó por ser consistente con el hallazgo ya documentado
+del proyecto de que un stop % fijo en este bucket de alta volatilidad
+("Reverse Winners") "reduce mucho el rendimiento sin dar la protección
+esperada", dado el ruido diario normal de 5-8%. El usuario pidió una
+segunda opinión externa (prompt proporcionado por esta sesión) y
+regresó con una propuesta concreta: stop = máx(stop anterior, máximo
+precio desde la entrada × (1 − 2×ATR14/precio)), recalculado cada
+sesión con ATR fresco, **nunca retrocede**. Se adoptó esa mecánica
+exacta con multiplicador 2.
+
+**Nota técnica importante**: el `stopLossType: "trailing"` nativo de
+eToro NO recalcula el ATR cada día — fija la distancia al momento de
+la entrada y solo mueve el nivel con el precio. Para cumplir la
+mecánica pedida (ATR recalculado diariamente) se usó
+`stopLossType: "fixed"` en cada posición, actualizado vía `PATCH
+/api/v2/trading/demo/positions/{positionId}`. Esto implica que el
+recálculo diario del ATR y el "ratchet" hacia arriba del stop deben
+hacerse manualmente cada día de mercado — no es automático en eToro.
+Queda pendiente construir ese paso en la tarea programada diaria.
+
+Como hoy es el día de entrada (día 0), el "máximo precio desde la
+entrada" es el precio promedio de compra de cada posición. Stops
+aplicados y verificados con `get-my-positions-and-orders`:
+
+| Símbolo | Precio entrada | Stop aplicado | Distancia |
+|---|---|---|---|
+| ABR | 0.8243 | 0.6179 | 25.0% |
+| AGNT | 2.00 | 1.6576 | 17.1% |
+| COIN | 92.89 | 78.24 | 15.8% |
+| DFH | 6.89 | 5.0556 | 26.6% |
+| DY | 184.22 | 166.8321 | 9.4% |
+| LEU | 75.80 | 63.505 | 16.2% |
+| MARA | 4.76 | 3.6171 | 24.0% |
+| NVDA | 136.03 | 120.5014 | 11.4% |
+| PLAB | 19.65 | 16.6657 | 15.2% |
+| QDEL | 7.95 | 6.1643 | 22.5% |
+| RH | 59.97 | 46.8586 | 21.9% |
+| ROCK | 25.91 | 21.9486 | 15.3% |
+| VRRM | 1.46 | 1.238 | 15.2% |
+| WHR | 22.35 | 19.1107 | 14.5% |
+
+Las 14 posiciones quedaron con stop activo (verificado leyendo de
+vuelta `stopLossRate` de cada una, coincide exactamente con esta
+tabla). Ninguna se tocó hoy — todas siguen abiertas.
