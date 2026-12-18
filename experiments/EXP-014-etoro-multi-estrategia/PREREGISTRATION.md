@@ -100,9 +100,18 @@ mezclan: cada experimento sabe contra qué cuenta opera y por qué.
   % fijo ya había dañado el rendimiento de este bucket antes (ver
   propuesta original en `docs/propuestas/exp005-motor-de-produccion.md`
   de `algo_trading_platform`) y que 2.5×ATR daba distancias de 12-32%
-  (demasiado ancho); 2×ATR da 9-27%, el punto elegido. **Pendiente**:
-  la tarea programada diaria (todavía no construida) debe recalcular
-  este stop cada día para cada posición abierta, no solo al entrar.
+  (demasiado ancho); 2×ATR da 9-27%, el punto elegido. **Recalculado
+  3 veces por día de mercado** (decisión del usuario, 2026-12-18):
+  apertura (9:47am ET), mediodía (12:23pm ET) y antes del cierre
+  (3:52pm ET), vía tareas programadas que corren
+  `scripts/exp014_recalcular_stops_exp005.py` (ATR diario + máximo
+  precio intradía actualizado en cada chequeo) y suben el stop por
+  `execute-write` cuando corresponde. El ATR en sí no cambia 3 veces al
+  día (viene de datos diarios); lo que gana con más frecuencia es
+  capturar un nuevo máximo de precio intradía antes de que termine la
+  sesión. Sigue sujeto al límite de aprobación humana por llamada de
+  escritura (ver Bitácora, 2026-12-18) hasta que se resuelva el par de
+  llaves de eToro.
 - **Costos**: 0.05% comisión + 0.05% slippage por lado, reportados
   aparte (equity/P&L bruto vs. neto).
 - **Datos**: no se procesa un día antes de las 16:30 ET, ni una fecha

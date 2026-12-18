@@ -223,3 +223,58 @@ usuario debe generar ese par de llaves; una vez obtenido, falta
 probarlo y construir el script/tarea programada diaria sobre él. Hasta
 entonces, EXP-014 sigue siendo semi-atendido: las escrituras en eToro
 requieren que alguien apruebe cada llamada en el momento.
+
+## 2026-12-18 — Recálculo intradía del stop (3 veces al día) + primera subida real
+
+El usuario pidió que el stop de EXP-005 se recalcule **al menos 3
+veces al día**, no solo una. Aclaración importante sobre la mecánica:
+el ATR(14) viene de datos diarios (`data/raw/*.parquet`, un valor por
+día) — recalcularlo 3 veces no cambia el ATR en sí mismo durante el
+día, pero sí permite capturar un **nuevo máximo de precio intradía**
+antes de que termine la sesión, que es la otra mitad de la fórmula
+(`stop = máx(stop_anterior, máximo_precio_desde_entrada − 2×ATR14)`).
+Eso es lo que de verdad gana con más frecuencia.
+
+**Se construyó**:
+- `scripts/exp014_recalcular_stops_exp005.py`: dado un JSON de precios
+  actuales por símbolo, calcula el ATR(14) más fresco disponible
+  (reusa `prl.reverse_winners.features.atr`, no se reimplementó),
+  actualiza el máximo histórico de precio por símbolo y aplica la
+  fórmula — nunca baja un stop. No llama a ningún broker: solo decide
+  qué subir; la escritura real en eToro la hace quien lo invoca.
+- `estado_stops_exp005.json`: estado persistente por símbolo (máximo
+  precio, stop vigente, ATR usado, última actualización). Sembrado a
+  mano con los 14 stops ya aplicados esta mañana (ver entrada anterior
+  de hoy) — nunca se inventó un valor inicial.
+- 3 tareas programadas nuevas (Claude Code Remote), todas disparando a
+  la sesión persistente que ya tiene este repo clonado: apertura
+  (9:47am ET), mediodía (12:23pm ET), antes del cierre (3:52pm ET),
+  lunes a viernes. Cada una: lee precios actuales de las 14 posiciones,
+  corre el script, sube el stop de lo que corresponda vía
+  `execute-write` (una llamada por símbolo, nunca en lote), actualiza
+  el estado y hace commit/push. **Sigue sujeta al mismo límite
+  documentado arriba**: cada `execute-write` pide aprobación humana: si
+  nadie está para aprobarla cuando la tarea corre sola, la tarea lo
+  reporta y no sube ese stop ese chequeo — no es una automatización
+  100% silenciosa todavía, solo más frecuente.
+
+**Primera corrida real (manual, en sesión, ~13:57 ET)**: de las 14
+posiciones, 8 subieron su stop porque su precio ya había superado el
+máximo del día de entrada:
+
+| Símbolo | Stop anterior | Stop nuevo |
+|---|---|---|
+| ABR | 0.6179 | 0.6740 |
+| AGNT | 1.6576 | 1.9676 |
+| LEU | 63.505 | 64.505 |
+| MARA | 3.6171 | 3.7271 |
+| NVDA | 120.5014 | 123.3114 |
+| QDEL | 6.1643 | 6.2643 |
+| RH | 46.8586 | 47.3686 |
+| VRRM | 1.238 | 1.328 |
+
+Las otras 6 (COIN, DFH, DY, PLAB, ROCK, WHR) no subieron: su precio
+actual todavía no supera el precio de entrada, así que el candidato de
+stop seguía por debajo del ya vigente. Verificado con
+`get-my-positions-and-orders` tras aplicar los 8 cambios: los 8
+`stopLossRate` coinciden exactamente con la tabla de arriba.
