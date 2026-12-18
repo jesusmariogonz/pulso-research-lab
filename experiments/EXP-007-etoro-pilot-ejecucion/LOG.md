@@ -55,3 +55,47 @@ que se haya encontrado): si el flujo simple de creación de key
 scope `agent-portfolio:write`, o si ese scope requiere registrar una
 aplicación OAuth aparte. Se confirmará en cuanto la nueva conexión
 exista, leyendo sus scopes reales.
+
+## 2026-12-18 — Desbloqueado vía OAuth, con riesgo de scope aceptado
+
+El bloqueo original (aprobación de Anthropic para el nombre de header
+`x-user-key` en conectores personalizados) seguía sin resolverse tras
+varias rondas con Soporte de Anthropic. En una de esas rondas,
+Soporte preguntó si eToro ofrecía algún método alternativo de un solo
+header. Se investigó y se confirmó contra el propio servidor
+(`mcp.public-api.etoro.com`): implementa el estándar de autorización
+de MCP completo (descubrimiento RFC 9728 vía
+`/.well-known/oauth-protected-resource`, apuntando al IdP OIDC real
+de eToro en `www.etoro.com`, con registro dinámico de cliente) —
+soporta `Authorization: Bearer` como alternativa completa al par
+`x-api-key`/`x-user-key`, confirmado explícitamente por el propio
+mensaje de error 401 del servidor.
+
+Se creó el conector personalizado en modo OAuth (sin headers
+manuales) — funcionó al primer intento: `get-my-profile-and-scopes`
+confirma `authChannel: "bearer"`. Esto resuelve el bloqueo sin
+necesitar la aprobación de `x-user-key` en absoluto.
+
+**Hallazgo de riesgo, no previsto en el diseño original**: la
+pantalla de consentimiento OAuth de eToro no ofreció selección fina
+de scopes — la conexión quedó autorizada con 25 scopes, incluyendo
+`etoro-public:trade.real:write` y `etoro-public:trade.demo:write`
+(escritura sobre la cuenta real y la demo del usuario), no solo
+`etoro-public:agent-portfolio:write` como pedía el diseño. Es decir,
+la barrera de "la key nunca tiene acceso a cuentas reales" que
+describía el pre-registro no se cumple a nivel de scope del token en
+esta conexión.
+
+**Decisión del usuario (2026-12-18)**: mantener la conexión OAuth tal
+cual, en vez de revocarla y volver al flujo de key dedicada al Agent
+Portfolio, aceptando el riesgo de scope ampliado. Mitigación —
+disciplina operativa obligatoria, no técnica: **ninguna llamada de
+escritura de este experimento debe usar rutas `trade.real` o
+`trade.demo` bajo ninguna circunstancia**, únicamente rutas bajo
+`/api/v2/agent-portfolios/...`. El scope real permitiría lo
+contrario; la seguridad descansa en este punto en el comportamiento
+del agente y la revisión del usuario en cada aprobación, no en una
+restricción del token. Pendiente: decidir si vale la pena, más
+adelante, sustituir esta conexión OAuth por la key dedicada al Agent
+Portfolio (escopeada de verdad) una vez que exista tiempo para
+retomarlo — no es bloqueante para arrancar el piloto.

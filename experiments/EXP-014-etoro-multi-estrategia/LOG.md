@@ -1,0 +1,38 @@
+# EXP-014 — Bitácora
+
+## 2026-12-18 — Pre-registro bloqueado
+
+Nace de una decisión del usuario, tomada después de revisar el estado
+real de EXP-005, Cortos y EXP-008 (este último encontrado al refrescar
+un clon desactualizado de `pulso-research-lab`, que originalmente
+había ocultado 6 experimentos más recientes). El usuario decidió
+operar las tres en la cuenta demo de eToro ($100,000 USD virtuales),
+anulando explícitamente la regla propia de Cortos que prohibía
+conectarlo a cualquier bróker.
+
+Verificado antes de escribir el pre-registro:
+- EXP-005: validación hacia adelante en -36.43% acumulado al
+  2026-12-14 (empeoró desde una lectura anterior de -17.49%).
+- Cortos: discrepancias entre las reglas dictadas de memoria y lo
+  documentado — calendario lunes-viernes solo desde cohorte 2, stop
+  de 2.5×ATR agregado como parche no calibrado un día después de la
+  cohorte 1 (no diseño original).
+- EXP-008: la única configuración `VALIDATED` del lab (grilla_011,
+  DSR 0.875) es una mezcla de 3 estrategias (40% Mediano Plazo, 20%
+  Riesgo Alto, 40% Mean Reversion RSI2), no una señal única — y el
+  componente Mean Reversion ya había sido retirado de producción
+  antes por causa (ADR 0026/0027).
+
+**Bloqueante actual**: ninguna operación se coloca todavía. Falta:
+1. Confirmar que la cuenta demo nueva de eToro ya existe con el
+   balance de $100,000 USD.
+2. Decidir cómo se reparte el capital de esta cuenta entre las tres
+   patas (EXP-005, Cortos, mezcla EXP-008) — el pre-registro no fija
+   todavía un monto por pata.
+3. Verificar disponibilidad de símbolos del universo (S&P 1500 para
+   EXP-005/Cortos, universos específicos por bucket para la mezcla
+   EXP-008) contra el catálogo de instrumentos de eToro.
+
+Cada entrada futura debe registrar, por señal y por pata: si se
+ejecutó o no (y por qué si no), slippage real vs. cotizado, y
+cualquier rechazo — mismo criterio que EXP-007.
