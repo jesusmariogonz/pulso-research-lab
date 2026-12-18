@@ -169,6 +169,26 @@ las señales de D con su propia lógica, con el **capital total de esta
 pata de EXP-014 repartido 40/20/40 entre las tres** (nunca 100% a
 cada una por separado). Largo Plazo (A) no se opera en absoluto aquí.
 
+## Ejecución desatendida (decisión 2026-12-18)
+
+A diferencia de EXP-007 (aprobación explícita del usuario en cada
+operación), el usuario decidió que EXP-014 corra **desatendido**:
+ninguna señal espera confirmación humana antes de colocarse. La
+contraparte de esa decisión es documentación exhaustiva, no
+aprobación previa — cada tick debe dejar un rastro completo y
+verificable (señal generada, orden colocada o no y por qué,
+resultado real, estado de cada pata) en esta carpeta y en
+jgonzalez.app, de forma que cualquier operación pueda auditarse
+después de ocurrida aunque nadie la haya aprobado antes.
+
+Mecanismo: una tarea programada diaria (espejo de las que ya existían
+para IBKR/paper/EXP-005/Cortos, desactivadas el 2026-12-18 al migrar
+todo hacia este experimento) corre sin pedir nada al usuario, coloca
+las operaciones de las tres patas vía el conector eToro de esta
+sesión, y actualiza `LOG.md` de este experimento además de los
+archivos de datos que lee jgonzalez.app — en cada corrida, no de
+forma diferida.
+
 ## Qué se mide
 
 Para las tres piezas, igual que EXP-007: señal generada (ejecutada o

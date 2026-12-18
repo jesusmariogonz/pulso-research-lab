@@ -36,3 +36,22 @@ Verificado antes de escribir el pre-registro:
 Cada entrada futura debe registrar, por señal y por pata: si se
 ejecutó o no (y por qué si no), slippage real vs. cotizado, y
 cualquier rechazo — mismo criterio que EXP-007.
+
+## 2026-12-18 — Ejecución desatendida confirmada; IBKR cerrado
+
+El usuario confirmó: EXP-014 corre desatendido (sin aprobación por
+operación, a diferencia de EXP-007), con documentación exhaustiva como
+contraparte — ver sección nueva en `PREREGISTRATION.md`.
+
+Mismo día, se cerraron manualmente las 4 posiciones reales que
+quedaban abiertas en el motor IBKR en vivo de `algo_trading_platform`,
+ahora apagado: VNQ (largo_plazo, 3 acciones, +$1.68), DBC (largo_plazo,
+9 acciones, +$2.97), BILL (riesgo_alto, 3 acciones, +$0.54), WOLF
+(riesgo_alto, 4 acciones, +$5.80) — vía
+`/admin/live/cerrar-posicion-manual`, verificado en cero contra
+`/live/posiciones-reales` tras cada cierre. P&L total de cierre:
++$10.99.
+
+**Pendiente**: construir la tarea programada diaria desatendida y la
+integración con jgonzalez.app (nuevo motor/tablero para las 3 patas de
+EXP-014, reemplazando lo que mostraban las rutinas ahora apagadas).
