@@ -55,3 +55,8 @@ ahora apagado: VNQ (largo_plazo, 3 acciones, +$1.68), DBC (largo_plazo,
 **Pendiente**: construir la tarea programada diaria desatendida y la
 integración con jgonzalez.app (nuevo motor/tablero para las 3 patas de
 EXP-014, reemplazando lo que mostraban las rutinas ahora apagadas).
+
+El estado final de los 5 sistemas retirados (motor IBKR en vivo, paper
+trading simulado, los 3 pilotos de Mean Reversion, EXP-005 Paper
+Portfolio y la serie de Cortos semanales) quedó documentado en
+`CIERRE-SISTEMAS-ANTERIORES.md`, antes de quitarlos del sitio público.
