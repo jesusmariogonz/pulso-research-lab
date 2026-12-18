@@ -60,3 +60,63 @@ El estado final de los 5 sistemas retirados (motor IBKR en vivo, paper
 trading simulado, los 3 pilotos de Mean Reversion, EXP-005 Paper
 Portfolio y la serie de Cortos semanales) quedó documentado en
 `CIERRE-SISTEMAS-ANTERIORES.md`, antes de quitarlos del sitio público.
+
+## 2026-12-18 — Primera ejecución real: 14 compras de EXP-005 en eToro
+
+Señal generada con `scripts/exp014_senal_exp005.py` (reusa
+`detectar_senales`/`BUCKET_CONGELADO` de `prl.reverse_winners`, cartera
+vacía por ser el primer día), fecha de datos 2026-12-17 (última sesión
+cerrada), no es día de rebalanceo. 15 símbolos candidatos, repartidos
+en partes iguales sobre la asignación de esta pata (US$498.25 / 15 ≈
+US$33.22 cada uno), ejecutados vía `prepare-trade`/`place-trade` contra
+la cuenta demo de eToro (misma cuenta demo existente del usuario, no
+una nueva):
+
+| Símbolo | Resultado | Unidades | Precio prom. | Invertido (USD) |
+|---|---|---|---|---|
+| ABR | ejecutada | 40.286199 | 0.8243 | 33.21 |
+| AGNT | ejecutada | 14.443478 | 2.00 | 28.89 |
+| COIN | ejecutada | 0.357511 | 92.89 | 33.21 |
+| DCH | **rechazada** | — | — | — |
+| DFH | ejecutada | 4.807525 | 6.89 | 33.12 |
+| DY | ejecutada | 0.180288 | 184.22 | 33.21 |
+| LEU | ejecutada | 0.437681 | 75.80 | 33.18 |
+| MARA | ejecutada | 6.935281 | 4.76 | 33.01 |
+| NVDA | ejecutada | 0.244139 | 136.03 | 33.21 |
+| PLAB | ejecutada | 1.687150 | 19.65 | 33.15 |
+| QDEL | ejecutada | 4.173366 | 7.95 | 33.18 |
+| RH | ejecutada | 0.553574 | 59.97 | 33.20 |
+| ROCK | ejecutada | 1.280154 | 25.91 | 33.17 |
+| VRRM | ejecutada | 22.295302 | 1.46 | 32.55 |
+| WHR | ejecutada | 1.485024 | 22.35 | 33.19 |
+
+**DCH rechazada**: `prepare-trade` devolvió "instrument 'DCH' was not
+found" — el símbolo no existe en el catálogo de eToro (posible
+renombre/deslistado). No se reintentó con otro ticker; se registra
+como señal no ejecutable, siguiendo la regla de EXP-007/014 de
+registrar toda señal, se ejecute o no.
+
+**Total invertido**: US$459.48 en posiciones + US$14.00 en comisiones
+(14 × $1) = US$473.48 de los US$498.25 asignados a esta pata. Efectivo
+restante: ≈US$24.77 (no se repartió a DCH al rechazarse).
+
+**Incidente operativo**: el primer intento de colocar las 14 órdenes
+en un solo lote de `place-trade` falló completo — los 14 tokens de
+`prepare-trade` expiraron (ventana de ~2 minutos) antes de poder
+usarse, porque procesar las 15 confirmaciones tomó demasiado. Nada se
+envió (confirmado con el mensaje de error de cada token expirado). Se
+resolvió repitiendo `prepare-trade`+`place-trade` en lotes de 4
+símbolos, inmediatamente uno tras otro — así sí alcanzó el tiempo.
+Relevante para la tarea programada diaria: debe colocar las órdenes en
+lotes pequeños, no todas de una vez.
+
+**Permiso permanente**: por pedido explícito del usuario, se agregó
+`mcp__Etoro_MCP__prepare-trade` y `mcp__Etoro_MCP__place-trade` a
+`~/.claude/settings.json` (permisos globales) para que no vuelvan a
+pedir aprobación — consistente con la decisión de ejecución
+desatendida de esta misma fecha.
+
+**Pendiente**: Cortos y la mezcla EXP-008 no tuvieron señal ejecutable
+hoy (Cortos: no es lunes de fijación; mezcla EXP-008: cero señales en
+B/C/D). Falta construir la tarea programada que repita este proceso
+automáticamente cada día de mercado.
