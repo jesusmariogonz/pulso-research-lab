@@ -360,3 +360,9 @@ agregó en su lugar como las 2 tareas nuevas e independientes de arriba.
 Sin impacto final: las tareas de stop/compra-venta quedaron igual que
 antes, y se verificó con `list_triggers` que las 4 (más las 2 nuevas)
 están activas.
+
+## 2026-12-18 — chequeo de antes del cierre (stops EXP-005, 3 de 3)
+Precios de eToro (cuenta demo) a las 20:53 UTC; ATR(14) del último dato congelado (Release `data-2026-12-18`, extraído solo
+para los 14 símbolos). Subieron 12 stops por PATCH (aceptados por eToro y verificados con una lectura posterior): COIN 78.95,
+AGNT 1.9754, DFH 5.0591, DY 168.0771, LEU 67.0343, MARA 3.8443, NVDA 124.6514, PLAB 17.0086, QDEL 6.3014, RH 48.4329,
+VRRM 1.3551, WHR 19.1671. Sin cambio (el stop nunca retrocede): ABR 0.674 y ROCK 21.95.
