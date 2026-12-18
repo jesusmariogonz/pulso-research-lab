@@ -105,8 +105,49 @@ def recalcular(precios_actuales: dict[str, float]) -> dict:
     return resultado
 
 
+def sembrar(symbol: str, precio_entrada: float) -> dict:
+    """Agrega una posición NUEVA al estado, con su stop inicial (2xATR
+    desde el precio de entrada real, que ya es el 'máximo precio desde
+    la entrada' en el día 0) -- usado por el trigger de compra diaria
+    justo después de que `place-trade` confirma el precio real de
+    llenado. Nunca pisa una entrada ya existente (eso es
+    `recalcular`)."""
+    estado = json.loads(ESTADO_PATH.read_text()) if ESTADO_PATH.exists() else {}
+    atr14 = _atr14_de_symbol(symbol)
+    stop_inicial = precio_entrada - MULTIPLICADOR_ATR * atr14
+    estado[symbol] = {
+        "maximo_precio": precio_entrada,
+        "stop_actual": stop_inicial,
+        "atr14_usado": atr14,
+        "ultima_actualizacion": datetime.now(timezone.utc).isoformat(),
+    }
+    ESTADO_PATH.write_text(json.dumps(estado, indent=2, ensure_ascii=False) + "\n")
+    return {"symbol": symbol, "stop_inicial": round(stop_inicial, 4), "atr14": round(atr14, 4)}
+
+
+def eliminar(symbol: str) -> None:
+    """Quita una posición YA CERRADA del estado (venta de rebalanceo de
+    viernes). No falla si ya no estaba -- es seguro de llamar dos veces."""
+    if not ESTADO_PATH.exists():
+        return
+    estado = json.loads(ESTADO_PATH.read_text())
+    estado.pop(symbol, None)
+    ESTADO_PATH.write_text(json.dumps(estado, indent=2, ensure_ascii=False) + "\n")
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Uso: python scripts/exp014_recalcular_stops_exp005.py precios_actuales.json")
-    precios = json.loads(Path(sys.argv[1]).read_text())
-    print(json.dumps(recalcular(precios), indent=2, ensure_ascii=False))
+    if len(sys.argv) == 4 and sys.argv[1] == "--sembrar":
+        print(json.dumps(sembrar(sys.argv[2], float(sys.argv[3])), indent=2, ensure_ascii=False))
+    elif len(sys.argv) == 3 and sys.argv[1] == "--eliminar":
+        eliminar(sys.argv[2])
+        print(json.dumps({"symbol": sys.argv[2], "eliminado": True}))
+    elif len(sys.argv) == 2:
+        precios = json.loads(Path(sys.argv[1]).read_text())
+        print(json.dumps(recalcular(precios), indent=2, ensure_ascii=False))
+    else:
+        raise SystemExit(
+            "Uso:\n"
+            "  python scripts/exp014_recalcular_stops_exp005.py precios_actuales.json\n"
+            "  python scripts/exp014_recalcular_stops_exp005.py --sembrar SYMBOL precio_entrada\n"
+            "  python scripts/exp014_recalcular_stops_exp005.py --eliminar SYMBOL"
+        )
