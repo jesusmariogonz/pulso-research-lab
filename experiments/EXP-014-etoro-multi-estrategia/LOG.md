@@ -400,3 +400,12 @@ AGNT 1.9776, LEU 67.345, MARA 3.8871, NVDA 125.6814, QDEL 6.3843, VRRM 1.358 (ve
 Los stops de DFH 5.0591, DY 168.0771, PLAB 17.0086, RH 48.4329 y WHR 19.1671 quedaron en el valor más alto (el de esta corrida).
 El estado en disco es el máximo por símbolo de las dos corridas (ABR queda en 0.674, que es el stop real en eToro).
 **Lección:** antes de aplicar un PATCH, volver a leer el `stopLossRate` actual en eToro y no bajarlo nunca.
+
+## 2026-12-18 — ajuste diario de EXP-005 (22:19 UTC): NO se compró ni vendió nada
+Hoy era viernes de rebalanceo. El data-build manual falló dos veces seguidas (22:23 y 22:45 UTC): Yahoo devolvió datos viejos para
+varias series (p. ej. OGN con 8 días de atraso, QRVO con 77) y FRED respondió 403 para 7 series macro (AAA10Y, BAA10Y, DFII10, DGS10,
+DTB3, T10YIE, USREC). Por la regla de la rutina, sin datos frescos no se opera: **las 14 posiciones y sus stops quedan como
+estaban** y `estado_capital_exp005.json` no cambió (cash 24.77 USD). El rebalanceo de EXP-005 de este viernes en eToro queda sin
+ejecutar; la próxima ventana es el siguiente ajuste diario con datos frescos. El usuario preguntó si los datos pueden venir de
+eToro en vez de Yahoo (ruta de velas diarias disponible, máx. 1,000 por llamada, 120 llamadas/min compartidas, solo desde la
+herramienta MCP; ver conversación): queda como decisión de diseño pendiente.
