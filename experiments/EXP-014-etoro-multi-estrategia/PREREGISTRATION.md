@@ -112,6 +112,16 @@ mezclan: cada experimento sabe contra qué cuenta opera y por qué.
   sesión. Sigue sujeto al límite de aprobación humana por llamada de
   escritura (ver Bitácora, 2026-12-18) hasta que se resuelva el par de
   llaves de eToro.
+- **Compra diaria y venta de rebalanceo (automatizada desde
+  2026-12-18)**: tarea programada diaria (17:19 ET) que refresca los
+  datos del día, corre `scripts/exp014_ejecutar_exp005.py` y ejecuta de
+  verdad contra eToro lo que decida (compras nuevas con el efectivo de
+  la pata repartido en partes iguales; ventas de rebalanceo solo
+  viernes). El efectivo de la pata se lleva en
+  `estado_capital_exp005.json` (ledger propio de EXP-014 — el balance
+  real de la cuenta demo es enorme e irrelevante para esta disciplina
+  de capital auto-impuesta). Reemplaza la ejecución manual del primer
+  día. Sigue sujeta al mismo límite de aprobación humana por escritura.
 - **Costos**: 0.05% comisión + 0.05% slippage por lado, reportados
   aparte (equity/P&L bruto vs. neto).
 - **Datos**: no se procesa un día antes de las 16:30 ET, ni una fecha

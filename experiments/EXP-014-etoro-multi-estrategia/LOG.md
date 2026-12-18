@@ -278,3 +278,52 @@ actual todavía no supera el precio de entrada, así que el candidato de
 stop seguía por debajo del ya vigente. Verificado con
 `get-my-positions-and-orders` tras aplicar los 8 cambios: los 8
 `stopLossRate` coinciden exactamente con la tabla de arriba.
+
+## 2026-12-18 — Automatización de compra diaria + venta de rebalanceo (EXP-005)
+
+El usuario pidió aprovechar las 3 tareas programadas diarias para
+"hacer reajustes" (comprar/vender) en los portafolios que puedan. Se
+construyó esto para **EXP-005** (el único de los tres con su
+mecanismo de señal ya completo y probado):
+
+- `scripts/exp014_ejecutar_exp005.py`: dado el efectivo disponible y
+  la cartera actual, calcula exactamente qué vender (solo viernes, lo
+  que ya no califica) y qué comprar (señales nuevas, efectivo repartido
+  en partes iguales, reservando $1 de comisión por operación). No
+  ejecuta nada — el llamador decide.
+- `estado_capital_exp005.json`: ledger de efectivo de la pata
+  ($24.77 sembrado, el remanente real de hoy). El balance real de la
+  cuenta demo de eToro es enorme (~$1.5M de prueba) e irrelevante —
+  esto es la disciplina de $498.25 auto-impuesta.
+- `exp014_recalcular_stops_exp005.py` ganó dos modos nuevos:
+  `--sembrar SYMBOL precio` (agrega una posición nueva con su stop
+  inicial 2×ATR) y `--eliminar SYMBOL` (quita una posición cerrada).
+- Nueva tarea programada: **"EXP-014 — EXP-005 ajuste diario"**
+  (17:19 ET, lunes a viernes). Cada corrida: refresca los datos del
+  día (dispara `data-build.yml`, descarga el release nuevo), corre el
+  script de decisión, ejecuta las ventas/compras resultantes contra la
+  cuenta demo real (`prepare-close`/`place-close` para vender,
+  `prepare-trade`/`place-trade` para comprar), siembra el stop inicial
+  de cada compra nueva, actualiza el ledger de efectivo y hace
+  commit/push. Reemplaza la ejecución manual del día 1. **Hoy es
+  viernes** — esta tarea corre hoy mismo a las 17:19 ET y debería
+  decidir la primera venta de rebalanceo real.
+
+**Pendiente, NO construido todavía — Cortos y la mezcla EXP-008**: a
+diferencia de EXP-005, estas dos patas no tienen un mecanismo de
+señal completo para conectarlas a compra/venta real todavía:
+- **Cortos** necesita verificar la mecánica de cortos de eToro
+  (confirmado: `prepare-trade` soporta `direction: "sellShort"`,
+  requiere `stopLossRate`) y construir su propio ledger de capital
+  compuesto semana a semana (la cohorte 2 de la serie retirada quedó
+  sin cerrar — ver `CIERRE-SISTEMAS-ANTERIORES.md`, EXP-014 no hereda
+  ese capital).
+- **Mezcla EXP-008**: `exp014_senal_exp008_mezcla.py` solo calcula
+  señales de ENTRADA nuevas (reusando `today_signals()` de
+  `algo_trading_platform`) — no existe todavía el seguimiento de
+  posiciones abiertas ni su lógica de salida (stop de trend-following
+  para B/C, salida RSI para D). Construir eso es comparable en tamaño
+  a lo que ya existe para EXP-005.
+
+Se documenta esto explícitamente en vez de conectarlas a medias —
+el usuario puede pedir que se construya cada una como siguiente paso.
