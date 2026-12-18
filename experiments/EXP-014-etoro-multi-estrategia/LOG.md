@@ -360,3 +360,28 @@ agregó en su lugar como las 2 tareas nuevas e independientes de arriba.
 Sin impacto final: las tareas de stop/compra-venta quedaron igual que
 antes, y se verificó con `list_triggers` que las 4 (más las 2 nuevas)
 están activas.
+
+## 2026-12-18 — Primera corrida automática (antes del cierre): escritura bloqueada
+
+La tarea "EXP-014 — recalcular stops EXP-005 (antes del cierre)"
+disparó sola a las 15:52 ET (20:52 UTC) y terminó con status
+SUCCEEDED, pero al verificar contra eToro **ningún stop había subido**
+pese a que varios símbolos ya habían superado su máximo previo
+(ej. NVDA a $141.21, LEU a $79.64). Consistente con la limitación ya
+documentada (sin el par de llaves x-api-key/x-user-key, cada
+`execute-write` necesita aprobación humana; si nadie está presente
+cuando corre sola, la escritura queda sin aplicarse) — es la primera
+vez que se observa en vivo, no en teoría.
+
+Se corrigió a mano, con los precios de ese momento: 9 posiciones
+subieron su stop (COIN→78.96, NVDA→125.6814, RH→47.7486, LEU→67.345,
+QDEL→6.3843, PLAB→17.0057, MARA→3.8871, VRRM→1.358, AGNT→1.9776),
+verificado contra eToro. Las 5 restantes (ABR, DY, WHR, ROCK, DFH) no
+subieron porque su precio bajó respecto al máximo previo — correcto,
+no es una omisión.
+
+**Implicación**: mientras no se resuelva el par de llaves de eToro,
+las 3 tareas de stop diarias pueden correr y reportar "éxito" sin
+haber aplicado ningún cambio real si nadie las aprueba a tiempo — hay
+que revisar manualmente de vez en cuando (como aquí) en vez de confiar
+ciegamente en el status de la tarea programada.
