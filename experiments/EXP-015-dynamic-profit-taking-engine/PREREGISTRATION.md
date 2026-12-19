@@ -2,11 +2,13 @@
 
 **Estado:** `LOCKED` — sin bloqueo de datos ni de costo (toda la
 infraestructura ya existe), así que este documento fija un diseño
-completo listo para construir, no solo un diagnóstico. Los umbrales
-exactos de cada variante (9%/12%, 5%/8%, RSI>70, etc.) son una
-traducción razonable de la propuesta del usuario a reglas numéricas
-concretas — si el usuario prefiere otros valores, se corrige aquí
-ANTES de construir nada, nunca después de ver resultados.
+completo listo para construir, no solo un diagnóstico. A pedido
+explícito del usuario, los umbrales de cada variante se basan en
+convenciones documentadas de gestión de riesgo (R-multiples 1R/2R/3R,
+RSI 70 + divergencia, ver sección de Referencias abajo), no en
+porcentajes fijos arbitrarios — si el usuario prefiere otros valores,
+se corrige aquí ANTES de construir nada, nunca después de ver
+resultados.
 
 Sub-estudio hermano de [STR-007](../EXP-009-institutional-strategies-lab/STR-007-stop-loss/PREREGISTRATION.md)
 (EXP-009): STR-007 aisló el mecanismo de **stop-loss**; este aísla el
@@ -33,24 +35,56 @@ es exactamente lo que este estudio mide, no lo que asume.
 - Walk-forward de 5 ventanas (12m train/6m test, step 4m), mismas
   ventanas exactas que EXP-003/STR-007 — comparable directo.
 
-## Las 6 variantes (una es la ya medida, 4 nuevas, 1 citada de otro estudio)
+## Umbrales: basados en el riesgo de cada operación (R-multiple), no en un % fijo arbitrario
 
-| # | Variante | Definición exacta | ¿Nueva o reutilizada? |
+Investigación previa a fijar los números (no de memoria): la práctica
+documentada en gestión de riesgo sistemática (ver referencias al final)
+no usa un porcentaje de ganancia fijo e igual para todas las acciones —
+usa **R-multiples**: `R` = el riesgo que ya se asumió en la entrada
+(distancia entre el precio de entrada y el stop-loss inicial), y los
+objetivos de ganancia se expresan como múltiplos de ese mismo riesgo
+(1R, 2R, 3R). Esto tiene una ventaja real sobre un % fijo: las 3
+estrategias de producción YA calculan este riesgo en cada entrada
+(`stop_price = close - k·ATR14`, con `k` distinto por estrategia: 2.5
+trend_following, 1.75 momentum_breakout, 3.0 time_series_momentum) — un
+9% fijo trata igual a una acción de baja volatilidad (`k·ATR14` chico,
+9% es un salto enorme en unidades de riesgo) y una de alta volatilidad
+(9% es casi ruido) — un R-multiple no comete ese error, porque escala
+con el riesgo real de cada entrada. Se reemplazan los umbrales en % por
+R-multiples en las 4 variantes:
+
+| # | Variante | Definición exacta (en R-multiples, R = riesgo inicial de la entrada) | ¿Nueva o reutilizada? |
 |---|---|---|---|
 | 0 | **Control — sin take-profit** | Comportamiento actual: solo sale por stop-loss o reversión de entrada | **Reutilizada — es `trailing_ratchet` de STR-007, no se re-corre** |
-| 1 | **Take-profit fijo total** | Vende 100% de la posición la primera vez que la ganancia no realizada ≥ umbral fijo (se prueban 9% y 12% como dos sub-variantes, ya que el programa cita 9% como ejemplo) | Nueva |
-| 2 | **Take-profit escalonado parcial** | Vende 33% al +5%, otro 33% al +8%, el resto queda sujeto solo al stop-loss (no hay un tercer umbral de venta — "evaluar salida adicional al +12%" del programa se interpreta como "el resto sigue con el stop ya existente", no como un tercer corte automático, para no introducir un parámetro no especificado) | Nueva |
-| 3 | **Salida por agotamiento de momentum** | Vende 100% cuando se cumplen a la vez: RSI14>70 Y RSI14 cayendo (pico de RSI ya pasado) Y volumen del día < 80% del promedio de 20 días (agotamiento comprador) — los 3 umbrales (70, caída de RSI, 80%) se fijan aquí, no se buscan después de ver el resultado | Nueva |
-| 4 | **Híbrido: parcial + trailing** | Vende 50% al +8% (captura parcial), el 50% restante queda con un trailing stop MÁS AJUSTADO que el de producción (multiplicador de ATR reducido a la mitad del que usa cada estrategia hoy) en vez del stop original | Nueva |
+| 1 | **Take-profit fijo total** | Vende 100% la primera vez que la ganancia no realizada ≥ el umbral (se prueban **2R y 3R** como dos sub-variantes — convención documentada: 2:1 empata en tasa de acierto ~33%, 3:1 en ~25%, ambos razonables para estrategias con win rate moderado) | Nueva |
+| 2 | **Take-profit escalonado parcial** | Vende 33% al **+1R**, Y EN ESE MOMENTO mueve el stop a breakeven (precio de entrada) para el resto — convención documentada ("parcial a 1R, mover a breakeven, dejar correr el resto"), vende otro 33% al **+2R**, el tercio restante sigue solo con el stop (ya en breakeven, nunca con el stop-loss original) | Nueva |
+| 3 | **Salida por agotamiento de momentum** | Vende 100% cuando se cumple la secuencia completa (no solo un cruce puntual — varias fuentes coinciden en que un solo cruce de RSI>70 no es señal de salida confiable por sí sola): (a) RSI14 marca un máximo por encima de 70, Y (b) ese máximo de RSI es MENOR que el máximo de RSI anterior mientras el precio marca un máximo MAYOR (divergencia bajista real, no solo "RSI cayendo"), Y (c) RSI14 cruza de vuelta por debajo de 70, Y (d) volumen del día < 80% del promedio de 20 días en la vela de la divergencia | Nueva |
+| 4 | **Híbrido: parcial + breakeven + trailing** | Vende 33% al **+1R** (mismo primer corte que la variante 2), mueve el stop del resto a breakeven, y desde ahí el resto usa un trailing ATR con el mismo multiplicador `k` de cada estrategia (no un multiplicador reducido arbitrario — ya es el mecanismo validado en STR-007, solo se activa después del breakeven) | Nueva |
 | — | *(Trailing ATR dinámico, mecanismo #2 del programa original)* | Es, en la práctica, el mismo mecanismo que ya usa la producción hoy (`trailing_ratchet`) — **no se construye como variante separada**, se cita el control (fila 0) | No aplica — ya existe |
 
-Total: **4 variantes nuevas × 3 estrategias = 12 corridas nuevas** (+ 1
-sub-variante extra de la fila 1 al 12%, ver abajo cómo se cuenta en la
-grilla) — misma escala que STR-007.
-
-**Grilla cerrada exacta**: fila 1 cuenta como 2 variantes (9% y 12%), así
-que son **5 configuraciones nuevas × 3 estrategias = 15 corridas
+**Grilla cerrada exacta**: fila 1 cuenta como 2 sub-variantes (2R y 3R),
+así que son **5 configuraciones nuevas × 3 estrategias = 15 corridas
 nuevas**. Se fija este número ahora porque el DSR depende de él.
+
+### Referencias de la convención usada (no inventadas, verificadas antes de fijar el diseño)
+
+- **R-multiples y objetivos 2R/3R**: convención estándar de gestión de
+  riesgo en trading sistemático (popularizada por Van Tharp,
+  *Trade Your Way to Financial Freedom*) — un objetivo de 2:1 empata
+  en ~33% de aciertos, 3:1 en ~25%, ignorando comisiones. Fuentes de
+  la industria coinciden en la estructura "parcial a 1R → mover a
+  breakeven → dejar correr el resto hacia 2R/3R" como la más citada,
+  aunque varias son material de marketing de brokers/prop firms sin
+  metodología propia — se adopta la ESTRUCTURA (bien documentada,
+  independiente de quién la cite), no cifras específicas de
+  "probabilidad de reversión" de ninguna fuente sin metodología.
+- **RSI 70 como umbral de sobrecompra**: estándar desde Wilder (el
+  creador del indicador); múltiples fuentes coinciden en que un cruce
+  puntual de RSI>70 NO es una señal de salida confiable por sí sola en
+  tendencias fuertes — se recomienda esperar divergencia bajista
+  (máximo de RSI menor con máximo de precio mayor) y el cruce de
+  regreso por debajo de 70 como confirmación — por eso la variante 3
+  exige la secuencia completa, no un solo umbral cruzado.
 
 ## Respuesta a la pregunta de diseño del programa original ("¿vender todo o una parte?")
 
