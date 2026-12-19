@@ -151,3 +151,4 @@ Mismo criterio que el resto del laboratorio.
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-19 | Pre-registro inicial, traduciendo la propuesta del usuario ("Dynamic Profit Taking Engine") al mismo molde que STR-007, reutilizando su control ya medido. LOCK. | (este commit) |
+| 2026-12-19 | Corridas completadas, ver `RESULTADOS.md`. Veredicto: `REJECTED` — ninguna de las 15 variantes nuevas cumple las 3 condiciones en ningún bucket (DSR máximo 0.467, muy por debajo del umbral de 0.80). | (commit de resultados) |
