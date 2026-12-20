@@ -1,0 +1,2039 @@
+{
+  "generado_utc": "2026-12-20T22:43:08.061961+00:00",
+  "regla": "NASDAQ+NYSE/AMEX listados (sin ETF/test issue/no-acción-común) -> cruce con short volume FINRA (20 días) -> market cap y último precio vía fast_info para TODOS los candidatos con dato FINRA -> filtro de banda $50,000,000-$2,000,000,000 (ANTES de rankear por liquidez, para no sesgar hacia mega-caps) -> Top 200 por volumen en dólares (avg_total_volume_finra × último precio) dentro de la banda. Fijada en PREREGISTRATION.md antes de calcular este resultado.",
+  "dias_finra_usados": [
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-15",
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01",
+    "2026-11-30",
+    "2026-11-27",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20"
+  ],
+  "embudo": {
+    "0_directorio_nasdaq_nyse_amex_filtrado": 5706,
+    "1_con_dato_finra": 5677,
+    "2_con_market_cap_fast_info": 771,
+    "3_en_banda_50m_2b": 390,
+    "4_top_final": 200
+  },
+  "universo_final": [
+    "CLSK",
+    "AEHR",
+    "ASST",
+    "BNAI",
+    "AMBA",
+    "ABSI",
+    "CRTO",
+    "BHF",
+    "BTDR",
+    "CBRL",
+    "CNEY",
+    "BLBD",
+    "ARQQ",
+    "CIGL",
+    "ARRY",
+    "BBNX",
+    "BTBT",
+    "CRML",
+    "BYND",
+    "ADTN",
+    "ALHC",
+    "COLL",
+    "ASPI",
+    "CBIO",
+    "BAND",
+    "BL",
+    "BCRX",
+    "BJRI",
+    "AGIO",
+    "BRUN",
+    "AMSC",
+    "ADEA",
+    "ANIP",
+    "ARDX",
+    "ATEC",
+    "CNXC",
+    "BMBL",
+    "BLMN",
+    "CRAI",
+    "CERT",
+    "APPS",
+    "CENTA",
+    "BLZE",
+    "ACCV",
+    "BTQ",
+    "BCC",
+    "CASH",
+    "AEVA",
+    "AUPH",
+    "ARHS",
+    "CBLL",
+    "AMPH",
+    "ALKT",
+    "CADL",
+    "ANNX",
+    "BUSE",
+    "CAPR",
+    "CRVS",
+    "ANAB",
+    "ANDE",
+    "ALNT",
+    "AVLN",
+    "APEI",
+    "AQST",
+    "AOSL",
+    "BLKB",
+    "CRSR",
+    "AIP",
+    "AVTX",
+    "ALLO",
+    "AVBP",
+    "KOPN",
+    "CEVA",
+    "CABA",
+    "BOT",
+    "ABTC",
+    "CNOB",
+    "CDNL",
+    "ALEC",
+    "CCCC",
+    "ADRX",
+    "CCB",
+    "CRMD",
+    "ASTH",
+    "WVE",
+    "CLYM",
+    "CLMB",
+    "CMPR",
+    "BIOA",
+    "CHCO",
+    "ALT",
+    "ADAM",
+    "AHCO",
+    "BCAX",
+    "ATTO",
+    "BHRB",
+    "CARL",
+    "AMSF",
+    "AEHL",
+    "ALVO",
+    "ALOY",
+    "ALMS",
+    "ABUS",
+    "BFC",
+    "AMAL",
+    "CGBD",
+    "APMD",
+    "ACNB",
+    "ASTE",
+    "APOG",
+    "CGEM",
+    "ACRS",
+    "AIOT",
+    "CCOI",
+    "CRNC",
+    "ABAT",
+    "ARTV",
+    "BVS",
+    "AACI",
+    "CHI",
+    "CCSI",
+    "BWFG",
+    "OPK",
+    "AVR",
+    "CEPF",
+    "ARVN",
+    "AREC",
+    "AVO",
+    "ATLC",
+    "BETR",
+    "AKTS",
+    "AGEN",
+    "CARE",
+    "ASYS",
+    "CHY",
+    "CRAN",
+    "CERS",
+    "AGNT",
+    "CMCO",
+    "CFFN",
+    "ASMB",
+    "ACDC",
+    "FVRR",
+    "BRAI",
+    "BCAL",
+    "AEBI",
+    "CLPT",
+    "AROW",
+    "ARCT",
+    "ABEO",
+    "BLSM",
+    "BBSI",
+    "ANGI",
+    "ASPE",
+    "CMPX",
+    "BLDP",
+    "CCNE",
+    "BACC",
+    "AOUT",
+    "CRON",
+    "BFST",
+    "AKBA",
+    "ANGO",
+    "AURA",
+    "CAC",
+    "ITRG",
+    "CLFD",
+    "AVZO",
+    "CLNE",
+    "CGNT",
+    "BRCB",
+    "BOOM",
+    "ACGC",
+    "AIIO",
+    "BBTX",
+    "CCD",
+    "ALMU",
+    "AEYE",
+    "CCII",
+    "AMCX",
+    "ALLT",
+    "BHAI",
+    "CASS",
+    "CASK",
+    "BCCQ",
+    "ALTO",
+    "CING",
+    "SLI",
+    "AVNW",
+    "AFYA",
+    "ASUR",
+    "ALRS",
+    "BCML",
+    "APC",
+    "ACB",
+    "CNL",
+    "CHRS",
+    "CAQ",
+    "ATER",
+    "CD"
+  ],
+  "detalle_top_final": [
+    {
+      "symbol": "CLSK",
+      "symbol_yahoo": "CLSK",
+      "name": "CleanSpark, Inc. - Common Stock",
+      "avg_dollar_volume": 52544143.95360295,
+      "market_cap": 1432803597.5,
+      "avg_total_volume_finra": 9553480.7188369,
+      "last_price": 5.5
+    },
+    {
+      "symbol": "AEHR",
+      "symbol_yahoo": "AEHR",
+      "name": "Aehr Test Systems - Common Stock",
+      "avg_dollar_volume": 51148986.04083482,
+      "market_cap": 1870614908.664528,
+      "avg_total_volume_finra": 896721.3397591499,
+      "last_price": 57.040000915527344
+    },
+    {
+      "symbol": "ASST",
+      "symbol_yahoo": "ASST",
+      "name": "Strive, Inc. - Class A Common Stock",
+      "avg_dollar_volume": 47381046.29816906,
+      "market_cap": 1212086043.4112606,
+      "avg_total_volume_finra": 5040537.04478525,
+      "last_price": 9.399999618530273
+    },
+    {
+      "symbol": "BNAI",
+      "symbol_yahoo": "BNAI",
+      "name": "Brand Engagement Network Inc. - Common Stock",
+      "avg_dollar_volume": 47370290.27561661,
+      "market_cap": 105101526.35587311,
+      "avg_total_volume_finra": 3450130.50655215,
+      "last_price": 13.729999542236328
+    },
+    {
+      "symbol": "AMBA",
+      "symbol_yahoo": "AMBA",
+      "name": "Ambarella, Inc. - Ordinary Shares",
+      "avg_dollar_volume": 39178030.755234376,
+      "market_cap": 1545641951.6714172,
+      "avg_total_volume_finra": 1128724.6265806002,
+      "last_price": 34.709999084472656
+    },
+    {
+      "symbol": "ABSI",
+      "symbol_yahoo": "ABSI",
+      "name": "Absci Corporation - Common Stock",
+      "avg_dollar_volume": 31971852.594861142,
+      "market_cap": 1544347468.9129734,
+      "avg_total_volume_finra": 3576270.03305635,
+      "last_price": 8.9399995803833
+    },
+    {
+      "symbol": "CRTO",
+      "symbol_yahoo": "CRTO",
+      "name": "Criteo S.A. - Ordinary Shares",
+      "avg_dollar_volume": 30094811.412111994,
+      "market_cap": 1303391023.495781,
+      "avg_total_volume_finra": 1137800.0205686,
+      "last_price": 26.450000762939453
+    },
+    {
+      "symbol": "BHF",
+      "symbol_yahoo": "BHF",
+      "name": "Brighthouse Financial, Inc. - Common Stock",
+      "avg_dollar_volume": 26859197.459130827,
+      "market_cap": 1600566024.4321632,
+      "avg_total_volume_finra": 965116.6917989,
+      "last_price": 27.829999923706055
+    },
+    {
+      "symbol": "BTDR",
+      "symbol_yahoo": "BTDR",
+      "name": "Bitdeer Technologies Group - Ordinary Shares",
+      "avg_dollar_volume": 25620839.578521933,
+      "market_cap": 947348237.3179932,
+      "avg_total_volume_finra": 7469632.3848018,
+      "last_price": 3.430000066757202
+    },
+    {
+      "symbol": "CBRL",
+      "symbol_yahoo": "CBRL",
+      "name": "Cracker Barrel Old Country Store, Inc. - Common Stock",
+      "avg_dollar_volume": 22746098.61268659,
+      "market_cap": 1449244568.6305847,
+      "avg_total_volume_finra": 352052.28908545,
+      "last_price": 64.61000061035156
+    },
+    {
+      "symbol": "CNEY",
+      "symbol_yahoo": "CNEY",
+      "name": "CN Energy Group Inc. - Class A Ordinary Shares",
+      "avg_dollar_volume": 21021762.621254332,
+      "market_cap": 82235849.1336739,
+      "avg_total_volume_finra": 7561785.193380842,
+      "last_price": 2.7799999713897705
+    },
+    {
+      "symbol": "BLBD",
+      "symbol_yahoo": "BLBD",
+      "name": "Blue Bird Corporation - Common Stock",
+      "avg_dollar_volume": 19149673.564041656,
+      "market_cap": 1292528356.5462341,
+      "avg_total_volume_finra": 504071.40610619995,
+      "last_price": 37.9900016784668
+    },
+    {
+      "symbol": "ARQQ",
+      "symbol_yahoo": "ARQQ",
+      "name": "Arqit Quantum Inc. - Ordinary Shares",
+      "avg_dollar_volume": 16942470.201014947,
+      "market_cap": 507058081.7260361,
+      "avg_total_volume_finra": 799927.76000455,
+      "last_price": 21.18000030517578
+    },
+    {
+      "symbol": "CIGL",
+      "symbol_yahoo": "CIGL",
+      "name": "Concorde International Group Ltd - Class A Ordinary Shares",
+      "avg_dollar_volume": 16003553.06194361,
+      "market_cap": 52378960.87958264,
+      "avg_total_volume_finra": 5032563.75030935,
+      "last_price": 3.180000066757202
+    },
+    {
+      "symbol": "ARRY",
+      "symbol_yahoo": "ARRY",
+      "name": "Array Technologies, Inc. - Common Stock",
+      "avg_dollar_volume": 12732141.135070102,
+      "market_cap": 607821310.8673639,
+      "avg_total_volume_finra": 3231507.855371,
+      "last_price": 3.940000057220459
+    },
+    {
+      "symbol": "BBNX",
+      "symbol_yahoo": "BBNX",
+      "name": "Beta Bionics, Inc. - Common Stock",
+      "avg_dollar_volume": 11944859.683478985,
+      "market_cap": 1363526036.212122,
+      "avg_total_volume_finra": 476270.3237566,
+      "last_price": 25.079999923706055
+    },
+    {
+      "symbol": "BTBT",
+      "symbol_yahoo": "BTBT",
+      "name": "Bit Digital, Inc. - Ordinary Share",
+      "avg_dollar_volume": 11880868.168566884,
+      "market_cap": 204007854.3891281,
+      "avg_total_volume_finra": 21028085.34283495,
+      "last_price": 0.5649999976158142
+    },
+    {
+      "symbol": "CRML",
+      "symbol_yahoo": "CRML",
+      "name": "Critical Metals Corp. - Ordinary Shares",
+      "avg_dollar_volume": 10990516.268723499,
+      "market_cap": 485549077.5,
+      "avg_total_volume_finra": 4396206.5074894,
+      "last_price": 2.5
+    },
+    {
+      "symbol": "BYND",
+      "symbol_yahoo": "BYND",
+      "name": "Beyond Meat, Inc. - Common stock",
+      "avg_dollar_volume": 10288805.739026096,
+      "market_cap": 128664337.74416065,
+      "avg_total_volume_finra": 1499825.8802882999,
+      "last_price": 6.860000133514404
+    },
+    {
+      "symbol": "ADTN",
+      "symbol_yahoo": "ADTN",
+      "name": "ADTRAN Holdings, Inc. - Common Stock",
+      "avg_dollar_volume": 9987595.593607476,
+      "market_cap": 551726733.6955905,
+      "avg_total_volume_finra": 1475272.6176877501,
+      "last_price": 6.769999980926514
+    },
+    {
+      "symbol": "ALHC",
+      "symbol_yahoo": "ALHC",
+      "name": "Alignment Healthcare, Inc. - Common Stock",
+      "avg_dollar_volume": 9770609.357195107,
+      "market_cap": 1450229934.4966993,
+      "avg_total_volume_finra": 1409900.3750679,
+      "last_price": 6.929999828338623
+    },
+    {
+      "symbol": "COLL",
+      "symbol_yahoo": "COLL",
+      "name": "Collegium Pharmaceutical, Inc. - Common Stock",
+      "avg_dollar_volume": 9577407.291899588,
+      "market_cap": 785586740.0578003,
+      "avg_total_volume_finra": 378853.12625639996,
+      "last_price": 25.280000686645508
+    },
+    {
+      "symbol": "ASPI",
+      "symbol_yahoo": "ASPI",
+      "name": "ASP Isotopes Inc. - Common Stock",
+      "avg_dollar_volume": 9572100.598811913,
+      "market_cap": 455036547.4892235,
+      "avg_total_volume_finra": 3278116.5577779,
+      "last_price": 2.9200000762939453
+    },
+    {
+      "symbol": "CBIO",
+      "symbol_yahoo": "CBIO",
+      "name": "Crescent Biopharma, Inc. - Common Stock",
+      "avg_dollar_volume": 9062162.020611959,
+      "market_cap": 1251211134.1450043,
+      "avg_total_volume_finra": 397289.00625985,
+      "last_price": 22.809999465942383
+    },
+    {
+      "symbol": "BAND",
+      "symbol_yahoo": "BAND",
+      "name": "Bandwidth Inc. - Class A Common Stock",
+      "avg_dollar_volume": 8754155.206362674,
+      "market_cap": 1354274238.1373672,
+      "avg_total_volume_finra": 209329.39431479998,
+      "last_price": 41.81999969482422
+    },
+    {
+      "symbol": "BL",
+      "symbol_yahoo": "BL",
+      "name": "BlackLine, Inc. - Common Stock",
+      "avg_dollar_volume": 8665621.622779584,
+      "market_cap": 1476836033.6965027,
+      "avg_total_volume_finra": 335097.5026393,
+      "last_price": 25.860000610351562
+    },
+    {
+      "symbol": "BCRX",
+      "symbol_yahoo": "BCRX",
+      "name": "BioCryst Pharmaceuticals, Inc. - Common Stock",
+      "avg_dollar_volume": 8537071.614652716,
+      "market_cap": 1847408707.2516532,
+      "avg_total_volume_finra": 1189007.2170974,
+      "last_price": 7.179999828338623
+    },
+    {
+      "symbol": "BJRI",
+      "symbol_yahoo": "BJRI",
+      "name": "BJ's Restaurants, Inc. - Common Stock",
+      "avg_dollar_volume": 8518546.225654658,
+      "market_cap": 1425242863.8198395,
+      "avg_total_volume_finra": 130893.45399480002,
+      "last_price": 65.08000183105469
+    },
+    {
+      "symbol": "AGIO",
+      "symbol_yahoo": "AGIO",
+      "name": "Agios Pharmaceuticals, Inc. - Common Stock",
+      "avg_dollar_volume": 8321367.270666658,
+      "market_cap": 1796681970.797371,
+      "avg_total_volume_finra": 277009.5544959,
+      "last_price": 30.040000915527344
+    },
+    {
+      "symbol": "BRUN",
+      "symbol_yahoo": "BRUN",
+      "name": "Boost Run Inc. - Class A Common Stock",
+      "avg_dollar_volume": 8020120.669037105,
+      "market_cap": 391442313.6781392,
+      "avg_total_volume_finra": 1724757.097753,
+      "last_price": 4.650000095367432
+    },
+    {
+      "symbol": "AMSC",
+      "symbol_yahoo": "AMSC",
+      "name": "American Superconductor Corporation - Common Stock",
+      "avg_dollar_volume": 7911090.696200017,
+      "market_cap": 1289389096.3446198,
+      "avg_total_volume_finra": 297297.65181300003,
+      "last_price": 26.610000610351562
+    },
+    {
+      "symbol": "ADEA",
+      "symbol_yahoo": "ADEA",
+      "name": "Adeia Inc.  - Common Stock",
+      "avg_dollar_volume": 7867092.889700829,
+      "market_cap": 1988823499.74226,
+      "avg_total_volume_finra": 436575.6209685,
+      "last_price": 18.020000457763672
+    },
+    {
+      "symbol": "ANIP",
+      "symbol_yahoo": "ANIP",
+      "name": "ANI Pharmaceuticals, Inc. - Common Stock",
+      "avg_dollar_volume": 7721791.453052374,
+      "market_cap": 1706553050.2194977,
+      "avg_total_volume_finra": 102847.51284940001,
+      "last_price": 75.08000183105469
+    },
+    {
+      "symbol": "ARDX",
+      "symbol_yahoo": "ARDX",
+      "name": "Ardelyx, Inc. - Common Stock",
+      "avg_dollar_volume": 7570394.234023432,
+      "market_cap": 801878458.4536529,
+      "avg_total_volume_finra": 2373164.2941159504,
+      "last_price": 3.190000057220459
+    },
+    {
+      "symbol": "ATEC",
+      "symbol_yahoo": "ATEC",
+      "name": "Alphatec Holdings, Inc. - Common Stock",
+      "avg_dollar_volume": 7556927.537980637,
+      "market_cap": 1197521536.6662827,
+      "avg_total_volume_finra": 967596.3627845,
+      "last_price": 7.809999942779541
+    },
+    {
+      "symbol": "CNXC",
+      "symbol_yahoo": "CNXC",
+      "name": "Concentrix Corporation - Common Stock",
+      "avg_dollar_volume": 7261201.642400851,
+      "market_cap": 1781834621.0760498,
+      "avg_total_volume_finra": 249012.4033058,
+      "last_price": 29.15999984741211
+    },
+    {
+      "symbol": "BMBL",
+      "symbol_yahoo": "BMBL",
+      "name": "Bumble Inc. - common stock",
+      "avg_dollar_volume": 7243692.679269519,
+      "market_cap": 933793766.4605012,
+      "avg_total_volume_finra": 1201275.6927416,
+      "last_price": 6.03000020980835
+    },
+    {
+      "symbol": "BLMN",
+      "symbol_yahoo": "BLMN",
+      "name": "Bloomin' Brands, Inc. - Common Stock",
+      "avg_dollar_volume": 7095164.909101126,
+      "market_cap": 921838246.25,
+      "avg_total_volume_finra": 660015.3403815001,
+      "last_price": 10.75
+    },
+    {
+      "symbol": "CRAI",
+      "symbol_yahoo": "CRAI",
+      "name": "CRA International,Inc. - Common Stock",
+      "avg_dollar_volume": 7056123.407669139,
+      "market_cap": 1442105123.801239,
+      "avg_total_volume_finra": 30713.51631825,
+      "last_price": 229.74000549316406
+    },
+    {
+      "symbol": "CERT",
+      "symbol_yahoo": "CERT",
+      "name": "Certara, Inc. - Common Stock",
+      "avg_dollar_volume": 6645738.016315751,
+      "market_cap": 1677977422.0,
+      "avg_total_volume_finra": 604158.0014832501,
+      "last_price": 11.0
+    },
+    {
+      "symbol": "APPS",
+      "symbol_yahoo": "APPS",
+      "name": "Digital Turbine, Inc. - Common Stock",
+      "avg_dollar_volume": 6638842.546445071,
+      "market_cap": 999541141.5503235,
+      "avg_total_volume_finra": 809614.96352035,
+      "last_price": 8.199999809265137
+    },
+    {
+      "symbol": "CENTA",
+      "symbol_yahoo": "CENTA",
+      "name": "Central Garden & Pet Company - Class A Common Stock Nonvoting",
+      "avg_dollar_volume": 6610807.708906418,
+      "market_cap": 1964971352.1349564,
+      "avg_total_volume_finra": 211005.6726781,
+      "last_price": 31.329999923706055
+    },
+    {
+      "symbol": "BLZE",
+      "symbol_yahoo": "BLZE",
+      "name": "Backblaze, Inc. - Common Stock",
+      "avg_dollar_volume": 6570773.861875639,
+      "market_cap": 674344004.8217773,
+      "avg_total_volume_finra": 615817.6021455,
+      "last_price": 10.670000076293945
+    },
+    {
+      "symbol": "ACCV",
+      "symbol_yahoo": "ACCV",
+      "name": "Accelevation Holdings Corp. - Class A ordinary shares",
+      "avg_dollar_volume": 6538727.606262978,
+      "market_cap": 1697117795.2864456,
+      "avg_total_volume_finra": 462427.68369880004,
+      "last_price": 14.140000343322754
+    },
+    {
+      "symbol": "BTQ",
+      "symbol_yahoo": "BTQ",
+      "name": "BTQ Technologies Corp. - Common Stock",
+      "avg_dollar_volume": 6339754.63120429,
+      "market_cap": 235592922.78787637,
+      "avg_total_volume_finra": 4528396.24226405,
+      "last_price": 1.399999976158142
+    },
+    {
+      "symbol": "BCC",
+      "symbol_yahoo": "BCC",
+      "name": "Boise Cascade, L.L.C. Common Stock",
+      "avg_dollar_volume": 6239095.193729365,
+      "market_cap": 1914500924.3946877,
+      "avg_total_volume_finra": 113417.47653330001,
+      "last_price": 55.0099983215332
+    },
+    {
+      "symbol": "CASH",
+      "symbol_yahoo": "CASH",
+      "name": "Pathward Financial, Inc. - Common Stock",
+      "avg_dollar_volume": 6153467.723726234,
+      "market_cap": 1321096585.9627533,
+      "avg_total_volume_finra": 96419.1123966,
+      "last_price": 63.81999969482422
+    },
+    {
+      "symbol": "AEVA",
+      "symbol_yahoo": "AEVA",
+      "name": "Aeva Technologies, Inc. - Common Stock",
+      "avg_dollar_volume": 6061453.319700448,
+      "market_cap": 737405704.0316563,
+      "avg_total_volume_finra": 574545.3279729501,
+      "last_price": 10.550000190734863
+    },
+    {
+      "symbol": "AUPH",
+      "symbol_yahoo": "AUPH",
+      "name": "Aurinia Pharmaceuticals Inc - Common Shares",
+      "avg_dollar_volume": 5991660.352339827,
+      "market_cap": 1977820252.2698593,
+      "avg_total_volume_finra": 405939.04196665,
+      "last_price": 14.760000228881836
+    },
+    {
+      "symbol": "ARHS",
+      "symbol_yahoo": "ARHS",
+      "name": "Arhaus, Inc. - Class A Common Stock",
+      "avg_dollar_volume": 5903216.899217593,
+      "market_cap": 1508281696.8279896,
+      "avg_total_volume_finra": 554813.6004452499,
+      "last_price": 10.640000343322754
+    },
+    {
+      "symbol": "CBLL",
+      "symbol_yahoo": "CBLL",
+      "name": "CeriBell, Inc. - Common Stock",
+      "avg_dollar_volume": 5845697.727678032,
+      "market_cap": 1231069846.6287613,
+      "avg_total_volume_finra": 184406.8639428,
+      "last_price": 31.700000762939453
+    },
+    {
+      "symbol": "AMPH",
+      "symbol_yahoo": "AMPH",
+      "name": "Amphastar Pharmaceuticals, Inc. - Common Stock",
+      "avg_dollar_volume": 5844369.541907991,
+      "market_cap": 1218145495.4612923,
+      "avg_total_volume_finra": 204634.7917085,
+      "last_price": 28.559999465942383
+    },
+    {
+      "symbol": "ALKT",
+      "symbol_yahoo": "ALKT",
+      "name": "Alkami Technology, Inc. - Common Stock",
+      "avg_dollar_volume": 5726117.760657719,
+      "market_cap": 1253465559.5733404,
+      "avg_total_volume_finra": 488993.82937695005,
+      "last_price": 11.710000038146973
+    },
+    {
+      "symbol": "CADL",
+      "symbol_yahoo": "CADL",
+      "name": "Candel Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 5692907.433067021,
+      "market_cap": 208666199.15306878,
+      "avg_total_volume_finra": 2140190.695253,
+      "last_price": 2.6600000858306885
+    },
+    {
+      "symbol": "ANNX",
+      "symbol_yahoo": "ANNX",
+      "name": "Annexon, Inc. - common stock",
+      "avg_dollar_volume": 5679146.614959872,
+      "market_cap": 293776528.0829315,
+      "avg_total_volume_finra": 3687757.6335303,
+      "last_price": 1.5399999618530273
+    },
+    {
+      "symbol": "BUSE",
+      "symbol_yahoo": "BUSE",
+      "name": "First Busey Corporation - Common Stock",
+      "avg_dollar_volume": 5672372.293378538,
+      "market_cap": 1960675358.592453,
+      "avg_total_volume_finra": 232188.79339009998,
+      "last_price": 24.43000030517578
+    },
+    {
+      "symbol": "CAPR",
+      "symbol_yahoo": "CAPR",
+      "name": "Capricor Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 5665365.474452839,
+      "market_cap": 95353066.12827039,
+      "avg_total_volume_finra": 3454491.1730913,
+      "last_price": 1.6399999856948853
+    },
+    {
+      "symbol": "CRVS",
+      "symbol_yahoo": "CRVS",
+      "name": "Corvus Pharmaceuticals, Inc. - Common Stock",
+      "avg_dollar_volume": 5321963.18497219,
+      "market_cap": 861245419.6778164,
+      "avg_total_volume_finra": 521250.06514085,
+      "last_price": 10.210000038146973
+    },
+    {
+      "symbol": "ANAB",
+      "symbol_yahoo": "ANAB",
+      "name": "AnaptysBio, Inc. - Common Stock",
+      "avg_dollar_volume": 5310319.027604557,
+      "market_cap": 1442194828.069439,
+      "avg_total_volume_finra": 109468.54692525,
+      "last_price": 48.5099983215332
+    },
+    {
+      "symbol": "ANDE",
+      "symbol_yahoo": "ANDE",
+      "name": "The Andersons, Inc. - Common Stock",
+      "avg_dollar_volume": 5280311.173429067,
+      "market_cap": 1435707254.4149551,
+      "avg_total_volume_finra": 123805.65028174999,
+      "last_price": 42.650001525878906
+    },
+    {
+      "symbol": "ALNT",
+      "symbol_yahoo": "ALNT",
+      "name": "Allient Inc. - Common Stock",
+      "avg_dollar_volume": 5027278.671883543,
+      "market_cap": 1416320312.508255,
+      "avg_total_volume_finra": 60358.729939050005,
+      "last_price": 83.29000091552734
+    },
+    {
+      "symbol": "AVLN",
+      "symbol_yahoo": "AVLN",
+      "name": "Avalyn Pharma Inc. - common stock",
+      "avg_dollar_volume": 4915274.676871549,
+      "market_cap": 1574280055.0137634,
+      "avg_total_volume_finra": 139006.63438995002,
+      "last_price": 35.36000061035156
+    },
+    {
+      "symbol": "APEI",
+      "symbol_yahoo": "APEI",
+      "name": "American Public Education, Inc. - Common Stock",
+      "avg_dollar_volume": 4770475.908983592,
+      "market_cap": 846634382.716404,
+      "avg_total_volume_finra": 102568.82565345001,
+      "last_price": 46.5099983215332
+    },
+    {
+      "symbol": "AQST",
+      "symbol_yahoo": "AQST",
+      "name": "Aquestive Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 4762231.03238374,
+      "market_cap": 535429652.0676327,
+      "avg_total_volume_finra": 1117894.5484783999,
+      "last_price": 4.260000228881836
+    },
+    {
+      "symbol": "AOSL",
+      "symbol_yahoo": "AOSL",
+      "name": "Alpha and Omega Semiconductor Limited - Common Shares",
+      "avg_dollar_volume": 4700747.169444083,
+      "market_cap": 847590596.2463379,
+      "avg_total_volume_finra": 168124.0101347,
+      "last_price": 27.959999084472656
+    },
+    {
+      "symbol": "BLKB",
+      "symbol_yahoo": "BLKB",
+      "name": "Blackbaud, Inc. - Common Stock",
+      "avg_dollar_volume": 4551746.947301666,
+      "market_cap": 1762413176.8574715,
+      "avg_total_volume_finra": 95504.55228440001,
+      "last_price": 47.65999984741211
+    },
+    {
+      "symbol": "CRSR",
+      "symbol_yahoo": "CRSR",
+      "name": "Corsair Gaming, Inc. - Common Stock",
+      "avg_dollar_volume": 4415480.255442332,
+      "market_cap": 1282617926.694212,
+      "avg_total_volume_finra": 376105.6508966,
+      "last_price": 11.739999771118164
+    },
+    {
+      "symbol": "AIP",
+      "symbol_yahoo": "AIP",
+      "name": "Arteris, Inc.  - Common Stock",
+      "avg_dollar_volume": 4381669.37439792,
+      "market_cap": 1057367472.0234528,
+      "avg_total_volume_finra": 206099.2157679,
+      "last_price": 21.260000228881836
+    },
+    {
+      "symbol": "AVTX",
+      "symbol_yahoo": "AVTX",
+      "name": "Avalo Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 4369548.660202057,
+      "market_cap": 440033669.3502145,
+      "avg_total_volume_finra": 574185.0963916,
+      "last_price": 7.610000133514404
+    },
+    {
+      "symbol": "ALLO",
+      "symbol_yahoo": "ALLO",
+      "name": "Allogene Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 4367355.257200091,
+      "market_cap": 273709179.9643819,
+      "avg_total_volume_finra": 5528297.643766699,
+      "last_price": 0.7900000214576721
+    },
+    {
+      "symbol": "AVBP",
+      "symbol_yahoo": "AVBP",
+      "name": "ArriVent BioPharma, Inc. - Common Stock",
+      "avg_dollar_volume": 4334825.285367458,
+      "market_cap": 593780865.8430557,
+      "avg_total_volume_finra": 377598.03643015,
+      "last_price": 11.479999542236328
+    },
+    {
+      "symbol": "KOPN",
+      "symbol_yahoo": "KOPN",
+      "name": "Kopin Corporation - Common Stock",
+      "avg_dollar_volume": 4262545.275695157,
+      "market_cap": 518955655.9644489,
+      "avg_total_volume_finra": 1527794.02651465,
+      "last_price": 2.7899999618530273
+    },
+    {
+      "symbol": "CEVA",
+      "symbol_yahoo": "CEVA",
+      "name": "CEVA, Inc. - Common Stock",
+      "avg_dollar_volume": 4216756.018438726,
+      "market_cap": 785926376.9354172,
+      "avg_total_volume_finra": 153058.29891880002,
+      "last_price": 27.549999237060547
+    },
+    {
+      "symbol": "CABA",
+      "symbol_yahoo": "CABA",
+      "name": "Cabaletta Bio, Inc. - Common Stock",
+      "avg_dollar_volume": 3980658.9286648943,
+      "market_cap": 81758030.31667948,
+      "avg_total_volume_finra": 10503057.63462975,
+      "last_price": 0.3790000081062317
+    },
+    {
+      "symbol": "BOT",
+      "symbol_yahoo": "BOT",
+      "name": "RoboStrategy, Inc. - Common Stock",
+      "avg_dollar_volume": 3949034.70129473,
+      "market_cap": 579069160.729248,
+      "avg_total_volume_finra": 167048.8495454,
+      "last_price": 23.639999389648438
+    },
+    {
+      "symbol": "ABTC",
+      "symbol_yahoo": "ABTC",
+      "name": "American Bitcoin Corp. - Class A Common Stock",
+      "avg_dollar_volume": 3825892.6817190843,
+      "market_cap": 321874598.07590103,
+      "avg_total_volume_finra": 865586.5646335001,
+      "last_price": 4.420000076293945
+    },
+    {
+      "symbol": "CNOB",
+      "symbol_yahoo": "CNOB",
+      "name": "ConnectOne Bancorp, Inc. - Common Stock",
+      "avg_dollar_volume": 3764025.303319941,
+      "market_cap": 1333633394.3869,
+      "avg_total_volume_finra": 141878.0703317,
+      "last_price": 26.530000686645508
+    },
+    {
+      "symbol": "CDNL",
+      "symbol_yahoo": "CDNL",
+      "name": "Cardinal Infrastructure Group Inc. - Class A Common Stock",
+      "avg_dollar_volume": 3747022.5489739696,
+      "market_cap": 135720167.21168756,
+      "avg_total_volume_finra": 590082.30003915,
+      "last_price": 6.349999904632568
+    },
+    {
+      "symbol": "ALEC",
+      "symbol_yahoo": "ALEC",
+      "name": "Alector, Inc. - Common Stock",
+      "avg_dollar_volume": 3726686.9249554183,
+      "market_cap": 515114681.7192097,
+      "avg_total_volume_finra": 1077077.1340659498,
+      "last_price": 3.4600000381469727
+    },
+    {
+      "symbol": "CCCC",
+      "symbol_yahoo": "CCCC",
+      "name": "C4 Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 3726515.994658899,
+      "market_cap": 397891984.88297653,
+      "avg_total_volume_finra": 1229873.27717685,
+      "last_price": 3.0299999713897705
+    },
+    {
+      "symbol": "ADRX",
+      "symbol_yahoo": "ADRX",
+      "name": "ADARx Pharmaceuticals, Inc. - Common stock",
+      "avg_dollar_volume": 3718792.546021362,
+      "market_cap": 1774647402.4016933,
+      "avg_total_volume_finra": 233007.0511988,
+      "last_price": 15.960000038146973
+    },
+    {
+      "symbol": "CCB",
+      "symbol_yahoo": "CCB",
+      "name": "Coastal Financial Corporation - Common Stock",
+      "avg_dollar_volume": 3693048.474453954,
+      "market_cap": 554007052.7001572,
+      "avg_total_volume_finra": 101933.43972165001,
+      "last_price": 36.22999954223633
+    },
+    {
+      "symbol": "CRMD",
+      "symbol_yahoo": "CRMD",
+      "name": "CorMedix Inc. - Common Stock",
+      "avg_dollar_volume": 3632544.807260128,
+      "market_cap": 442229196.00882053,
+      "avg_total_volume_finra": 653335.403713,
+      "last_price": 5.559999942779541
+    },
+    {
+      "symbol": "ASTH",
+      "symbol_yahoo": "ASTH",
+      "name": "Astrana Health Inc. - Common Stock",
+      "avg_dollar_volume": 3627181.663296689,
+      "market_cap": 1489024462.0441322,
+      "avg_total_volume_finra": 120986.7150994,
+      "last_price": 29.979999542236328
+    },
+    {
+      "symbol": "WVE",
+      "symbol_yahoo": "WVE",
+      "name": "Wave Life Sciences, Inc. - Common Stock",
+      "avg_dollar_volume": 3522778.12564955,
+      "market_cap": 544351949.799078,
+      "avg_total_volume_finra": 1276368.8905152,
+      "last_price": 2.759999990463257
+    },
+    {
+      "symbol": "CLYM",
+      "symbol_yahoo": "CLYM",
+      "name": "Climb Bio, Inc. - Common Stock",
+      "avg_dollar_volume": 3455463.3557232884,
+      "market_cap": 710731976.2068367,
+      "avg_total_volume_finra": 285575.4749409,
+      "last_price": 12.100000381469727
+    },
+    {
+      "symbol": "CLMB",
+      "symbol_yahoo": "CLMB",
+      "name": "Climb Global Solutions, Inc. - Common Stock",
+      "avg_dollar_volume": 3389549.0227957373,
+      "market_cap": 874871873.6820831,
+      "avg_total_volume_finra": 72287.2481748,
+      "last_price": 46.88999938964844
+    },
+    {
+      "symbol": "CMPR",
+      "symbol_yahoo": "CMPR",
+      "name": "Cimpress plc - Ordinary Shares",
+      "avg_dollar_volume": 3384502.19320299,
+      "market_cap": 1251620405.8365326,
+      "avg_total_volume_finra": 66571.6401071,
+      "last_price": 50.84000015258789
+    },
+    {
+      "symbol": "BIOA",
+      "symbol_yahoo": "BIOA",
+      "name": "BioAge Labs, Inc. - Common Stock",
+      "avg_dollar_volume": 3300144.556785039,
+      "market_cap": 285402342.643178,
+      "avg_total_volume_finra": 531424.24098435,
+      "last_price": 6.210000038146973
+    },
+    {
+      "symbol": "CHCO",
+      "symbol_yahoo": "CHCO",
+      "name": "City Holding Company - Common Stock",
+      "avg_dollar_volume": 3270654.3462980576,
+      "market_cap": 1746140247.9568481,
+      "avg_total_volume_finra": 26365.612783850003,
+      "last_price": 124.05000305175781
+    },
+    {
+      "symbol": "ALT",
+      "symbol_yahoo": "ALT",
+      "name": "Altimmune, Inc. - Common Stock",
+      "avg_dollar_volume": 3213149.6806181665,
+      "market_cap": 272425226.76062596,
+      "avg_total_volume_finra": 2295106.9538127,
+      "last_price": 1.399999976158142
+    },
+    {
+      "symbol": "ADAM",
+      "symbol_yahoo": "ADAM",
+      "name": "Adamas Trust, Inc. - Common Stock",
+      "avg_dollar_volume": 3203979.456304621,
+      "market_cap": 444299357.20970535,
+      "avg_total_volume_finra": 651215.32654895,
+      "last_price": 4.920000076293945
+    },
+    {
+      "symbol": "AHCO",
+      "symbol_yahoo": "AHCO",
+      "name": "AdaptHealth Corp.  - Common Stock",
+      "avg_dollar_volume": 3186684.1018881463,
+      "market_cap": 1030766403.4401436,
+      "avg_total_volume_finra": 422077.3538256,
+      "last_price": 7.550000190734863
+    },
+    {
+      "symbol": "BCAX",
+      "symbol_yahoo": "BCAX",
+      "name": "Bicara Therapeutics Inc. - Common Stock",
+      "avg_dollar_volume": 3145084.8043878,
+      "market_cap": 631342258.6648235,
+      "avg_total_volume_finra": 330713.43098775,
+      "last_price": 9.510000228881836
+    },
+    {
+      "symbol": "ATTO",
+      "symbol_yahoo": "ATTO",
+      "name": "Attovia Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 3113954.462339273,
+      "market_cap": 825111239.9241028,
+      "avg_total_volume_finra": 172518.2600532,
+      "last_price": 18.049999237060547
+    },
+    {
+      "symbol": "BHRB",
+      "symbol_yahoo": "BHRB",
+      "name": "Burke & Herbert Financial Services Corp. - Common Stock",
+      "avg_dollar_volume": 3100401.4874830246,
+      "market_cap": 1277250323.25,
+      "avg_total_volume_finra": 49018.2053357,
+      "last_price": 63.25
+    },
+    {
+      "symbol": "CARL",
+      "symbol_yahoo": "CARL",
+      "name": "Carlsmed, Inc. - Common Stock",
+      "avg_dollar_volume": 3063071.683446697,
+      "market_cap": 732237212.5431061,
+      "avg_total_volume_finra": 114635.91924255,
+      "last_price": 26.719999313354492
+    },
+    {
+      "symbol": "AMSF",
+      "symbol_yahoo": "AMSF",
+      "name": "AMERISAFE, Inc. - Common Stock",
+      "avg_dollar_volume": 3038864.4475749545,
+      "market_cap": 315431991.8637428,
+      "avg_total_volume_finra": 178546.6724937,
+      "last_price": 17.020000457763672
+    },
+    {
+      "symbol": "AEHL",
+      "symbol_yahoo": "AEHL",
+      "name": "Antelope Enterprise Holdings Limited - Class A Ordinary Shares",
+      "avg_dollar_volume": 2984157.6703046234,
+      "market_cap": 166570142.91215515,
+      "avg_total_volume_finra": 340657.25939890003,
+      "last_price": 8.760000228881836
+    },
+    {
+      "symbol": "ALVO",
+      "symbol_yahoo": "ALVO",
+      "name": "Alvotech - Ordinary Shares",
+      "avg_dollar_volume": 2970919.5217339047,
+      "market_cap": 1084723781.9085102,
+      "avg_total_volume_finra": 977276.1707283,
+      "last_price": 3.0399999618530273
+    },
+    {
+      "symbol": "ALOY",
+      "symbol_yahoo": "ALOY",
+      "name": "REalloys Inc. - Common Stock",
+      "avg_dollar_volume": 2915742.4204170387,
+      "market_cap": 249081344.75647497,
+      "avg_total_volume_finra": 819028.7829444499,
+      "last_price": 3.559999942779541
+    },
+    {
+      "symbol": "ALMS",
+      "symbol_yahoo": "ALMS",
+      "name": "Alumis Inc. - Common Stock",
+      "avg_dollar_volume": 2911350.003935116,
+      "market_cap": 506301795.3806925,
+      "avg_total_volume_finra": 746499.9827547,
+      "last_price": 3.9000000953674316
+    },
+    {
+      "symbol": "ABUS",
+      "symbol_yahoo": "ABUS",
+      "name": "Arbutus Biopharma Corporation - Common Stock",
+      "avg_dollar_volume": 2868595.4464757456,
+      "market_cap": 633099388.9229717,
+      "avg_total_volume_finra": 694575.1493917501,
+      "last_price": 4.130000114440918
+    },
+    {
+      "symbol": "BFC",
+      "symbol_yahoo": "BFC",
+      "name": "Bank First Corporation - Common Stock",
+      "avg_dollar_volume": 2861665.8024997837,
+      "market_cap": 1461935544.7318726,
+      "avg_total_volume_finra": 24360.822105749998,
+      "last_price": 117.47000122070312
+    },
+    {
+      "symbol": "AMAL",
+      "symbol_yahoo": "AMAL",
+      "name": "Amalgamated Financial Corp. - Common Stock",
+      "avg_dollar_volume": 2824660.792567235,
+      "market_cap": 1224141085.9343033,
+      "avg_total_volume_finra": 68543.09282505,
+      "last_price": 41.209999084472656
+    },
+    {
+      "symbol": "CGBD",
+      "symbol_yahoo": "CGBD",
+      "name": "Carlyle Secured Lending, Inc. - Closed End Fund",
+      "avg_dollar_volume": 2784834.734935625,
+      "market_cap": 731114777.75,
+      "avg_total_volume_finra": 259054.39394749998,
+      "last_price": 10.75
+    },
+    {
+      "symbol": "APMD",
+      "symbol_yahoo": "APMD",
+      "name": "Apnimed, Inc. - Common Stock",
+      "avg_dollar_volume": 2775279.745115516,
+      "market_cap": 815130649.6438236,
+      "avg_total_volume_finra": 141740.53911795,
+      "last_price": 19.579999923706055
+    },
+    {
+      "symbol": "ACNB",
+      "symbol_yahoo": "ACNB",
+      "name": "ACNB Corporation - Common Stock",
+      "avg_dollar_volume": 2769478.2549745333,
+      "market_cap": 607013919.4476318,
+      "avg_total_volume_finra": 46374.38376365,
+      "last_price": 59.720001220703125
+    },
+    {
+      "symbol": "ASTE",
+      "symbol_yahoo": "ASTE",
+      "name": "Astec Industries, Inc. - Common Stock",
+      "avg_dollar_volume": 2713229.78077909,
+      "market_cap": 835089955.4774475,
+      "avg_total_volume_finra": 74868.36796675,
+      "last_price": 36.2400016784668
+    },
+    {
+      "symbol": "APOG",
+      "symbol_yahoo": "APOG",
+      "name": "Apogee Enterprises, Inc. - Common Stock",
+      "avg_dollar_volume": 2656034.973282754,
+      "market_cap": 889107721.5079231,
+      "avg_total_volume_finra": 62421.50460415,
+      "last_price": 42.54999923706055
+    },
+    {
+      "symbol": "CGEM",
+      "symbol_yahoo": "CGEM",
+      "name": "Cullinan Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 2653367.385626219,
+      "market_cap": 576497812.5496101,
+      "avg_total_volume_finra": 298802.62966565,
+      "last_price": 8.880000114440918
+    },
+    {
+      "symbol": "ACRS",
+      "symbol_yahoo": "ACRS",
+      "name": "Aclaris Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 2606807.444315352,
+      "market_cap": 648723713.6122932,
+      "avg_total_volume_finra": 637361.20955055,
+      "last_price": 4.090000152587891
+    },
+    {
+      "symbol": "AIOT",
+      "symbol_yahoo": "AIOT",
+      "name": "PowerFleet, Inc. - Common Stock",
+      "avg_dollar_volume": 2539284.6088875923,
+      "market_cap": 278010814.8777151,
+      "avg_total_volume_finra": 1232662.4657384001,
+      "last_price": 2.059999942779541
+    },
+    {
+      "symbol": "CCOI",
+      "symbol_yahoo": "CCOI",
+      "name": "Cogent Communications Holdings, Inc. - Common Stock",
+      "avg_dollar_volume": 2446741.5020014523,
+      "market_cap": 216592426.06663656,
+      "avg_total_volume_finra": 578425.8843898,
+      "last_price": 4.230000019073486
+    },
+    {
+      "symbol": "CRNC",
+      "symbol_yahoo": "CRNC",
+      "name": "Cerence Inc. - Common Stock",
+      "avg_dollar_volume": 2442109.904559471,
+      "market_cap": 419899836.693017,
+      "avg_total_volume_finra": 270444.07273265003,
+      "last_price": 9.029999732971191
+    },
+    {
+      "symbol": "ABAT",
+      "symbol_yahoo": "ABAT",
+      "name": "American Battery Technology Company - Common Stock",
+      "avg_dollar_volume": 2439447.960422742,
+      "market_cap": 117346164.29618508,
+      "avg_total_volume_finra": 2985860.5194922,
+      "last_price": 0.8169999718666077
+    },
+    {
+      "symbol": "ARTV",
+      "symbol_yahoo": "ARTV",
+      "name": "Artiva Biotherapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 2412182.9564233175,
+      "market_cap": 226289563.80510378,
+      "avg_total_volume_finra": 533668.79792085,
+      "last_price": 4.519999980926514
+    },
+    {
+      "symbol": "BVS",
+      "symbol_yahoo": "BVS",
+      "name": "Bioventus Inc. - Class A Common Stock",
+      "avg_dollar_volume": 2382882.411816654,
+      "market_cap": 748423234.5666733,
+      "avg_total_volume_finra": 218013.0233563,
+      "last_price": 10.930000305175781
+    },
+    {
+      "symbol": "AACI",
+      "symbol_yahoo": "AACI",
+      "name": "Armada Acquisition Corp. III - Class A Ordinary Share",
+      "avg_dollar_volume": 2369885.4204796837,
+      "market_cap": 346083414.3762703,
+      "avg_total_volume_finra": 233027.07991161538,
+      "last_price": 10.170000076293945
+    },
+    {
+      "symbol": "CHI",
+      "symbol_yahoo": "CHI",
+      "name": "Calamos Convertible Opportunities and Income Fund - Closed End Fund",
+      "avg_dollar_volume": 2367647.774759586,
+      "market_cap": 794965010.4500084,
+      "avg_total_volume_finra": 240859.38892529998,
+      "last_price": 9.829999923706055
+    },
+    {
+      "symbol": "CCSI",
+      "symbol_yahoo": "CCSI",
+      "name": "Consensus Cloud Solutions, Inc. - Common Stock",
+      "avg_dollar_volume": 2341262.885826846,
+      "market_cap": 639105960.081253,
+      "avg_total_volume_finra": 65234.40862755,
+      "last_price": 35.88999938964844
+    },
+    {
+      "symbol": "BWFG",
+      "symbol_yahoo": "BWFG",
+      "name": "Bankwell Financial Group, Inc. - Common Stock",
+      "avg_dollar_volume": 2298235.5106811747,
+      "market_cap": 504306935.3393097,
+      "avg_total_volume_finra": 36329.996390450004,
+      "last_price": 63.2599983215332
+    },
+    {
+      "symbol": "OPK",
+      "symbol_yahoo": "OPK",
+      "name": "Opko Health, Inc. - Common Stock",
+      "avg_dollar_volume": 2296362.829471488,
+      "market_cap": 1254835988.6165614,
+      "avg_total_volume_finra": 1358794.52764535,
+      "last_price": 1.690000057220459
+    },
+    {
+      "symbol": "AVR",
+      "symbol_yahoo": "AVR",
+      "name": "Anteris Technologies Global Corp. - Common Stock",
+      "avg_dollar_volume": 2270803.083826574,
+      "market_cap": 620058221.4567771,
+      "avg_total_volume_finra": 357044.50254024996,
+      "last_price": 6.360000133514404
+    },
+    {
+      "symbol": "CEPF",
+      "symbol_yahoo": "CEPF",
+      "name": "Cantor Equity Partners IV, Inc. - Class A Ordinary Shares",
+      "avg_dollar_volume": 2218846.247036857,
+      "market_cap": 596645976.0189056,
+      "avg_total_volume_finra": 212533.1739673684,
+      "last_price": 10.4399995803833
+    },
+    {
+      "symbol": "ARVN",
+      "symbol_yahoo": "ARVN",
+      "name": "Arvinas, Inc. - Common Stock",
+      "avg_dollar_volume": 2206875.535417098,
+      "market_cap": 448572284.85486317,
+      "avg_total_volume_finra": 322171.61549515004,
+      "last_price": 6.849999904632568
+    },
+    {
+      "symbol": "AREC",
+      "symbol_yahoo": "AREC",
+      "name": "American Resources Corporation - Class A Common Stock",
+      "avg_dollar_volume": 2194901.659095433,
+      "market_cap": 134820544.55956435,
+      "avg_total_volume_finra": 1741985.4569113501,
+      "last_price": 1.2599999904632568
+    },
+    {
+      "symbol": "AVO",
+      "symbol_yahoo": "AVO",
+      "name": "Mission Produce, Inc. - Common Stock",
+      "avg_dollar_volume": 2180430.4108162164,
+      "market_cap": 1018197035.1599693,
+      "avg_total_volume_finra": 187161.4147822,
+      "last_price": 11.649999618530273
+    },
+    {
+      "symbol": "ATLC",
+      "symbol_yahoo": "ATLC",
+      "name": "Atlanticus Holdings Corporation - Common Stock",
+      "avg_dollar_volume": 2038307.6785589254,
+      "market_cap": 1129749579.8975372,
+      "avg_total_volume_finra": 27690.6352623,
+      "last_price": 73.61000061035156
+    },
+    {
+      "symbol": "BETR",
+      "symbol_yahoo": "BETR",
+      "name": "Better Home & Finance Holding Company - Class A Common Stock",
+      "avg_dollar_volume": 2018221.8439840607,
+      "market_cap": 207780805.2639656,
+      "avg_total_volume_finra": 184988.25593135,
+      "last_price": 10.90999984741211
+    },
+    {
+      "symbol": "AKTS",
+      "symbol_yahoo": "AKTS",
+      "name": "Aktis Oncology, Inc. - Common stock",
+      "avg_dollar_volume": 2015319.5658311609,
+      "market_cap": 961954835.0288868,
+      "avg_total_volume_finra": 116897.88820110001,
+      "last_price": 17.239999771118164
+    },
+    {
+      "symbol": "AGEN",
+      "symbol_yahoo": "AGEN",
+      "name": "Agenus Inc. - Common Stock",
+      "avg_dollar_volume": 2007544.8213499922,
+      "market_cap": 312653377.1959305,
+      "avg_total_volume_finra": 290527.4769437,
+      "last_price": 6.909999847412109
+    },
+    {
+      "symbol": "CARE",
+      "symbol_yahoo": "CARE",
+      "name": "Carter Bankshares, Inc. - Common Stock",
+      "avg_dollar_volume": 1988294.3367518042,
+      "market_cap": 563972211.9761848,
+      "avg_total_volume_finra": 77455.9536752,
+      "last_price": 25.670000076293945
+    },
+    {
+      "symbol": "ASYS",
+      "symbol_yahoo": "ASYS",
+      "name": "Amtech Systems, Inc. - Common Stock",
+      "avg_dollar_volume": 1953800.4435201,
+      "market_cap": 275752590.75,
+      "avg_total_volume_finra": 124050.8218108,
+      "last_price": 15.75
+    },
+    {
+      "symbol": "CHY",
+      "symbol_yahoo": "CHY",
+      "name": "Calamos Convertible and High Income Fund - Closed End Fund",
+      "avg_dollar_volume": 1932036.7968190126,
+      "market_cap": 841361148.828392,
+      "avg_total_volume_finra": 184707.1500739,
+      "last_price": 10.460000038146973
+    },
+    {
+      "symbol": "CRAN",
+      "symbol_yahoo": "CRAN",
+      "name": "Crane Harbor Acquisition Corp. II - Class A Ordinary Shares",
+      "avg_dollar_volume": 1886434.1216654168,
+      "market_cap": 477910980.3199768,
+      "avg_total_volume_finra": 185126.02545116667,
+      "last_price": 10.1899995803833
+    },
+    {
+      "symbol": "CERS",
+      "symbol_yahoo": "CERS",
+      "name": "Cerus Corporation - Common Stock",
+      "avg_dollar_volume": 1862380.112011099,
+      "market_cap": 519022239.3981037,
+      "avg_total_volume_finra": 724661.5410068,
+      "last_price": 2.569999933242798
+    },
+    {
+      "symbol": "AGNT",
+      "symbol_yahoo": "AGNT",
+      "name": "AGNT, Inc. - Common Stock",
+      "avg_dollar_volume": 1840769.2923931708,
+      "market_cap": 380489353.67498875,
+      "avg_total_volume_finra": 796869.8432859,
+      "last_price": 2.309999942779541
+    },
+    {
+      "symbol": "CMCO",
+      "symbol_yahoo": "CMCO",
+      "name": "Columbus McKinnon Corporation - Common Stock",
+      "avg_dollar_volume": 1816474.2112138679,
+      "market_cap": 543819456.33078,
+      "avg_total_volume_finra": 96620.97260265,
+      "last_price": 18.799999237060547
+    },
+    {
+      "symbol": "CFFN",
+      "symbol_yahoo": "CFFN",
+      "name": "Capitol Federal Financial, Inc. - Common Stock",
+      "avg_dollar_volume": 1802802.3218533166,
+      "market_cap": 861587101.0569391,
+      "avg_total_volume_finra": 255354.43859274997,
+      "last_price": 7.059999942779541
+    },
+    {
+      "symbol": "ASMB",
+      "symbol_yahoo": "ASMB",
+      "name": "Assembly Biosciences, Inc. - Common Stock",
+      "avg_dollar_volume": 1796613.4308002216,
+      "market_cap": 481624788.2537384,
+      "avg_total_volume_finra": 76386.6239725,
+      "last_price": 23.520000457763672
+    },
+    {
+      "symbol": "ACDC",
+      "symbol_yahoo": "ACDC",
+      "name": "ProFrac Holding Corp. - Class A Common Stock",
+      "avg_dollar_volume": 1751328.274882388,
+      "market_cap": 633787215.233716,
+      "avg_total_volume_finra": 503255.2486447,
+      "last_price": 3.4800000190734863
+    },
+    {
+      "symbol": "FVRR",
+      "symbol_yahoo": "FVRR",
+      "name": "Fiverr International Ltd. Ordinary Shares, no par value",
+      "avg_dollar_volume": 1735587.1754975487,
+      "market_cap": 255955543.1879425,
+      "avg_total_volume_finra": 251170.36379495,
+      "last_price": 6.909999847412109
+    },
+    {
+      "symbol": "BRAI",
+      "symbol_yahoo": "BRAI",
+      "name": "Braiin Limited - Common Stock",
+      "avg_dollar_volume": 1733731.7079278338,
+      "market_cap": 272036471.76975775,
+      "avg_total_volume_finra": 1313433.0598754,
+      "last_price": 1.3200000524520874
+    },
+    {
+      "symbol": "BCAL",
+      "symbol_yahoo": "BCAL",
+      "name": "California BanCorp - Common Stock",
+      "avg_dollar_volume": 1733159.8055882293,
+      "market_cap": 640099989.1481972,
+      "avg_total_volume_finra": 86226.85436294999,
+      "last_price": 20.100000381469727
+    },
+    {
+      "symbol": "AEBI",
+      "symbol_yahoo": "AEBI",
+      "name": "Aebi Schmidt Holding AG - Common Stock",
+      "avg_dollar_volume": 1628342.643244457,
+      "market_cap": 680331864.6609688,
+      "avg_total_volume_finra": 185671.89945845,
+      "last_price": 8.770000457763672
+    },
+    {
+      "symbol": "CLPT",
+      "symbol_yahoo": "CLPT",
+      "name": "ClearPoint Neuro Inc. - Common Stock",
+      "avg_dollar_volume": 1626366.7244237731,
+      "market_cap": 221815537.00554657,
+      "avg_total_volume_finra": 235024.09053365,
+      "last_price": 6.920000076293945
+    },
+    {
+      "symbol": "AROW",
+      "symbol_yahoo": "AROW",
+      "name": "Arrow Financial Corporation - Common Stock",
+      "avg_dollar_volume": 1619244.0118093821,
+      "market_cap": 622408759.0987854,
+      "avg_total_volume_finra": 48220.48610825,
+      "last_price": 33.58000183105469
+    },
+    {
+      "symbol": "ARCT",
+      "symbol_yahoo": "ARCT",
+      "name": "Arcturus Therapeutics Holdings Inc. - Common Stock",
+      "avg_dollar_volume": 1592409.3293156703,
+      "market_cap": 252188619.66934872,
+      "avg_total_volume_finra": 197569.38541095,
+      "last_price": 8.0600004196167
+    },
+    {
+      "symbol": "ABEO",
+      "symbol_yahoo": "ABEO",
+      "name": "Abeona Therapeutics Inc. - Common Stock",
+      "avg_dollar_volume": 1572802.5517983208,
+      "market_cap": 178966663.98278236,
+      "avg_total_volume_finra": 600306.3437015,
+      "last_price": 2.619999885559082
+    },
+    {
+      "symbol": "BLSM",
+      "symbol_yahoo": "BLSM",
+      "name": "BlossomHill Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 1571724.88812622,
+      "market_cap": 371565572.8725214,
+      "avg_total_volume_finra": 134450.3802005,
+      "last_price": 11.6899995803833
+    },
+    {
+      "symbol": "BBSI",
+      "symbol_yahoo": "BBSI",
+      "name": "Barrett Business Services, Inc. - Common Stock",
+      "avg_dollar_volume": 1566320.662053613,
+      "market_cap": 681065606.7683315,
+      "avg_total_volume_finra": 55113.32364,
+      "last_price": 28.420000076293945
+    },
+    {
+      "symbol": "ANGI",
+      "symbol_yahoo": "ANGI",
+      "name": "Angi Inc. - Class A Common Stock",
+      "avg_dollar_volume": 1524533.205915556,
+      "market_cap": 226517485.1640792,
+      "avg_total_volume_finra": 275684.11357590003,
+      "last_price": 5.53000020980835
+    },
+    {
+      "symbol": "ASPE",
+      "symbol_yahoo": "ASPE",
+      "name": "Aspen Neuroscience, Inc. - Common Stock",
+      "avg_dollar_volume": 1514998.6816397838,
+      "market_cap": 466856373.2598667,
+      "avg_total_volume_finra": 96007.5226411,
+      "last_price": 15.779999732971191
+    },
+    {
+      "symbol": "CMPX",
+      "symbol_yahoo": "CMPX",
+      "name": "Compass Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 1480574.6441786357,
+      "market_cap": 140468568.54764342,
+      "avg_total_volume_finra": 1898172.6903664,
+      "last_price": 0.7799999713897705
+    },
+    {
+      "symbol": "BLDP",
+      "symbol_yahoo": "BLDP",
+      "name": "Ballard Power Systems, Inc. - Common Shares",
+      "avg_dollar_volume": 1479863.9577787728,
+      "market_cap": 404391847.4161277,
+      "avg_total_volume_finra": 1286838.2508342501,
+      "last_price": 1.149999976158142
+    },
+    {
+      "symbol": "CCNE",
+      "symbol_yahoo": "CCNE",
+      "name": "CNB Financial Corporation - Common Stock",
+      "avg_dollar_volume": 1475704.6560819,
+      "market_cap": 858905006.0,
+      "avg_total_volume_finra": 50886.3674511,
+      "last_price": 29.0
+    },
+    {
+      "symbol": "BACC",
+      "symbol_yahoo": "BACC",
+      "name": "Blue Acquisition Corp. - Class A Ordinary Shares",
+      "avg_dollar_volume": 1463911.3477625584,
+      "market_cap": 294721196.95332813,
+      "avg_total_volume_finra": 138891.02021450002,
+      "last_price": 10.539999961853027
+    },
+    {
+      "symbol": "AOUT",
+      "symbol_yahoo": "AOUT",
+      "name": "American Outdoor Brands, Inc. - Common Stock",
+      "avg_dollar_volume": 1447049.1032659805,
+      "market_cap": 222569235.390934,
+      "avg_total_volume_finra": 82405.98788585,
+      "last_price": 17.559999465942383
+    },
+    {
+      "symbol": "CRON",
+      "symbol_yahoo": "CRON",
+      "name": "Cronos Group Inc. - Common Share",
+      "avg_dollar_volume": 1438106.608233858,
+      "market_cap": 1077425640.029656,
+      "avg_total_volume_finra": 489151.89804229996,
+      "last_price": 2.940000057220459
+    },
+    {
+      "symbol": "BFST",
+      "symbol_yahoo": "BFST",
+      "name": "Business First Bancshares, Inc. - Common Stock",
+      "avg_dollar_volume": 1419831.5506113751,
+      "market_cap": 886602777.5,
+      "avg_total_volume_finra": 51630.23820405,
+      "last_price": 27.5
+    },
+    {
+      "symbol": "AKBA",
+      "symbol_yahoo": "AKBA",
+      "name": "Akebia Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 1416679.9725336116,
+      "market_cap": 89685435.46461314,
+      "avg_total_volume_finra": 4386005.919141499,
+      "last_price": 0.3230000138282776
+    },
+    {
+      "symbol": "ANGO",
+      "symbol_yahoo": "ANGO",
+      "name": "AngioDynamics, Inc. - Common Stock",
+      "avg_dollar_volume": 1409564.4740460892,
+      "market_cap": 488252150.0617504,
+      "avg_total_volume_finra": 121409.51901195,
+      "last_price": 11.609999656677246
+    },
+    {
+      "symbol": "AURA",
+      "symbol_yahoo": "AURA",
+      "name": "Aura Biosciences, Inc. - Common Stock",
+      "avg_dollar_volume": 1406356.0550569936,
+      "market_cap": 735805333.005538,
+      "avg_total_volume_finra": 198918.8148388,
+      "last_price": 7.070000171661377
+    },
+    {
+      "symbol": "CAC",
+      "symbol_yahoo": "CAC",
+      "name": "Camden National Corporation - Common Stock",
+      "avg_dollar_volume": 1402434.2189041283,
+      "market_cap": 905091822.4508057,
+      "avg_total_volume_finra": 26174.58325825,
+      "last_price": 53.58000183105469
+    },
+    {
+      "symbol": "ITRG",
+      "symbol_yahoo": "ITRG",
+      "name": "Integra Resources Corp. Common Shares",
+      "avg_dollar_volume": 1372997.3666497502,
+      "market_cap": 304694121.0,
+      "avg_total_volume_finra": 915331.5777665001,
+      "last_price": 1.5
+    },
+    {
+      "symbol": "CLFD",
+      "symbol_yahoo": "CLFD",
+      "name": "Clearfield, Inc. - Common Stock",
+      "avg_dollar_volume": 1360478.4265400388,
+      "market_cap": 375959211.2801552,
+      "avg_total_volume_finra": 48920.4765432,
+      "last_price": 27.809999465942383
+    },
+    {
+      "symbol": "AVZO",
+      "symbol_yahoo": "AVZO",
+      "name": "Avenzo Therapeutics, Inc. - Common Stock",
+      "avg_dollar_volume": 1346690.441402803,
+      "market_cap": 686917760.1052094,
+      "avg_total_volume_finra": 204353.62825810528,
+      "last_price": 6.590000152587891
+    },
+    {
+      "symbol": "CLNE",
+      "symbol_yahoo": "CLNE",
+      "name": "Clean Energy Fuels Corp. - Common Stock",
+      "avg_dollar_volume": 1325823.911355036,
+      "market_cap": 273415190.90281487,
+      "avg_total_volume_finra": 1069212.8235147,
+      "last_price": 1.2400000095367432
+    },
+    {
+      "symbol": "CGNT",
+      "symbol_yahoo": "CGNT",
+      "name": "Cognyte Software Ltd. - Ordinary Shares",
+      "avg_dollar_volume": 1325159.4424337111,
+      "market_cap": 620739570.1709547,
+      "avg_total_volume_finra": 157945.09990554999,
+      "last_price": 8.390000343322754
+    },
+    {
+      "symbol": "BRCB",
+      "symbol_yahoo": "BRCB",
+      "name": "Black Rock Coffee Bar, Inc. - Class A Common Stock",
+      "avg_dollar_volume": 1323880.1616854856,
+      "market_cap": 231782552.32567406,
+      "avg_total_volume_finra": 131337.3186216,
+      "last_price": 10.079999923706055
+    },
+    {
+      "symbol": "BOOM",
+      "symbol_yahoo": "BOOM",
+      "name": "DMC Global Inc. - Common Stock",
+      "avg_dollar_volume": 1320192.5780413304,
+      "market_cap": 191647052.60284996,
+      "avg_total_volume_finra": 141499.7415688,
+      "last_price": 9.329999923706055
+    },
+    {
+      "symbol": "ACGC",
+      "symbol_yahoo": "ACGC",
+      "name": "ACP Holdings Acquisition Corp. - Class A Ordinary Shares",
+      "avg_dollar_volume": 1305502.6901351253,
+      "market_cap": 296824757.8495264,
+      "avg_total_volume_finra": 127990.46221052633,
+      "last_price": 10.199999809265137
+    },
+    {
+      "symbol": "AIIO",
+      "symbol_yahoo": "AIIO",
+      "name": "Robo.ai Inc. - Class B Ordinary Shares",
+      "avg_dollar_volume": 1300397.168153875,
+      "market_cap": 89750110.0,
+      "avg_total_volume_finra": 136883.91243725,
+      "last_price": 9.5
+    },
+    {
+      "symbol": "BBTX",
+      "symbol_yahoo": "BBTX",
+      "name": "Bambusa Therapeutics, Inc. - Common stock",
+      "avg_dollar_volume": 1289098.9364687912,
+      "market_cap": 870056851.12393,
+      "avg_total_volume_finra": 77007.10597935,
+      "last_price": 16.739999771118164
+    },
+    {
+      "symbol": "CCD",
+      "symbol_yahoo": "CCD",
+      "name": "Calamos Dynamic Convertible & Income Fund - Closed End Fund",
+      "avg_dollar_volume": 1287753.7805345168,
+      "market_cap": 583552790.5420074,
+      "avg_total_volume_finra": 63156.14610504999,
+      "last_price": 20.389999389648438
+    },
+    {
+      "symbol": "ALMU",
+      "symbol_yahoo": "ALMU",
+      "name": "Aeluma, Inc. - Common Stock",
+      "avg_dollar_volume": 1285230.2904617123,
+      "market_cap": 100609034.70968246,
+      "avg_total_volume_finra": 247159.6803084,
+      "last_price": 5.199999809265137
+    },
+    {
+      "symbol": "AEYE",
+      "symbol_yahoo": "AEYE",
+      "name": "AudioEye, Inc. - Common Stock",
+      "avg_dollar_volume": 1206351.9678983851,
+      "market_cap": 183292135.23060894,
+      "avg_total_volume_finra": 83484.56635445,
+      "last_price": 14.449999809265137
+    },
+    {
+      "symbol": "CCII",
+      "symbol_yahoo": "CCII",
+      "name": "Cohen Circle Acquisition Corp. II - Class A Ordinary Shares",
+      "avg_dollar_volume": 1203263.889733976,
+      "market_cap": 361157591.2362175,
+      "avg_total_volume_finra": 115587.31098666666,
+      "last_price": 10.40999984741211
+    },
+    {
+      "symbol": "AMCX",
+      "symbol_yahoo": "AMCX",
+      "name": "AMC Global Media Inc. - Class A Common Stock",
+      "avg_dollar_volume": 1199673.8781240429,
+      "market_cap": 372080567.6298952,
+      "avg_total_volume_finra": 132707.2879631,
+      "last_price": 9.039999961853027
+    },
+    {
+      "symbol": "ALLT",
+      "symbol_yahoo": "ALLT",
+      "name": "Allot Ltd. - Ordinary Shares",
+      "avg_dollar_volume": 1174407.6341797793,
+      "market_cap": 463942107.0169449,
+      "avg_total_volume_finra": 124804.2139451,
+      "last_price": 9.40999984741211
+    },
+    {
+      "symbol": "BHAI",
+      "symbol_yahoo": "BHAI",
+      "name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
+      "avg_dollar_volume": 1150611.7078921406,
+      "market_cap": 138944243.4866352,
+      "avg_total_volume_finra": 115176.34977516667,
+      "last_price": 9.989999771118164
+    },
+    {
+      "symbol": "CASS",
+      "symbol_yahoo": "CASS",
+      "name": "Cass Information Systems, Inc - Common Stock",
+      "avg_dollar_volume": 1143487.5048762646,
+      "market_cap": 599087178.8951111,
+      "avg_total_volume_finra": 24423.056649500002,
+      "last_price": 46.81999969482422
+    },
+    {
+      "symbol": "CASK",
+      "symbol_yahoo": "CASK",
+      "name": "Sempreon, Inc. - Common Stock",
+      "avg_dollar_volume": 1138822.8510850584,
+      "market_cap": 319400048.61128235,
+      "avg_total_volume_finra": 76379.80300064999,
+      "last_price": 14.90999984741211
+    },
+    {
+      "symbol": "BCCQ",
+      "symbol_yahoo": "BCCQ",
+      "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
+      "avg_dollar_volume": 1137000.7991917073,
+      "market_cap": 463219985.96191406,
+      "avg_total_volume_finra": 112909.71535739998,
+      "last_price": 10.069999694824219
+    },
+    {
+      "symbol": "ALTO",
+      "symbol_yahoo": "ALTO",
+      "name": "Alto Ingredients, Inc. - Common Stock",
+      "avg_dollar_volume": 1095196.1623027888,
+      "market_cap": 231939165.46978068,
+      "avg_total_volume_finra": 366286.340739,
+      "last_price": 2.990000009536743
+    },
+    {
+      "symbol": "CING",
+      "symbol_yahoo": "CING",
+      "name": "Cingulate Inc. - Common Stock",
+      "avg_dollar_volume": 1084533.0148126672,
+      "market_cap": 65388657.88761139,
+      "avg_total_volume_finra": 248176.89776070003,
+      "last_price": 4.369999885559082
+    },
+    {
+      "symbol": "SLI",
+      "symbol_yahoo": "SLI",
+      "name": "Standard Lithium Ltd. Common Shares",
+      "avg_dollar_volume": 1081986.3807934416,
+      "market_cap": 254187679.7994485,
+      "avg_total_volume_finra": 1050472.24354145,
+      "last_price": 1.0299999713897705
+    },
+    {
+      "symbol": "AVNW",
+      "symbol_yahoo": "AVNW",
+      "name": "Aviat Networks, Inc. - Common Stock",
+      "avg_dollar_volume": 1075053.4618032887,
+      "market_cap": 246912096.27770233,
+      "avg_total_volume_finra": 56226.64302385,
+      "last_price": 19.1200008392334
+    },
+    {
+      "symbol": "AFYA",
+      "symbol_yahoo": "AFYA",
+      "name": "Afya Limited - Class A Common Shares",
+      "avg_dollar_volume": 1071841.3356289626,
+      "market_cap": 1036140834.2874613,
+      "avg_total_volume_finra": 91454.0367925,
+      "last_price": 11.720000267028809
+    },
+    {
+      "symbol": "ASUR",
+      "symbol_yahoo": "ASUR",
+      "name": "Asure Software Inc - Common Stock",
+      "avg_dollar_volume": 1060002.9855545885,
+      "market_cap": 347555510.7706146,
+      "avg_total_volume_finra": 92014.1443953,
+      "last_price": 11.520000457763672
+    },
+    {
+      "symbol": "ALRS",
+      "symbol_yahoo": "ALRS",
+      "name": "Alerus Financial Corporation - Common Stock",
+      "avg_dollar_volume": 1052525.3214325905,
+      "market_cap": 721335746.3602829,
+      "avg_total_volume_finra": 36107.215616,
+      "last_price": 29.149999618530273
+    },
+    {
+      "symbol": "BCML",
+      "symbol_yahoo": "BCML",
+      "name": "BayCom Corp - Common Stock",
+      "avg_dollar_volume": 1037675.2273427906,
+      "market_cap": 292877534.60744476,
+      "avg_total_volume_finra": 38690.35194445,
+      "last_price": 26.81999969482422
+    },
+    {
+      "symbol": "APC",
+      "symbol_yahoo": "APC",
+      "name": "ARKO Petroleum Corp. - Class A Common Stock",
+      "avg_dollar_volume": 1037558.7460996874,
+      "market_cap": 773016123.75,
+      "avg_total_volume_finra": 63849.768990749995,
+      "last_price": 16.25
+    },
+    {
+      "symbol": "ACB",
+      "symbol_yahoo": "ACB",
+      "name": "Aurora Cannabis Inc. - Common Shares",
+      "avg_dollar_volume": 1037072.8487409166,
+      "market_cap": 261680674.994061,
+      "avg_total_volume_finra": 260571.06627409998,
+      "last_price": 3.9800000190734863
+    },
+    {
+      "symbol": "CNL",
+      "symbol_yahoo": "CNL",
+      "name": "Collective Mining Ltd. - Common Stock",
+      "avg_dollar_volume": 1035611.364755635,
+      "market_cap": 899333495.4142647,
+      "avg_total_volume_finra": 107206.14711324999,
+      "last_price": 9.65999984741211
+    },
+    {
+      "symbol": "CHRS",
+      "symbol_yahoo": "CHRS",
+      "name": "Coherus Oncology, Inc. - Common Stock",
+      "avg_dollar_volume": 1018285.2889061439,
+      "market_cap": 86541435.48844796,
+      "avg_total_volume_finra": 1818366.5795907502,
+      "last_price": 0.5600000023841858
+    },
+    {
+      "symbol": "CAQ",
+      "symbol_yahoo": "CAQ",
+      "name": "Cambridge Acquisition Corp. - Class A Ordinary Shares",
+      "avg_dollar_volume": 997367.7073018558,
+      "market_cap": 317854097.45628834,
+      "avg_total_volume_finra": 97781.14960315,
+      "last_price": 10.199999809265137
+    },
+    {
+      "symbol": "ATER",
+      "symbol_yahoo": "ATER",
+      "name": "Aterian, Inc. - Common Stock",
+      "avg_dollar_volume": 996631.7836273481,
+      "market_cap": 814454304.9474406,
+      "avg_total_volume_finra": 320460.3913971,
+      "last_price": 3.109999895095825
+    },
+    {
+      "symbol": "CD",
+      "symbol_yahoo": "CD",
+      "name": "Chaince Digital Holdings Inc. - American Ordinary Shares",
+      "avg_dollar_volume": 995452.4938307062,
+      "market_cap": 393813595.6073761,
+      "avg_total_volume_finra": 278059.3617444,
+      "last_price": 3.5799999237060547
+    }
+  ],
+  "segundos_totales": 141.7,
+  "ADVERTENCIA_BLOQUEO_YFINANCE": "Yahoo Finance (via yfinance, tanto fast_info como yf.download) empezo a devolver YFRateLimitError/HTTP 429 a mitad de esta corrida, y SIGUE bloqueado completamente >90s despues (probado de nuevo con una sola peticion simple a AAPL, sin exito) -- parece un bloqueo de IP del proxy compartido de este entorno, no un rate-limit de pocos segundos. Solo 771/5677 candidatos alcanzaron a obtener market_cap ANTES de que el bloqueo se volviera total; el universo de 200 resultante NO es una muestra representativa de la banda 0M-B -- es el subconjunto que tuvo la suerte de ser procesado antes del bloqueo. NO USAR este universo.txt como definitivo sin volver a correr este script cuando yfinance deje de estar bloqueado (y con un ritmo de peticiones mas conservador desde el principio, no solo reintentos tras fallar)."
+}
