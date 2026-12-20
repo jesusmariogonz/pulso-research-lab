@@ -1,5 +1,17 @@
 # EXP-016 — Early Surge Predictability · Auditoría previa
 
+## Cierre (2026-12-20)
+
+**El usuario, al ver que la pregunta central ya es en esencia EXP-005,
+decidió no continuar**: "No pues si ya es exp005 así déjalo". No se
+escribe `PREREGISTRATION.md`, no se investiga más a fondo ninguno de
+los bloqueos pendientes (fuente de las alertas, proveedor de
+catalizadores/noticias, float). EXP-016 queda cerrado en esta
+auditoría, sin construirse — el camino correcto, si en el futuro se
+quiere retomar la pregunta, es mejorar/extender EXP-005 directamente
+(empezando por entender por qué va -36.43% en producción real, EXP-014)
+en vez de abrir un experimento nuevo que la repita.
+
 ## ID
 
 El programa se propuso como "EXP-015" — ese ID ya está tomado
