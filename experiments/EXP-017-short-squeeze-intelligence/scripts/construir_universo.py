@@ -141,49 +141,72 @@ def volumen_finra_reciente(dias: int = DIAS_FINRA) -> pd.DataFrame:
     return promedio.reset_index(), dias_ok
 
 
-def market_cap_y_precio_batch(simbolos: list[str], intentos: int = 4) -> pd.DataFrame:
-    """Una llamada liviana (`fast_info`) por símbolo, en paralelo
-    modesto. Devuelve market_cap y último precio — NO se usa para
-    rankear por liquidez antes de filtrar market cap (eso sesga el
-    resultado hacia mega-caps, ver docstring del módulo).
+PAUSA_MKTCAP_SEGUNDOS = 1.0
+MAX_BLOQUEOS_SEGUIDOS = 3
 
-    Yahoo rate-limita el endpoint de "crumb" (CSRF token) si muchos
-    hilos lo piden a la vez — primer intento con 12 hilos sin reintento
-    solo consiguió market_cap para 771/5,677 (13.6%), un sesgo real de
-    "qué pasó a tener suerte con el rate limit", no una muestra
-    representativa. Se corrige con: una llamada previa secuencial para
-    calentar la sesión/crumb compartida, menos hilos, y reintento con
-    backoff exponencial en cada símbolo que falle."""
-    import random
+
+def market_cap_y_precio_batch(simbolos: list[str]) -> tuple[pd.DataFrame, dict]:
+    """Una llamada liviana (`fast_info`) por símbolo, **secuencial**,
+    con pausa fija de `PAUSA_MKTCAP_SEGUNDOS` entre cada una desde el
+    primer símbolo (no solo tras fallar) — nunca en paralelo.
+
+    Dos intentos previos con ThreadPoolExecutor (12 hilos, luego 5 con
+    reintento-con-backoff) dispararon un bloqueo de IP de Yahoo a mitad
+    de camino (771/5,677 antes de bloquearse del todo, y el bloqueo NO
+    se liberó reintentando más rápido ni esperando 90s) — el problema
+    no era "pocos reintentos", era el RITMO desde el inicio. Esta
+    versión no reintenta agresivamente: si ve `MAX_BLOQUEOS_SEGUIDOS`
+    fallos seguidos que huelen a rate-limit, para de inmediato y
+    devuelve lo que ya tiene (nunca sigue insistiendo)."""
     import time as _time
 
     import yfinance as yf
 
-    try:
-        yf.Ticker(simbolos[0]).fast_info.get("marketCap")
-    except Exception:
-        pass
-
-    def _mc(sym):
-        for intento in range(intentos):
-            try:
-                fi = yf.Ticker(sym).fast_info
-                mc = fi.get("marketCap") or fi.get("market_cap")
-                precio = fi.get("lastPrice") or fi.get("last_price")
-                return sym, (float(mc) if mc else None), (float(precio) if precio else None)
-            except Exception:
-                _time.sleep((2 ** intento) + random.random())
-        return sym, None, None
-
     filas = []
-    with ThreadPoolExecutor(max_workers=N_WORKERS_MKTCAP) as ex:
-        futs = {ex.submit(_mc, s): s for s in simbolos}
-        for i, fut in enumerate(as_completed(futs)):
-            sym, mc, precio = fut.result()
-            filas.append({"symbol_yahoo": sym, "market_cap": mc, "last_price": precio})
-            if (i + 1) % 500 == 0:
-                print(f"  market_cap: {i+1}/{len(simbolos)} procesados", file=sys.stderr)
-    return pd.DataFrame(filas)
+    bloqueos_seguidos = 0
+    bloqueado_a_mitad = False
+    ultimo_simbolo = None
+
+    for i, sym in enumerate(simbolos):
+        if i > 0:
+            _time.sleep(PAUSA_MKTCAP_SEGUNDOS)
+        ultimo_simbolo = sym
+        try:
+            fi = yf.Ticker(sym).fast_info
+            mc = fi.get("marketCap") or fi.get("market_cap")
+            precio = fi.get("lastPrice") or fi.get("last_price")
+            filas.append({
+                "symbol_yahoo": sym,
+                "market_cap": float(mc) if mc else None,
+                "last_price": float(precio) if precio else None,
+            })
+            bloqueos_seguidos = 0
+        except Exception as e:
+            es_rate_limit = "429" in str(e) or "Rate" in type(e).__name__ or "rate" in str(e).lower()
+            filas.append({"symbol_yahoo": sym, "market_cap": None, "last_price": None})
+            if es_rate_limit:
+                bloqueos_seguidos += 1
+                if bloqueos_seguidos >= MAX_BLOQUEOS_SEGUIDOS:
+                    print(
+                        f"BLOQUEO detectado ({bloqueos_seguidos} fallos de rate-limit "
+                        f"seguidos) en el símbolo {i+1}/{len(simbolos)} ({sym}) — "
+                        "deteniendo, no se reintenta de forma agresiva.",
+                        file=sys.stderr,
+                    )
+                    bloqueado_a_mitad = True
+                    break
+            else:
+                bloqueos_seguidos = 0
+        if (i + 1) % 250 == 0:
+            print(f"  market_cap: {i+1}/{len(simbolos)} procesados", file=sys.stderr)
+
+    info = {
+        "procesados": len(filas),
+        "total_candidatos": len(simbolos),
+        "bloqueado_a_mitad": bloqueado_a_mitad,
+        "ultimo_simbolo_antes_de_parar": ultimo_simbolo if bloqueado_a_mitad else None,
+    }
+    return pd.DataFrame(filas), info
 
 
 def construir() -> dict:
@@ -196,8 +219,13 @@ def construir() -> dict:
     candidatos = candidatos.merge(vol_finra, left_on="symbol", right_on="symbol", how="inner")
     n_con_finra = len(candidatos)
     candidatos["symbol_yahoo"] = candidatos["symbol"].map(normalizar_simbolo_yahoo)
+    # Orden por volumen FINRA descendente ANTES de pedir market cap: si el
+    # proceso secuencial se corta por un bloqueo de rate-limit a mitad de
+    # camino, lo procesado hasta ahí sigue siendo lo más líquido/relevante,
+    # no un corte arbitrario por orden alfabético del directorio NASDAQ.
+    candidatos = candidatos.sort_values("avg_total_volume_finra", ascending=False).reset_index(drop=True)
 
-    mktcap = market_cap_y_precio_batch(candidatos["symbol_yahoo"].tolist())
+    mktcap, info_mktcap = market_cap_y_precio_batch(candidatos["symbol_yahoo"].tolist())
     candidatos = candidatos.merge(mktcap, on="symbol_yahoo", how="left")
     n_con_mktcap = candidatos["market_cap"].notna().sum()
 
@@ -225,6 +253,7 @@ def construir() -> dict:
             "calcular este resultado."
         ),
         "dias_finra_usados": dias_finra_usados,
+        "market_cap_lookup": info_mktcap,
         "embudo": {
             "0_directorio_nasdaq_nyse_amex_filtrado": n_directorio,
             "1_con_dato_finra": n_con_finra,
