@@ -1,0 +1,153 @@
+{
+  "EXP-005": {
+    "equity_final": 460.78,
+    "retorno_pct": -7.5,
+    "max_drawdown_pct": -34.2,
+    "sharpe": 0.08,
+    "volatilidad_anual_pct": 48.4,
+    "mejor_dia_pct": 11.5,
+    "peor_dia_pct": -11.3,
+    "dias_positivos_pct": 49.2,
+    "profit_factor": 1.01
+  },
+  "Cortos": {
+    "equity_final": 321.69,
+    "retorno_pct": -35.4,
+    "max_drawdown_pct": -49.1,
+    "sharpe": -0.82,
+    "volatilidad_anual_pct": 42.7,
+    "mejor_dia_pct": 8.0,
+    "peor_dia_pct": -9.3,
+    "dias_positivos_pct": 47.9,
+    "profit_factor": 0.87
+  },
+  "Mezcla EXP-008": {
+    "equity_final": 496.24,
+    "retorno_pct": -0.4,
+    "max_drawdown_pct": -15.8,
+    "sharpe": 0.03,
+    "volatilidad_anual_pct": 11.3,
+    "mejor_dia_pct": 2.5,
+    "peor_dia_pct": -2.4,
+    "dias_positivos_pct": 51.7,
+    "profit_factor": 1.01
+  },
+  "SPY (referencia)": {
+    "equity_final": 533.93,
+    "retorno_pct": 7.2,
+    "max_drawdown_pct": -11.6,
+    "sharpe": 0.53,
+    "volatilidad_anual_pct": 16.0,
+    "mejor_dia_pct": 4.7,
+    "peor_dia_pct": -4.4,
+    "dias_positivos_pct": 50.4,
+    "profit_factor": 1.1
+  },
+  "Cartera combinada (3 patas)": {
+    "equity_final": 1278.7,
+    "retorno_pct": -14.5,
+    "max_drawdown_pct": -22.2,
+    "sharpe": -0.75,
+    "volatilidad_anual_pct": 18.6,
+    "mejor_dia_pct": 4.1,
+    "peor_dia_pct": -3.6,
+    "dias_positivos_pct": 50.4,
+    "profit_factor": 0.88
+  },
+  "_meta": {
+    "desde": "2026-01-02",
+    "hasta": "2026-12-18",
+    "dias": 243,
+    "ops_exp005": 2694,
+    "stops_exp005": 460,
+    "ops_mezcla": 291,
+    "stops_mezcla": 99,
+    "salidas_cortos": 147
+  },
+  "_mensual": {
+    "2026-01": {
+      "EXP-005": 535.18,
+      "Cortos": 460.41,
+      "Mezcla EXP-008": 505.03,
+      "SPY (referencia)": 504.67,
+      "Cartera combinada (3 patas)": 1500.61
+    },
+    "2026-02": {
+      "EXP-005": 517.9,
+      "Cortos": 481.18,
+      "Mezcla EXP-008": 521.98,
+      "SPY (referencia)": 500.31,
+      "Cartera combinada (3 patas)": 1521.06
+    },
+    "2026-03": {
+      "EXP-005": 478.03,
+      "Cortos": 488.21,
+      "Mezcla EXP-008": 517.09,
+      "SPY (referencia)": 475.6,
+      "Cartera combinada (3 patas)": 1483.32
+    },
+    "2026-04": {
+      "EXP-005": 534.41,
+      "Cortos": 413.15,
+      "Mezcla EXP-008": 552.36,
+      "SPY (referencia)": 525.57,
+      "Cartera combinada (3 patas)": 1499.92
+    },
+    "2026-05": {
+      "EXP-005": 575.99,
+      "Cortos": 369.39,
+      "Mezcla EXP-008": 563.47,
+      "SPY (referencia)": 553.22,
+      "Cartera combinada (3 patas)": 1508.85
+    },
+    "2026-06": {
+      "EXP-005": 590.0,
+      "Cortos": 326.35,
+      "Mezcla EXP-008": 566.72,
+      "SPY (referencia)": 547.53,
+      "Cartera combinada (3 patas)": 1483.08
+    },
+    "2026-07": {
+      "EXP-005": 521.21,
+      "Cortos": 308.64,
+      "Mezcla EXP-008": 529.22,
+      "SPY (referencia)": 547.72,
+      "Cartera combinada (3 patas)": 1359.08
+    },
+    "2026-08": {
+      "EXP-005": 550.44,
+      "Cortos": 284.01,
+      "Mezcla EXP-008": 520.81,
+      "SPY (referencia)": 562.4,
+      "Cartera combinada (3 patas)": 1355.25
+    },
+    "2026-09": {
+      "EXP-005": 535.8,
+      "Cortos": 328.16,
+      "Mezcla EXP-008": 506.94,
+      "SPY (referencia)": 560.55,
+      "Cartera combinada (3 patas)": 1370.9
+    },
+    "2026-10": {
+      "EXP-005": 476.26,
+      "Cortos": 319.1,
+      "Mezcla EXP-008": 512.82,
+      "SPY (referencia)": 555.47,
+      "Cartera combinada (3 patas)": 1308.18
+    },
+    "2026-11": {
+      "EXP-005": 465.45,
+      "Cortos": 349.44,
+      "Mezcla EXP-008": 502.05,
+      "SPY (referencia)": 538.71,
+      "Cartera combinada (3 patas)": 1316.94
+    },
+    "2026-12": {
+      "EXP-005": 460.78,
+      "Cortos": 321.69,
+      "Mezcla EXP-008": 496.24,
+      "SPY (referencia)": 533.93,
+      "Cartera combinada (3 patas)": 1278.7
+    }
+  }
+}
