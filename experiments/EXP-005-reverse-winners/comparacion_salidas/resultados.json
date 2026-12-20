@@ -1,0 +1,57 @@
+{
+  "ventana": [
+    "2024-01-02",
+    "2026-12-18"
+  ],
+  "dias": 745,
+  "senales_por_dia_promedio": 25.7,
+  "diaria_A": {
+    "equity_final": 692.95,
+    "retorno_pct": 39.1,
+    "max_drawdown_pct": -37.6,
+    "sharpe_anual": 0.47,
+    "operaciones": 6210,
+    "posiciones_final": 16
+  },
+  "diaria_B": {
+    "equity_final": 8.35,
+    "retorno_pct": -98.3,
+    "max_drawdown_pct": -98.2,
+    "sharpe_anual": -3.67,
+    "operaciones": 466,
+    "posiciones_final": 0
+  },
+  "mie_vie_A": {
+    "equity_final": 851.83,
+    "retorno_pct": 71.0,
+    "max_drawdown_pct": -35.2,
+    "sharpe_anual": 0.62,
+    "operaciones": 4382,
+    "posiciones_final": 16
+  },
+  "mie_vie_B": {
+    "equity_final": 5.06,
+    "retorno_pct": -99.0,
+    "max_drawdown_pct": -98.9,
+    "sharpe_anual": -2.8,
+    "operaciones": 486,
+    "posiciones_final": 0
+  },
+  "viernes_A": {
+    "equity_final": 789.08,
+    "retorno_pct": 58.4,
+    "max_drawdown_pct": -40.4,
+    "sharpe_anual": 0.57,
+    "operaciones": 3232,
+    "posiciones_final": 16
+  },
+  "viernes_B": {
+    "equity_final": 1.24,
+    "retorno_pct": -99.8,
+    "max_drawdown_pct": -99.7,
+    "sharpe_anual": -2.46,
+    "operaciones": 508,
+    "posiciones_final": 0
+  },
+  "SPY_retorno_pct": 58.7
+}
