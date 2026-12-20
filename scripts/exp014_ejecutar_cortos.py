@@ -27,7 +27,7 @@ from seguimiento_cortos import K_ATR, atr_pct_serie  # noqa: E402
 EXP = Path(__file__).resolve().parents[1] / "experiments" / "EXP-014-etoro-multi-estrategia"
 ESTADO = EXP / "estado_cortos.json"
 STOPS_EXP005 = EXP / "estado_stops_exp005.json"
-COMISION = 1.0
+COMISION_PCT = 0.0015  # eToro demo, ver exp014_ejecutar_exp005.py
 N_POS = 3
 
 
@@ -58,7 +58,7 @@ def abrir(a) -> dict:
         out["accion"] = "ninguna"
         return out
     n = len(elegidas)
-    monto = round((e["cash_disponible_usd"] - n * COMISION) / n, 2)
+    monto = round(e["cash_disponible_usd"] / (n * (1 + COMISION_PCT)), 2)
     out["vender_corto"] = [{"symbol": s, "monto_usd": monto} for s in elegidas]
     out["accion"] = "abrir"
     e["cohorte_pendiente"] = {"fecha": str(hoy), "simbolos": elegidas}
@@ -80,7 +80,7 @@ def sembrar(a) -> dict:
         e["cohorte"] = {"entrada": entrada, "salida": str(fechas_semana(hoy - dt.timedelta(days=1))[1]), "posiciones": {}}
     e["cohorte"]["posiciones"][a.symbol] = {"positionId": a.position_id, "fill": a.fill, "monto_usd": a.monto,
                                            "stop": stop, "cierre_minimo": a.fill}
-    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] - a.monto - COMISION, 2)
+    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] - a.monto * (1 + COMISION_PCT), 2)
     guardar(e)
     return {"symbol": a.symbol, "atr_pct": round(atr, 2), "stopLossRate": stop}
 
@@ -118,7 +118,7 @@ def cerrar(a) -> dict:
 def liquidar(a) -> dict:
     e = cargar()
     p = e["cohorte"]["posiciones"].pop(a.symbol)
-    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] + a.recibido - COMISION, 2)
+    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] + a.recibido * (1 - COMISION_PCT), 2)
     if not e["cohorte"]["posiciones"]:
         e["historial"].append({"entrada": e["cohorte"]["entrada"], "salida": e["cohorte"]["salida"], "simbolos": sorted(set(e.get("_cerradas", []) + [a.symbol])), "cash_final_usd": e["cash_disponible_usd"]})
         e.pop("_cerradas", None)

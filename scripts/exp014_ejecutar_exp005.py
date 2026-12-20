@@ -32,7 +32,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from exp014_senal_exp005 import senal_de_hoy  # noqa: E402
 
-COMISION_USD = 1.0
+COMISION_PCT = 0.0015  # eToro demo: ~0.15% (p.ej. $0.05 sobre $33), verificado con prepare-trade el 2026-12-19
 
 
 def ejecutar(cartera_actual: dict[str, int], cash_disponible_usd: float) -> dict:
@@ -57,13 +57,13 @@ def ejecutar(cartera_actual: dict[str, int], cash_disponible_usd: float) -> dict
     comprar_hoy = senal["comprar_hoy"]
     if comprar_hoy:
         n = len(comprar_hoy)
-        monto_neto = round((cash_disponible_usd - n * COMISION_USD) / n, 2)
+        monto_neto = round(cash_disponible_usd / (n * (1 + COMISION_PCT)), 2)
         if monto_neto > 0:
             resultado["comprar"] = [{"symbol": s, "monto_usd": monto_neto} for s in comprar_hoy]
         else:
             resultado["motivo_si_no_cobertura"] = (
                 f"Hay {n} señales de compra pero el efectivo disponible (${cash_disponible_usd}) "
-                f"no alcanza ni para la comisión (${n * COMISION_USD}) -- no se compra nada hoy."
+                f"no alcanza ni para la comisión (comisión ~{COMISION_PCT:.2%}) -- no se compra nada hoy."
             )
     return resultado
 

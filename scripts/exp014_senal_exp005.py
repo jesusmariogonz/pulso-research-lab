@@ -18,7 +18,7 @@ de cobertura/cierre de sesión) que ya usa y tiene pruebas
 completo de cada regla. Reglas vigentes desde el 4-dic-2026 (ver
 PREREGISTRATION.md de EXP-014, sección 1): entradas diarias al cierre,
 reparto de efectivo en partes iguales entre señales del día, sin stop,
-salida SOLO el día de rebalanceo (viernes, o jueves si el viernes es
+salida SOLO los miércoles y el día de rebalanceo (viernes, o jueves si el viernes es
 feriado NYSE) de lo que ya no califica.
 
 Salida (JSON a stdout): {"fecha", "es_dia_de_rebalanceo", "comprar_hoy",
@@ -162,7 +162,9 @@ def senal_de_hoy(tickers_en_cartera: list[str]) -> dict:
     en_cartera = set(tickers_en_cartera)
     comprar_hoy = sorted(tickers_califican - en_cartera)
 
-    rebalanceo = bool(pp.es_dia_de_rebalanceo(fecha))
+    # Regla vigente desde 2026-12-19: se revisa la salida el MIÉRCOLES y el día de rebalanceo
+    # (viernes, o jueves si el viernes es feriado NYSE). Ver PREREGISTRATION.md, registro de cambios.
+    rebalanceo = bool(pp.es_dia_de_rebalanceo(fecha)) or fecha.weekday() == 2
     vender_hoy = sorted(en_cartera - tickers_califican) if rebalanceo else []
 
     return {

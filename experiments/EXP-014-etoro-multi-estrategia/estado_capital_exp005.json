@@ -1,7 +1,8 @@
 {
   "capital_inicial_usd": 498.25,
-  "cash_disponible_usd": 24.77,
-  "comision_por_operacion_usd": 1.0,
-  "nota": "eToro demo tiene saldo enorme de prueba -- este cash_disponible es la disciplina de capital auto-impuesta de EXP-014 (ver PREREGISTRATION.md), no el balance real de la cuenta. Se actualiza solo via scripts/exp014_ejecutar_exp005.py + la tarea programada diaria.",
-  "ultima_actualizacion": "2026-12-18T14:53:00+00:00"
+  "cash_disponible_usd": 38.08,
+  "comision_por_operacion_usd": null,
+  "nota": "eToro demo tiene saldo enorme de prueba -- este cash_disponible es la disciplina de capital auto-impuesta de EXP-014 (ver PREREGISTRATION.md), no el balance real de la cuenta. Se actualiza solo via scripts/exp014_ejecutar_exp005.py + la tarea programada diaria. Corregido 2026-12-19: la comision real de eToro es ~0.15% (no $1); cash recalculado = 498.25 - 459.48 invertidos - ~0.69 de comision.",
+  "ultima_actualizacion": "2026-12-19T00:00:00+00:00",
+  "comision_pct": 0.0015
 }
