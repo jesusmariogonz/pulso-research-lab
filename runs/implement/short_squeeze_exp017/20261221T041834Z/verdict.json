@@ -1,0 +1,10 @@
+{
+  "modulo": "short_squeeze_exp017",
+  "destino": "src/prl/short_squeeze/exp017.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 4,
+  "motivo": null,
+  "llamadas": 4,
+  "tokens_salida": 183615,
+  "modelo": "deepseek-flash"
+}

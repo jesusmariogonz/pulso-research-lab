@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from prl.short_squeeze import exp017
+from prl.short_squeeze import evaluation, exp017
 from prl.short_squeeze.exp017 import ajustar_ohlc, retorno_forward
 
 
@@ -62,8 +62,16 @@ def inputs(tmp_path):
         df.index.name = "date"
         df.to_parquet(d / f"{t}.parquet")
 
-        fechas_sv = idx[::2]
-        sv_filas.append(pd.DataFrame({"date": fechas_sv, "symbol": t, "short_volume_ratio": 0.1 + 0.03 * i}))
+        # Diario (como el Reg SHO real) y con variación día a día (no
+        # constante) — si no, el rolling std de zscore_nivel(20) da 0 y
+        # short_volume_ratio_zscore_20d (una de las 4 columnas exigidas
+        # por SHORT_PRESSURE_SCORE) sale NaN siempre, sin importar la
+        # densidad de datos.
+        ruido_sv = np.random.default_rng(1000 + i).normal(0.0, 0.02, len(idx))
+        sv_filas.append(pd.DataFrame({
+            "date": idx, "symbol": t,
+            "short_volume_ratio": np.clip(0.1 + 0.03 * i + ruido_sv, 0.01, 0.99),
+        }))
 
         settlements = idx[::15]
         si_filas.append(pd.DataFrame({
@@ -172,3 +180,55 @@ def test_run_simbolo_sin_massive_no_lanza_excepcion(inputs, tmp_path):
     assert r["label"] in {"VALIDATED", "REJECTED", "INCONCLUSIVE"}
     guardado = json.loads((out / "results.json").read_text())
     assert guardado["n_simbolos_con_massive"] == len(UNIVERSO_SINTETICO)
+
+
+def test_run_usa_las_funciones_reales_de_evaluation_no_reimplementaciones_locales(inputs, tmp_path, monkeypatch):
+    """El orquestador debe llamar a prl.short_squeeze.evaluation para toda
+    la estadística (DSR, bootstrap, PBO, concentración, leave-one-out,
+    placebo) — nunca reimplementar sus propias versiones simplificadas.
+    Se verifica con monkeypatch: cada función real se envuelve para
+    registrar que fue invocada; si el orquestador tiene una
+    reimplementación local en su lugar, estos contadores quedan en 0."""
+    d, sv_path, si_path, massive_dir, universo_path = inputs
+    out = tmp_path / "run_llamadas"
+    out.mkdir()
+
+    llamadas = {"dsr": 0, "bootstrap": 0, "concentracion": 0, "leave_one_out": 0}
+
+    original_dsr = evaluation.deflated_sharpe_ratio
+    original_boot = evaluation.comparacion_bootstrap
+    original_conc = evaluation.concentracion_maxima
+    original_lto = evaluation.leave_one_ticker_out_signo
+
+    def dsr_envuelto(*args, **kwargs):
+        llamadas["dsr"] += 1
+        return original_dsr(*args, **kwargs)
+
+    def boot_envuelto(*args, **kwargs):
+        llamadas["bootstrap"] += 1
+        return original_boot(*args, **kwargs)
+
+    def conc_envuelto(*args, **kwargs):
+        llamadas["concentracion"] += 1
+        return original_conc(*args, **kwargs)
+
+    def lto_envuelto(*args, **kwargs):
+        llamadas["leave_one_out"] += 1
+        return original_lto(*args, **kwargs)
+
+    monkeypatch.setattr(evaluation, "deflated_sharpe_ratio", dsr_envuelto)
+    monkeypatch.setattr(evaluation, "comparacion_bootstrap", boot_envuelto)
+    monkeypatch.setattr(evaluation, "concentracion_maxima", conc_envuelto)
+    monkeypatch.setattr(evaluation, "leave_one_ticker_out_signo", lto_envuelto)
+
+    r = exp017.run(
+        d, sv_path, si_path, massive_dir, universo_path, out,
+        discovery_start="2025-02-01", discovery_end="2025-09-30",
+        validation_end="2026-03-31", locked_end="2026-11-30",
+        n_boot=10, n_placebos=10, n_particiones_pbo=4, seed=0,
+    )
+    assert r["variant_id_ganador"] is not None, "la fixture debe producir un ganador para que esta prueba sea significativa"
+    assert llamadas["dsr"] >= 1, "el DSR debe calcularse con evaluation.deflated_sharpe_ratio, no una reimplementación local"
+    assert llamadas["concentracion"] >= 1, "la concentración debe calcularse con evaluation.concentracion_maxima"
+    assert llamadas["leave_one_out"] >= 1, "leave-one-ticker-out debe calcularse con evaluation.leave_one_ticker_out_signo"
+    assert llamadas["bootstrap"] >= 1, "el bootstrap pareado debe calcularse con evaluation.comparacion_bootstrap"
