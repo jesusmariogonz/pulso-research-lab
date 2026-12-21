@@ -1,0 +1,10 @@
+{
+  "modulo": "short_squeeze_exp017",
+  "destino": "src/prl/short_squeeze/exp017.py",
+  "estado": "FALLIDO",
+  "iteraciones": 4,
+  "motivo": "ChunkedEncodingError: (\"Connection broken: ConnectionResetError(104, 'Connection reset by peer')\", ConnectionResetError(104, 'Connection reset by peer'))",
+  "llamadas": 3,
+  "tokens_salida": 96000,
+  "modelo": "deepseek-flash"
+}

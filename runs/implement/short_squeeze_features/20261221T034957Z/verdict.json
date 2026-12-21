@@ -1,0 +1,10 @@
+{
+  "modulo": "short_squeeze_features",
+  "destino": "src/prl/short_squeeze/features.py",
+  "estado": "FALLIDO",
+  "iteraciones": 1,
+  "motivo": "RuntimeError: falta DEEPSEEK_API_KEY en el entorno",
+  "llamadas": 0,
+  "tokens_salida": 0,
+  "modelo": "deepseek-flash"
+}

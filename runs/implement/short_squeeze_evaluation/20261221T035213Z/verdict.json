@@ -1,0 +1,10 @@
+{
+  "modulo": "short_squeeze_evaluation",
+  "destino": "src/prl/short_squeeze/evaluation.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 12454,
+  "modelo": "deepseek-flash"
+}

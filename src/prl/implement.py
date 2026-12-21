@@ -29,8 +29,12 @@ from prl.sandbox import CodigoNoPermitido, revisar_codigo
 
 ROOT = Path(__file__).resolve().parents[2]
 # El razonamiento del modelo cuenta contra max_tokens: con 12k las respuestas se
-# truncaban antes de cerrar el bloque de código (backtest, 11-nov-2026).
-TOKENS_POR_RESPUESTA = 32000
+# truncaban antes de cerrar el bloque de código (backtest, 11-nov-2026). Con
+# 32k volvió a truncarse (finish_reason="length", 0 caracteres de contenido,
+# las 3 iteraciones) en el orquestador de EXP-017 (short_squeeze_exp017,
+# 21-dic-2026) — es el módulo más largo hasta ahora (spec + tests de
+# integración más extensos). Subido a 48k.
+TOKENS_POR_RESPUESTA = 48000
 
 # Cada módulo declara su propio contrato (spec), archivo destino y test —
 # así un experimento nuevo no necesita tocar la lógica del ciclo, solo
