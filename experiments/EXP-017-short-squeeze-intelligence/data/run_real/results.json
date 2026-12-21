@@ -1,0 +1,287 @@
+{
+  "comparacion_bootstrap_vs_mejor_baseline": {
+    "frac_supera_baseline": null,
+    "motivo": "fechas_comunes_insuficientes_para_bootstrap"
+  },
+  "concentracion": {
+    "frac_max_ticker": 0.03178484107579462,
+    "n_senales": 409,
+    "ticker_max": "MPT"
+  },
+  "dsr": 0.3804532679317313,
+  "experiment": "EXP-017",
+  "fechas_t0": [
+    "2025-02-03",
+    "2025-02-10",
+    "2025-02-18",
+    "2025-02-25",
+    "2025-03-04",
+    "2025-03-11",
+    "2025-03-18",
+    "2025-03-25",
+    "2025-04-01",
+    "2025-04-08",
+    "2025-04-15",
+    "2025-04-23",
+    "2025-04-30",
+    "2025-05-07",
+    "2025-05-14",
+    "2025-05-21",
+    "2025-05-29",
+    "2025-06-05",
+    "2025-06-12",
+    "2025-06-20",
+    "2025-06-27",
+    "2025-07-07",
+    "2025-07-14",
+    "2025-07-21",
+    "2025-07-28",
+    "2025-08-04",
+    "2025-08-11",
+    "2025-08-18",
+    "2025-08-25",
+    "2025-09-02",
+    "2025-09-09",
+    "2025-09-16",
+    "2025-09-23",
+    "2025-09-30",
+    "2025-10-07",
+    "2025-10-14",
+    "2025-10-21",
+    "2025-10-28",
+    "2025-11-04",
+    "2025-11-11",
+    "2025-11-18",
+    "2025-11-25",
+    "2025-12-03",
+    "2025-12-10",
+    "2025-12-17",
+    "2025-12-24",
+    "2026-01-02",
+    "2026-01-09",
+    "2026-01-16",
+    "2026-01-26",
+    "2026-02-02",
+    "2026-02-09",
+    "2026-02-17",
+    "2026-02-24",
+    "2026-03-03",
+    "2026-03-10",
+    "2026-03-17",
+    "2026-03-24",
+    "2026-03-31",
+    "2026-04-08",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-29",
+    "2026-05-06",
+    "2026-05-13",
+    "2026-05-20",
+    "2026-05-28",
+    "2026-06-04",
+    "2026-06-11",
+    "2026-06-18",
+    "2026-06-26",
+    "2026-07-06",
+    "2026-07-13",
+    "2026-07-20",
+    "2026-07-27",
+    "2026-08-03",
+    "2026-08-10",
+    "2026-08-17",
+    "2026-08-24",
+    "2026-08-31",
+    "2026-09-08",
+    "2026-09-15",
+    "2026-09-22",
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27"
+  ],
+  "label": "REJECTED",
+  "leave_one_ticker_out": {
+    "reversiones": 0,
+    "revierte_con_algun_ticker": false,
+    "signo_original": 1
+  },
+  "mejor_baseline_10d": {
+    "horizonte": 10,
+    "metricas": {
+      "frac_positivo": 1.0,
+      "media": 0.12063322431196166,
+      "mediana": 0.12063322431196166,
+      "n_retornos": 1,
+      "n_senales": 1
+    },
+    "nombre": "baseline_combo_ingenuo"
+  },
+  "metricas_locked": {
+    "baseline_buy_hold": {
+      "10": {
+        "frac_positivo": 0.4462025316455696,
+        "media": -0.0006262041337728337,
+        "mediana": -0.012314479914409926,
+        "n_retornos": 5688,
+        "n_senales": 5688
+      },
+      "20": {
+        "frac_positivo": 0.4231715893108298,
+        "media": -0.0116246172686827,
+        "mediana": -0.03019978881981683,
+        "n_retornos": 5688,
+        "n_senales": 5688
+      },
+      "5": {
+        "frac_positivo": 0.4704641350210971,
+        "media": 0.0015019216594476148,
+        "mediana": -0.003990500830690302,
+        "n_retornos": 5688,
+        "n_senales": 5688
+      }
+    },
+    "baseline_combo_ingenuo": {
+      "10": {
+        "frac_positivo": 1.0,
+        "media": 0.12063322431196166,
+        "mediana": 0.12063322431196166,
+        "n_retornos": 1,
+        "n_senales": 1
+      },
+      "20": {
+        "frac_positivo": 1.0,
+        "media": 0.1839520256142395,
+        "mediana": 0.1839520256142395,
+        "n_retornos": 1,
+        "n_senales": 1
+      },
+      "5": {
+        "frac_positivo": 1.0,
+        "media": 0.1157205899858702,
+        "mediana": 0.1157205899858702,
+        "n_retornos": 1,
+        "n_senales": 1
+      }
+    },
+    "baseline_solo_demand_trigger": {
+      "10": {
+        "frac_positivo": 0.3924050632911392,
+        "media": -0.019908210784142948,
+        "mediana": -0.012765945790308875,
+        "n_retornos": 79,
+        "n_senales": 79
+      },
+      "20": {
+        "frac_positivo": 0.45569620253164556,
+        "media": -0.01146369241593492,
+        "mediana": -0.041405276165435434,
+        "n_retornos": 79,
+        "n_senales": 79
+      },
+      "5": {
+        "frac_positivo": 0.4430379746835443,
+        "media": -0.022084096795614478,
+        "mediana": -0.01388890162492451,
+        "n_retornos": 79,
+        "n_senales": 79
+      }
+    },
+    "baseline_solo_short_pressure": {
+      "10": {
+        "frac_positivo": 0.5454545454545454,
+        "media": 0.0046757526974565596,
+        "mediana": 0.014229863821481503,
+        "n_retornos": 11,
+        "n_senales": 11
+      },
+      "20": {
+        "frac_positivo": 0.45454545454545453,
+        "media": -0.008998336923192983,
+        "mediana": -0.012627726702962527,
+        "n_retornos": 11,
+        "n_senales": 11
+      },
+      "5": {
+        "frac_positivo": 0.5454545454545454,
+        "media": 0.01294208409568605,
+        "mediana": 0.0022658673669582186,
+        "n_retornos": 11,
+        "n_senales": 11
+      }
+    },
+    "ganador": {
+      "10": {
+        "frac_positivo": 0.46943765281173594,
+        "media": 0.005772084591020632,
+        "mediana": -0.006063040417057075,
+        "n_retornos": 409,
+        "n_senales": 409
+      },
+      "20": {
+        "frac_positivo": 0.4449877750611247,
+        "media": 0.0013375450124292788,
+        "mediana": -0.014893633254030925,
+        "n_retornos": 409,
+        "n_senales": 409
+      },
+      "5": {
+        "frac_positivo": 0.49877750611246946,
+        "media": 0.006877336412797838,
+        "mediana": 0.0,
+        "n_retornos": 409,
+        "n_senales": 409
+      }
+    }
+  },
+  "motivo": null,
+  "n_horizontes_superados": 0,
+  "n_simbolos_con_datos": 200,
+  "n_simbolos_con_massive": 200,
+  "n_simbolos_universo": 200,
+  "n_trials_dsr": 30,
+  "n_variantes_grid_total": 30,
+  "n_variantes_pbo": 5,
+  "n_variantes_sobreviven_filtro_soporte": 5,
+  "notes": [
+    "MFE/MAE/drawdown/tiempo-a-objetivo fuera de alcance v1.",
+    "DEMAND_TRIGGER usa gap premarket real de Massive.",
+    "n_simbolos_con_massive: 200"
+  ],
+  "pbo": 0.9523809523809523,
+  "placebo": {
+    "media_placebos": -0.0005153304814417651,
+    "media_real": 0.005772084591020632,
+    "n_placebos": 1000,
+    "percentil": 0.79,
+    "placebo_distingue": false,
+    "varianza_no_trivial": true
+  },
+  "sensibilidad_vecinos": {
+    "vecino_destruye_mas_50pct": true,
+    "vecino_revierte_signo": true,
+    "vecinos": [
+      {
+        "media": -0.0019192736047502813,
+        "n_senales": 172,
+        "umbral_short_pressure": 0.8
+      },
+      {
+        "media": 0.003251985106164907,
+        "n_senales": 45,
+        "umbral_short_pressure": 0.85
+      },
+      {
+        "media": 0.0046757526974565596,
+        "n_senales": 11,
+        "umbral_short_pressure": 0.9
+      },
+      {
+        "media": null,
+        "n_senales": 0,
+        "umbral_short_pressure": 0.95
+      }
+    ]
+  },
+  "variant_id_ganador": "sp75_dtninguna"
+}
