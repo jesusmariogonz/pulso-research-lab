@@ -130,7 +130,8 @@ TESTS que deben pasar (no los modifiques):
 ```
 {previo}{fallo}
 Responde SOLO con un bloque ```python con el archivo completo (`from __future__ import annotations` permitido).
-Imports permitidos: pandas, numpy, scipy, math, json, pathlib, itertools, datetime, typing, dataclasses, y `prl` (otros módulos del paquete)."""
+Imports permitidos: pandas, numpy, scipy, math, json, pathlib, itertools, datetime, typing, dataclasses, y `prl` (otros módulos del paquete).
+NUNCA uses estos nombres/atributos (la revisión de seguridad los rechaza sin excepción, sin importar el contexto): exec, eval, compile, __import__, input, breakpoint, globals, locals, getattr, setattr, delattr, ni .system/.popen/.remove/.unlink/.rmdir/.rmtree/.rename/.environ/.getenv, ni ningún atributo que empiece con doble guion bajo (dunder)."""
 
 
 def _correr_tests(test: Path) -> tuple[bool, str]:
