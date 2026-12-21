@@ -426,3 +426,4 @@ Plan calculado con los datos del cierre del 2026-12-18 (ejecución a mercado abi
 ## 2026-12-21 — Chequeo de apertura: stops EXP-005
 Subieron 10 de 14 (ABR, RH, ROCK, DFH sin cambio): COIN 78.96→79.26, DY 168.08→169.51, NVDA 125.68→126.09, WHR 19.17→19.44, LEU 67.35→69.64, QDEL 6.38→6.39, PLAB 17.01→17.07, MARA 3.887→3.894, VRRM 1.358→1.395, AGNT 1.978→2.085. Todos PATCH 202; releídos los stops actuales de eToro antes (ninguno bajó).
 Chequeo de mediodía (21-dic): subieron COIN 79.26→83.90, NVDA 126.09→126.24, AGNT 2.085→2.105; el resto sin cambios. (Dos PATCH se repitieron tras un reinicio de la sesión; 202 en los tres.)
+Chequeo de antes del cierre (21-dic): subió AGNT 2.105→2.365; el resto sin cambios.
