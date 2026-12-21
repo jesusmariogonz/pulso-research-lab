@@ -16,7 +16,7 @@
       "fill": 268.08,
       "positionId": 3658954734,
       "monto_usd": 57.29,
-      "stop": 245.99
+      "stop": 252.3075
     },
     "DIS": {
       "leg": "B",
@@ -24,7 +24,7 @@
       "fill": 129.44,
       "positionId": 3658956078,
       "monto_usd": 75.22,
-      "stop": 122.28
+      "stop": 124.0987
     },
     "EMR": {
       "leg": "B",
@@ -32,7 +32,7 @@
       "fill": 162.9,
       "positionId": 3658956144,
       "monto_usd": 53.87,
-      "stop": 150.51
+      "stop": 151.4179
     },
     "PLTR": {
       "leg": "C",
@@ -40,7 +40,7 @@
       "fill": 208.4,
       "positionId": 3658956669,
       "monto_usd": 68.07,
-      "stop": 189.33
+      "stop": 193.0151
     },
     "WOLF": {
       "leg": "C",

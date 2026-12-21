@@ -430,3 +430,6 @@ Chequeo de antes del cierre (21-dic): subió AGNT 2.105→2.365; el resto sin ca
 
 ## 2026-12-21 — EXP-005: ajuste diario (22:19 UTC)
 `data-build` OK (run 50912994322, datos al 2026-12-21, integridad OK, cobertura OK). No es miércoles ni viernes: sin ventas. Señales de compra: ACMR, DCH, GTM, pero el efectivo de la pata ($24.77) alcanza solo ~$7.26 por posición tras $1 de comisión por compra, por debajo del mínimo de eToro ($10 por posición): **no se compró nada** (el script ahora aplica ese mínimo). Efectivo sin cambio: $24.77.
+
+## 2026-12-21 — Mezcla EXP-008: ajuste diario (22:23 UTC)
+Datos al 2026-12-21. Sin salidas ni compras nuevas (sin señales de entrada elegibles). Stops subidos: AMZN 245.99→252.31, DIS 122.28→124.10, EMR 150.51→151.42, PLTR 189.33→193.02 (PATCH 202; WOLF sin cambio). Efectivo por pata: B $9.92, C −$1.71, D $199.30.
