@@ -1,7 +1,7 @@
 {
   "cash": {
-    "B": 199.3,
-    "C": 99.65,
+    "B": 9.92,
+    "C": -1.71,
     "D": 199.3
   },
   "capital_leg": {
@@ -9,5 +9,46 @@
     "C": 99.65,
     "D": 199.3
   },
-  "posiciones": {}
+  "posiciones": {
+    "AMZN": {
+      "leg": "B",
+      "estrategia": "trend_following",
+      "fill": 268.08,
+      "positionId": 3658954734,
+      "monto_usd": 57.29,
+      "stop": 245.99
+    },
+    "DIS": {
+      "leg": "B",
+      "estrategia": "trend_following",
+      "fill": 129.44,
+      "positionId": 3658956078,
+      "monto_usd": 75.22,
+      "stop": 122.28
+    },
+    "EMR": {
+      "leg": "B",
+      "estrategia": "trend_following",
+      "fill": 162.9,
+      "positionId": 3658956144,
+      "monto_usd": 53.87,
+      "stop": 150.51
+    },
+    "PLTR": {
+      "leg": "C",
+      "estrategia": "momentum_breakout",
+      "fill": 208.4,
+      "positionId": 3658956669,
+      "monto_usd": 68.07,
+      "stop": 189.33
+    },
+    "WOLF": {
+      "leg": "C",
+      "estrategia": "momentum_breakout",
+      "fill": 29.57,
+      "positionId": 3658956722,
+      "monto_usd": 31.29,
+      "stop": 26.25
+    }
+  }
 }

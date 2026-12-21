@@ -23,7 +23,7 @@ import pandas as pd
 
 EXP = Path(__file__).resolve().parents[1] / "experiments" / "EXP-014-etoro-multi-estrategia"
 ESTADO = EXP / "estado_mezcla.json"
-COMISION_PCT = 0.0015  # eToro demo, ver exp014_ejecutar_exp005.py
+COMISION = 1.0  # acciones largas: $1 REAL por compra (fills del 2026-12-21)
 MONTO_MIN = 10.0
 CAPITAL = 498.25
 PESOS = {"B": 0.40, "C": 0.20, "D": 0.40}
@@ -114,12 +114,12 @@ def plan(a) -> dict:
         for c in sorted(lista, key=lambda x: x["symbol"]):
             if c["symbol"] in ocupados:
                 continue
-            monto = min(e["capital_leg"][leg] * RISK[leg] / c["rps"] * c["entry"], cash[leg] / (1 + COMISION_PCT))
+            monto = min(e["capital_leg"][leg] * RISK[leg] / c["rps"] * c["entry"], cash[leg] - COMISION)
             if monto < MONTO_MIN:
                 out["advertencias"].append(f"{leg} {c['symbol']}: efectivo del leg insuficiente (${cash[leg]:.2f}), se omite")
                 continue
             monto = round(monto, 2)
-            cash[leg] = round(cash[leg] - monto * (1 + COMISION_PCT), 2)
+            cash[leg] = round(cash[leg] - monto - COMISION, 2)
             ocupados.add(c["symbol"])
             out["comprar"].append({"symbol": c["symbol"], "leg": leg, "estrategia": c["estrategia"], "monto_usd": monto, "stop_inicial_ref": round(c["stop"], 4), "entry_ref": round(c["entry"], 4)})
     guardar(e)  # persiste los stops subidos (no toca cash)
@@ -129,7 +129,7 @@ def plan(a) -> dict:
 def sembrar(a) -> dict:
     e = cargar()
     e["posiciones"][a.symbol] = {"leg": a.leg, "estrategia": a.estrategia, "fill": a.fill, "positionId": a.position_id, "monto_usd": a.monto, "stop": a.stop}
-    e["cash"][a.leg] = round(e["cash"][a.leg] - a.monto * (1 + COMISION_PCT), 2)
+    e["cash"][a.leg] = round(e["cash"][a.leg] - a.monto - COMISION, 2)
     guardar(e)
     return {"ok": True, "cash_leg": e["cash"][a.leg]}
 
@@ -137,7 +137,7 @@ def sembrar(a) -> dict:
 def liquidar(a) -> dict:
     e = cargar()
     p = e["posiciones"].pop(a.symbol)
-    e["cash"][p["leg"]] = round(e["cash"][p["leg"]] + a.recibido * (1 - COMISION_PCT), 2)
+    e["cash"][p["leg"]] = round(e["cash"][p["leg"]] + a.recibido - COMISION, 2)
     guardar(e)
     return {"ok": True, "cash_leg": e["cash"][p["leg"]]}
 
