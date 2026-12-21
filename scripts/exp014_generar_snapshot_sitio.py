@@ -28,6 +28,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 CAPITAL_POR_PATA_USD = 498.25
+CAPITAL_POR_PATA_MXN = 10000  # tipo de cambio de referencia del experimento: 10,000 MXN por pata = $498.25 (18-dic-2026)
 
 
 def _pata_sin_ejecutar(nombre: str, descripcion: str, estado: str, nota_estado: str) -> dict:
@@ -49,7 +50,7 @@ def _pata_sin_ejecutar(nombre: str, descripcion: str, estado: str, nota_estado: 
     }
 
 
-def generar(entrada: dict) -> dict:
+def generar(entrada: dict, previo: dict | None = None) -> dict:
     posiciones = entrada["posiciones_exp005"]
     cash = entrada["cash_exp005_usd"]
     invertido = round(sum(p["invertido"] for p in posiciones), 2)
@@ -126,6 +127,27 @@ def generar(entrada: dict) -> dict:
     equity_total = round(equity_exp005 + pata_cortos["equityActualUSD"] + pata_exp008["equityActualUSD"], 2)
     capital_total = CAPITAL_POR_PATA_USD * 3
 
+    # --- Cifras en pesos y P&L del día (el tipo de cambio es el de referencia del experimento, no el de mercado) ---
+    from zoneinfo import ZoneInfo
+    fx = CAPITAL_POR_PATA_MXN / CAPITAL_POR_PATA_USD
+    hoy_ny = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    hist = [h for h in (previo or {}).get("resumen", {}).get("historial", []) if h["fecha"] != hoy_ny]
+    base_dia = hist[-1]["equityUSD"] if hist else capital_total
+    hist.append({"fecha": hoy_ny, "equityUSD": equity_total})
+    invertido_total = round(sum(pt["invertidoUSD"] for pt in (pata_exp005, pata_cortos, pata_exp008)), 2)
+    pnl_total = round(equity_total - capital_total, 2)
+    pnl_dia = round(equity_total - base_dia, 2)
+    extra = {
+        "fxMXNPorUSD": round(fx, 3),
+        "equityActualTotalMXN": round(equity_total * fx),
+        "capitalInicialTotalMXN": round(capital_total * fx),
+        "pnlTotalUSD": pnl_total, "pnlTotalMXN": round(pnl_total * fx),
+        "pnlDiaUSD": pnl_dia, "pnlDiaMXN": round(pnl_dia * fx), "cierreAnteriorUSD": round(base_dia, 2),
+        "invertidoUSD": invertido_total, "invertidoMXN": round(invertido_total * fx),
+        "efectivoUSD": round(equity_total - invertido_total - sum(pt["pnlNoRealizadoUSD"] for pt in (pata_exp005, pata_cortos, pata_exp008)), 2),
+        "historial": hist[-60:],
+    }
+
     return {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "cuenta": "eToro demo",
@@ -135,6 +157,7 @@ def generar(entrada: dict) -> dict:
             "retornoTotalPct": round((equity_total / capital_total - 1) * 100, 2),
             "totalAbiertas": n_abiertas,
             "totalCerradas": 0,
+            **extra,
         },
         "patas": [pata_exp005, pata_cortos, pata_exp008],
     }
@@ -144,7 +167,9 @@ if __name__ == "__main__":
     if len(sys.argv) != 3:
         raise SystemExit("Uso: python scripts/exp014_generar_snapshot_sitio.py entrada.json salida.json")
     entrada = json.loads(Path(sys.argv[1]).read_text())
-    salida = generar(entrada)
+    destino = Path(sys.argv[2])
+    previo = json.loads(destino.read_text()) if destino.exists() else None
+    salida = generar(entrada, previo)
     Path(sys.argv[2]).write_text(json.dumps(salida, indent=2, ensure_ascii=False) + "\n")
     resumen = salida["resumen"]
     print(f"Escrito: {sys.argv[2]} (equity total ${resumen['equityActualTotalUSD']}, {resumen['retornoTotalPct']}%)")
