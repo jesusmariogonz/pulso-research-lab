@@ -1407,6 +1407,38 @@
       "ultima_fecha": "2026-11-30 19:00:00-05:00",
       "motivo_corte": null,
       "sha256": "2bd61e9891c809b0b2d11cb72d005087c68272c04747510fda71e6fd7691c71f"
+    },
+    "BL": {
+      "filas_1min": 142182,
+      "filas_15min": 13255,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c38261dc1b943558e298b9e3e948ea622e048db6eec947ae819b1aaafea43117"
+    },
+    "PNRG": {
+      "filas_1min": 28961,
+      "filas_15min": 8243,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 15:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "3662f377670112ee3187dad1cf5a2c65b66733c93bd6e34755f9934b89496114"
+    },
+    "UPWK": {
+      "filas_1min": 181441,
+      "filas_15min": 16290,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 17:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a935ba66a466285fa61c8c76e09d394309c8830b5fa630b450e9cdfa4c5a95e4"
+    },
+    "BH": {
+      "filas_1min": 61019,
+      "filas_15min": 11344,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b37c55e575f55b70296c10d4be2dcb51a00d8e18e1aca2218121ccae6a545cca"
     }
   },
   "generado_utc": "2026-12-21T02:56:53.336830+00:00",
