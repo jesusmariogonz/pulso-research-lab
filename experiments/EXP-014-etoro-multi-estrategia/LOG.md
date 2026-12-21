@@ -409,3 +409,6 @@ estaban** y `estado_capital_exp005.json` no cambió (cash 24.77 USD). El rebalan
 ejecutar; la próxima ventana es el siguiente ajuste diario con datos frescos. El usuario preguntó si los datos pueden venir de
 eToro en vez de Yahoo (ruta de velas diarias disponible, máx. 1,000 por llamada, 120 llamadas/min compartidas, solo desde la
 herramienta MCP; ver conversación): queda como decisión de diseño pendiente.
+
+## 2026-12-21 — Cortos: pre-registro de la cohorte (antes de la apertura)
+Datos hasta el cierre del 2026-12-18; 39 acciones cumplen los 4 filtros. Cohorte elegida: **LZB, AAP, WAFD**, $165.83 cada una (capital de la pata $498.25, comisión ~0.15%), stop 2.5×ATR(14) que solo baja. Plan en `cortos_plan_2026-12-21.json`. Nota: el backtest 2026 de esta pata (`backtest_2026/`) dio −35.4% en el año; la apertura sigue programada (9:40 ET) a menos que el usuario decida pausarla.

@@ -1,0 +1,14 @@
+{
+  "cash_disponible_usd": 498.25,
+  "capital_inicial_usd": 498.25,
+  "cohorte": null,
+  "historial": [],
+  "cohorte_pendiente": {
+    "fecha": "2026-12-21",
+    "simbolos": [
+      "LZB",
+      "AAP",
+      "WAFD"
+    ]
+  }
+}
