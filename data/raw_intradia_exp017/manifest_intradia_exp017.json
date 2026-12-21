@@ -1359,6 +1359,14 @@
       "ultima_fecha": "2026-11-30 16:30:00-05:00",
       "motivo_corte": null,
       "sha256": "d510723b03fde1a6c8ce8ab74104e3c5b022b36707b362c1ef4888ac76d7d735"
+    },
+    "RVLV": {
+      "filas_1min": 150701,
+      "filas_15min": 13385,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a554d18081727b920340d08ae6e3d001fd324364f50a1c2e27db5f7a8365b3ac"
     }
   },
   "generado_utc": "2026-12-21T02:56:53.336830+00:00",
