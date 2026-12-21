@@ -1447,6 +1447,30 @@
       "ultima_fecha": "2026-11-30 19:15:00-05:00",
       "motivo_corte": null,
       "sha256": "5e2d53f0f2e9ce2d106cba6e04c2e8748a4c96f78ee0c2ffdb24da24cce73b0e"
+    },
+    "HIVE": {
+      "filas_1min": 252247,
+      "filas_15min": 26734,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "3fa54107d872bc7c2830dce2a9c9cf5664eb810c9e3efe6d472f3f8e647e6858"
+    },
+    "BJRI": {
+      "filas_1min": 109535,
+      "filas_15min": 12739,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "45fdffccb643d6993cba04013d7fd3bf6c8a588682182d532359e2aa35e6c199"
+    },
+    "BKSY": {
+      "filas_1min": 185106,
+      "filas_15min": 21177,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "8faa715d409c380928bf00bcb28188332ee8b1d48e90cfe952d9c8f1f5a21b46"
     }
   },
   "generado_utc": "2026-12-21T02:56:53.336830+00:00",
