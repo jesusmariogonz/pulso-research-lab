@@ -71,6 +71,934 @@
       "ultima_fecha": "2026-11-30 19:30:00-05:00",
       "motivo_corte": null,
       "sha256": "25f4f8bf64322b2e8222c88e2bfea18ca7eb33641086dc2cee1dc2242fd67a05"
+    },
+    "ASST": {
+      "filas_1min": 258880,
+      "filas_15min": 26828,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c37daca90f349c4659e7c46e13908cfc06a6fab3005af458e0ea6a6fb69da732"
+    },
+    "BNAI": {
+      "filas_1min": 124688,
+      "filas_15min": 21608,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a66144945aecbc65f8379c8549c634bf0767af09b2c922a1c1d37dbd9285d422"
+    },
+    "SHAZ": {
+      "filas_1min": 66954,
+      "filas_15min": 8076,
+      "primera_fecha": "2025-12-18 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ebcc388042765499cc990e846a96ed5c11991e9f780242f35a683f331a0b6dd9"
+    },
+    "LUNR": {
+      "filas_1min": 284267,
+      "filas_15min": 28721,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ddbd3a0df47bbbd2777687176ca5d3328dff6439d674d406d862be55f6971405"
+    },
+    "WOLF": {
+      "filas_1min": 248689,
+      "filas_15min": 25429,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "425e8d80f914caf945be7c52f958fa3f7a8afab590c9edd5ba1867d3a0cfb3b0"
+    },
+    "WHR": {
+      "filas_1min": 175833,
+      "filas_15min": 16148,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2aff9d6e3e24f320feec5907331c9119d3813e655460e7b8599feaea553d67eb"
+    },
+    "RDW": {
+      "filas_1min": 296734,
+      "filas_15min": 27673,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "47f620464d7ecfc36e42c823b70eca787a2d04e5f95ad4f0b66e90e809f10589"
+    },
+    "AMBA": {
+      "filas_1min": 157817,
+      "filas_15min": 17025,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "637f9c59a030c5f6419597070dd8682ec9360e7e7a0d4c1bc6c35563be1ebc72"
+    },
+    "OPEN": {
+      "filas_1min": 333073,
+      "filas_15min": 28886,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "6f500ad7bfb85297fc63015ede03480145df2942bd909ba472baa8d7d3b45a94"
+    },
+    "RUN": {
+      "filas_1min": 226722,
+      "filas_15min": 24969,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "597b9f44470eaedaf64fb1ab114f58d2955415f7edbcd0e3f7a4a487e372c678"
+    },
+    "WU": {
+      "filas_1min": 191048,
+      "filas_15min": 18630,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c05342ba9f7203abc1f6dc108bb4be4cf7a0398c4b3a70f9e0b7d87e7d1fa700"
+    },
+    "ABSI": {
+      "filas_1min": 213565,
+      "filas_15min": 24368,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2a4dfe2a9d1e67b4a7edf739131a7e7d01e656e7afdca7459b1ecbd76f2b1b99"
+    },
+    "JBLU": {
+      "filas_1min": 220916,
+      "filas_15min": 23341,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "1fe4a4060cd730dfe87886815cf9e50736af1068a581939d95542919621c3086"
+    },
+    "FLNC": {
+      "filas_1min": 239607,
+      "filas_15min": 25969,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "499b1b0bc1e0005bf21466b6985479e5fa17c1aa5c3d8f132523e8e115bdac06"
+    },
+    "CRTO": {
+      "filas_1min": 102664,
+      "filas_15min": 12811,
+      "primera_fecha": "2025-02-03 09:15:00-05:00",
+      "ultima_fecha": "2026-11-30 15:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "09a217bbe340261241e613248a66e36e8acc2096a28627dada772fd0772bbd54"
+    },
+    "NUAI": {
+      "filas_1min": 174929,
+      "filas_15min": 18785,
+      "primera_fecha": "2025-08-13 04:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "7e2a0149f64cbdc35594ef69c203fcb4d1211c9a18cc4ae42b1880bec0201ea2"
+    },
+    "UUUU": {
+      "filas_1min": 261186,
+      "filas_15min": 27379,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "6b65adf392c09b8fbb45230b5dfb0b2f90c65dba443a500774f1b616cc6475ef"
+    },
+    "LEU": {
+      "filas_1min": 181312,
+      "filas_15min": 21017,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "85ce3454478f90ad29b81ceffb7f940e6ac23dcad941d451efa229cc50cb270b"
+    },
+    "WEN": {
+      "filas_1min": 204880,
+      "filas_15min": 21275,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "71fbac0b21fb0c9f0b72597a79574db290f74a05e8b4f6c93b6c15ab8f7c9a65"
+    },
+    "BHF": {
+      "filas_1min": 131725,
+      "filas_15min": 13004,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 18:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9b9301eb61b2abb70995c8e92894199d0716c4356b732a641ccfd42b48a5072c"
+    },
+    "SEDG": {
+      "filas_1min": 207996,
+      "filas_15min": 23292,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "538af32c65117c7f3ce399761225d996ff1c13c04919de8b4de9a044eec7ffe6"
+    },
+    "BTDR": {
+      "filas_1min": 218644,
+      "filas_15min": 24666,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f6f7698bb28f08d2c83e9ccc1037df1b11ea20f06cabc34f4074003127d79e6f"
+    },
+    "SOUN": {
+      "filas_1min": 348557,
+      "filas_15min": 29238,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "cfa92cb6b7f088476ae723b8e44f13bd33cf350e2ee87f435b5b902a6503416d"
+    },
+    "UPST": {
+      "filas_1min": 237500,
+      "filas_15min": 26244,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "cec262dd90b24bd9c9b2e2dcbda833731bf94caa278313853e89750afe5fa5d4"
+    },
+    "GENI": {
+      "filas_1min": 181836,
+      "filas_15min": 15910,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "14151301943c9c215e85310682641d58840f065a2b2cd7cf8758494e570138d3"
+    },
+    "QUBT": {
+      "filas_1min": 319202,
+      "filas_15min": 29071,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "63886a1c3f3ecd147d19868827c6c70ef22a183d1cf483151df694e3ef337708"
+    },
+    "FCEL": {
+      "filas_1min": 208596,
+      "filas_15min": 23087,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "d280abcadf45d3309ddcf3e2f34df3ffdb107bfaf3e350525f0e17610f425770"
+    },
+    "QS": {
+      "filas_1min": 283022,
+      "filas_15min": 28370,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "370fd76536784bf2e7eaabfce29b8cd05aadfaea117ab66df47972ccca18f717"
+    },
+    "CBRL": {
+      "filas_1min": 159245,
+      "filas_15min": 14856,
+      "primera_fecha": "2025-02-03 07:45:00-05:00",
+      "ultima_fecha": "2026-11-30 18:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9da0342b1b20b7725b70d4af7b86a307685396113a368950b708d38dfcc2244f"
+    },
+    "UAA": {
+      "filas_1min": 192452,
+      "filas_15min": 18787,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 17:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "4c21b59a7e940c1b1008f332a12de8ccfecf10e3d03a577e058da9721f77597d"
+    },
+    "UCTT": {
+      "filas_1min": 142295,
+      "filas_15min": 15286,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 18:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9eb45949b86b17b1b05d26516f3377b39901516244a800574ca32c13a7a0b2db"
+    },
+    "BORR": {
+      "filas_1min": 185821,
+      "filas_15min": 18499,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b1e91e50211402c1d6ad13445dea0ed3e74d1ac7179cd6246e07ce68aeeb78bd"
+    },
+    "DNN": {
+      "filas_1min": 213448,
+      "filas_15min": 23696,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2e32ab6a48e88f1d892688a452e3c765740c7753905a0888724d76f96030c5bd"
+    },
+    "CNEY": {
+      "filas_1min": 56086,
+      "filas_15min": 14000,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 15:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ea99a4b3669e59cabab4d85c4445ae29b55d3bf382cf9bd295351069bcf4eacc"
+    },
+    "BRBR": {
+      "filas_1min": 176272,
+      "filas_15min": 14132,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b5f51c8753844834b94955033389d95671d961b69a55527d87cad1769d9f8bf3"
+    },
+    "FLO": {
+      "filas_1min": 181780,
+      "filas_15min": 15824,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "eeb4641b39df41dde7dbaf24164c14fc043831d2f5cc38922145ca331acb694d"
+    },
+    "SLGL": {
+      "filas_1min": 15990,
+      "filas_15min": 6352,
+      "primera_fecha": "2025-02-03 06:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "31212cb1c0f30f925649091f37dc4e1fc187ac43e73933f9579806c65ee53796"
+    },
+    "SG": {
+      "filas_1min": 195135,
+      "filas_15min": 19517,
+      "primera_fecha": "2025-02-03 06:45:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "916006e986c263d5ff897e6c1cf6728b17d84e8e307ca1b59fbf2377a832f5e3"
+    },
+    "BBAI": {
+      "filas_1min": 355089,
+      "filas_15min": 29131,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "269c5cb9306f6bae23e4556de5aac5a5a8b455f0f9fe241515a02240150fc885"
+    },
+    "LCID": {
+      "filas_1min": 293927,
+      "filas_15min": 28452,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "aeff9aa878539cf3775b8afa993767d492a504c41f2c11525fce67b2a60d1c2f"
+    },
+    "BXDC": {
+      "filas_1min": 44231,
+      "filas_15min": 4042,
+      "primera_fecha": "2026-05-14 11:30:00-04:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "7f9a734d0b9d44679b12df968f3bc7c2327459b6327cf64777263034c9942422"
+    },
+    "BLBD": {
+      "filas_1min": 110962,
+      "filas_15min": 13010,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "341094aa826254160059ce47b715989ec978f52e0d5bfd4523119b07404fb1ad"
+    },
+    "FRMI": {
+      "filas_1min": 164001,
+      "filas_15min": 17261,
+      "primera_fecha": "2025-10-01 11:45:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f8ebc42f2dd21075f3652fa34b7f2efab9c82eac7c579700c076fb2d199f4db6"
+    },
+    "AI": {
+      "filas_1min": 233586,
+      "filas_15min": 25997,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f954932b6017e4602c55156ea5a341e392a1e4fca9597ee1bbdb9e8322555ae7"
+    },
+    "WGS": {
+      "filas_1min": 137414,
+      "filas_15min": 14672,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "14d173678d284c65cac04ab5332e45eae8de0a860ac7b530011c56bdc5d98d74"
+    },
+    "KEEL": {
+      "filas_1min": 116107,
+      "filas_15min": 10523,
+      "primera_fecha": "2026-04-06 04:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "debc08557d7a74b29f95b9905d56ae560a8f1d7c115945805ef61634c866bb9f"
+    },
+    "GLOB": {
+      "filas_1min": 163547,
+      "filas_15min": 14318,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "e553786279559aaee249907a008ff38081f886bf8ea07a08bc54e464adb47014"
+    },
+    "AMPX": {
+      "filas_1min": 230293,
+      "filas_15min": 25540,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "4310d137c0ffe475532d4b27de8515e3b9ee1eadcc71225512a1ececee5630a1"
+    },
+    "MPT": {
+      "filas_1min": 86438,
+      "filas_15min": 8335,
+      "primera_fecha": "2026-02-02 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5a3b508ffbe3456fb34ae42770058b20c446a0549efbeb95c74d213c1bb18bbb"
+    },
+    "HYMC": {
+      "filas_1min": 167658,
+      "filas_15min": 20345,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ef6d2f45d03ca0c867b6e261e9fe9aaf4746b40b4c2f48b423d93429049d3fb7"
+    },
+    "CPRI": {
+      "filas_1min": 178851,
+      "filas_15min": 14503,
+      "primera_fecha": "2025-02-03 05:15:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b6a10cab3fa79bd11c0e317fa6630460abd388d04568503e0d83d4355642b6c3"
+    },
+    "GT": {
+      "filas_1min": 192246,
+      "filas_15min": 18962,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ee90839c852ac713e7727cc507559c42af09e298e42f08cd67258ae8102caa70"
+    },
+    "ARR": {
+      "filas_1min": 190124,
+      "filas_15min": 19838,
+      "primera_fecha": "2025-02-03 05:15:00-05:00",
+      "ultima_fecha": "2026-11-30 18:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "849db79cd71236adeb7177d4097fb25554697431b53a38df6d83eebe027569f4"
+    },
+    "ICHR": {
+      "filas_1min": 144211,
+      "filas_15min": 16371,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "693d3868287d232770a32f0b052174ceb1a22b20b09c364fd21f026bc38f0d3c"
+    },
+    "ORC": {
+      "filas_1min": 196771,
+      "filas_15min": 21692,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "77e0ce8fbe03159ed4b996adc0aae0549f7224826868cd255e79749f7cfae7a1"
+    },
+    "ARQQ": {
+      "filas_1min": 133795,
+      "filas_15min": 19936,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "10fa4b4117fbccbbf929d13960bacf44e23b60e71ef8acb2df7dae008cd16cca"
+    },
+    "BKV": {
+      "filas_1min": 129234,
+      "filas_15min": 13459,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "8fec1717450bd8f9695935cbfd48794ebcb768f85e3818e7b90af107d1cdac6a"
+    },
+    "EOSE": {
+      "filas_1min": 286458,
+      "filas_15min": 27941,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "7463307854dfaa2909ba00c14c5a8b23413336f75fe857efc3463fc72764e086"
+    },
+    "VOYG": {
+      "filas_1min": 143056,
+      "filas_15min": 15564,
+      "primera_fecha": "2025-06-11 13:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "6e3808dd0ffb035c61fec59b9cec989fd87bb9922362096966482f819e6cce19"
+    },
+    "CIGL": {
+      "filas_1min": 32909,
+      "filas_15min": 8516,
+      "primera_fecha": "2025-04-22 12:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "7482fcddf797903cf2a50bd257b971678188621457a8f58c86d962b9ee6ae1a6"
+    },
+    "TE": {
+      "filas_1min": 239779,
+      "filas_15min": 23603,
+      "primera_fecha": "2025-03-03 06:45:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "72f10eb717959eed0c5838ce4a584dc9bf152c6a2c81e3ed8fb234e82e64d90c"
+    },
+    "NTLA": {
+      "filas_1min": 215112,
+      "filas_15min": 24071,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a6e289d6fac6f142e6626345f354d82027dea3c4a2560359cadd2687dc6540e7"
+    },
+    "XRAY": {
+      "filas_1min": 179211,
+      "filas_15min": 14243,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b4c97143172e48c13804e40352c6faf7ca2897fdf4709756898002adf4f67622"
+    },
+    "UTI": {
+      "filas_1min": 138245,
+      "filas_15min": 13438,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "0ad75611fafd0beb6e85a0851ade6f3ad5c53b5a5ed6aa0cb2e0579530fb5bca"
+    },
+    "UPBD": {
+      "filas_1min": 136551,
+      "filas_15min": 13384,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 17:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "3f8c44a2b1b3b7e22175961f4ae739e79ee7dd2136afb526419fa1b6b85e6cf8"
+    },
+    "NAT": {
+      "filas_1min": 179031,
+      "filas_15min": 17275,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a65f1d663c53cf10da34457e0adcae75689f9c33734a07e9f806923b19237548"
+    },
+    "POET": {
+      "filas_1min": 261060,
+      "filas_15min": 25961,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "3ebe4aa0e34c314c1f6fce4ed5408b82392201ecf3c610ccf777611ffcd5c0b8"
+    },
+    "FIVN": {
+      "filas_1min": 178019,
+      "filas_15min": 16234,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 17:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f75d4306fb112fda7e13510775a17227b443c6ad2af280348f71a39e6800bbdf"
+    },
+    "REAL": {
+      "filas_1min": 180504,
+      "filas_15min": 15828,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5886c64aa7fb640eb72eb51804643ebc2dfbbfc36310f69918f0651e107bcc81"
+    },
+    "OLN": {
+      "filas_1min": 178120,
+      "filas_15min": 14523,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "ef0071335ee12f29353d136af2bd49fd359d41ca251bdbb953e12673803eb810"
+    },
+    "UMAC": {
+      "filas_1min": 225190,
+      "filas_15min": 25821,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "470d8b981fba2967223c511ed3cabdc8feadd7536d5fd705efc211cec25bf122"
+    },
+    "URGN": {
+      "filas_1min": 139977,
+      "filas_15min": 14541,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "db4a4a639e2917c2c698bbd6ee6135f2f8d61fed80157de982db11fefb7f35fd"
+    },
+    "VOR": {
+      "filas_1min": 143886,
+      "filas_15min": 17647,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 18:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "60ced04f815a67154ca73e8647d4dc38406d0c07ae30297c3c871eaa3c06b1c1"
+    },
+    "KMT": {
+      "filas_1min": 149310,
+      "filas_15min": 13114,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "3cc670b2c624d1c267ff1fadd64b225d8ee515b153dae1fe781e98cc53984b12"
+    },
+    "BTU": {
+      "filas_1min": 187587,
+      "filas_15min": 17998,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 17:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "154f7571bc2c6aecc484b151bcc12775030d2f3ed58d3504d75875975d4911a5"
+    },
+    "RPD": {
+      "filas_1min": 158816,
+      "filas_15min": 14859,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "47365920f91175f0e79ad5c9f9886342fa4e161206c1631d9f2b63002543d291"
+    },
+    "QMCO": {
+      "filas_1min": 166640,
+      "filas_15min": 21878,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "19f1ee70ce4248c4756e66663f7015b83a8a13710490eb79d98bde39112de125"
+    },
+    "EROC": {
+      "filas_1min": 48264,
+      "filas_15min": 5067,
+      "primera_fecha": "2026-06-10 12:30:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2294d1e3ace0acc67063f42e99cbc8f6185ef1a4ba8e2b8e7269e6edc6245340"
+    },
+    "PLAB": {
+      "filas_1min": 151755,
+      "filas_15min": 16457,
+      "primera_fecha": "2025-02-03 08:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "574d9047ff907034eb9231204e360a844ad15ceed0bf4fdd0c26cd3c0642568e"
+    },
+    "SBET": {
+      "filas_1min": 243794,
+      "filas_15min": 26097,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5e1a4cddc14d91e2ffac0731a387d58a79c579f0526b9f3dadc2af9d91e8afac"
+    },
+    "HE": {
+      "filas_1min": 170401,
+      "filas_15min": 15264,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "acdf3c4975d3cffe14ca604373a53fa40e79793475686053b1d7d92cded9e3c4"
+    },
+    "NUVB": {
+      "filas_1min": 187806,
+      "filas_15min": 18841,
+      "primera_fecha": "2025-02-03 05:15:00-05:00",
+      "ultima_fecha": "2026-11-30 17:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5e52625be9e82a7b0e3df9df97c4f01ae6b8137aa0c0cf7356467b92742aa06d"
+    },
+    "RSI": {
+      "filas_1min": 164507,
+      "filas_15min": 13941,
+      "primera_fecha": "2025-02-03 05:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f1f750fe41a26c27d28547bfa662c25743a03688e3184c048189fc9ae5dfc69c"
+    },
+    "NRIX": {
+      "filas_1min": 155683,
+      "filas_15min": 14497,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 17:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a4f9886f8015b598290fb9feef3169d2595616a20d607c347f9302a27d47b863"
+    },
+    "BXMT": {
+      "filas_1min": 163400,
+      "filas_15min": 13728,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "71caaf3501e81a022f57aa9d9515fc7f94837034ae3476c26634f6290146376b"
+    },
+    "SHLS": {
+      "filas_1min": 187293,
+      "filas_15min": 17444,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 17:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2c02412312d55bd62bb42c566f34e2b545006cefd174ef8d2c10dc00c2afd87b"
+    },
+    "XNDU": {
+      "filas_1min": 86633,
+      "filas_15min": 9579,
+      "primera_fecha": "2026-03-27 04:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "743e7a2b23491c70e2205bd2843e8650d9714937ca1cdb66f546ceb4a1ab76b2"
+    },
+    "NCNO": {
+      "filas_1min": 172359,
+      "filas_15min": 13923,
+      "primera_fecha": "2025-02-03 08:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "d6dec8d9c18dedd4268b7380e1523836c38876b781c0e5f0d5976b6d96446813"
+    },
+    "INOD": {
+      "filas_1min": 199934,
+      "filas_15min": 23653,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "43d970208bb7eeee1f9e686d500bbbb0fbabae295ee4dbfac3f5520303db2161"
+    },
+    "CRI": {
+      "filas_1min": 158956,
+      "filas_15min": 13122,
+      "primera_fecha": "2025-02-03 05:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c50f5ac141d32b43c201b548dfe1fa9d6c3b01cc2ce9f2a79181e1c659b31410"
+    },
+    "FEIM": {
+      "filas_1min": 79413,
+      "filas_15min": 13270,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "8f9d3aa92e6adfb983f1a7720336093c3022a1141bf49ef7eac747d867ffb1fc"
+    },
+    "ASAN": {
+      "filas_1min": 192829,
+      "filas_15min": 19154,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c243d1f606ff6f6c88c7921eeac8e140933c413e1bd16083b57eed76f54ac5dc"
+    },
+    "INSP": {
+      "filas_1min": 135948,
+      "filas_15min": 13543,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "28925082a71f01a8d4f50bd55ac3c410527a321f1e5754075d16455ed14fdaf8"
+    },
+    "ARRY": {
+      "filas_1min": 190898,
+      "filas_15min": 18511,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "4b07b63aa4c6ee152ad246ea5e058c9ade378295bd10fccc33199b1d0eb4f1b2"
+    },
+    "NHP": {
+      "filas_1min": 40166,
+      "filas_15min": 4198,
+      "primera_fecha": "2026-04-22 12:30:00-04:00",
+      "ultima_fecha": "2026-11-30 15:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "5c7b8cc232c94fd996efd987df4ec0be6315822da42f21dd256e6c894ac5c976"
+    },
+    "KOS": {
+      "filas_1min": 199901,
+      "filas_15min": 20872,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 18:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "4a053b9fde63f77ff75f4f372bc5efa34a35eb6bba8f0b9f22d95fb15add17e5"
+    },
+    "STNE": {
+      "filas_1min": 187928,
+      "filas_15min": 17203,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c08d9de82092c88ad3d5b58734ed39f190e078074922dfca85d2df8f5a343e9b"
+    },
+    "HLF": {
+      "filas_1min": 160165,
+      "filas_15min": 14068,
+      "primera_fecha": "2025-02-03 04:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2dfc7731918220a932191022f1dc06c05f5c57ac83d917611e83f8ce39d1b0cf"
+    },
+    "SILC": {
+      "filas_1min": 33060,
+      "filas_15min": 8250,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "4ab143d048be1f91ce29c928f0518f815e03e70aa6a40077c574fd707655e75c"
+    },
+    "AMR": {
+      "filas_1min": 87488,
+      "filas_15min": 12887,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "58bcf49356203e221443ee2152bf61c228b57aa73a5df695cf74d88ef0d6a21c"
+    },
+    "DJT": {
+      "filas_1min": 257444,
+      "filas_15min": 27817,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "e709c1d158ab308c42c80b30d9a18065a613aad0e3ba1b90c7df98bb3668d407"
+    },
+    "NMZ": {
+      "filas_1min": 88930,
+      "filas_15min": 12247,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "adf1aeba076ead49ce1280c300723fb70f93e9a8e95e73d1cf04b1891baa2e78"
+    },
+    "BBNX": {
+      "filas_1min": 127609,
+      "filas_15min": 13337,
+      "primera_fecha": "2025-02-03 06:45:00-05:00",
+      "ultima_fecha": "2026-11-30 19:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "39aea7a9b71530dd3ab698d815f8b25c30b664388f29dee9d4cde55f19efb1d9"
+    },
+    "EYE": {
+      "filas_1min": 164930,
+      "filas_15min": 13127,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "1dd696e40044cc6f713c6cec3f1d56610d74a97559164f31673febcc641e5d59"
+    },
+    "SDGR": {
+      "filas_1min": 166603,
+      "filas_15min": 17884,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b5de0d33dd41076fe602a6f5f6c4ccd3bf035eb8b6d54e6dc2fbf27a655b809b"
+    },
+    "BTBT": {
+      "filas_1min": 262803,
+      "filas_15min": 27572,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9e4fa4bbceca6d0342d736dc1a9d7b15dd697de16d6720302ae4c6b90a588698"
+    },
+    "PRCT": {
+      "filas_1min": 158664,
+      "filas_15min": 14370,
+      "primera_fecha": "2025-02-03 09:15:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f27e70ffd0b70bc0cf4a651ddd68a5f205e606137fa5e18d4174bb2078995842"
+    },
+    "TNDM": {
+      "filas_1min": 169533,
+      "filas_15min": 14532,
+      "primera_fecha": "2025-02-03 08:00:00-05:00",
+      "ultima_fecha": "2026-11-30 18:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "53e7e03edf41c73e21ed709cd5ee529c7e3fdfaf4bfd1ab25d2ce2af3a08e6b4"
+    },
+    "IVR": {
+      "filas_1min": 173174,
+      "filas_15min": 17638,
+      "primera_fecha": "2025-02-03 05:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b38a315b69eca9c67f0b7cc7417bad0f8adf9d2cb2cafa464edb819d0f3d96b4"
+    },
+    "SRPT": {
+      "filas_1min": 201915,
+      "filas_15min": 20129,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "787e97260a6f882ece9917fe48e32a579810c697f24e97fc3ebce2f2c92ce615"
+    },
+    "TDOC": {
+      "filas_1min": 208444,
+      "filas_15min": 22429,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "016a6e730361399340546cd18658a3c30b88a19aa019c8ef6ac0357ed28c6420"
+    },
+    "RHLD": {
+      "filas_1min": 41942,
+      "filas_15min": 10180,
+      "primera_fecha": "2025-02-28 09:15:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "0586aa99c2b59ed3a471d6c118fba1522fd7bbe8912247e1dc46d0d6b79a144c"
+    },
+    "SNDX": {
+      "filas_1min": 167951,
+      "filas_15min": 14695,
+      "primera_fecha": "2025-02-03 09:30:00-05:00",
+      "ultima_fecha": "2026-11-30 16:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "cf641edc3c5102eec25582aa7cb380642f51282c25dc390e4061fdd7423b9fe2"
+    },
+    "PDO": {
+      "filas_1min": 118905,
+      "filas_15min": 13575,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "0631912e82426d9b464a9b9b2a3e693943ed21b54cf2ba9b8982431c1e80ea31"
+    },
+    "DXYZ": {
+      "filas_1min": 190733,
+      "filas_15min": 24190,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "448336df5f48f2621e3171e8a20c6620c032a7153363abea538753e761fd5367"
+    },
+    "ANDG": {
+      "filas_1min": 47535,
+      "filas_15min": 6462,
+      "primera_fecha": "2025-12-17 12:00:00-05:00",
+      "ultima_fecha": "2026-11-30 16:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "70deafc9d7db08dcdee5d9c92240629b96b8b4bb643c217b6ecd8752601de80f"
     }
   },
   "generado_utc": "2026-12-21T00:56:38.932077+00:00",
