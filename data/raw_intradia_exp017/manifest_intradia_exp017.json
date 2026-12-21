@@ -1,0 +1,83 @@
+{
+  "series": {
+    "MARA": {
+      "filas_1min": 353935,
+      "filas_15min": 29298,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "65e6033be7c8d00d73192ffc2a5c44cc40c25a5253a5cce427cf752a7f2a21d9"
+    },
+    "LAES": {
+      "filas_1min": 325072,
+      "filas_15min": 29173,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "c8c779fe7f16058fb96b7599111c8d9f0747771c0290771853bdab2948ce6b36"
+    },
+    "RH": {
+      "filas_1min": 158845,
+      "filas_15min": 16021,
+      "primera_fecha": "2025-02-03 07:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "f4e8707539783f58fe4b00ea90552b4d61bf66e08ea8254ba9e8f2b04f46b1e4"
+    },
+    "SMR": {
+      "filas_1min": 352245,
+      "filas_15min": 29224,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "b0e74d838fd2126d0a28b09039b788d46b4000bfb958fdecbc78a527d0ff0237"
+    },
+    "USAR": {
+      "filas_1min": 269448,
+      "filas_15min": 25891,
+      "primera_fecha": "2025-03-14 08:00:00-04:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "edf9ee6556e271cca9d8202008caa5440245bf0afa9ec9a9c4d274dc75c446f9"
+    },
+    "CLSK": {
+      "filas_1min": 310722,
+      "filas_15min": 29114,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "eeebd6ff186a70f01d787a00c3a75e5c561e4b59da2bf2b2099349ccf94b060d"
+    },
+    "CYPH": {
+      "filas_1min": 123571,
+      "filas_15min": 13962,
+      "primera_fecha": "2025-11-13 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "519058fc4f5d9b404d1589f337e446a3bba710d71d19b900decfb11f20bf05b8"
+    },
+    "PLUG": {
+      "filas_1min": 356520,
+      "filas_15min": 29283,
+      "primera_fecha": "2025-02-03 04:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2d3d099d9b34c587b793b4bcf51881d6ae12bb388b36f74fb47bb3278df5ec7d"
+    },
+    "AEHR": {
+      "filas_1min": 195304,
+      "filas_15min": 22325,
+      "primera_fecha": "2025-02-03 04:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "25f4f8bf64322b2e8222c88e2bfea18ca7eb33641086dc2cee1dc2242fd67a05"
+    }
+  },
+  "generado_utc": "2026-12-21T00:56:38.932077+00:00",
+  "fuente": "Massive (Polygon.io), tier gratuito Stocks Basic — Minute Aggregates, end-of-day",
+  "rango_solicitado": {
+    "inicio": "2025-02-01",
+    "fin": "2026-11-30"
+  },
+  "universo_n": 200
+}
