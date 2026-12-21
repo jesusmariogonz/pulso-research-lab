@@ -96,6 +96,13 @@ MODULOS["dividend_compounding_baselines"] = {"spec": _EXP010, "destino": ROOT / 
 MODULOS["dividend_compounding_evaluation"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "evaluation.py", "test": ROOT / "tests" / "dividend_compounding" / "test_evaluation.py"}
 MODULOS["dividend_compounding_exp010"] = {"spec": _EXP010, "destino": ROOT / "src" / "prl" / "dividend_compounding" / "exp010.py", "test": ROOT / "tests" / "dividend_compounding" / "test_exp010.py"}
 
+_EXP017 = ROOT / "experiments" / "EXP-017-short-squeeze-intelligence" / "IMPLEMENTATION_SPEC.md"
+MODULOS["short_squeeze_features"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "features.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_features.py"}
+MODULOS["short_squeeze_grid"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "grid.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_grid.py"}
+MODULOS["short_squeeze_baselines"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "baselines.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_baselines.py"}
+MODULOS["short_squeeze_evaluation"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "evaluation.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_evaluation.py"}
+MODULOS["short_squeeze_exp017"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "exp017.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_exp017.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "
