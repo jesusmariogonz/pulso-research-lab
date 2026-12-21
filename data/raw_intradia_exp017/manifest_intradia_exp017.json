@@ -1367,6 +1367,46 @@
       "ultima_fecha": "2026-11-30 19:45:00-05:00",
       "motivo_corte": null,
       "sha256": "a554d18081727b920340d08ae6e3d001fd324364f50a1c2e27db5f7a8365b3ac"
+    },
+    "VSTM": {
+      "filas_1min": 168597,
+      "filas_15min": 16171,
+      "primera_fecha": "2025-02-03 05:00:00-05:00",
+      "ultima_fecha": "2026-11-30 19:30:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2695585b3986c407831b9e15f44e648f64f9cf422dc8e96f36d51d231dcf71f4"
+    },
+    "BAND": {
+      "filas_1min": 107132,
+      "filas_15min": 13628,
+      "primera_fecha": "2025-02-03 07:00:00-05:00",
+      "ultima_fecha": "2026-11-30 18:15:00-05:00",
+      "motivo_corte": null,
+      "sha256": "9bf9125afb024d589bff5ad3b69a75d9b268b2c800de4fc5a58c6d95efb997ba"
+    },
+    "EZPW": {
+      "filas_1min": 134833,
+      "filas_15min": 13973,
+      "primera_fecha": "2025-02-03 09:15:00-05:00",
+      "ultima_fecha": "2026-11-30 19:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "6fb9d5e700f65bcf0450658f55108dcd3e5387d15d535428b9cc8be083c23317"
+    },
+    "EROK": {
+      "filas_1min": 22046,
+      "filas_15min": 3525,
+      "primera_fecha": "2026-05-14 12:15:00-04:00",
+      "ultima_fecha": "2026-11-30 15:45:00-05:00",
+      "motivo_corte": null,
+      "sha256": "a289f27c28debf149224891709b93f14357a28d317350c5a5f122308e4d49e82"
+    },
+    "TRLV": {
+      "filas_1min": 43194,
+      "filas_15min": 4460,
+      "primera_fecha": "2026-06-10 09:30:00-04:00",
+      "ultima_fecha": "2026-11-30 19:00:00-05:00",
+      "motivo_corte": null,
+      "sha256": "2bd61e9891c809b0b2d11cb72d005087c68272c04747510fda71e6fd7691c71f"
     }
   },
   "generado_utc": "2026-12-21T02:56:53.336830+00:00",
