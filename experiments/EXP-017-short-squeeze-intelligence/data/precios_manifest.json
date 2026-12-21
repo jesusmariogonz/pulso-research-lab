@@ -1,0 +1,1207 @@
+{
+  "generado_utc": "2026-12-21T00:59:33.420347+00:00",
+  "universo_n": 200,
+  "n_exitosos": 200,
+  "resultados": {
+    "MARA": {
+      "ya_existia": true,
+      "filas": 3673,
+      "primera_fecha": "2012-05-04 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "LAES": {
+      "ya_existia": false,
+      "filas": 898,
+      "primera_fecha": "2023-05-23 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RH": {
+      "ya_existia": true,
+      "filas": 3548,
+      "primera_fecha": "2012-11-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SMR": {
+      "ya_existia": false,
+      "filas": 1207,
+      "primera_fecha": "2022-03-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "USAR": {
+      "ya_existia": false,
+      "filas": 862,
+      "primera_fecha": "2023-07-17 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CLSK": {
+      "ya_existia": true,
+      "filas": 2531,
+      "primera_fecha": "2016-11-16 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "CYPH": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PLUG": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AEHR": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ASST": {
+      "ya_existia": false,
+      "filas": 973,
+      "primera_fecha": "2023-02-03 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BNAI": {
+      "ya_existia": false,
+      "filas": 1419,
+      "primera_fecha": "2021-04-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SHAZ": {
+      "ya_existia": false,
+      "filas": 212,
+      "primera_fecha": "2026-02-18 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "LUNR": {
+      "ya_existia": false,
+      "filas": 1277,
+      "primera_fecha": "2021-11-17 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "WOLF": {
+      "ya_existia": true,
+      "filas": 304,
+      "primera_fecha": "2025-09-29 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "WHR": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "RDW": {
+      "ya_existia": false,
+      "filas": 1490,
+      "primera_fecha": "2021-01-14 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AMBA": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "OPEN": {
+      "ya_existia": true,
+      "filas": 1630,
+      "primera_fecha": "2020-06-18 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "RUN": {
+      "ya_existia": true,
+      "filas": 2856,
+      "primera_fecha": "2015-08-05 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "WU": {
+      "ya_existia": true,
+      "filas": 5081,
+      "primera_fecha": "2006-10-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ABSI": {
+      "ya_existia": false,
+      "filas": 1360,
+      "primera_fecha": "2021-07-22 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "JBLU": {
+      "ya_existia": true,
+      "filas": 6208,
+      "primera_fecha": "2002-04-12 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "FLNC": {
+      "ya_existia": false,
+      "filas": 1291,
+      "primera_fecha": "2021-10-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CRTO": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NUAI": {
+      "ya_existia": false,
+      "filas": 1243,
+      "primera_fecha": "2022-01-06 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "UUUU": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "LEU": {
+      "ya_existia": true,
+      "filas": 7142,
+      "primera_fecha": "1998-07-23 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "WEN": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BHF": {
+      "ya_existia": true,
+      "filas": 2366,
+      "primera_fecha": "2017-07-17 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SEDG": {
+      "ya_existia": true,
+      "filas": 2947,
+      "primera_fecha": "2015-03-26 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BTDR": {
+      "ya_existia": false,
+      "filas": 1356,
+      "primera_fecha": "2021-07-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SOUN": {
+      "ya_existia": false,
+      "filas": 1166,
+      "primera_fecha": "2022-04-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "UPST": {
+      "ya_existia": true,
+      "filas": 1504,
+      "primera_fecha": "2020-12-16 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "GENI": {
+      "ya_existia": false,
+      "filas": 1560,
+      "primera_fecha": "2020-10-05 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "QUBT": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "FCEL": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "QS": {
+      "ya_existia": false,
+      "filas": 1594,
+      "primera_fecha": "2020-08-17 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CBRL": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "UAA": {
+      "ya_existia": true,
+      "filas": 5298,
+      "primera_fecha": "2005-11-18 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "UCTT": {
+      "ya_existia": true,
+      "filas": 5716,
+      "primera_fecha": "2004-03-25 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BORR": {
+      "ya_existia": false,
+      "filas": 1859,
+      "primera_fecha": "2019-07-30 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "DNN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CNEY": {
+      "ya_existia": false,
+      "filas": 1475,
+      "primera_fecha": "2021-02-05 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BRBR": {
+      "ya_existia": false,
+      "filas": 1802,
+      "primera_fecha": "2019-10-18 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "FLO": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SLGL": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SG": {
+      "ya_existia": false,
+      "filas": 1276,
+      "primera_fecha": "2021-11-18 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BBAI": {
+      "ya_existia": false,
+      "filas": 1436,
+      "primera_fecha": "2021-04-05 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "LCID": {
+      "ya_existia": false,
+      "filas": 1571,
+      "primera_fecha": "2020-09-18 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BXDC": {
+      "ya_existia": false,
+      "filas": 152,
+      "primera_fecha": "2026-05-14 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BLBD": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "FRMI": {
+      "ya_existia": false,
+      "filas": 307,
+      "primera_fecha": "2025-10-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AI": {
+      "ya_existia": true,
+      "filas": 1509,
+      "primera_fecha": "2020-12-09 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "WGS": {
+      "ya_existia": false,
+      "filas": 1538,
+      "primera_fecha": "2020-11-04 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "KEEL": {
+      "ya_existia": false,
+      "filas": 1846,
+      "primera_fecha": "2019-08-16 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "GLOB": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AMPX": {
+      "ya_existia": false,
+      "filas": 1070,
+      "primera_fecha": "2022-09-15 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "MPT": {
+      "ya_existia": true,
+      "filas": 5392,
+      "primera_fecha": "2005-07-08 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "HYMC": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CPRI": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "GT": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ARR": {
+      "ya_existia": true,
+      "filas": 4787,
+      "primera_fecha": "2007-12-03 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ICHR": {
+      "ya_existia": true,
+      "filas": 2515,
+      "primera_fecha": "2016-12-09 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ORC": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ARQQ": {
+      "ya_existia": false,
+      "filas": 1437,
+      "primera_fecha": "2021-04-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BKV": {
+      "ya_existia": false,
+      "filas": 560,
+      "primera_fecha": "2024-09-26 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "EOSE": {
+      "ya_existia": false,
+      "filas": 1540,
+      "primera_fecha": "2020-11-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "VOYG": {
+      "ya_existia": false,
+      "filas": 384,
+      "primera_fecha": "2025-06-11 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CIGL": {
+      "ya_existia": false,
+      "filas": 97,
+      "primera_fecha": "2026-08-04 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "TE": {
+      "ya_existia": false,
+      "filas": 1745,
+      "primera_fecha": "2020-01-10 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NTLA": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "XRAY": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "UTI": {
+      "ya_existia": true,
+      "filas": 5782,
+      "primera_fecha": "2003-12-18 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "UPBD": {
+      "ya_existia": true,
+      "filas": 8024,
+      "primera_fecha": "1995-01-25 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "NAT": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "POET": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "FIVN": {
+      "ya_existia": true,
+      "filas": 3192,
+      "primera_fecha": "2014-04-04 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "REAL": {
+      "ya_existia": false,
+      "filas": 1880,
+      "primera_fecha": "2019-06-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "OLN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "UMAC": {
+      "ya_existia": false,
+      "filas": 715,
+      "primera_fecha": "2024-02-14 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "URGN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "VOR": {
+      "ya_existia": false,
+      "filas": 1475,
+      "primera_fecha": "2021-02-05 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "KMT": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BTU": {
+      "ya_existia": true,
+      "filas": 2438,
+      "primera_fecha": "2017-04-03 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "RPD": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "QMCO": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "EROC": {
+      "ya_existia": false,
+      "filas": 134,
+      "primera_fecha": "2026-06-10 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PLAB": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SBET": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HE": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "NUVB": {
+      "ya_existia": false,
+      "filas": 1587,
+      "primera_fecha": "2020-08-26 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RSI": {
+      "ya_existia": true,
+      "filas": 1667,
+      "primera_fecha": "2020-04-27 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "NRIX": {
+      "ya_existia": false,
+      "filas": 1610,
+      "primera_fecha": "2020-07-24 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BXMT": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SHLS": {
+      "ya_existia": false,
+      "filas": 1481,
+      "primera_fecha": "2021-01-28 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "XNDU": {
+      "ya_existia": false,
+      "filas": 189,
+      "primera_fecha": "2026-03-23 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NCNO": {
+      "ya_existia": false,
+      "filas": 1618,
+      "primera_fecha": "2020-07-14 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "INOD": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CRI": {
+      "ya_existia": true,
+      "filas": 5818,
+      "primera_fecha": "2003-10-28 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "FEIM": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ASAN": {
+      "ya_existia": true,
+      "filas": 1558,
+      "primera_fecha": "2020-09-30 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "INSP": {
+      "ya_existia": true,
+      "filas": 2165,
+      "primera_fecha": "2018-05-03 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ARRY": {
+      "ya_existia": false,
+      "filas": 1552,
+      "primera_fecha": "2020-10-15 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NHP": {
+      "ya_existia": false,
+      "filas": 168,
+      "primera_fecha": "2026-04-22 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "KOS": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "STNE": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HLF": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SILC": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AMR": {
+      "ya_existia": true,
+      "filas": 1469,
+      "primera_fecha": "2021-02-08 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "DJT": {
+      "ya_existia": false,
+      "filas": 1311,
+      "primera_fecha": "2021-09-30 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NMZ": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BBNX": {
+      "ya_existia": false,
+      "filas": 475,
+      "primera_fecha": "2025-01-30 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "EYE": {
+      "ya_existia": true,
+      "filas": 2293,
+      "primera_fecha": "2017-10-27 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "SDGR": {
+      "ya_existia": true,
+      "filas": 1722,
+      "primera_fecha": "2020-02-06 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BTBT": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PRCT": {
+      "ya_existia": false,
+      "filas": 1322,
+      "primera_fecha": "2021-09-15 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "TNDM": {
+      "ya_existia": true,
+      "filas": 3288,
+      "primera_fecha": "2013-11-14 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "IVR": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SRPT": {
+      "ya_existia": true,
+      "filas": 7428,
+      "primera_fecha": "1997-06-04 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "TDOC": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RHLD": {
+      "ya_existia": false,
+      "filas": 459,
+      "primera_fecha": "2025-02-24 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SNDX": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PDO": {
+      "ya_existia": false,
+      "filas": 1479,
+      "primera_fecha": "2021-02-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "DXYZ": {
+      "ya_existia": false,
+      "filas": 687,
+      "primera_fecha": "2024-03-26 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ANDG": {
+      "ya_existia": false,
+      "filas": 253,
+      "primera_fecha": "2025-12-17 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NVAX": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CRML": {
+      "ya_existia": false,
+      "filas": 1222,
+      "primera_fecha": "2022-02-07 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NZF": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ENOV": {
+      "ya_existia": true,
+      "filas": 4679,
+      "primera_fecha": "2008-05-08 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "PGY": {
+      "ya_existia": false,
+      "filas": 1424,
+      "primera_fecha": "2021-04-21 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HUBG": {
+      "ya_existia": true,
+      "filas": 7738,
+      "primera_fecha": "1996-03-13 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "INTR": {
+      "ya_existia": false,
+      "filas": 1128,
+      "primera_fecha": "2022-06-23 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RZLV": {
+      "ya_existia": false,
+      "filas": 1282,
+      "primera_fecha": "2021-11-10 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BYND": {
+      "ya_existia": false,
+      "filas": 1920,
+      "primera_fecha": "2019-05-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AESI": {
+      "ya_existia": true,
+      "filas": 945,
+      "primera_fecha": "2023-03-09 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ANRO": {
+      "ya_existia": false,
+      "filas": 723,
+      "primera_fecha": "2024-02-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SNDA": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "TRIP": {
+      "ya_existia": true,
+      "filas": 3775,
+      "primera_fecha": "2011-12-07 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "HOS": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PUMP": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ADTN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "MLTX": {
+      "ya_existia": false,
+      "filas": 1549,
+      "primera_fecha": "2020-10-20 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ULCC": {
+      "ya_existia": false,
+      "filas": 1437,
+      "primera_fecha": "2021-04-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RDWR": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ALHC": {
+      "ya_existia": true,
+      "filas": 1436,
+      "primera_fecha": "2021-03-26 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "RCAT": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BFLY": {
+      "ya_existia": false,
+      "filas": 1619,
+      "primera_fecha": "2020-07-13 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "COLL": {
+      "ya_existia": true,
+      "filas": 2918,
+      "primera_fecha": "2015-05-07 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ASPI": {
+      "ya_existia": false,
+      "filas": 1030,
+      "primera_fecha": "2022-11-10 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "FMC": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "CSIQ": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SVM": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "VREX": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ALG": {
+      "ya_existia": true,
+      "filas": 8492,
+      "primera_fecha": "1993-03-19 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ENR": {
+      "ya_existia": true,
+      "filas": 2893,
+      "primera_fecha": "2015-06-12 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "DEI": {
+      "ya_existia": true,
+      "filas": 5064,
+      "primera_fecha": "2006-10-25 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "NAC": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NN": {
+      "ya_existia": false,
+      "filas": 1540,
+      "primera_fecha": "2020-11-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "RSKD": {
+      "ya_existia": false,
+      "filas": 1355,
+      "primera_fecha": "2021-07-29 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "QURE": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "NNE": {
+      "ya_existia": false,
+      "filas": 657,
+      "primera_fecha": "2024-05-08 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "PD": {
+      "ya_existia": false,
+      "filas": 1934,
+      "primera_fecha": "2019-04-11 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "COUR": {
+      "ya_existia": false,
+      "filas": 1438,
+      "primera_fecha": "2021-03-31 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CBIO": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "SPB": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "DCH": {
+      "ya_existia": true,
+      "filas": 7011,
+      "primera_fecha": "1999-01-29 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "PZZA": {
+      "ya_existia": true,
+      "filas": 8437,
+      "primera_fecha": "1993-06-08 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "TPB": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CHPT": {
+      "ya_existia": false,
+      "filas": 1826,
+      "primera_fecha": "2019-09-16 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "WWW": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "RVLV": {
+      "ya_existia": false,
+      "filas": 1895,
+      "primera_fecha": "2019-06-07 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "VSTM": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BAND": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "EZPW": {
+      "ya_existia": true,
+      "filas": 8887,
+      "primera_fecha": "1991-08-27 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "EROK": {
+      "ya_existia": false,
+      "filas": 152,
+      "primera_fecha": "2026-05-14 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "TRLV": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BL": {
+      "ya_existia": true,
+      "filas": 2544,
+      "primera_fecha": "2016-10-28 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "PNRG": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "UPWK": {
+      "ya_existia": true,
+      "filas": 2059,
+      "primera_fecha": "2018-10-03 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BH": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BCRX": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HIVE": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "BJRI": {
+      "ya_existia": true,
+      "filas": 7592,
+      "primera_fecha": "1996-10-09 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "BKSY": {
+      "ya_existia": false,
+      "filas": 1758,
+      "primera_fecha": "2019-12-20 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "CC": {
+      "ya_existia": true,
+      "filas": 2888,
+      "primera_fecha": "2015-06-19 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "ASM": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "STUB": {
+      "ya_existia": false,
+      "filas": 317,
+      "primera_fecha": "2025-09-17 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HAPN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "HTZ": {
+      "ya_existia": false,
+      "filas": 1374,
+      "primera_fecha": "2021-07-01 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "GOLD": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "IBTA": {
+      "ya_existia": false,
+      "filas": 670,
+      "primera_fecha": "2024-04-19 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "QDEL": {
+      "ya_existia": true,
+      "filas": 9030,
+      "primera_fecha": "1991-02-01 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "OXM": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "GERN": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "TMC": {
+      "ya_existia": false,
+      "filas": 1325,
+      "primera_fecha": "2021-09-10 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "ESTA": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "WKC": {
+      "ya_existia": true,
+      "filas": 9305,
+      "primera_fecha": "1990-01-02 00:00:00",
+      "ultima_fecha": "2026-12-11 00:00:00"
+    },
+    "AGIO": {
+      "ya_existia": false,
+      "filas": 2003,
+      "primera_fecha": "2019-01-02 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "AGL": {
+      "ya_existia": false,
+      "filas": 1428,
+      "primera_fecha": "2021-04-15 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    },
+    "WYFI": {
+      "ya_existia": false,
+      "filas": 345,
+      "primera_fecha": "2025-08-07 00:00:00",
+      "ultima_fecha": "2026-12-18 00:00:00"
+    }
+  }
+}
