@@ -1,0 +1,146 @@
+[
+ {
+  "nombre":"6m top3",
+  "desde":"2007-01-01",
+  "retorno_total_pct":239.0,
+  "cagr_pct":6.3,
+  "max_drawdown_pct":-27.0,
+  "sharpe":0.44,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"12-1m top3",
+  "desde":"2007-01-01",
+  "retorno_total_pct":347.6,
+  "cagr_pct":7.8,
+  "max_drawdown_pct":-33.6,
+  "sharpe":0.5,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"6m top1",
+  "desde":"2007-01-01",
+  "retorno_total_pct":111.7,
+  "cagr_pct":3.8,
+  "max_drawdown_pct":-38.2,
+  "sharpe":0.28,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"SPY comprar y mantener",
+  "desde":"2007-01-01",
+  "retorno_total_pct":635.3,
+  "cagr_pct":10.5,
+  "max_drawdown_pct":-55.2,
+  "sharpe":0.61,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"6m top3",
+  "desde":"2007-01-01",
+  "retorno_total_pct":109.7,
+  "cagr_pct":9.7,
+  "max_drawdown_pct":-24.4,
+  "sharpe":0.6,
+  "hasta":"2014-12-31"
+ },
+ {
+  "nombre":"12-1m top3",
+  "desde":"2007-01-01",
+  "retorno_total_pct":81.9,
+  "cagr_pct":7.8,
+  "max_drawdown_pct":-33.6,
+  "sharpe":0.5,
+  "hasta":"2014-12-31"
+ },
+ {
+  "nombre":"6m top1",
+  "desde":"2007-01-01",
+  "retorno_total_pct":74.5,
+  "cagr_pct":7.2,
+  "max_drawdown_pct":-28.5,
+  "sharpe":0.42,
+  "hasta":"2014-12-31"
+ },
+ {
+  "nombre":"SPY comprar y mantener",
+  "desde":"2007-01-01",
+  "retorno_total_pct":71.4,
+  "cagr_pct":7.0,
+  "max_drawdown_pct":-55.2,
+  "sharpe":0.41,
+  "hasta":"2014-12-31"
+ },
+ {
+  "nombre":"6m top3",
+  "desde":"2015-01-01",
+  "retorno_total_pct":61.7,
+  "cagr_pct":4.1,
+  "max_drawdown_pct":-27.0,
+  "sharpe":0.33,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"12-1m top3",
+  "desde":"2015-01-01",
+  "retorno_total_pct":146.1,
+  "cagr_pct":7.8,
+  "max_drawdown_pct":-31.4,
+  "sharpe":0.5,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"6m top1",
+  "desde":"2015-01-01",
+  "retorno_total_pct":21.3,
+  "cagr_pct":1.6,
+  "max_drawdown_pct":-38.2,
+  "sharpe":0.19,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"SPY comprar y mantener",
+  "desde":"2015-01-01",
+  "retorno_total_pct":328.9,
+  "cagr_pct":13.0,
+  "max_drawdown_pct":-33.7,
+  "sharpe":0.78,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"6m top3",
+  "desde":"2026-01-01",
+  "retorno_total_pct":-6.6,
+  "cagr_pct":-6.9,
+  "max_drawdown_pct":-21.0,
+  "sharpe":-0.25,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"12-1m top3",
+  "desde":"2026-01-01",
+  "retorno_total_pct":-4.9,
+  "cagr_pct":-5.1,
+  "max_drawdown_pct":-21.0,
+  "sharpe":-0.15,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"6m top1",
+  "desde":"2026-01-01",
+  "retorno_total_pct":-10.1,
+  "cagr_pct":-10.4,
+  "max_drawdown_pct":-30.7,
+  "sharpe":-0.18,
+  "hasta":"2030-01-01"
+ },
+ {
+  "nombre":"SPY comprar y mantener",
+  "desde":"2026-01-01",
+  "retorno_total_pct":7.4,
+  "cagr_pct":7.6,
+  "max_drawdown_pct":-11.6,
+  "sharpe":0.54,
+  "hasta":"2030-01-01"
+ }
+]
