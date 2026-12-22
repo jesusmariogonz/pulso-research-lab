@@ -409,3 +409,33 @@ estaban** y `estado_capital_exp005.json` no cambió (cash 24.77 USD). El rebalan
 ejecutar; la próxima ventana es el siguiente ajuste diario con datos frescos. El usuario preguntó si los datos pueden venir de
 eToro en vez de Yahoo (ruta de velas diarias disponible, máx. 1,000 por llamada, 120 llamadas/min compartidas, solo desde la
 herramienta MCP; ver conversación): queda como decisión de diseño pendiente.
+
+## 2026-12-21 — Cortos: pre-registro de la cohorte (antes de la apertura)
+Datos hasta el cierre del 2026-12-18; 39 acciones cumplen los 4 filtros. Cohorte elegida: **LZB, AAP, WAFD**, $165.83 cada una (capital de la pata $498.25, comisión ~0.15%), stop 2.5×ATR(14) que solo baja. Plan en `cortos_plan_2026-12-21.json`. Nota: el backtest 2026 de esta pata (`backtest_2026/`) dio −35.4% en el año; la apertura sigue programada (9:40 ET) a menos que el usuario decida pausarla.
+
+## 2026-12-21 — Cortos: apertura de la cohorte (9:45 ET)
+Ventas en corto ejecutadas en eToro demo (todas `Filled`, comisión $0.25 c/u): **LZB** 7.413 unidades @ 22.37 (positionId 3658951610), **AAP** 4.711 @ 35.20 (3658951719), **WAFD** 7.093 @ 23.38 (3658951925); ~$165.83 cada una. Cotizado vs. lleno: LZB ask 22.53 / lleno 22.37; AAP 35.65 / 35.20; WAFD 23.41 / 23.38 (en cortos se llena al bid). Retraso: la primera orden de LZB falló por un token mal copiado (nada se envió) y se repitió ~5 min después de la hora programada.
+**Desviación a revisar**: las órdenes salieron con un stop provisional de +5% sobre el precio (LZB 23.86, AAP 37.31, WAFD 24.72), como indica el prompt de la rutina. El stop pre-registrado (2.5×ATR(14)) cae MÁS ARRIBA: LZB 25.03, AAP 39.92, WAFD 25.15. Como la regla del prompt es que en cortos el stop solo baja, NO se aflojó: quedó el stop más apretado en eToro y en `estado_cortos.json` (el valor 2.5×ATR queda guardado como `stop_2_5_atr_prereg`). Riesgo: con ATR de 3–5%, un stop de +5% puede activarse por ruido intradía.
+
+**Decisión del usuario (2026-12-21, tras la apertura)**: dejar los stops provisionales de +5% (LZB 23.86, AAP 37.31, WAFD 24.72) en lugar de aflojarlos al 2.5×ATR del pre-registro. Se conservan en eToro y en `estado_cortos.json`; a partir de aquí solo bajan con el recálculo diario.
+
+## 2026-12-21 — Mezcla EXP-008: primera compra (9:50 ET) y corrección de la comisión
+Plan calculado con los datos del cierre del 2026-12-18 (ejecución a mercado abierto el lunes; D sin señales). Compras llenadas en eToro demo: **B** AMZN 0.2137 @ 268.08 (stop 245.99), DIS 0.5811 @ 129.44 (122.28), EMR 0.3307 @ 162.90 (150.51); **C** PLTR 0.3266 @ 208.40 (189.33), WOLF 1.0581 @ 29.57 (26.25). **Omitida a propósito: IBM** ($12.52, B sin efectivo suficiente): con $1 de comisión por compra el costo sería 8% del monto.
+**Corrección importante de la comisión**: los fills reales de acciones LARGAS cobran **$1 por compra** (`fees: 1`), no el ~0.15% que muestra `prepare-trade` (vista previa $0.05–0.11); las ventas en corto sí cobraron 0.25 (~0.15%). La "corrección a 0.15%" del 2026-12-19 fue un error mío (me fié de la vista previa) y se revirtió para EXP-005 y la mezcla (EXP-005: cash de vuelta a $24.77; Cortos mantiene 0.15%). Consecuencia: la sub-pata C quedó en −$1.71 de efectivo (el plan usaba 0.15%), y los backtests de `backtest_2026/` y `comparacion_salidas/` (costos 0.15%/0.1%) subestiman el costo de EXP-005 y la mezcla, que operan muchas posiciones pequeñas. Ventas en acciones largas: comisión aún no observada.
+
+## 2026-12-21 — Chequeo de apertura: stops EXP-005
+Subieron 10 de 14 (ABR, RH, ROCK, DFH sin cambio): COIN 78.96→79.26, DY 168.08→169.51, NVDA 125.68→126.09, WHR 19.17→19.44, LEU 67.35→69.64, QDEL 6.38→6.39, PLAB 17.01→17.07, MARA 3.887→3.894, VRRM 1.358→1.395, AGNT 1.978→2.085. Todos PATCH 202; releídos los stops actuales de eToro antes (ninguno bajó).
+Chequeo de mediodía (21-dic): subieron COIN 79.26→83.90, NVDA 126.09→126.24, AGNT 2.085→2.105; el resto sin cambios. (Dos PATCH se repitieron tras un reinicio de la sesión; 202 en los tres.)
+Chequeo de antes del cierre (21-dic): subió AGNT 2.105→2.365; el resto sin cambios.
+
+## 2026-12-21 — EXP-005: ajuste diario (22:19 UTC)
+`data-build` OK (run 50912994322, datos al 2026-12-21, integridad OK, cobertura OK). No es miércoles ni viernes: sin ventas. Señales de compra: ACMR, DCH, GTM, pero el efectivo de la pata ($24.77) alcanza solo ~$7.26 por posición tras $1 de comisión por compra, por debajo del mínimo de eToro ($10 por posición): **no se compró nada** (el script ahora aplica ese mínimo). Efectivo sin cambio: $24.77.
+
+## 2026-12-21 — Mezcla EXP-008: ajuste diario (22:23 UTC)
+Datos al 2026-12-21. Sin salidas ni compras nuevas (sin señales de entrada elegibles). Stops subidos: AMZN 245.99→252.31, DIS 122.28→124.10, EMR 150.51→151.42, PLTR 189.33→193.02 (PATCH 202; WOLF sin cambio). Efectivo por pata: B $9.92, C −$1.71, D $199.30.
+
+## 2026-12-22 — EXP-005: salidas solo los viernes
+Por decisión del usuario se revierte la revisión de los miércoles (regla del 19-dic): con $1 de comisión por operación y posiciones de ~$33 no es viable vender a media semana. Vuelve la regla original: venta de lo que ya no califica solo el viernes (jueves si el viernes es feriado). Ninguna venta se había ejecutado bajo la regla de miércoles (el primer miércoles habría sido el 23-dic).
+
+## 2026-12-22 — Chequeo de apertura: stops EXP-005
+Subieron 5 de 14: COIN 83.90→84.41, DY 169.51→169.77, PLAB 17.07→17.19, MARA 3.894→3.916, VRRM 1.395→1.414 (PATCH 202); el resto sin cambios.

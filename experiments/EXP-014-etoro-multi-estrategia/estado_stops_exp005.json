@@ -1,86 +1,86 @@
 {
   "ABR": {
     "maximo_precio": 0.8804,
-    "stop_actual": 0.6739857347079685,
-    "atr14_usado": 0.1032071326460157,
-    "ultima_actualizacion": "2026-12-18T21:00:56.825401+00:00"
+    "stop_actual": 0.6750571622576031,
+    "atr14_usado": 0.10332856007984706,
+    "ultima_actualizacion": "2026-12-22T14:47:56.286638+00:00"
   },
   "AGNT": {
-    "maximo_precio": 2.32,
-    "stop_actual": 1.9775714179447719,
-    "atr14_usado": 0.17121429102761404,
-    "ultima_actualizacion": "2026-12-18T21:00:57.746526+00:00"
+    "maximo_precio": 2.7,
+    "stop_actual": 2.365428536278861,
+    "atr14_usado": 0.18085716451917375,
+    "ultima_actualizacion": "2026-12-22T14:47:58.192601+00:00"
   },
   "COIN": {
-    "maximo_precio": 93.61,
-    "stop_actual": 78.9599995640346,
-    "atr14_usado": 7.3250002179827005,
-    "ultima_actualizacion": "2026-12-18T21:00:56.912794+00:00"
+    "maximo_precio": 98.25,
+    "stop_actual": 84.41429901123047,
+    "atr14_usado": 6.917850494384766,
+    "ultima_actualizacion": "2026-12-22T14:47:56.571721+00:00"
   },
   "DFH": {
     "maximo_precio": 6.89,
     "stop_actual": 5.05914279120309,
-    "atr14_usado": 0.915428604398455,
-    "ultima_actualizacion": "2026-12-18T21:00:57.632769+00:00"
+    "atr14_usado": 0.9182429313659668,
+    "ultima_actualizacion": "2026-12-22T14:47:57.941515+00:00"
   },
   "DY": {
-    "maximo_precio": 184.22,
-    "stop_actual": 168.07714285714286,
-    "atr14_usado": 8.071428571428571,
-    "ultima_actualizacion": "2026-12-18T21:00:56.964172+00:00"
+    "maximo_precio": 185.65,
+    "stop_actual": 169.77285505022323,
+    "atr14_usado": 7.938572474888393,
+    "ultima_actualizacion": "2026-12-22T14:47:56.691744+00:00"
   },
   "LEU": {
-    "maximo_precio": 79.64,
-    "stop_actual": 67.34499747140067,
-    "atr14_usado": 6.147501264299665,
-    "ultima_actualizacion": "2026-12-18T21:00:57.372821+00:00"
+    "maximo_precio": 81.9,
+    "stop_actual": 69.64428231375558,
+    "atr14_usado": 6.3778582981654575,
+    "ultima_actualizacion": "2026-12-22T14:47:57.465690+00:00"
   },
   "MARA": {
     "maximo_precio": 5.03,
-    "stop_actual": 3.8871428571428575,
-    "atr14_usado": 0.5714285714285714,
-    "ultima_actualizacion": "2026-12-18T21:00:57.679168+00:00"
+    "stop_actual": 3.9157285635811947,
+    "atr14_usado": 0.5571357182094029,
+    "ultima_actualizacion": "2026-12-22T14:47:57.988532+00:00"
   },
   "NVDA": {
-    "maximo_precio": 141.21,
-    "stop_actual": 125.68142900739399,
-    "atr14_usado": 7.764285496303013,
-    "ultima_actualizacion": "2026-12-18T21:00:57.093992+00:00"
+    "maximo_precio": 141.58,
+    "stop_actual": 126.24142926897322,
+    "atr14_usado": 7.683570861816406,
+    "ultima_actualizacion": "2026-12-22T14:47:56.973796+00:00"
   },
   "PLAB": {
     "maximo_precio": 19.99,
-    "stop_actual": 17.008571319580078,
-    "atr14_usado": 1.460714340209961,
-    "ultima_actualizacion": "2026-12-18T21:00:57.597367+00:00"
+    "stop_actual": 17.186028300694055,
+    "atr14_usado": 1.4019858496529716,
+    "ultima_actualizacion": "2026-12-22T14:47:57.773064+00:00"
   },
   "QDEL": {
     "maximo_precio": 8.17,
-    "stop_actual": 6.38428598676409,
-    "atr14_usado": 0.8928570066179548,
-    "ultima_actualizacion": "2026-12-18T21:00:57.414826+00:00"
+    "stop_actual": 6.391428734915597,
+    "atr14_usado": 0.9132142407553536,
+    "ultima_actualizacion": "2026-12-22T14:47:57.609030+00:00"
   },
   "RH": {
     "maximo_precio": 60.89,
     "stop_actual": 48.43292787824358,
-    "atr14_usado": 6.228536060878208,
-    "ultima_actualizacion": "2026-12-18T21:00:57.147899+00:00"
+    "atr14_usado": 6.410715103149414,
+    "ultima_actualizacion": "2026-12-22T14:47:57.116897+00:00"
   },
   "ROCK": {
     "maximo_precio": 25.91,
     "stop_actual": 21.9486,
-    "atr14_usado": 2.0224999019077847,
-    "ultima_actualizacion": "2026-12-18T21:00:57.453839+00:00"
+    "atr14_usado": 2.0112928662981306,
+    "ultima_actualizacion": "2026-12-22T14:47:57.728749+00:00"
   },
   "VRRM": {
-    "maximo_precio": 1.58,
-    "stop_actual": 1.3580000141688757,
-    "atr14_usado": 0.11099999291556222,
-    "ultima_actualizacion": "2026-12-18T21:00:57.710999+00:00"
+    "maximo_precio": 1.62,
+    "stop_actual": 1.4137143189566477,
+    "atr14_usado": 0.1031428405216762,
+    "ultima_actualizacion": "2026-12-22T14:47:58.035775+00:00"
   },
   "WHR": {
-    "maximo_precio": 22.35,
-    "stop_actual": 19.16714221409389,
-    "atr14_usado": 1.5914288929530553,
-    "ultima_actualizacion": "2026-12-18T21:00:57.209995+00:00"
+    "maximo_precio": 22.62,
+    "stop_actual": 19.43714221409389,
+    "atr14_usado": 1.593571662902832,
+    "ultima_actualizacion": "2026-12-22T14:47:57.240169+00:00"
   }
 }

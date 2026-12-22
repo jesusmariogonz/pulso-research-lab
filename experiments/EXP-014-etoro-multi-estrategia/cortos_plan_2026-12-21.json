@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-21",
+  "senal": {
+    "fecha": "2026-12-21",
+    "es_dia_de_fijar_cohorte": true,
+    "acciones_elegidas": [
+      "LZB",
+      "AAP",
+      "WAFD"
+    ],
+    "razon_si_vacio": null,
+    "motivo_si_no_es_dia": null,
+    "evaluadas": 1462,
+    "con_4_de_4": 39,
+    "datos_hasta": "2026-12-18"
+  },
+  "vender_corto": [
+    {
+      "symbol": "LZB",
+      "monto_usd": 165.83
+    },
+    {
+      "symbol": "AAP",
+      "monto_usd": 165.83
+    },
+    {
+      "symbol": "WAFD",
+      "monto_usd": 165.83
+    }
+  ],
+  "accion": "abrir"
+}
