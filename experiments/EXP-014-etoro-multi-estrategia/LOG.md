@@ -439,3 +439,4 @@ Por decisión del usuario se revierte la revisión de los miércoles (regla del 
 
 ## 2026-12-22 — Chequeo de apertura: stops EXP-005
 Subieron 5 de 14: COIN 83.90→84.41, DY 169.51→169.77, PLAB 17.07→17.19, MARA 3.894→3.916, VRRM 1.395→1.414 (PATCH 202); el resto sin cambios.
+Chequeo de mediodía (22-dic): subieron QDEL 6.39→6.45 y VRRM 1.414→1.434; el resto sin cambios.
