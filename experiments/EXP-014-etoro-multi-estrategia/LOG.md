@@ -433,3 +433,6 @@ Chequeo de antes del cierre (21-dic): subió AGNT 2.105→2.365; el resto sin ca
 
 ## 2026-12-21 — Mezcla EXP-008: ajuste diario (22:23 UTC)
 Datos al 2026-12-21. Sin salidas ni compras nuevas (sin señales de entrada elegibles). Stops subidos: AMZN 245.99→252.31, DIS 122.28→124.10, EMR 150.51→151.42, PLTR 189.33→193.02 (PATCH 202; WOLF sin cambio). Efectivo por pata: B $9.92, C −$1.71, D $199.30.
+
+## 2026-12-22 — EXP-005: salidas solo los viernes
+Por decisión del usuario se revierte la revisión de los miércoles (regla del 19-dic): con $1 de comisión por operación y posiciones de ~$33 no es viable vender a media semana. Vuelve la regla original: venta de lo que ya no califica solo el viernes (jueves si el viernes es feriado). Ninguna venta se había ejecutado bajo la regla de miércoles (el primer miércoles habría sido el 23-dic).

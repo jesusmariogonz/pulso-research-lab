@@ -62,7 +62,7 @@ def generar(entrada: dict, previo: dict | None = None) -> dict:
         "nombre": "EXP-005 — Reverse Winners",
         "descripcion": (
             "Cartera diaria: compra al cierre con todo el efectivo disponible repartido entre las "
-            "señales del día; recálculo y venta de lo que ya no califica los miércoles y viernes al cierre. "
+            "señales del día; recálculo y venta de lo que ya no califica cada viernes al cierre. "
             "Stop ATR(14)×2 que nunca retrocede, recalculado 3 veces al día."
         ),
         "estado": "activa",
