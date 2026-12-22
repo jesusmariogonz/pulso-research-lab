@@ -1,7 +1,7 @@
 {
   "capital_inicial_usd": 498.25,
-  "cash_disponible_usd": 24.77,
+  "cash_disponible_usd": 59.44,
   "comision_por_operacion_usd": 1.0,
-  "nota": "eToro demo tiene saldo enorme de prueba -- este cash_disponible es la disciplina de capital auto-impuesta de EXP-014 (ver PREREGISTRATION.md), no el balance real de la cuenta. Se actualiza solo via scripts/exp014_ejecutar_exp005.py + la tarea programada diaria. 2026-12-21: la comision real de acciones LARGAS en eToro es $1 por compra (fills reales); la correccion a 0.15% del 19-dic estaba equivocada y se revirtio. Cortos (ventas en corto) si pagan ~0.15%.",
-  "ultima_actualizacion": "2026-12-21T14:55:00+00:00"
+  "nota": "eToro demo tiene saldo enorme de prueba -- este cash_disponible es la disciplina de capital auto-impuesta de EXP-014 (ver PREREGISTRATION.md), no el balance real de la cuenta. Se actualiza solo via scripts/exp014_ejecutar_exp005.py + la tarea programada diaria. 2026-12-21: la comision real de acciones LARGAS en eToro es $1 por compra (fills reales); la correccion a 0.15% del 19-dic estaba equivocada y se revirtio. Cortos (ventas en corto) si pagan ~0.15%. 2026-12-22: AGNT cerrada por stop a 2.40 (P&L +5.78, comision de cierre observada: $0.00); cash += 34.67.",
+  "ultima_actualizacion": "2026-12-22T20:52:00+00:00"
 }

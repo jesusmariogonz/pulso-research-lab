@@ -440,3 +440,6 @@ Por decisión del usuario se revierte la revisión de los miércoles (regla del 
 ## 2026-12-22 — Chequeo de apertura: stops EXP-005
 Subieron 5 de 14: COIN 83.90→84.41, DY 169.51→169.77, PLAB 17.07→17.19, MARA 3.894→3.916, VRRM 1.395→1.414 (PATCH 202); el resto sin cambios.
 Chequeo de mediodía (22-dic): subieron QDEL 6.39→6.45 y VRRM 1.414→1.434; el resto sin cambios.
+
+## 2026-12-22 — AGNT cerrada por stop; chequeo de antes del cierre
+**AGNT** (EXP-005) se cerró sola por su stop (2.37) a las 20:50 UTC: cierre a **2.40**, P&L realizado **+$5.78** (+20%). **Comisión de cierre observada: $0.00** (primera venta real de una acción larga: vender no cobró comisión; las compras sí cobran $1). Efectivo de la pata: $24.77 → **$59.44**. Quitada de `estado_stops_exp005.json` (ahora 13 posiciones). Antes del cierre subieron QDEL 6.45→6.55 y VRRM 1.434→1.454.
