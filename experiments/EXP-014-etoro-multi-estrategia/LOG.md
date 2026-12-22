@@ -446,3 +446,6 @@ Chequeo de mediodía (22-dic): subieron QDEL 6.39→6.45 y VRRM 1.414→1.434; e
 
 ## 2026-12-22 — EXP-005: ajuste diario (22:19 UTC)
 `data-build` OK (run 51184797890, datos al 2026-12-22, integridad OK). No es viernes: sin ventas. 10 señales de compra, pero el efectivo de la pata ($59.44) daría ~$4.94 por posición tras $1 de comisión cada una, bajo el mínimo de eToro ($10): **no se compró nada**. Efectivo sin cambio: $59.44. Pendiente de decisión del usuario: con efectivo chico y muchas señales, la regla de "partes iguales entre todas" nunca alcanza el mínimo; habría que comprar solo algunas.
+
+## 2026-12-22 — Mezcla EXP-008 y stops de Cortos (después del cierre)
+Mezcla: datos al 2026-12-22; sin salidas ni compras nuevas. Subieron AMZN 252.31→256.01 y DIS 124.10→125.61 (PATCH 202). Cortos: sin cambios de stop (siguen los de +5%).

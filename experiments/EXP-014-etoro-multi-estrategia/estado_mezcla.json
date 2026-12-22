@@ -16,7 +16,7 @@
       "fill": 268.08,
       "positionId": 3658954734,
       "monto_usd": 57.29,
-      "stop": 252.3075
+      "stop": 256.005
     },
     "DIS": {
       "leg": "B",
@@ -24,7 +24,7 @@
       "fill": 129.44,
       "positionId": 3658956078,
       "monto_usd": 75.22,
-      "stop": 124.0987
+      "stop": 125.6143
     },
     "EMR": {
       "leg": "B",
