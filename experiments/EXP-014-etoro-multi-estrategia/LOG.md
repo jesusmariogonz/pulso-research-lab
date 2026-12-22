@@ -443,3 +443,6 @@ Chequeo de mediodía (22-dic): subieron QDEL 6.39→6.45 y VRRM 1.414→1.434; e
 
 ## 2026-12-22 — AGNT cerrada por stop; chequeo de antes del cierre
 **AGNT** (EXP-005) se cerró sola por su stop (2.37) a las 20:50 UTC: cierre a **2.40**, P&L realizado **+$5.78** (+20%). **Comisión de cierre observada: $0.00** (primera venta real de una acción larga: vender no cobró comisión; las compras sí cobran $1). Efectivo de la pata: $24.77 → **$59.44**. Quitada de `estado_stops_exp005.json` (ahora 13 posiciones). Antes del cierre subieron QDEL 6.45→6.55 y VRRM 1.434→1.454.
+
+## 2026-12-22 — EXP-005: ajuste diario (22:19 UTC)
+`data-build` OK (run 51184797890, datos al 2026-12-22, integridad OK). No es viernes: sin ventas. 10 señales de compra, pero el efectivo de la pata ($59.44) daría ~$4.94 por posición tras $1 de comisión cada una, bajo el mínimo de eToro ($10): **no se compró nada**. Efectivo sin cambio: $59.44. Pendiente de decisión del usuario: con efectivo chico y muchas señales, la regla de "partes iguales entre todas" nunca alcanza el mínimo; habría que comprar solo algunas.
