@@ -436,3 +436,6 @@ Datos al 2026-12-21. Sin salidas ni compras nuevas (sin señales de entrada eleg
 
 ## 2026-12-22 — EXP-005: salidas solo los viernes
 Por decisión del usuario se revierte la revisión de los miércoles (regla del 19-dic): con $1 de comisión por operación y posiciones de ~$33 no es viable vender a media semana. Vuelve la regla original: venta de lo que ya no califica solo el viernes (jueves si el viernes es feriado). Ninguna venta se había ejecutado bajo la regla de miércoles (el primer miércoles habría sido el 23-dic).
+
+## 2026-12-22 — Chequeo de apertura: stops EXP-005
+Subieron 5 de 14: COIN 83.90→84.41, DY 169.51→169.77, PLAB 17.07→17.19, MARA 3.894→3.916, VRRM 1.395→1.414 (PATCH 202); el resto sin cambios.
