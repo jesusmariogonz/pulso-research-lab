@@ -1,0 +1,1 @@
+{"etiqueta": "intraday_adaptive_exp011_e_iter_1", "error_http": 402, "cuerpo": "{\"error\":{\"message\":\"Insufficient Balance (request_id: 1c0f0ea2-d655-433d-b51d-5d410e89446d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"}

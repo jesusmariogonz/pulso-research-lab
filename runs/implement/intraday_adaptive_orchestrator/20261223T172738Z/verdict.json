@@ -1,0 +1,10 @@
+{
+  "modulo": "intraday_adaptive_orchestrator",
+  "destino": "src/prl/intraday_adaptive/orchestrator.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 2,
+  "motivo": null,
+  "llamadas": 2,
+  "tokens_salida": 84842,
+  "modelo": "deepseek-flash"
+}

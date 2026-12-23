@@ -1,0 +1,10 @@
+{
+  "modulo": "intraday_adaptive_exp011_e",
+  "destino": "src/prl/intraday_adaptive/exp011_e.py",
+  "estado": "FALLIDO",
+  "iteraciones": 1,
+  "motivo": "RuntimeError: DeepSeek respondió HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ab875bcf-a7a9-4d17-ba71-d411128b924c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+  "llamadas": 0,
+  "tokens_salida": 0,
+  "modelo": "deepseek-flash"
+}
