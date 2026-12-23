@@ -459,3 +459,5 @@ Mezcla: datos al 2026-12-22; sin salidas ni compras nuevas. Subieron AMZN 252.31
 - Stops de EXP-005 que subieron en la apertura: ABR 0.675→0.678, DY 169.77→170.53, RH 48.43→48.64, QDEL 6.55→6.83, ROCK 21.95→21.98, PLAB 17.19→17.23, DFH 5.06→5.13, MARA 3.92→3.94, VRRM 1.45→1.46 (PATCH 202).
 
 Chequeo de mediodía (23-dic): sin cambios de stop.
+
+Chequeo de antes del cierre (23-dic): sin cambios de stop.
