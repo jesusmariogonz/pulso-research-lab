@@ -464,3 +464,6 @@ Chequeo de antes del cierre (23-dic): sin cambios de stop.
 
 ## 2026-12-23 — EXP-005: ajuste diario (22:19 UTC)
 `data-build` OK (run 51451790699, datos al 2026-12-23, integridad OK). No es día de rebalanceo: sin ventas. 8 señales de compra, pero el efectivo de la pata ($59.44) daría ~$6.43 por posición tras $1 de comisión cada una, bajo el mínimo de eToro ($10): **no se compró nada**. Efectivo sin cambio: $59.44. Mañana jueves 24-dic es el día de rebalanceo (el viernes 25 es feriado).
+
+## 2026-12-23 — Mezcla EXP-008 y stops de Cortos (después del cierre)
+Mezcla: datos al 2026-12-23; sin salidas ni compras nuevas. Subieron AMZN 256.01→256.36, DIS 125.62→127.87, EMR 151.42→153.22, PLTR 193.02→193.71 (PATCH 202). Cortos: sin cambios de stop (LZB y WAFD siguen con +5%); la cohorte cierra mañana jueves 24-dic a las 12:40 ET.
