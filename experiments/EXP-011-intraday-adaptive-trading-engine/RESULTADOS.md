@@ -1,6 +1,6 @@
 # EXP-011 — Resultado: Intraday Adaptive Trading Engine
 
-**Veredictos: A `REJECTED` · B `REJECTED` · C `REJECTED` · D `REJECTED` · E `BLOQUEADO` (no corrido — ver limitación)**
+**Veredictos: A `REJECTED` · B `REJECTED` · C `REJECTED` · D `REJECTED` · E `INCONCLUSIVE`**
 
 Corrido el 2026-12-23 sobre datos reales: universo de 25 instrumentos
 (5 ETFs + Top 20 por volumen en dólares, `data/universo.json`), velas
@@ -10,9 +10,17 @@ de 15 min de Massive filtradas a sesión regular 9:30-16:00 ET
 `PREREGISTRATION.md` (discovery 2025-02-24→2025-10-31, validation
 2025-11-01→2026-05-31, locked-test 2026-06-01→2026-12-11). Código en
 `src/prl/intraday_adaptive/` (`features.py`, `engine.py`, `grid.py`,
-`baselines.py`, `regime.py`, `evaluation.py`, `orchestrator.py`),
-contrato completo en `IMPLEMENTATION_SPEC.md`. Resultados completos en
-`runs/EXP-011-intraday-adaptive-trading-engine/{A,B,C,D}/<timestamp>/results.json`.
+`baselines.py`, `regime.py`, `evaluation.py`, `orchestrator.py`,
+`exp011_e.py`), contrato completo en `IMPLEMENTATION_SPEC.md`.
+Resultados completos en
+`runs/EXP-011-intraday-adaptive-trading-engine/{A,B,C,D,E}/<timestamp>/results.json`.
+
+**Actualización 2026-12-23 (más tarde el mismo día)**: el saldo de
+DeepSeek se recargó y H-E se construyó, verificó y corrió de verdad —
+ver su sección abajo. Lo que sigue bajo "Limitación real" describe el
+bloqueo tal como existió durante varias horas ese mismo día; se deja
+sin editar como registro honesto de lo que pasó, no se reescribe la
+historia.
 
 ## Limitación real: H-E (Adaptive Regime Switching) no se pudo correr
 
@@ -188,7 +196,7 @@ en `bajista_alta_vol` (el régimen con más observaciones, 77) y con
 muestras demasiado pequeñas por régimen (53-77 operaciones) para
 sostener una conclusión robusta incluso antes de llegar al DSR.
 
-## Conclusión sobre H0 (los 4 candidatos corridos)
+## Conclusión sobre H0 (A-D)
 
 **No hay evidencia de una ventaja operable real en ninguno de los 4
 candidatos corridos (A-D)**, una vez incluidos costos reales y
@@ -197,35 +205,93 @@ los benchmarks en términos crudos (D) no sobrevive la corrección
 estadística ni el placebo — exactamente el resultado que
 `PREREGISTRATION.md` anticipó como riesgo real dado que ~2 años de
 datos a 15 minutos dejan pocas observaciones independientes (de 131 a
-358 clusters según el candidato). No se puede todavía concluir nada
-sobre H-E (no corrido).
+358 clusters según el candidato).
 
-## Lo que falta para cerrar este experimento
+## E (Adaptive Regime Switching) — corrido el 2026-12-23, `INCONCLUSIVE`
 
-1. **Desbloquear H-E**: recargar saldo de DeepSeek y correr
-   `python -m prl.implement intraday_adaptive_exp011_e`, verificar el
-   código a mano (mismo estándar que los 7 anteriores), y correrlo de
-   verdad con los 4 resultados ya obtenidos de A-D (todos `REJECTED`,
-   lo cual es información real y utilizable para H-E: por ejemplo, si
-   ningún candidato muestra soporte suficiente con retorno medio
-   positivo en algún régimen durante discovery+validation, el mapa de
-   régimen de H-E asignaría `"cash"` a los 4 regímenes por diseño —
-   un resultado legítimo, no un error, dado el histórico de selectores
-   de régimen sobreajustados de este laboratorio).
-2. Una vez H-E tenga resultado real, actualizar este documento y el
-   `README.md` con los 5 veredictos completos.
+Construido vía DeepSeek-TDD (`prl.intraday_adaptive.exp011_e`, 1
+iteración, 47,726 tokens de salida, 8/8 tests pasan) una vez recargado
+el saldo de DeepSeek. Verificado a mano con el mismo estándar que los
+otros 7 módulos: `evaluation.dsr_variante`/`evaluation.placebo_operaciones`
+(ambos ya confirmados por `monkeypatch` como passthrough a `prl.stats`)
+son los únicos puntos de entrada estadísticos — no hay reimplementación
+local de DSR, bootstrap ni placebo en `exp011_e.py`.
+
+**Desviación declarada del diseño (no es un bug, es una decisión mía
+en `IMPLEMENTATION_SPEC.md` que, al releerla después de ver el código,
+introduce un rezago adicional)**: `orchestrator.posiciones_variante`
+devuelve la posición YA `posicion_aplicada` (ya rezagada un período por
+`engine.ejecutar_backtest` dentro del propio candidato A-D). H-E toma
+esa serie, selecciona por régimen, y la vuelve a pasar por
+`engine.ejecutar_backtest` como si fuera una señal recién decidida —
+eso la rezaga un período MÁS. Resultado: H-E opera con la señal de 2
+barras atrás en vez de 1. No es un problema de look-ahead (es en la
+dirección conservadora: usa información MÁS vieja, nunca más nueva) y
+no cambia el veredicto de este resultado (ver abajo, nunca llegó a
+operar), pero se deja documentado para cualquier corrida futura de H-E.
+
+**Paso 1 — mapa de régimen (decidido con discovery+validation, antes de
+tocar el locked-test)**: usando el mínimo pre-fijado de 10 operaciones
+independientes con retorno medio positivo por régimen (ver
+`IMPLEMENTATION_SPEC.md`, decisión #11, fijada ANTES de ver cualquier
+resultado de A-D), **ningún candidato (A-D) calificó en ningún
+régimen** — los 4 candidatos muestran retorno medio negativo en casi
+todos los regímenes durante discovery+validation (ver tabla de A-D
+arriba). El mapa resultante, por diseño, asigna `"cash"` a los 4
+regímenes:
+
+```json
+{"alcista_alta_vol": "cash", "alcista_baja_vol": "cash",
+ "bajista_alta_vol": "cash", "bajista_baja_vol": "cash"}
+```
+
+**Paso 2 — locked-test**: con el mapa anterior, H-E nunca abre una
+posición (`n_operaciones_locked = 0`, `exposicion_locked = 0.0`,
+`retorno_neto_total = 0.0`, `cagr = 0.0`) — es, literalmente, la
+estrategia de cash. `DSR = NaN` (desviación estándar de una serie
+constante en cero, indefinida) y `placebo_distingue = None` (sin
+operaciones, sin pool de qué comparar — potencia insuficiente, como
+`evaluation.placebo_operaciones` declara explícitamente para este
+caso). En CAGR crudo, cash "supera" a ambos benchmarks (0.0% vs.
+-32.35%/-13.15%, porque la ventana fue una caída real) — pero la
+etiqueta no se decide por eso: sin DSR definido y sin placebo que
+distinga, `evaluation.etiqueta(...)` cae en `INCONCLUSIVE`, no en
+`VALIDATED` (correcto: "ganarle a un benchmark que cayó, por no hacer
+nada" no es evidencia de una ventaja real).
+
+**Lectura honesta**: H-E, tal como está diseñado (regla simple, sin
+modelo entrenado, con el piso de soporte fijado de antemano), funcionó
+exactamente como se pretendía — es escéptico por diseño y, frente a 4
+candidatos sin ninguna ventaja regimen-condicionada robusta, se negó a
+asignarles capital en vez de forzar una elección sin sustento. Es
+`INCONCLUSIVE`, no `REJECTED` ni `VALIDATED`: no hubo ninguna operación
+que evaluar, así que no hay evidencia en ninguna dirección. Esto es
+consistente con la auto-advertencia de `PREREGISTRATION.md`
+("este laboratorio ya se quemó dos veces con selectores de régimen
+sobreajustados") — el resultado aquí es el opuesto al sobreajuste: el
+selector prefirió no operar antes que inventar una señal sin soporte.
+
+## Conclusión final de EXP-011 (los 5 candidatos)
+
+Ninguno de los 5 candidatos (A-E) muestra una ventaja operable real,
+distinguible del azar, con costos reales y corregida por el número de
+variantes probadas, en la ventana real disponible (~22 meses, un solo
+ciclo bajista severo). A-D son `REJECTED` con evidencia activa en
+contra (DSR bajo umbral y/o placebo sin distinguir, en varios casos
+pese a superar los benchmarks en el número crudo). E es `INCONCLUSIVE`
+porque, dado el piso de soporte fijado de antemano, nunca llegó a
+operar — no porque haya evidencia a favor o en contra, sino porque no
+hubo suficiente señal previa para confiarle capital a ningún régimen.
 
 ## Reproducibilidad
 
 ```bash
 python3 scripts/filtrar_sesion_regular.py        # ya corrido, congelado en data/raw_intradia_sesion_regular/
 python3 scripts/exp011_run.py A                  # y B, C, D
+python3 scripts/exp011_run_e.py                  # E, usa las 4 variantes ganadoras reales de A-D
 ```
 
 Determinista (mismo seed=0, mismos datos congelados). Tests:
-`python -m pytest tests/intraday_adaptive/ --ignore=tests/intraday_adaptive/test_intraday_adaptive_exp011_e.py -q`
-(84/84 pasan). `test_intraday_adaptive_exp011_e.py` (8 tests) falla en
-la fase de *collection* con `ImportError` porque el módulo no existe
-todavía (bloqueado por saldo de DeepSeek, ver arriba) — no es una
-regresión; el resto de la suite del repositorio (768 tests) pasa sin
-problema con ese archivo excluido.
+`python -m pytest tests/intraday_adaptive/ -q` (92/92 pasan, incluidos
+los 8 de `test_intraday_adaptive_exp011_e.py`). Suite completa del
+repositorio: `python -m pytest -q` (776 passed, 0 failed, 0 skipped).

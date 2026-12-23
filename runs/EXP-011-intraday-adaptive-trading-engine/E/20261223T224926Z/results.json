@@ -1,0 +1,108 @@
+{
+  "candidato": "E",
+  "variant_id_ganador": "E",
+  "parametros_ganadores": {
+    "A": {
+      "barras_de_tenencia": 4,
+      "umbral_momentum": 0.005,
+      "umbral_volumen": 2.0,
+      "ventana_momentum": 4,
+      "variant_id": "a_v4_m0.005_vol2.0_h4"
+    },
+    "B": {
+      "barras_de_tenencia": 4,
+      "umbral_volumen": 1.5,
+      "umbral_zscore": 2.5,
+      "ventana_zscore": 26,
+      "variant_id": "b_v26_z2.5_vol1.5_h4"
+    },
+    "C": {
+      "barras_de_tenencia": 4,
+      "umbral_compresion": 0.5,
+      "ventana_corta": 16,
+      "ventana_larga": 78,
+      "ventana_ruptura": 16,
+      "variant_id": "c_vc16_vl78_c0.5_r16_h4"
+    },
+    "D": {
+      "barras_de_tenencia": 4,
+      "umbral_rechazo": 0.25,
+      "umbral_volumen": 2.0,
+      "ventana_agotamiento": 26,
+      "variant_id": "d_v26_r0.25_vol2.0_h4"
+    }
+  },
+  "n_variantes_grid_total": 4,
+  "n_trials_dsr": 625,
+  "metricas_locked_ganadora": {
+    "cagr": 0.0,
+    "retorno_neto_total": 0.0,
+    "max_drawdown": 0.0,
+    "sharpe": NaN,
+    "sortino": NaN,
+    "n_barras": 3536
+  },
+  "metricas_operaciones_locked": {
+    "n_operaciones": 0,
+    "win_rate": NaN,
+    "profit_factor": NaN,
+    "expectativa": NaN
+  },
+  "metricas_bh_universo": {
+    "retorno_neto_total": -0.21523697058483485,
+    "cagr": -0.3235244465262588,
+    "max_drawdown": -0.3789690124302498,
+    "sharpe": -0.4565338847170357,
+    "sortino": -0.6352750726254841,
+    "n_barras": 136.0,
+    "n_dias": 136.0
+  },
+  "metricas_bh_spy": {
+    "retorno_neto_total": -0.07181946208615153,
+    "cagr": -0.1314661029771449,
+    "max_drawdown": -0.11336858587673593,
+    "sharpe": -0.7106563880867692,
+    "sortino": -0.942675091316473,
+    "n_barras": 136,
+    "n_dias": 136
+  },
+  "metricas_cash": {
+    "retorno_neto_total": 0.0,
+    "cagr": 0.0,
+    "max_drawdown": 0.0,
+    "sharpe": 0.0,
+    "sortino": 0.0,
+    "n_barras": 3536
+  },
+  "dsr": NaN,
+  "placebo": {
+    "n_placebos_generados": 0,
+    "percentil_real": NaN,
+    "placebo_distingue": null
+  },
+  "desempeno_por_regimen_locked": {},
+  "desempeno_por_regimen_discovery_validation": {},
+  "n_operaciones_locked": 0,
+  "n_operaciones_independientes_locked": 0,
+  "exposicion_locked": 0.0,
+  "label": "INCONCLUSIVE",
+  "motivo": null,
+  "notes": {
+    "simbolos_omitidos": [],
+    "n_simbolos_usados": 25
+  },
+  "mapa_regimen": {
+    "alcista_alta_vol": "cash",
+    "alcista_baja_vol": "cash",
+    "bajista_alta_vol": "cash",
+    "bajista_baja_vol": "cash"
+  },
+  "candidatos_insumo": {
+    "A": "a_v4_m0.005_vol2.0_h4",
+    "B": "b_v26_z2.5_vol1.5_h4",
+    "C": "c_vc16_vl78_c0.5_r16_h4",
+    "D": "d_v26_r0.25_vol2.0_h4"
+  },
+  "supera_bh_universo": true,
+  "supera_spy": true
+}
