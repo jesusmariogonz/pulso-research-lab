@@ -1,0 +1,10 @@
+{
+  "modulo": "intraday_adaptive_regime",
+  "destino": "src/prl/intraday_adaptive/regime.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 10030,
+  "modelo": "deepseek-flash"
+}

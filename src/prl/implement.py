@@ -107,6 +107,10 @@ MODULOS["short_squeeze_baselines"] = {"spec": _EXP017, "destino": ROOT / "src" /
 MODULOS["short_squeeze_evaluation"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "evaluation.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_evaluation.py"}
 MODULOS["short_squeeze_exp017"] = {"spec": _EXP017, "destino": ROOT / "src" / "prl" / "short_squeeze" / "exp017.py", "test": ROOT / "tests" / "short_squeeze" / "test_short_squeeze_exp017.py"}
 
+_EXP011 = ROOT / "experiments" / "EXP-011-intraday-adaptive-trading-engine" / "IMPLEMENTATION_SPEC.md"
+for _n in ("features", "engine", "grid", "baselines", "regime", "evaluation", "orchestrator", "exp011_e"):
+    MODULOS[f"intraday_adaptive_{_n}"] = {"spec": _EXP011, "destino": ROOT / "src" / "prl" / "intraday_adaptive" / f"{_n}.py", "test": ROOT / "tests" / "intraday_adaptive" / f"test_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "

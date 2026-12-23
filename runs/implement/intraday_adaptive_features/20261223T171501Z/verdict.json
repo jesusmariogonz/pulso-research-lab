@@ -1,0 +1,10 @@
+{
+  "modulo": "intraday_adaptive_features",
+  "destino": "src/prl/intraday_adaptive/features.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 2,
+  "motivo": null,
+  "llamadas": 2,
+  "tokens_salida": 7279,
+  "modelo": "deepseek-flash"
+}
