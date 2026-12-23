@@ -104,10 +104,13 @@ resultado.
   no separa sesión regular de extendida en el campo crudo. Esto explica
   que el conteo de velas de 15 min (24,000-31,300 según símbolo) sea muy
   superior a las ~26 velas/día que daría solo la sesión regular
-  (6.5h × 4). **Decisión pendiente para cuando se construyan los
-  candidatos A-E**: si se filtra a solo sesión regular (9:30-16:00 ET)
-  o se usa todo el día — no se decide aquí, queda declarado como
-  pregunta abierta de diseño de features, no de datos.
+  (6.5h × 4). **Decisión resuelta el 2026-12-23 (ver Registro de
+  cambios)**: los 5 candidatos (A-E) se construyen **solo con velas de
+  sesión regular (9:30-16:00 ET)** — se descartan pre-market y
+  after-hours del dataset ya descargado. Motivo: liquidez/spread mucho
+  más realistas y comparable al resto del laboratorio (que opera en
+  diario); las horas extendidas tienen volumen muy bajo y el modelo de
+  costos (0.05%/0.05%) probablemente las subestima.
 - **Rate limit**: 5 llamadas/min en el tier gratuito — la descarga
   inicial de 25 símbolos × ~2 años de barras de 1 minuto deberá
   medirse en tiempo real (mismo principio que EXP-009/010: medir antes
@@ -136,12 +139,19 @@ resultado.
 1. Construir y congelar los datos intradía (manifiesto con hashes,
    mismo patrón que el resto del catálogo) — medir la cobertura REAL
    por símbolo antes de fijar fechas de split.
-2. **Split discovery → validation → locked-test**, con las fechas
-   exactas fijadas en una actualización de este documento ANTES de
-   correr el backtest final (mismo patrón que EXP-005/010) — con solo
-   ~2 años de datos, los 3 tramos serán necesariamente cortos; se
-   declara el número real de observaciones/operaciones independientes
-   por tramo, no se asume que alcanza.
+2. **Split discovery → validation → locked-test, fijado el 2026-12-23**
+   (cobertura real verificada en `manifest_intradia.json`: todos los 25
+   instrumentos cubren 2025-01-02→2026-12-11 excepto SNDK, que empieza
+   2025-02-24 por su spin-off — ventana común usada: 2025-02-24→
+   2026-12-11, ~21.6 meses):
+   - **Discovery**: 2025-02-24 → 2025-10-31 (~8 meses)
+   - **Validation**: 2025-11-01 → 2026-05-31 (~7 meses)
+   - **Locked-test**: 2026-06-01 → 2026-12-11 (~6.3 meses, se toca una
+     sola vez por candidato)
+   Con solo ~2 años de datos, los 3 tramos serán necesariamente cortos;
+   el resultado final debe declarar el número real de
+   observaciones/operaciones independientes por tramo, no asumir que
+   alcanza.
 3. Cada candidato (A-D) se evalúa como estudio independiente:
    señal → entra/mantiene/sale/efectivo cada 15 minutos → métricas →
    DSR sobre el tamaño real de su propia grilla de variantes → placebo
@@ -245,3 +255,4 @@ Fase 3.
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-12 | Pre-registro inicial, traduciendo la propuesta completa del usuario ("Intraday Adaptive Trading Engine") a la convención del laboratorio, con las 4 decisiones de `AUDITORIA.md` ya incorporadas. LOCK. | (este commit) |
+| 2026-12-23 | Resuelve las 2 decisiones pendientes antes de construir: (1) los 5 candidatos usan solo velas de sesión regular 9:30-16:00 ET, descartando pre-market/after-hours (decisión del usuario, confirmada vía pregunta explícita); (2) fechas exactas de discovery/validation/locked-test fijadas a partir de la cobertura real del manifiesto (decisión mecánica, no de juicio). Ninguna vista de resultados de por medio. | (este commit) |
