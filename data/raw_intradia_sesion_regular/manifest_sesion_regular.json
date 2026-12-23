@@ -1,0 +1,184 @@
+{
+  "generado_utc": "2026-12-23T17:04:31.804082+00:00",
+  "fuente": "data/raw_intradia/ (Massive, tier Stocks Basic) filtrado a sesión regular",
+  "regla": "hora local America/New_York en [09:30, 15:45] inclusive (barra 15:45 cubre 15:45-16:00, última de la sesión regular)",
+  "manifiesto_entrada_sha_referencia": "52f0e4215d69a0487cf5f012fe899353ced644a62db34a339b7d095aabd76d3c",
+  "universo_n": 25,
+  "series": {
+    "AAPL": {
+      "filas_15min_con_extendido": 31210,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "81a87ec8d414c385458db225c6803ef731ec8bc2cdcf960c64cd463906d7745f"
+    },
+    "AMD": {
+      "filas_15min_con_extendido": 31264,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "b95b573ba18b11c4cf7ac1337b25e16975f51ce5c3a3ae7ce5f108fec2654901"
+    },
+    "AMZN": {
+      "filas_15min_con_extendido": 31254,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "264920811a247f17999a7a835089cfa73d5f105773eeda3e17eeebf8d5ade6d5"
+    },
+    "AVGO": {
+      "filas_15min_con_extendido": 31072,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "85f7ee9e48c70467f4eb54af694310f2a0ebe6917d268be5aabae6008cfcfec0"
+    },
+    "BE": {
+      "filas_15min_con_extendido": 28802,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "277bc30a25cc1872bb090129e307f289eca0ea9a07db86d4647839964b70971c"
+    },
+    "DELL": {
+      "filas_15min_con_extendido": 27565,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "64e84633c46aa17bde0bed04f2e6d3286dd8e82038a87a397ae9f6cc3cf72558"
+    },
+    "GLD": {
+      "filas_15min_con_extendido": 30925,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "695ba6572899bf10b406948d7d1128d701cfad1f0ccbee1ce0ec92d0196521aa"
+    },
+    "GOOG": {
+      "filas_15min_con_extendido": 31150,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "bb35bc4a38fc5bd156a97674e7f346da9365ad2af37dc55bd900ba0929840378"
+    },
+    "GOOGL": {
+      "filas_15min_con_extendido": 31218,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "3f4c86a72c83acb1ae512ce8bda75daf84ce63ec21225a17d155654e3d186865"
+    },
+    "INTC": {
+      "filas_15min_con_extendido": 31290,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "2d761fe74ee343459c06849b7d22ea29643ed44f2b1270b2240d8fcf4606ab5a"
+    },
+    "IWM": {
+      "filas_15min_con_extendido": 31241,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "dc3e2c1d676ac07f67c0ed302c6fea7831a2d1fd62e52a67c7527ffb88be07a3"
+    },
+    "LITE": {
+      "filas_15min_con_extendido": 24488,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "f830937fa5c2d90b6624324783028a19c8894925079f33b26a1a5527e8523a42"
+    },
+    "LLY": {
+      "filas_15min_con_extendido": 23916,
+      "filas_15min_sesion_regular": 12654,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "cb0e638b887cded0a576cf17a9bb5dc28baa619dede4636213b2e89675121a95"
+    },
+    "META": {
+      "filas_15min_con_extendido": 30698,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "a257e184902184ad2e3edc305cfaadabbc940c09a85d8553076e3fb94dd5a07c"
+    },
+    "MRVL": {
+      "filas_15min_con_extendido": 30639,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "67918351df84707a12513645bfdc29d88ba7bebd5026ea74538219ad369400e0"
+    },
+    "MSFT": {
+      "filas_15min_con_extendido": 30817,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "e40046691621c35f620c881cb8f28060a03be1c2ed453c69f59b373037e37b5c"
+    },
+    "MU": {
+      "filas_15min_con_extendido": 31177,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "4bd3d87a87cf76bc85cb8cdd34d4d93dab5ebb2d5f563dbe0e5d8a90fa86cf9a"
+    },
+    "NVDA": {
+      "filas_15min_con_extendido": 31291,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "2c7969f278297cfa6c1796fde6dda490e7fc36d03db8d33df20911e705257947"
+    },
+    "ORCL": {
+      "filas_15min_con_extendido": 29887,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "f68acfce6e169d0f69b4645fa22c287fd4ce66d35134a70415e8f354bf0368d0"
+    },
+    "PLTR": {
+      "filas_15min_con_extendido": 31267,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "d3c01036f0ecbd5b8301f6b34b1b7f3b820972f6afab9fcae99e5251e04d522b"
+    },
+    "QQQ": {
+      "filas_15min_con_extendido": 31289,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "74319d00c4f7cb7399a2a2ca35a814a1b48e8d35d9c29090fc4ccd63f8a9bca9"
+    },
+    "SNDK": {
+      "filas_15min_con_extendido": 24717,
+      "filas_15min_sesion_regular": 11771,
+      "primera_fecha": "2025-02-24 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "48e0d1e55bb6bbe42685ecbf8e41be55fe216d6b6f6508417b8d4d44b6985ae6"
+    },
+    "SPY": {
+      "filas_15min_con_extendido": 31301,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "d8d40a37b1602ca1deba7ccb67e195c8228b5a36207f03e62ffa25f42c18c509"
+    },
+    "TQQQ": {
+      "filas_15min_con_extendido": 31291,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "9df77faf3ee1bbb493f05bb1e1967d00f44f504dcf948f4a692f05ba7ce4f754"
+    },
+    "TSLA": {
+      "filas_15min_con_extendido": 31291,
+      "filas_15min_sesion_regular": 12655,
+      "primera_fecha": "2025-01-02 09:30:00-05:00",
+      "ultima_fecha": "2026-12-11 15:45:00-05:00",
+      "sha256": "3d9b7de68ef1e5440a55bf35aa29a689e4e02da02bf1cc7dfb20b70f38e46276"
+    }
+  }
+}
