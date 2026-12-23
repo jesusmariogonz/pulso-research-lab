@@ -461,3 +461,6 @@ Mezcla: datos al 2026-12-22; sin salidas ni compras nuevas. Subieron AMZN 252.31
 Chequeo de mediodía (23-dic): sin cambios de stop.
 
 Chequeo de antes del cierre (23-dic): sin cambios de stop.
+
+## 2026-12-23 — EXP-005: ajuste diario (22:19 UTC)
+`data-build` OK (run 51451790699, datos al 2026-12-23, integridad OK). No es día de rebalanceo: sin ventas. 8 señales de compra, pero el efectivo de la pata ($59.44) daría ~$6.43 por posición tras $1 de comisión cada una, bajo el mínimo de eToro ($10): **no se compró nada**. Efectivo sin cambio: $59.44. Mañana jueves 24-dic es el día de rebalanceo (el viernes 25 es feriado).
