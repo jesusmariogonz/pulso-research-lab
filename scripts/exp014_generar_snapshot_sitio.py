@@ -144,6 +144,9 @@ def generar(entrada: dict, previo: dict | None = None) -> dict:
         "pnlTotalUSD": pnl_total, "pnlTotalMXN": round(pnl_total * fx),
         "pnlDiaUSD": pnl_dia, "pnlDiaMXN": round(pnl_dia * fx), "cierreAnteriorUSD": round(base_dia, 2),
         "invertidoUSD": invertido_total, "invertidoMXN": round(invertido_total * fx),
+        "pnlRealizadoUSD": round(sum(c["pnl_usd"] for c in entrada.get("cerradas", [])), 2),
+        "pnlRealizadoMXN": round(sum(c["pnl_usd"] for c in entrada.get("cerradas", [])) * fx),
+        "pnlNoRealizadoUSD": round(sum(pt["pnlNoRealizadoUSD"] for pt in (pata_exp005, pata_cortos, pata_exp008)), 2),
         "efectivoUSD": round(equity_total - invertido_total - sum(pt["pnlNoRealizadoUSD"] for pt in (pata_exp005, pata_cortos, pata_exp008)), 2),
         "historial": hist[-60:],
     }
@@ -156,7 +159,7 @@ def generar(entrada: dict, previo: dict | None = None) -> dict:
             "equityActualTotalUSD": equity_total,
             "retornoTotalPct": round((equity_total / capital_total - 1) * 100, 2),
             "totalAbiertas": n_abiertas,
-            "totalCerradas": 0,
+            "totalCerradas": len(entrada.get("cerradas", [])),
             **extra,
         },
         "patas": [pata_exp005, pata_cortos, pata_exp008],

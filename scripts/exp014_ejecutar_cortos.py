@@ -118,7 +118,7 @@ def cerrar(a) -> dict:
 def liquidar(a) -> dict:
     e = cargar()
     p = e["cohorte"]["posiciones"].pop(a.symbol)
-    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] + a.recibido * (1 - COMISION_PCT), 2)
+    e["cash_disponible_usd"] = round(e["cash_disponible_usd"] + a.recibido, 2)  # cierre sin comisión (observado 2026-12-22/23)
     if not e["cohorte"]["posiciones"]:
         e["historial"].append({"entrada": e["cohorte"]["entrada"], "salida": e["cohorte"]["salida"], "simbolos": sorted(set(e.get("_cerradas", []) + [a.symbol])), "cash_final_usd": e["cash_disponible_usd"]})
         e.pop("_cerradas", None)

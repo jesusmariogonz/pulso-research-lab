@@ -137,7 +137,7 @@ def sembrar(a) -> dict:
 def liquidar(a) -> dict:
     e = cargar()
     p = e["posiciones"].pop(a.symbol)
-    e["cash"][p["leg"]] = round(e["cash"][p["leg"]] + a.recibido - COMISION, 2)
+    e["cash"][p["leg"]] = round(e["cash"][p["leg"]] + a.recibido, 2)  # cierre sin comisión (observado 2026-12-22/23)
     guardar(e)
     return {"ok": True, "cash_leg": e["cash"][p["leg"]]}
 

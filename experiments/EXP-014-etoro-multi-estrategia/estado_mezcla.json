@@ -1,7 +1,7 @@
 {
   "cash": {
     "B": 9.92,
-    "C": -1.71,
+    "C": 26.1,
     "D": 199.3
   },
   "capital_leg": {
@@ -41,14 +41,6 @@
       "positionId": 3658956669,
       "monto_usd": 68.07,
       "stop": 193.0151
-    },
-    "WOLF": {
-      "leg": "C",
-      "estrategia": "momentum_breakout",
-      "fill": 29.57,
-      "positionId": 3658956722,
-      "monto_usd": 31.29,
-      "stop": 26.25
     }
   }
 }

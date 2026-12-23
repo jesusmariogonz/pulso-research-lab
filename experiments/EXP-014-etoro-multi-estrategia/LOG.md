@@ -449,3 +449,6 @@ Chequeo de mediodía (22-dic): subieron QDEL 6.39→6.45 y VRRM 1.414→1.434; e
 
 ## 2026-12-22 — Mezcla EXP-008 y stops de Cortos (después del cierre)
 Mezcla: datos al 2026-12-22; sin salidas ni compras nuevas. Subieron AMZN 252.31→256.01 y DIS 124.10→125.61 (PATCH 202). Cortos: sin cambios de stop (siguen los de +5%).
+
+## 2026-12-23 — Cierres por stop y chequeo de apertura
+- **AAP** (corto, Cortos): stop activado el 23-dic 14:27 UTC; cierre a 37.74 (el stop era 37.31: gap), P&L **-$11.97** (-7.2

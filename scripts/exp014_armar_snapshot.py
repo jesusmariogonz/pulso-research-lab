@@ -20,7 +20,8 @@ for p in pos:
 ec = json.loads((EXP / "estado_cortos.json").read_text()); em = json.loads((EXP / "estado_mezcla.json").read_text())
 cash5 = json.loads((EXP / "estado_capital_exp005.json").read_text())["cash_disponible_usd"]
 ent = {"posiciones_exp005": exp5, "cash_exp005_usd": cash5, "posiciones_cortos": cortos, "cash_cortos_usd": ec["cash_disponible_usd"],
-       "posiciones_mezcla": mezcla, "cash_mezcla_usd": round(sum(em["cash"].values()), 2)}
+       "posiciones_mezcla": mezcla, "cash_mezcla_usd": round(sum(em["cash"].values()), 2),
+       "cerradas": json.loads((EXP / "historial_cerradas.json").read_text()) if (EXP / "historial_cerradas.json").exists() else []}
 with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
     json.dump(ent, f); tmp = f.name
 subprocess.run([sys.executable, str(Path(__file__).parent / "exp014_generar_snapshot_sitio.py"), tmp, sys.argv[2]], check=True)
