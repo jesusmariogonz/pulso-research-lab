@@ -457,3 +457,5 @@ Mezcla: datos al 2026-12-22; sin salidas ni compras nuevas. Subieron AMZN 252.31
 - **AAP** (corto, Cortos): stop activado el 23-dic 14:27 UTC; cierre a 37.74 (el stop era 37.31: gap), P&L **-$11.97** (-7.2%). **WOLF** (mezcla, sub-pata C): stop activado el 23-dic 03:32 UTC; cierre a 26.28, P&L **-$3.48**. Comisión de cierre observada en ambos: $0.00 (como AGNT). Scripts actualizados: el cierre no cobra comisión.
 - Cortos: quedan LZB y WAFD (la cohorte sigue abierta y cierra el jueves 24-dic). Efectivo de Cortos $153.88; mezcla C $26.10.
 - Stops de EXP-005 que subieron en la apertura: ABR 0.675→0.678, DY 169.77→170.53, RH 48.43→48.64, QDEL 6.55→6.83, ROCK 21.95→21.98, PLAB 17.19→17.23, DFH 5.06→5.13, MARA 3.92→3.94, VRRM 1.45→1.46 (PATCH 202).
+
+Chequeo de mediodía (23-dic): sin cambios de stop.
