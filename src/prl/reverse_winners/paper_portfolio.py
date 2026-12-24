@@ -229,7 +229,7 @@ def _calcular_equity(estado: dict[str, Any]) -> float:
 # viernes: 2026-04-03, 2027-03-26, 2028-04-14. Otros festivos caen en lunes u
 # otro día de la semana y no mueven el viernes. Lista corta a propósito:
 # revisarla cada año.
-VIERNES_FESTIVOS_NYSE = {"2026-04-03", "2027-03-26", "2028-04-14"}
+VIERNES_FESTIVOS_NYSE = {"2026-04-03", "2026-12-25", "2027-01-01", "2027-03-26", "2027-12-24", "2028-04-14"}
 
 
 def es_dia_de_rebalanceo(fecha) -> bool:
