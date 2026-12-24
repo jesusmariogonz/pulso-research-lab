@@ -241,5 +241,6 @@ python3 scripts/exp013_run.py secundario BND
 Determinista (mismo `seed=0`, mismos datos congelados en `data/raw/`;
 manifiesto `data/manifest.json`). Tests:
 `python -m pytest tests/rate_regime/ -q` (63/63 pasan). Suite completa
-del repositorio: `python -m pytest -q` (ver README para el conteo
-exacto de la corrida que acompaña este resultado — 0 regresiones).
+del repositorio: `python -m pytest -q` → **839 passed, 0 failed** (776
+previos + 63 nuevos de `tests/rate_regime/`, corrida el 2026-12-24,
+9m32s) — 0 regresiones.
