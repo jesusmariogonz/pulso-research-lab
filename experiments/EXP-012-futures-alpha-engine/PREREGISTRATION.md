@@ -84,6 +84,20 @@ De las 15 hipótesis del programa original, Fase 1 prioriza:
   horizonte intradía — pilot corto (~70 días reales), declarado desde
   aquí como de baja potencia estadística, no se espera `VALIDATED` con
   este tamaño de muestra.
+* **H3 (Carry) — agregada el 2026-12-24, Project Alpha Hunter**:
+  posición larga en el contrato con mayor rendimiento de roll positivo
+  (backwardation) y corta en el de mayor contango, dentro del mismo
+  universo de 17 instrumentos ya verificado. Mecanismo distinto de H1
+  (no depende de la dirección del precio, depende de la forma de la
+  curva de futuros) — evidencia académica: Koijen, Moskowitz, Pedersen
+  & Vrugt, *Journal of Financial Economics* 2018, "Carry". **Condición
+  de factibilidad, no asumida de antemano**: requiere datos de al
+  menos 2 vencimientos simultáneos por instrumento (para calcular roll
+  yield), no solo el continuo de un solo vencimiento que ya usa H1/H2
+  — se verifica al construir la infraestructura de datos si Yahoo
+  ofrece contratos de vencimiento específico gratis para este
+  universo; si no, H3 queda `INCONCLUSIVE` por falta de datos, no se
+  fuerza con un sustituto inventado.
 
 **Diferido explícitamente a una fase posterior** (no se construye en
 v1, mismo principio de "no lanzar todo el mismo día" ya documentado en
@@ -197,3 +211,4 @@ solo cuando haya un hallazgo real que mostrar.
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-14 | Pre-registro inicial, traduciendo el programa completo del usuario ("Futures Alpha Engine") a la convención del laboratorio, con las decisiones ya confirmadas (datos gratis, alcance de 4 categorías, sin revisar IBKR, intradía como piloto corto) y el universo de 17 instrumentos verificado con datos reales. LOCK. | (este commit) |
+| 2026-12-24 | Agrega H3 (Carry) como segunda hipótesis, parte de Project Alpha Hunter — mecanismo distinto de H1/H2 (momentum), condicionado a verificar que existan datos gratis de al menos 2 vencimientos por instrumento antes de construir. Ninguna vista de resultados de por medio. | (este commit) |
