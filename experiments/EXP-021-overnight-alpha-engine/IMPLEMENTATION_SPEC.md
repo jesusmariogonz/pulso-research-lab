@@ -423,11 +423,20 @@ Solo `pandas`, `numpy`, `typing`, y **literalmente**
 
 ## `prl.overnight_alpha.orchestrator`
 
+Mismo criterio que `prl.rate_regime.orchestrator` (EXP-013): el
+orquestador recibe los datos YA CARGADOS en memoria (`dict` de
+`DataFrame`/`Series`), nunca lee archivos ni red — la carga de los
+`.parquet` reales de `data/raw/` para la corrida real vive en
+`scripts/exp021_run.py`, escrito directamente por la sesión (no por el
+ciclo DeepSeek-TDD, mismo precedente que `scripts/exp013_run.py`: es
+infraestructura de datos/E-S, no lógica de estrategia). Esto hace que
+`orchestrator` sea 100% probable con datos sintéticos en memoria, sin
+tocar disco en los tests.
+
 Tests en `tests/overnight_alpha/test_overnight_alpha_orchestrator.py`
 (test de integración con datos sintéticos — paneles pequeños, 8-12
-símbolos sintéticos, ~40-60 días — nunca descarga ni lee
-`data/raw/*.parquet` real en los tests, eso es solo la corrida real
-fuera de pytest). Importa `features`, `grid`, `portfolio`, `baselines`,
+símbolos sintéticos, ~40-60 días, pasados directamente como `dict` de
+`DataFrame`). Importa `features`, `grid`, `portfolio`, `baselines`,
 `evaluation` (no reimplementa nada de eso).
 
 ### `construir_paneles(precios_por_simbolo: dict[str, pd.DataFrame], calendario: pd.DatetimeIndex) -> dict[str, pd.DataFrame]`
@@ -445,19 +454,28 @@ DataFrame, "elegible": DataFrame (bool)}`. Los 2 paneles de retorno y
 `features.retorno_overnight`/`retorno_intradia`/
 `retorno_cierre_a_cierre`/`elegible` — nunca reimplementados aquí.
 
-### `run(inputs_dir, universo_path, spy_path, run_dir, discovery_start="2019-01-02", discovery_end="2023-10-31", validation_end="2025-05-30", locked_end="2026-12-23", min_historia=252, costo_por_lado=0.001, n_trials_dsr=16, tamano_bloque_bootstrap=10, n_replicas_bootstrap=10000, n_placebos=1000, seed=0) -> dict`
+### `run(precios: dict[str, pd.DataFrame], spy: pd.DataFrame, run_dir, discovery_start="2019-01-02", discovery_end="2023-10-31", validation_end="2025-05-30", locked_end="2026-12-23", min_historia=252, costo_por_lado=0.001, n_trials_dsr=16, tamano_bloque_bootstrap=10, n_replicas_bootstrap=10000, n_placebos=1000, seed=0) -> dict`
+
+`precios` y `spy` son `DataFrame` crudos (columnas `open`/`high`/`low`/
+`close`/`adj_close`/`volume`, SIN ajustar — `run()` aplica
+`features.ajustar_ohlc` él mismo). El llamador (`scripts/
+exp021_run.py`) decide qué símbolos pasar (ya filtrados a los que
+tienen archivo de datos real) y arma su propia nota de los omitidos
+fuera de esta función — `orchestrator.run()` no sabe nada de archivos.
+`run_dir: Path | None` — si no es `None`, escribe `run_dir/
+results.json` (crea el directorio si no existe); si es `None`, no
+escribe nada a disco (mismo criterio que `rate_regime.orchestrator`,
+para que los tests de integración no toquen el filesystem salvo que
+usen `tmp_path` explícitamente).
 
 Pasos:
 
-1. **Universo y precios**: lee `universo_path` (una línea por símbolo).
-   Lee `inputs_dir/<símbolo>.parquet`; si no existe, se omite y se
-   registra en `notes` (`f"{símbolo}: sin archivo de datos, omitido"`).
-   Lee `spy_path` por separado (no es parte del universo, es
-   benchmark+filtro). El calendario maestro es el índice de `SPY`
-   recortado a `[discovery_start, locked_end]` (decisión 10).
-2. **Paneles**: `construir_paneles(...)` para el universo completo
-   (todos los símbolos con archivo). `spy_cierre_ajustado` idem
-   (`ajustar_ohlc` sobre el DataFrame de SPY, columna `close`).
+1. **Calendario y paneles**: el calendario maestro es el índice de
+   `spy` recortado a `[discovery_start, locked_end]` (decisión 10).
+   `construir_paneles(precios, calendario)` para TODOS los símbolos de
+   `precios` (el filtrado de "sin archivo" ya ocurrió antes de llamar
+   `run()`). `spy_cierre_ajustado = features.ajustar_ohlc(spy)["close"]`
+   reindexado al calendario.
 3. **Señales**: para cada `ventana` en `{5,20,60,126}`, panel ancho
    `momentum_overnight[ventana]` (columna por columna, vía
    `features.momentum_overnight`) y `momentum_tradicional[ventana]`
@@ -538,10 +556,12 @@ Pasos:
     `sharpe_anualizado`, `media_diaria`, `frac_dias_con_posicion`),
     `dsr`, `n_trials_dsr`, `bootstrap_vs_spy`, `bootstrap_vs_momentum_
     tradicional`, `placebo` (las 4 claves de `control_placebo`),
-    `label`, `motivo`, `notes` (lista: símbolos sin archivo omitidos,
-    limitación de precio de subasta declarada en `PREREGISTRATION.md`
-    repetida aquí, ventanas 2/5/10 sesiones fuera de alcance v1,
-    día-de-semana/VIX no usados como dimensión de grilla).
+    `label`, `motivo`, `notes` (lista propia de `run()`: limitación de
+    precio de subasta declarada en `PREREGISTRATION.md` repetida aquí,
+    ventanas 2/5/10 sesiones fuera de alcance v1, día-de-semana/VIX no
+    usados como dimensión de grilla — el llamador, `scripts/
+    exp021_run.py`, agrega SUS PROPIAS notas de símbolos sin archivo
+    al `results.json` ya escrito, por fuera de esta función).
 
 ### Casos de prueba obligatorios (integración, datos sintéticos)
 
@@ -552,8 +572,10 @@ Pasos:
    pero proporcional. Verificar que `run()` no lanza excepción y que
    `results.json` tiene las 16 entradas de `sharpe_validation_por_
    variante`.
-2. Símbolo sin archivo de datos (`inputs_dir` sin su parquet) →
-   aparece en `notes`, no rompe la corrida.
+2. Símbolo sintético cuya historia entera es `NaN` a partir de cierta
+   fecha (deslistado a medio camino) → nunca es elegible después de
+   eso (vía `features.elegible`), no rompe la corrida ni genera
+   excepción.
 3. Caso donde el filtro SPY excluye todas las posiciones varios días
    seguidos (SPY sintético siempre por debajo de su EMA50) → esas
    fechas dan retorno neto `0.0` exacto para las variantes con
