@@ -128,7 +128,13 @@ def _senal_d_mean_reversion(atp_root: Path, capital: float, risk_pct: float) -> 
     return filas, advertencias
 
 
-def senal_de_hoy(atp_root: Path, capital_total: float) -> dict:
+def senal_de_hoy(atp_root: Path, capital_total: float, pesos: dict | None = None) -> dict:
+    """`pesos` opcional (default: PESOS de grilla_011/P-alfa, la mezcla
+    original de EXP-014) — permite reusar esta misma lógica para otras
+    combinaciones de pesos B/C/D ya evaluadas en EXP-008 (ej. P-beta/
+    P-gamma de EXP-022) sin duplicar el código de integración con
+    algo_trading_platform."""
+    pesos = pesos or PESOS
     sys.path.insert(0, str(atp_root))
     from src.backtesting.run import load_universe  # noqa: F401 (fuerza resolución de paquete)
     from src.screening.daily_signals import BUCKET_CONFIG, today_signals  # noqa: E402
@@ -136,9 +142,9 @@ def senal_de_hoy(atp_root: Path, capital_total: float) -> dict:
     advertencias: list[str] = []
     resultado: dict = {"fecha": None, "capital_total_mezcla_usd": round(capital_total, 2)}
 
-    capital_b = capital_total * PESOS["B_mediano_plazo"]
-    capital_c = capital_total * PESOS["C_riesgo_alto"]
-    capital_d = capital_total * PESOS["D_mean_reversion_rsi2"]
+    capital_b = capital_total * pesos["B_mediano_plazo"]
+    capital_c = capital_total * pesos["C_riesgo_alto"]
+    capital_d = capital_total * pesos["D_mean_reversion_rsi2"]
 
     for clave, bucket, capital in [
         ("B_mediano_plazo", "mediano_plazo", capital_b),
@@ -157,7 +163,7 @@ def senal_de_hoy(atp_root: Path, capital_total: float) -> dict:
                 fila["strategy"] = estrategia
                 señales_todas.append(fila)
         resultado[clave] = {
-            "peso_pct": round(PESOS[clave] * 100, 1),
+            "peso_pct": round(pesos[clave] * 100, 1),
             "capital_asignado_usd": round(capital, 2),
             "risk_pct": risk_pct,
             "señales": señales_todas,
@@ -168,7 +174,7 @@ def senal_de_hoy(atp_root: Path, capital_total: float) -> dict:
     señales_d, advertencias_d = _senal_d_mean_reversion(atp_root, capital_d, D_RISK_PCT)
     advertencias.extend(advertencias_d)
     resultado["D_mean_reversion_rsi2"] = {
-        "peso_pct": round(PESOS["D_mean_reversion_rsi2"] * 100, 1),
+        "peso_pct": round(pesos["D_mean_reversion_rsi2"] * 100, 1),
         "capital_asignado_usd": round(capital_d, 2),
         "risk_pct": D_RISK_PCT,
         "señales": señales_d,
