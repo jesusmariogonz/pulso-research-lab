@@ -1,0 +1,6336 @@
+{
+  "descripcion": "Exposicion diaria del overlay E (EXP-001, modelo de regimen/riesgo) sobre el periodo completo de EXP-008 (2022-09-23 a 2026-12-04), recalculada directamente de data/raw/*.parquet de este mismo repositorio (SPY, VIX, RSP, BAA10Y, 9 sectores SPDR) con prl.emergency.daily.compute_indicator, mismos parametros de produccion (theta=1.0, k=3, m=10, pesos equal) que src/prl/emergency/daily.py::_PARAMS. No se descargo nada por red: se reutilizo el raw ya congelado en este repositorio (ver data/manifest.json), con cobertura hasta 2026-12-11, mas que suficiente para el periodo de EXP-008. No coincide exactamente con public/emergency/history.json (que corre hasta 2026-11-17 y se genero en otra fecha con otro snapshot de datos) por las mismas razones de frescura de datos ya documentadas en RESULTADOS_P0.md; esta serie es la usada consistentemente para todo EXP-008.",
+  "parametros": {
+    "theta": 1.0,
+    "k": 3,
+    "m": 10,
+    "weights": "equal"
+  },
+  "generado": "2026-12-24",
+  "serie": [
+    {
+      "date": "2022-09-23",
+      "score": 1.0181,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-09-26",
+      "score": 1.2389,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-09-27",
+      "score": 1.0436,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-09-28",
+      "score": 0.853,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-09-29",
+      "score": 0.9684,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-09-30",
+      "score": 0.9275,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-03",
+      "score": 0.6981,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-04",
+      "score": 0.4044,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-05",
+      "score": 0.386,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-06",
+      "score": 0.4257,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-07",
+      "score": 0.5056,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-10",
+      "score": 0.5572,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2022-10-11",
+      "score": 0.6678,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-12",
+      "score": 0.8152,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-13",
+      "score": 0.4803,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-14",
+      "score": 0.5318,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-17",
+      "score": 0.5097,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-18",
+      "score": 0.5257,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-19",
+      "score": 0.6249,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-20",
+      "score": 0.6095,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-21",
+      "score": 0.3532,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-24",
+      "score": 0.2052,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-25",
+      "score": 0.0254,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-26",
+      "score": -0.0642,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-27",
+      "score": 0.0594,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-28",
+      "score": -0.2861,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-10-31",
+      "score": -0.0964,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-01",
+      "score": -0.0098,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-02",
+      "score": 0.1419,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-03",
+      "score": 0.1101,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-04",
+      "score": 0.1779,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-07",
+      "score": 0.1607,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-08",
+      "score": 0.2326,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-09",
+      "score": 0.3701,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-10",
+      "score": -0.1006,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-11",
+      "score": -0.0689,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-14",
+      "score": 0.0045,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-15",
+      "score": -0.1012,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-16",
+      "score": -0.186,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-17",
+      "score": -0.1447,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-18",
+      "score": -0.1297,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-21",
+      "score": -0.1449,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-22",
+      "score": -0.271,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-23",
+      "score": -0.4567,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-25",
+      "score": -0.1727,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-28",
+      "score": 0.0856,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-29",
+      "score": 0.0545,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-11-30",
+      "score": -0.0679,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-01",
+      "score": -0.1061,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-02",
+      "score": -0.1549,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-05",
+      "score": 0.0128,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-06",
+      "score": 0.1225,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-07",
+      "score": 0.269,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-08",
+      "score": 0.2297,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-09",
+      "score": 0.3528,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-12",
+      "score": 0.1727,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-13",
+      "score": -0.0117,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-14",
+      "score": 0.0939,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-15",
+      "score": 0.3316,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-16",
+      "score": 0.3485,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-19",
+      "score": 0.2488,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-20",
+      "score": 0.1661,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-21",
+      "score": 0.0388,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-22",
+      "score": 0.1999,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-23",
+      "score": 0.0931,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-27",
+      "score": 0.2303,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-28",
+      "score": 0.4145,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-29",
+      "score": 0.287,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2022-12-30",
+      "score": 0.1321,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-03",
+      "score": 0.1644,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-04",
+      "score": -0.0174,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-05",
+      "score": 0.0614,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-06",
+      "score": -0.0348,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-09",
+      "score": -0.1103,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-10",
+      "score": -0.2522,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-11",
+      "score": -0.3311,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-12",
+      "score": -0.5792,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-13",
+      "score": -0.4716,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-17",
+      "score": -0.4852,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-18",
+      "score": -0.3127,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-19",
+      "score": -0.2273,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-20",
+      "score": -0.3766,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-23",
+      "score": -0.3208,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-24",
+      "score": -0.3019,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-25",
+      "score": -0.2692,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-26",
+      "score": -0.3191,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-27",
+      "score": -0.295,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-30",
+      "score": -0.0834,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-01-31",
+      "score": -0.2161,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-01",
+      "score": -0.4005,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-02",
+      "score": -0.484,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-03",
+      "score": -0.3183,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-06",
+      "score": -0.2109,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-07",
+      "score": -0.2982,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-08",
+      "score": -0.1753,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-09",
+      "score": -0.0186,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-10",
+      "score": -0.0425,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-13",
+      "score": -0.2302,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-14",
+      "score": -0.2044,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-15",
+      "score": -0.2648,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-16",
+      "score": -0.02,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-17",
+      "score": -0.0339,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-21",
+      "score": 0.2056,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-22",
+      "score": 0.2827,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-23",
+      "score": 0.2063,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-24",
+      "score": 0.1598,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-27",
+      "score": 0.1765,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-02-28",
+      "score": 0.0952,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-01",
+      "score": 0.1131,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-02",
+      "score": 0.065,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-03",
+      "score": -0.1894,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-06",
+      "score": -0.1217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-07",
+      "score": -0.0433,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-08",
+      "score": -0.0948,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-09",
+      "score": 0.2789,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-10",
+      "score": 0.5153,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-13",
+      "score": 0.684,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-14",
+      "score": 0.4452,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-15",
+      "score": 0.6348,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-16",
+      "score": 0.3571,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-17",
+      "score": 0.6083,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-20",
+      "score": 0.4294,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-21",
+      "score": 0.1872,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-22",
+      "score": 0.3798,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-23",
+      "score": 0.4253,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-24",
+      "score": 0.2141,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-27",
+      "score": 0.1149,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-28",
+      "score": 0.2277,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-29",
+      "score": 0.0099,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-30",
+      "score": 0.0685,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-03-31",
+      "score": -0.0323,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-03",
+      "score": 0.0391,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-04",
+      "score": 0.2019,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-05",
+      "score": 0.1646,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-06",
+      "score": 0.1402,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-10",
+      "score": 0.1583,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-11",
+      "score": 0.1278,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-12",
+      "score": 0.1316,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-13",
+      "score": 0.0845,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-14",
+      "score": 0.116,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-17",
+      "score": 0.0883,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-18",
+      "score": 0.0771,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-19",
+      "score": 0.0314,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-20",
+      "score": 0.1412,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-21",
+      "score": 0.1761,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-24",
+      "score": 0.1587,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-25",
+      "score": 0.4015,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-26",
+      "score": 0.487,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-27",
+      "score": 0.3278,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-04-28",
+      "score": 0.19,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-01",
+      "score": 0.213,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-02",
+      "score": 0.3599,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-03",
+      "score": 0.4335,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-04",
+      "score": 0.6025,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-05",
+      "score": 0.4079,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-08",
+      "score": 0.3962,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-09",
+      "score": 0.325,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-10",
+      "score": 0.2457,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-11",
+      "score": 0.3172,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-12",
+      "score": 0.467,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-15",
+      "score": 0.4542,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-16",
+      "score": 0.5375,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-17",
+      "score": 0.351,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-18",
+      "score": 0.1936,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-19",
+      "score": 0.3307,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-22",
+      "score": 0.3536,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-23",
+      "score": 0.4308,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-24",
+      "score": 0.647,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-25",
+      "score": 0.6158,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-26",
+      "score": 0.4569,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-30",
+      "score": 0.4296,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-05-31",
+      "score": 0.3973,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-01",
+      "score": 0.2101,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-02",
+      "score": 0.084,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-05",
+      "score": 0.1049,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-06",
+      "score": -0.039,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-07",
+      "score": -0.2347,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-08",
+      "score": -0.2405,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-09",
+      "score": -0.1688,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-12",
+      "score": -0.1223,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-13",
+      "score": -0.2498,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-14",
+      "score": -0.3102,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-15",
+      "score": -0.2568,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-16",
+      "score": -0.3191,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-20",
+      "score": -0.3296,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-21",
+      "score": -0.3131,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-22",
+      "score": -0.2685,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-23",
+      "score": -0.1196,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-26",
+      "score": -0.0663,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-27",
+      "score": -0.1706,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-28",
+      "score": -0.1185,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-29",
+      "score": -0.1654,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-06-30",
+      "score": -0.2165,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-03",
+      "score": -0.2707,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-05",
+      "score": -0.2371,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-06",
+      "score": -0.0766,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-07",
+      "score": -0.076,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-10",
+      "score": -0.1584,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-11",
+      "score": -0.3157,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-12",
+      "score": -0.4036,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-13",
+      "score": -0.4558,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-14",
+      "score": -0.4054,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-17",
+      "score": -0.3503,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-18",
+      "score": -0.3943,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-19",
+      "score": -0.3537,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-20",
+      "score": -0.3921,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-21",
+      "score": -0.4512,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-24",
+      "score": -0.4984,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-25",
+      "score": -0.5156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-26",
+      "score": -0.5347,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-27",
+      "score": -0.3562,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-28",
+      "score": -0.4753,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-07-31",
+      "score": -0.4826,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-01",
+      "score": -0.4058,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-02",
+      "score": -0.1846,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-03",
+      "score": -0.2559,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-04",
+      "score": -0.0928,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-07",
+      "score": -0.2395,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-08",
+      "score": -0.2078,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-09",
+      "score": -0.2672,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-10",
+      "score": -0.2791,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-11",
+      "score": -0.4062,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-14",
+      "score": -0.3538,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-15",
+      "score": -0.1684,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-16",
+      "score": -0.1742,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-17",
+      "score": -0.0521,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-18",
+      "score": -0.0719,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-21",
+      "score": -0.0726,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-22",
+      "score": -0.2031,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-23",
+      "score": -0.3866,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-24",
+      "score": -0.293,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-25",
+      "score": -0.4091,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-28",
+      "score": -0.4592,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-29",
+      "score": -0.6105,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-30",
+      "score": -0.6821,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-08-31",
+      "score": -0.7225,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-01",
+      "score": -0.6441,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-05",
+      "score": -0.4656,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-06",
+      "score": -0.4256,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-07",
+      "score": -0.3281,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-08",
+      "score": -0.4117,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-11",
+      "score": -0.3859,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-12",
+      "score": -0.3885,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-13",
+      "score": -0.3342,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-14",
+      "score": -0.4595,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-15",
+      "score": -0.2723,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-18",
+      "score": -0.2777,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-19",
+      "score": -0.3201,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-20",
+      "score": -0.1491,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-21",
+      "score": 0.1386,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-22",
+      "score": 0.1156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-25",
+      "score": 0.1372,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-26",
+      "score": 0.2986,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-27",
+      "score": 0.2272,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-28",
+      "score": 0.0778,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-09-29",
+      "score": 0.0401,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-02",
+      "score": 0.1802,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-03",
+      "score": 0.3378,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-04",
+      "score": 0.2408,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-05",
+      "score": 0.1738,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-06",
+      "score": 0.0242,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-09",
+      "score": -0.0171,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-10",
+      "score": -0.2567,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-11",
+      "score": -0.2972,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-12",
+      "score": -0.1156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-13",
+      "score": 0.1022,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-16",
+      "score": -0.0699,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-17",
+      "score": -0.1352,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-18",
+      "score": 0.1004,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-19",
+      "score": 0.2915,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-20",
+      "score": 0.3658,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-23",
+      "score": 0.4177,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-24",
+      "score": 0.3242,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-25",
+      "score": 0.42,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-26",
+      "score": 0.3847,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-27",
+      "score": 0.4521,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-30",
+      "score": 0.4335,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-10-31",
+      "score": 0.3458,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-01",
+      "score": 0.1669,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-02",
+      "score": -0.063,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-03",
+      "score": -0.3092,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-06",
+      "score": -0.2385,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-07",
+      "score": -0.1822,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-08",
+      "score": -0.245,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-09",
+      "score": -0.154,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-10",
+      "score": -0.3003,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-13",
+      "score": -0.185,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-14",
+      "score": -0.3966,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-15",
+      "score": -0.3692,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-16",
+      "score": -0.2936,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-17",
+      "score": -0.2446,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-20",
+      "score": -0.3374,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-21",
+      "score": -0.2783,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-22",
+      "score": -0.3811,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-24",
+      "score": -0.4792,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-27",
+      "score": -0.3539,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-28",
+      "score": -0.3057,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-29",
+      "score": -0.268,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-11-30",
+      "score": -0.2833,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-01",
+      "score": -0.3705,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-04",
+      "score": -0.3597,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-05",
+      "score": -0.3075,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-06",
+      "score": -0.2935,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-07",
+      "score": -0.3366,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-08",
+      "score": -0.3825,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-11",
+      "score": -0.4352,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-12",
+      "score": -0.4939,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-13",
+      "score": -0.6252,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-14",
+      "score": -0.6739,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-15",
+      "score": -0.5894,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-18",
+      "score": -0.6282,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-19",
+      "score": -0.6731,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-20",
+      "score": -0.4733,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-21",
+      "score": -0.5242,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-22",
+      "score": -0.5403,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-26",
+      "score": -0.5781,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-27",
+      "score": -0.6645,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-28",
+      "score": -0.6503,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2023-12-29",
+      "score": -0.6054,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-02",
+      "score": -0.5633,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-03",
+      "score": -0.3876,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-04",
+      "score": -0.3026,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-05",
+      "score": -0.4294,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-08",
+      "score": -0.4863,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-09",
+      "score": -0.548,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-10",
+      "score": -0.5625,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-11",
+      "score": -0.5406,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-12",
+      "score": -0.4334,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-16",
+      "score": -0.3158,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-17",
+      "score": -0.2454,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-18",
+      "score": -0.3865,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-19",
+      "score": -0.5504,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-22",
+      "score": -0.6055,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-23",
+      "score": -0.6026,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-24",
+      "score": -0.5158,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-25",
+      "score": -0.5632,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-26",
+      "score": -0.577,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-29",
+      "score": -0.5746,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-30",
+      "score": -0.6356,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-01-31",
+      "score": -0.5223,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-01",
+      "score": -0.5417,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-02",
+      "score": -0.5363,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-05",
+      "score": -0.5212,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-06",
+      "score": -0.589,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-07",
+      "score": -0.6836,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-08",
+      "score": -0.6881,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-09",
+      "score": -0.7012,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-12",
+      "score": -0.6084,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-13",
+      "score": -0.3061,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-14",
+      "score": -0.5529,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-15",
+      "score": -0.5539,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-16",
+      "score": -0.489,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-20",
+      "score": -0.4548,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-21",
+      "score": -0.5382,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-22",
+      "score": -0.5541,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-23",
+      "score": -0.6028,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-26",
+      "score": -0.5524,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-27",
+      "score": -0.623,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-28",
+      "score": -0.6332,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-02-29",
+      "score": -0.5543,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-01",
+      "score": -0.5133,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-04",
+      "score": -0.5905,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-05",
+      "score": -0.4657,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-06",
+      "score": -0.535,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-07",
+      "score": -0.4683,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-08",
+      "score": -0.3862,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-11",
+      "score": -0.4207,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-12",
+      "score": -0.5494,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-13",
+      "score": -0.4765,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-14",
+      "score": -0.3911,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-15",
+      "score": -0.3765,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-18",
+      "score": -0.4162,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-19",
+      "score": -0.5384,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-20",
+      "score": -0.5988,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-21",
+      "score": -0.6274,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-22",
+      "score": -0.5929,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-25",
+      "score": -0.5723,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-26",
+      "score": -0.4659,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-27",
+      "score": -0.5647,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-03-28",
+      "score": -0.5217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-01",
+      "score": -0.5214,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-02",
+      "score": -0.3576,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-03",
+      "score": -0.3521,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-04",
+      "score": -0.0951,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-05",
+      "score": -0.1769,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-08",
+      "score": -0.3153,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-09",
+      "score": -0.4322,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-10",
+      "score": -0.2693,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-11",
+      "score": -0.3892,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-12",
+      "score": -0.111,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-15",
+      "score": 0.0671,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-16",
+      "score": 0.0205,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-17",
+      "score": 0.0235,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-18",
+      "score": -0.0209,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-19",
+      "score": -0.0965,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-22",
+      "score": -0.2637,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-23",
+      "score": -0.353,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-24",
+      "score": -0.4033,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-25",
+      "score": -0.3686,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-26",
+      "score": -0.4932,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-29",
+      "score": -0.5846,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-04-30",
+      "score": -0.4261,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-01",
+      "score": -0.4935,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-02",
+      "score": -0.5349,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-03",
+      "score": -0.7207,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-06",
+      "score": -0.7029,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-07",
+      "score": -0.7479,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-08",
+      "score": -0.6999,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-09",
+      "score": -0.8083,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-10",
+      "score": -0.7229,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-13",
+      "score": -0.6077,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-14",
+      "score": -0.7178,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-15",
+      "score": -0.8251,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-16",
+      "score": -0.7535,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-17",
+      "score": -0.7911,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-20",
+      "score": -0.7594,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-21",
+      "score": -0.7643,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-22",
+      "score": -0.6368,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-23",
+      "score": -0.4337,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-24",
+      "score": -0.5008,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-28",
+      "score": -0.4107,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-29",
+      "score": -0.1503,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-30",
+      "score": -0.0918,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-05-31",
+      "score": -0.2983,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-03",
+      "score": -0.2199,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-04",
+      "score": -0.2066,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-05",
+      "score": -0.3173,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-06",
+      "score": -0.3905,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-07",
+      "score": -0.351,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-10",
+      "score": -0.3549,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-11",
+      "score": -0.2841,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-12",
+      "score": -0.4273,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-13",
+      "score": -0.4436,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-14",
+      "score": -0.2808,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-17",
+      "score": -0.3319,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-18",
+      "score": -0.4116,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-20",
+      "score": -0.233,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-21",
+      "score": -0.2296,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-24",
+      "score": -0.2735,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-25",
+      "score": -0.2226,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-26",
+      "score": -0.2119,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-27",
+      "score": -0.2575,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-06-28",
+      "score": -0.2251,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-01",
+      "score": -0.1876,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-02",
+      "score": -0.2046,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-03",
+      "score": -0.1693,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-05",
+      "score": -0.1203,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-08",
+      "score": -0.2237,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-09",
+      "score": -0.2579,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-10",
+      "score": -0.3041,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-11",
+      "score": -0.3612,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-12",
+      "score": -0.4889,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-15",
+      "score": -0.4508,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-16",
+      "score": -0.5473,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-17",
+      "score": -0.3228,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-18",
+      "score": -0.1609,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-19",
+      "score": -0.0387,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-22",
+      "score": -0.1912,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-23",
+      "score": -0.1552,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-24",
+      "score": 0.0619,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-25",
+      "score": -0.0162,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-26",
+      "score": -0.2044,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-29",
+      "score": -0.12,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-30",
+      "score": -0.0832,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-07-31",
+      "score": -0.4228,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-01",
+      "score": -0.3065,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-02",
+      "score": 0.1085,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-05",
+      "score": 0.8456,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-06",
+      "score": 0.4417,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-07",
+      "score": 0.4387,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-08",
+      "score": 0.0847,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-09",
+      "score": -0.1582,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-12",
+      "score": -0.4529,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-13",
+      "score": -0.4532,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-14",
+      "score": -0.4963,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-15",
+      "score": -0.6385,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-16",
+      "score": -0.6969,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-19",
+      "score": -0.9428,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-20",
+      "score": -0.767,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-21",
+      "score": -0.7598,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-22",
+      "score": -0.546,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-23",
+      "score": -0.7238,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-26",
+      "score": -0.6166,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-27",
+      "score": -0.6071,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-28",
+      "score": -0.5279,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-29",
+      "score": -0.6156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-08-30",
+      "score": -0.6628,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-03",
+      "score": -0.2388,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-04",
+      "score": -0.1947,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-05",
+      "score": -0.2581,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-06",
+      "score": -0.0851,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-09",
+      "score": -0.197,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-10",
+      "score": -0.4677,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-11",
+      "score": -0.6035,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-12",
+      "score": -0.6668,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-13",
+      "score": -0.8332,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-16",
+      "score": -0.6916,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-17",
+      "score": -0.7654,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-18",
+      "score": -0.6255,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-19",
+      "score": -0.8709,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-20",
+      "score": -0.9664,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-23",
+      "score": -0.9818,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-24",
+      "score": -0.9841,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-25",
+      "score": -0.9707,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-26",
+      "score": -0.9376,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-27",
+      "score": -0.8618,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-09-30",
+      "score": -0.9094,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-01",
+      "score": -0.7151,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-02",
+      "score": -0.7578,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-03",
+      "score": -0.5851,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-04",
+      "score": -0.636,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-07",
+      "score": -0.3985,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-08",
+      "score": -0.5446,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-09",
+      "score": -0.5485,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-10",
+      "score": -0.4669,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-11",
+      "score": -0.5274,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-14",
+      "score": -0.6951,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-15",
+      "score": -0.6505,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-16",
+      "score": -0.7411,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-17",
+      "score": -0.6688,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-18",
+      "score": -0.631,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-21",
+      "score": -0.5595,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-22",
+      "score": -0.5071,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-23",
+      "score": -0.288,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-24",
+      "score": -0.376,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-25",
+      "score": -0.1772,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-28",
+      "score": -0.1959,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-29",
+      "score": -0.2696,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-30",
+      "score": -0.2308,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-10-31",
+      "score": -0.0217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-01",
+      "score": -0.1634,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-04",
+      "score": -0.1752,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-05",
+      "score": -0.3347,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-06",
+      "score": -0.8703,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-07",
+      "score": -1.0145,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-08",
+      "score": -1.0843,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-11",
+      "score": -1.104,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-12",
+      "score": -1.0264,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-13",
+      "score": -0.9429,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-14",
+      "score": -0.907,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-15",
+      "score": -0.6686,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-18",
+      "score": -0.7298,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-19",
+      "score": -0.5801,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-20",
+      "score": -0.4072,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-21",
+      "score": -0.4488,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-22",
+      "score": -0.6157,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-25",
+      "score": -0.7126,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-26",
+      "score": -0.746,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-27",
+      "score": -0.7588,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-11-29",
+      "score": -0.8651,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-02",
+      "score": -0.8482,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-03",
+      "score": -0.7935,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-04",
+      "score": -0.7739,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-05",
+      "score": -0.7887,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-06",
+      "score": -0.7922,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-09",
+      "score": -0.6175,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-10",
+      "score": -0.5175,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-11",
+      "score": -0.5379,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-12",
+      "score": -0.4932,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-13",
+      "score": -0.4561,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-16",
+      "score": -0.4482,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-17",
+      "score": -0.3115,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-18",
+      "score": 0.5265,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-19",
+      "score": 0.3876,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-20",
+      "score": 0.1259,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-23",
+      "score": 0.0028,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-24",
+      "score": -0.2733,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-26",
+      "score": -0.5272,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-27",
+      "score": -0.3488,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-30",
+      "score": -0.0272,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2024-12-31",
+      "score": 0.0226,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-02",
+      "score": 0.1615,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-03",
+      "score": -0.2093,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-06",
+      "score": -0.2718,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-07",
+      "score": -0.1506,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-08",
+      "score": -0.1066,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-10",
+      "score": 0.1069,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-13",
+      "score": 0.1327,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-14",
+      "score": 0.017,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-15",
+      "score": -0.3116,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-16",
+      "score": -0.3516,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-17",
+      "score": -0.5456,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-21",
+      "score": -0.6215,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-22",
+      "score": -0.5236,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-23",
+      "score": -0.5337,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-24",
+      "score": -0.5765,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-27",
+      "score": -0.4774,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-28",
+      "score": -0.5169,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-29",
+      "score": -0.4683,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-30",
+      "score": -0.4118,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-01-31",
+      "score": -0.3348,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-03",
+      "score": -0.222,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-04",
+      "score": -0.2154,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-05",
+      "score": -0.2888,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-06",
+      "score": -0.2834,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-07",
+      "score": -0.2126,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-10",
+      "score": -0.3943,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-11",
+      "score": -0.3206,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-12",
+      "score": -0.254,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-13",
+      "score": -0.332,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-14",
+      "score": -0.3656,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-18",
+      "score": -0.3968,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-19",
+      "score": -0.4274,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-20",
+      "score": -0.3349,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-21",
+      "score": -0.0019,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-24",
+      "score": 0.0271,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-25",
+      "score": 0.0954,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-26",
+      "score": 0.0688,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-27",
+      "score": 0.208,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-02-28",
+      "score": 0.0313,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-03",
+      "score": 0.2003,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-04",
+      "score": 0.3217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-05",
+      "score": 0.1691,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-06",
+      "score": 0.2661,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-07",
+      "score": 0.0996,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-10",
+      "score": 0.2536,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-11",
+      "score": 0.2679,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-12",
+      "score": 0.2016,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-13",
+      "score": 0.1498,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-14",
+      "score": 0.0138,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-17",
+      "score": -0.3679,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-18",
+      "score": -0.3411,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-19",
+      "score": -0.3928,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-20",
+      "score": -0.4884,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-21",
+      "score": -0.3606,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-24",
+      "score": -0.694,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-25",
+      "score": -0.8035,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-26",
+      "score": -0.6352,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-27",
+      "score": -0.6429,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-28",
+      "score": -0.2586,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-03-31",
+      "score": -0.1406,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-01",
+      "score": -0.2267,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-02",
+      "score": -0.3052,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-03",
+      "score": 0.3393,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-04",
+      "score": 1.2094,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-07",
+      "score": 1.3724,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-08",
+      "score": 1.6107,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-09",
+      "score": 0.823,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-10",
+      "score": 1.043,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-11",
+      "score": 0.4491,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-14",
+      "score": 0.274,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-15",
+      "score": 0.1885,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-16",
+      "score": 0.6727,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-17",
+      "score": 0.1138,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-21",
+      "score": 0.1178,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-22",
+      "score": -0.0199,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-23",
+      "score": -0.128,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-24",
+      "score": 0.0832,
+      "level": 1,
+      "exposure": 0.75
+    },
+    {
+      "date": "2025-04-25",
+      "score": -0.144,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-28",
+      "score": -0.0969,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-29",
+      "score": -0.0763,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-04-30",
+      "score": -0.0137,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-01",
+      "score": -0.1344,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-02",
+      "score": -0.2895,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-05",
+      "score": -0.3963,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-06",
+      "score": -0.0992,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-07",
+      "score": -0.1435,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-08",
+      "score": -0.1497,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-09",
+      "score": -0.0984,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-12",
+      "score": -0.5099,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-13",
+      "score": -0.5474,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-14",
+      "score": -0.4315,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-15",
+      "score": -0.46,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-16",
+      "score": -0.4521,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-19",
+      "score": -0.3031,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-20",
+      "score": -0.2918,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-21",
+      "score": 0.0567,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-22",
+      "score": 0.1075,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-23",
+      "score": 0.289,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-27",
+      "score": 0.1156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-28",
+      "score": 0.2784,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-29",
+      "score": 0.14,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-05-30",
+      "score": 0.1604,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-02",
+      "score": 0.1647,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-03",
+      "score": 0.2005,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-04",
+      "score": 0.2713,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-05",
+      "score": 0.2077,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-06",
+      "score": 0.0119,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-09",
+      "score": 0.0238,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-10",
+      "score": 0.0938,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-11",
+      "score": 0.1469,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-12",
+      "score": 0.1916,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-13",
+      "score": 0.4389,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-16",
+      "score": 0.2993,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-17",
+      "score": 0.4797,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-18",
+      "score": 0.3992,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-20",
+      "score": 0.3276,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-23",
+      "score": 0.2644,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-24",
+      "score": 0.1472,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-25",
+      "score": 0.15,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-26",
+      "score": 0.1282,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-27",
+      "score": 0.0808,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-06-30",
+      "score": 0.0358,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-01",
+      "score": 0.1089,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-02",
+      "score": 0.009,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-03",
+      "score": -0.0891,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-07",
+      "score": 0.0259,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-08",
+      "score": -0.2947,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-09",
+      "score": -0.2706,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-10",
+      "score": -0.3467,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-11",
+      "score": -0.1873,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-14",
+      "score": -0.182,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-15",
+      "score": 0.0423,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-16",
+      "score": 0.0858,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-17",
+      "score": 0.004,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-18",
+      "score": -0.0299,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-21",
+      "score": -0.0988,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-22",
+      "score": -0.2269,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-23",
+      "score": -0.3691,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-24",
+      "score": -0.2991,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-25",
+      "score": -0.3764,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-28",
+      "score": -0.3187,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-29",
+      "score": -0.3288,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-30",
+      "score": -0.2482,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-07-31",
+      "score": -0.0757,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-01",
+      "score": 0.2244,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-04",
+      "score": 0.0309,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-05",
+      "score": 0.0424,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-06",
+      "score": 0.0648,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-07",
+      "score": -0.0544,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-08",
+      "score": -0.259,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-11",
+      "score": -0.137,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-12",
+      "score": -0.3054,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-13",
+      "score": -0.369,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-14",
+      "score": -0.3253,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-15",
+      "score": -0.3279,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-18",
+      "score": -0.371,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-19",
+      "score": -0.3582,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-20",
+      "score": -0.2675,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-21",
+      "score": -0.2531,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-22",
+      "score": -0.5072,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-25",
+      "score": -0.4328,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-26",
+      "score": -0.4006,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-27",
+      "score": -0.4262,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-28",
+      "score": -0.4755,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-08-29",
+      "score": -0.3372,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-02",
+      "score": -0.1892,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-03",
+      "score": -0.271,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-04",
+      "score": -0.4043,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-05",
+      "score": -0.4326,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-08",
+      "score": -0.3946,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-09",
+      "score": -0.4887,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-10",
+      "score": -0.4343,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-11",
+      "score": -0.5122,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-12",
+      "score": -0.4612,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-15",
+      "score": -0.4374,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-16",
+      "score": -0.3926,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-17",
+      "score": -0.4197,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-18",
+      "score": -0.4157,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-19",
+      "score": -0.4977,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-22",
+      "score": -0.5079,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-23",
+      "score": -0.4996,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-24",
+      "score": -0.4692,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-25",
+      "score": -0.2516,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-26",
+      "score": -0.3939,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-29",
+      "score": -0.3959,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-09-30",
+      "score": -0.4435,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-01",
+      "score": -0.4261,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-02",
+      "score": -0.4437,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-03",
+      "score": -0.3721,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-06",
+      "score": -0.4258,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-07",
+      "score": -0.3858,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-08",
+      "score": -0.561,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-09",
+      "score": -0.5217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-10",
+      "score": -0.0098,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-13",
+      "score": -0.1579,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-14",
+      "score": -0.1822,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-15",
+      "score": -0.0831,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-16",
+      "score": 0.1757,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-17",
+      "score": -0.2239,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-20",
+      "score": -0.3073,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-21",
+      "score": -0.4683,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-22",
+      "score": -0.3406,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-23",
+      "score": -0.6214,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-24",
+      "score": -0.7639,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-27",
+      "score": -0.6474,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-28",
+      "score": -0.5769,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-29",
+      "score": -0.4686,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-30",
+      "score": -0.4624,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-10-31",
+      "score": -0.3756,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-03",
+      "score": -0.3317,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-04",
+      "score": -0.217,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-05",
+      "score": -0.3479,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-06",
+      "score": -0.1193,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-07",
+      "score": -0.1993,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-10",
+      "score": -0.2463,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-11",
+      "score": -0.3483,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-12",
+      "score": -0.2465,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-13",
+      "score": -0.1204,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-14",
+      "score": -0.0728,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-17",
+      "score": 0.1995,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-18",
+      "score": 0.2101,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-19",
+      "score": 0.1772,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-20",
+      "score": 0.2463,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-21",
+      "score": 0.0149,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-24",
+      "score": -0.1013,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-25",
+      "score": -0.3381,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-26",
+      "score": -0.4664,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-11-28",
+      "score": -0.7087,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-01",
+      "score": -0.5093,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-02",
+      "score": -0.531,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-03",
+      "score": -0.6205,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-04",
+      "score": -0.5905,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-05",
+      "score": -0.6503,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-08",
+      "score": -0.5576,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-09",
+      "score": -0.4713,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-10",
+      "score": -0.5489,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-11",
+      "score": -0.5967,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-12",
+      "score": -0.4278,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-15",
+      "score": -0.5059,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-16",
+      "score": -0.4757,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-17",
+      "score": -0.289,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-18",
+      "score": -0.2988,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-19",
+      "score": -0.4974,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-22",
+      "score": -0.622,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-23",
+      "score": -0.6173,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-24",
+      "score": -0.6846,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-26",
+      "score": -0.6263,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-29",
+      "score": -0.5416,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-30",
+      "score": -0.4704,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2025-12-31",
+      "score": -0.4016,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-02",
+      "score": -0.5023,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-05",
+      "score": -0.5319,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-06",
+      "score": -0.6469,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-07",
+      "score": -0.5054,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-08",
+      "score": -0.6036,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-09",
+      "score": -0.607,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-12",
+      "score": -0.6085,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-13",
+      "score": -0.6036,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-14",
+      "score": -0.6293,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-15",
+      "score": -0.7643,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-16",
+      "score": -0.6659,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-20",
+      "score": -0.3131,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-21",
+      "score": -0.583,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-22",
+      "score": -0.7449,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-23",
+      "score": -0.7027,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-26",
+      "score": -0.7595,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-27",
+      "score": -0.9594,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-28",
+      "score": -0.7925,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-29",
+      "score": -0.7489,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-01-30",
+      "score": -0.7404,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-02",
+      "score": -0.8126,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-03",
+      "score": -0.8087,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-04",
+      "score": -0.75,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-05",
+      "score": -0.4771,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-06",
+      "score": -0.729,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-09",
+      "score": -0.7878,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-10",
+      "score": -0.8087,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-11",
+      "score": -0.8222,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-12",
+      "score": -0.7054,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-13",
+      "score": -0.7752,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-17",
+      "score": -0.5976,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-18",
+      "score": -0.776,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-19",
+      "score": -0.7418,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-20",
+      "score": -0.9403,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-23",
+      "score": -0.7347,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-24",
+      "score": -0.789,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-25",
+      "score": -0.8758,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-26",
+      "score": -0.891,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-02-27",
+      "score": -0.8957,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-02",
+      "score": -0.8967,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-03",
+      "score": -0.631,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-04",
+      "score": -0.6893,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-05",
+      "score": -0.5295,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-06",
+      "score": -0.2775,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-09",
+      "score": -0.5261,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-10",
+      "score": -0.472,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-11",
+      "score": -0.3136,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-12",
+      "score": -0.1637,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "score": -0.3034,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-16",
+      "score": -0.4122,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-17",
+      "score": -0.4665,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-18",
+      "score": -0.2345,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-19",
+      "score": -0.3961,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-20",
+      "score": -0.2467,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-23",
+      "score": -0.2445,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-24",
+      "score": -0.2104,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-25",
+      "score": -0.3694,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-26",
+      "score": -0.2748,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-27",
+      "score": -0.1567,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-30",
+      "score": -0.1032,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-03-31",
+      "score": -0.3841,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-01",
+      "score": -0.465,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-02",
+      "score": -0.5298,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-06",
+      "score": -0.7668,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-07",
+      "score": -0.5672,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-08",
+      "score": -0.811,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-09",
+      "score": -0.8426,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-10",
+      "score": -0.872,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-13",
+      "score": -1.0037,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-14",
+      "score": -1.1363,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-15",
+      "score": -0.8867,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-16",
+      "score": -0.8079,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-17",
+      "score": -0.8888,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-20",
+      "score": -0.8337,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-21",
+      "score": -0.7586,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-22",
+      "score": -0.6672,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-23",
+      "score": -0.6435,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-24",
+      "score": -0.6736,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-27",
+      "score": -0.6697,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-28",
+      "score": -0.5854,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-29",
+      "score": -0.465,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-04-30",
+      "score": -0.6037,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-01",
+      "score": -0.4043,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-04",
+      "score": -0.266,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-05",
+      "score": -0.431,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-06",
+      "score": -0.5047,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-07",
+      "score": -0.38,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-08",
+      "score": -0.3541,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-11",
+      "score": -0.3136,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-12",
+      "score": -0.2615,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-13",
+      "score": -0.2677,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-14",
+      "score": -0.2715,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-15",
+      "score": -0.1112,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-18",
+      "score": -0.2622,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-19",
+      "score": -0.1507,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-20",
+      "score": -0.1799,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-21",
+      "score": -0.2853,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-22",
+      "score": -0.274,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-26",
+      "score": -0.223,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-27",
+      "score": -0.2843,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-28",
+      "score": -0.3258,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-05-29",
+      "score": -0.3222,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-01",
+      "score": -0.4113,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-02",
+      "score": -0.4649,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-03",
+      "score": -0.463,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-04",
+      "score": -0.5235,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-05",
+      "score": -0.1152,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-08",
+      "score": -0.2315,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-09",
+      "score": -0.1496,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-10",
+      "score": 0.0053,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-11",
+      "score": -0.1429,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-12",
+      "score": -0.4937,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-15",
+      "score": -0.5206,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-16",
+      "score": -0.518,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-17",
+      "score": -0.4118,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-18",
+      "score": -0.4202,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-22",
+      "score": -0.4694,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-23",
+      "score": -0.2157,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-24",
+      "score": -0.2961,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-25",
+      "score": -0.4696,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-26",
+      "score": -0.348,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-29",
+      "score": -0.5201,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-06-30",
+      "score": -0.5549,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-01",
+      "score": -0.5729,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-02",
+      "score": -0.7265,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-06",
+      "score": -0.7363,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-07",
+      "score": -0.7195,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-08",
+      "score": -0.6684,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-09",
+      "score": -0.771,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-10",
+      "score": -0.8645,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-13",
+      "score": -0.8049,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-14",
+      "score": -0.7298,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-15",
+      "score": -0.7493,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-16",
+      "score": -0.6814,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-17",
+      "score": -0.4914,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-20",
+      "score": -0.5622,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-21",
+      "score": -0.6293,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-22",
+      "score": -0.6976,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-23",
+      "score": -0.5814,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-24",
+      "score": -0.6823,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-27",
+      "score": -0.7679,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-28",
+      "score": -0.7733,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-29",
+      "score": -0.5929,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-30",
+      "score": -0.87,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-07-31",
+      "score": -0.9801,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-03",
+      "score": -1.1141,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-04",
+      "score": -1.1528,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-05",
+      "score": -1.2936,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-06",
+      "score": -1.2623,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-07",
+      "score": -1.2685,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-10",
+      "score": -1.2969,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-11",
+      "score": -1.3484,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-12",
+      "score": -1.4569,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-13",
+      "score": -1.344,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-14",
+      "score": -1.3007,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-17",
+      "score": -1.1199,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-18",
+      "score": -0.9326,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-19",
+      "score": -1.0143,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-20",
+      "score": -0.9,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-21",
+      "score": -0.9513,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-24",
+      "score": -0.9672,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-25",
+      "score": -1.0295,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-26",
+      "score": -1.0106,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-27",
+      "score": -1.0273,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-28",
+      "score": -0.9733,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-08-31",
+      "score": -0.9186,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-01",
+      "score": -0.7281,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-02",
+      "score": -0.8212,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-03",
+      "score": -0.8763,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-04",
+      "score": -0.7833,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-08",
+      "score": -0.6913,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-09",
+      "score": -0.6029,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-10",
+      "score": -0.514,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-11",
+      "score": -0.5851,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-14",
+      "score": -0.5778,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-15",
+      "score": -0.6309,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-16",
+      "score": -0.5842,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-17",
+      "score": -0.6871,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-18",
+      "score": -0.524,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-21",
+      "score": -0.6009,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-22",
+      "score": -0.6727,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-23",
+      "score": -0.6256,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-24",
+      "score": -0.5645,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-25",
+      "score": -0.5181,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-28",
+      "score": -0.3774,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-29",
+      "score": -0.4151,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-09-30",
+      "score": -0.3801,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-01",
+      "score": -0.4231,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-02",
+      "score": -0.4853,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-05",
+      "score": -0.491,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-06",
+      "score": -0.5048,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-07",
+      "score": -0.5378,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-08",
+      "score": -0.589,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-09",
+      "score": -0.4989,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-12",
+      "score": -0.5183,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-13",
+      "score": -0.5259,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-14",
+      "score": -0.4575,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-15",
+      "score": -0.563,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-16",
+      "score": -0.2221,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-19",
+      "score": -0.2153,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-20",
+      "score": -0.2674,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-21",
+      "score": -0.3411,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-22",
+      "score": -0.2362,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-23",
+      "score": -0.3544,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-26",
+      "score": -0.4314,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-27",
+      "score": -0.4752,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-28",
+      "score": -0.574,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-29",
+      "score": -0.6708,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-10-30",
+      "score": -0.585,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-02",
+      "score": -0.5009,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-03",
+      "score": -0.4422,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-04",
+      "score": -0.6944,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-05",
+      "score": 0.013,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-06",
+      "score": -0.1478,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-09",
+      "score": -0.514,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-10",
+      "score": -0.5156,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-11",
+      "score": -0.49,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-12",
+      "score": -0.6669,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-13",
+      "score": -0.6882,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-16",
+      "score": -0.2883,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-17",
+      "score": -0.0204,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-18",
+      "score": 0.0802,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-19",
+      "score": 0.1039,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-20",
+      "score": 0.4149,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-23",
+      "score": -0.0173,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-24",
+      "score": -0.1554,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-25",
+      "score": -0.0602,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-27",
+      "score": -0.4138,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-11-30",
+      "score": -0.6489,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-12-01",
+      "score": -0.7234,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-12-02",
+      "score": -0.8687,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-12-03",
+      "score": -0.9771,
+      "level": 0,
+      "exposure": 1.0
+    },
+    {
+      "date": "2026-12-04",
+      "score": -0.82,
+      "level": 0,
+      "exposure": 1.0
+    }
+  ]
+}
