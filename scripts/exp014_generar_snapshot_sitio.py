@@ -92,7 +92,13 @@ def generar(entrada: dict, previo: dict | None = None) -> dict:
 
     def _pata_viva(id_, nombre, descripcion, filas, cash, nota_si_vacia, estado_vacio, direccion=None):
         if not filas:
-            return _pata_sin_ejecutar(id_, nombre, estado_vacio, nota_si_vacia)
+            base = _pata_sin_ejecutar(id_, nombre, estado_vacio, nota_si_vacia)
+            # Sin posiciones, el valor de la pata es su efectivo real (no el capital inicial):
+            # si una cohorte ya cerró con ganancia/pérdida, el efectivo lo refleja.
+            eq = round(cash, 2)
+            base.update({"equityActualUSD": eq, "cash": eq,
+                         "retornoPct": round((eq / CAPITAL_POR_PATA_USD - 1) * 100, 2)})
+            return base
         inv = round(sum(f["invertido"] for f in filas), 2)
         pn = round(sum(f["pnl"] for f in filas), 2)
         eq = round(cash + inv + pn, 2)
