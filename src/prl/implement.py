@@ -117,7 +117,7 @@ for _n in ("regime", "rules", "portfolio", "grid", "evaluation", "orchestrator")
 
 _EXP023 = ROOT / "experiments" / "EXP-023-statistical-arbitrage-pairs" / "IMPLEMENTATION_SPEC.md"
 for _n in ("signals", "grid", "evaluation", "orchestrator"):
-    MODULOS[f"pairs_trading_{_n}"] = {"spec": _EXP023, "destino": ROOT / "src" / "prl" / "pairs_trading" / f"{_n}.py", "test": ROOT / "tests" / "pairs_trading" / f"test_{_n}.py"}
+    MODULOS[f"pairs_trading_{_n}"] = {"spec": _EXP023, "destino": ROOT / "src" / "prl" / "pairs_trading" / f"{_n}.py", "test": ROOT / "tests" / "pairs_trading" / f"test_pairs_trading_{_n}.py"}
 
 _EXP021 = ROOT / "experiments" / "EXP-021-overnight-alpha-engine" / "IMPLEMENTATION_SPEC.md"
 for _n in ("features", "grid", "portfolio", "baselines", "evaluation", "orchestrator"):
