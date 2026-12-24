@@ -1,0 +1,211 @@
+{
+  "EXP-005": {
+    "equity_final": 431.72,
+    "retorno_pct": -13.4,
+    "max_drawdown_pct": -35.2,
+    "sharpe": -0.07,
+    "volatilidad_anual_pct": 47.6,
+    "mejor_dia_pct": 11.5,
+    "peor_dia_pct": -11.3,
+    "dias_positivos_pct": 48.0,
+    "profit_factor": 0.99
+  },
+  "Cortos": {
+    "equity_final": 319.22,
+    "retorno_pct": -35.9,
+    "max_drawdown_pct": -49.1,
+    "sharpe": -0.83,
+    "volatilidad_anual_pct": 42.6,
+    "mejor_dia_pct": 8.0,
+    "peor_dia_pct": -9.3,
+    "dias_positivos_pct": 48.4,
+    "profit_factor": 0.87
+  },
+  "Mezcla EXP-008 (P-alfa)": {
+    "equity_final": 489.12,
+    "retorno_pct": -1.8,
+    "max_drawdown_pct": -16.7,
+    "sharpe": -0.1,
+    "volatilidad_anual_pct": 11.3,
+    "mejor_dia_pct": 2.5,
+    "peor_dia_pct": -2.4,
+    "dias_positivos_pct": 50.0,
+    "profit_factor": 0.98
+  },
+  "P-beta": {
+    "equity_final": 734.44,
+    "retorno_pct": -2.5,
+    "max_drawdown_pct": -14.4,
+    "sharpe": -0.2,
+    "volatilidad_anual_pct": 9.9,
+    "mejor_dia_pct": 2.0,
+    "peor_dia_pct": -2.2,
+    "dias_positivos_pct": 48.4,
+    "profit_factor": 0.97
+  },
+  "P-gamma": {
+    "equity_final": 755.37,
+    "retorno_pct": 0.3,
+    "max_drawdown_pct": -14.9,
+    "sharpe": 0.1,
+    "volatilidad_anual_pct": 11.2,
+    "mejor_dia_pct": 2.3,
+    "peor_dia_pct": -2.6,
+    "dias_positivos_pct": 52.0,
+    "profit_factor": 1.02
+  },
+  "SPY (referencia)": {
+    "equity_final": 3236.25,
+    "retorno_pct": 7.8,
+    "max_drawdown_pct": -11.6,
+    "sharpe": 0.57,
+    "volatilidad_anual_pct": 16.0,
+    "mejor_dia_pct": 4.7,
+    "peor_dia_pct": -4.4,
+    "dias_positivos_pct": 50.4,
+    "profit_factor": 1.11
+  },
+  "Cartera combinada (5 patas)": {
+    "equity_final": 2729.88,
+    "retorno_pct": -9.0,
+    "max_drawdown_pct": -18.1,
+    "sharpe": -0.71,
+    "volatilidad_anual_pct": 12.2,
+    "mejor_dia_pct": 2.0,
+    "peor_dia_pct": -2.3,
+    "dias_positivos_pct": 48.0,
+    "profit_factor": 0.89
+  },
+  "_meta": {
+    "desde": "2026-01-02",
+    "hasta": "2026-12-22",
+    "dias": 245,
+    "capital_total_usd": 3000.75,
+    "capital_por_pata_usd": {
+      "EXP-005": 498.25,
+      "Cortos": 498.25,
+      "Mezcla EXP-008 (P-alfa)": 498.25,
+      "P-beta": 753.0,
+      "P-gamma": 753.0
+    },
+    "ops_exp005": 2714,
+    "stops_exp005": 460,
+    "salidas_cortos": 150,
+    "ops_mezcla": 303,
+    "stops_mezcla": 101,
+    "ops_beta": 307,
+    "stops_beta": 102,
+    "ops_gamma": 307,
+    "stops_gamma": 102
+  },
+  "_mensual": {
+    "2026-01": {
+      "EXP-005": 535.18,
+      "Cortos": 460.41,
+      "Mezcla EXP-008 (P-alfa)": 505.03,
+      "P-beta": 761.03,
+      "P-gamma": 766.06,
+      "SPY (referencia)": 3039.4,
+      "Cartera combinada (5 patas)": 3027.71
+    },
+    "2026-02": {
+      "EXP-005": 517.33,
+      "Cortos": 481.18,
+      "Mezcla EXP-008 (P-alfa)": 521.98,
+      "P-beta": 787.06,
+      "P-gamma": 799.96,
+      "SPY (referencia)": 3013.14,
+      "Cartera combinada (5 patas)": 3107.51
+    },
+    "2026-03": {
+      "EXP-005": 475.35,
+      "Cortos": 488.21,
+      "Mezcla EXP-008 (P-alfa)": 516.51,
+      "P-beta": 780.04,
+      "P-gamma": 791.47,
+      "SPY (referencia)": 2864.35,
+      "Cartera combinada (5 patas)": 3051.57
+    },
+    "2026-04": {
+      "EXP-005": 528.53,
+      "Cortos": 413.15,
+      "Mezcla EXP-008 (P-alfa)": 551.8,
+      "P-beta": 818.41,
+      "P-gamma": 837.61,
+      "SPY (referencia)": 3165.26,
+      "Cartera combinada (5 patas)": 3149.51
+    },
+    "2026-05": {
+      "EXP-005": 561.35,
+      "Cortos": 369.39,
+      "Mezcla EXP-008 (P-alfa)": 561.53,
+      "P-beta": 827.13,
+      "P-gamma": 850.19,
+      "SPY (referencia)": 3331.83,
+      "Cartera combinada (5 patas)": 3169.59
+    },
+    "2026-06": {
+      "EXP-005": 561.72,
+      "Cortos": 326.35,
+      "Mezcla EXP-008 (P-alfa)": 562.01,
+      "P-beta": 823.46,
+      "P-gamma": 843.34,
+      "SPY (referencia)": 3297.54,
+      "Cartera combinada (5 patas)": 3116.88
+    },
+    "2026-07": {
+      "EXP-005": 500.84,
+      "Cortos": 308.64,
+      "Mezcla EXP-008 (P-alfa)": 525.8,
+      "P-beta": 778.44,
+      "P-gamma": 796.44,
+      "SPY (referencia)": 3298.69,
+      "Cartera combinada (5 patas)": 2910.15
+    },
+    "2026-08": {
+      "EXP-005": 528.6,
+      "Cortos": 284.01,
+      "Mezcla EXP-008 (P-alfa)": 517.38,
+      "P-beta": 770.09,
+      "P-gamma": 788.61,
+      "SPY (referencia)": 3387.09,
+      "Cartera combinada (5 patas)": 2888.69
+    },
+    "2026-09": {
+      "EXP-005": 514.21,
+      "Cortos": 328.16,
+      "Mezcla EXP-008 (P-alfa)": 501.06,
+      "P-beta": 748.09,
+      "P-gamma": 767.08,
+      "SPY (referencia)": 3375.93,
+      "Cartera combinada (5 patas)": 2858.6
+    },
+    "2026-10": {
+      "EXP-005": 457.08,
+      "Cortos": 319.1,
+      "Mezcla EXP-008 (P-alfa)": 506.95,
+      "P-beta": 756.84,
+      "P-gamma": 777.91,
+      "SPY (referencia)": 3345.35,
+      "Cartera combinada (5 patas)": 2817.88
+    },
+    "2026-11": {
+      "EXP-005": 446.71,
+      "Cortos": 349.44,
+      "Mezcla EXP-008 (P-alfa)": 496.17,
+      "P-beta": 743.62,
+      "P-gamma": 763.65,
+      "SPY (referencia)": 3244.42,
+      "Cartera combinada (5 patas)": 2799.59
+    },
+    "2026-12": {
+      "EXP-005": 431.72,
+      "Cortos": 319.22,
+      "Mezcla EXP-008 (P-alfa)": 489.12,
+      "P-beta": 734.44,
+      "P-gamma": 755.37,
+      "SPY (referencia)": 3236.25,
+      "Cartera combinada (5 patas)": 2729.88
+    }
+  }
+}
