@@ -129,6 +129,9 @@ series:
   - {id: T10YIE, source: fred, symbol: "T10YIE", role: inflation_expectations, notes: "Breakeven de inflación 10 años (DGS10 - DFII10, publicado por FRED). Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time."}
   - {id: MBB,   source: yahoo, symbol: "MBB",   role: bond_mbs,   notes: "Hipotecarios (MBS) de agencia. Desde ~2007-03."}
 
+  # ---------------- Cripto (nuevo, EXP-024 Cross-Asset Lead-Lag) ----------------
+  - {id: BTC_USD, source: yahoo, symbol: "BTC-USD", role: crypto, notes: "Bitcoin en USD. Yahoo solo da histórico desde 2014-09-17 (no 1990 como el resto del catálogo) — cotiza 7 días/semana, a diferencia de los activos accionarios del resto del laboratorio; cualquier análisis que mezcle BTC-USD con un activo accionario debe alinearse por el calendario de NEGOCIACIÓN del activo accionario (días hábiles), nunca al revés. Primera serie cripto de este laboratorio."}
+
   # Commodities
   - {id: SLV,   source: yahoo, symbol: "SLV",   role: commodity, notes: "Plata. Desde ~2006-04."}
   - {id: USO,   source: yahoo, symbol: "USO",   role: commodity, notes: "Petróleo (futuros, roll). Desde ~2006-04. Sujeto a contango/decaimiento por roll — NO es exposición spot limpia; declarar en cualquier análisis de retorno absoluto."}

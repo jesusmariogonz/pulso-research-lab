@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-24T03:44:12.474452+00:00",
+  "generado_utc": "2026-12-24T13:51:52.693049+00:00",
   "librerias": {
     "pandas": "3.0.5",
     "python": "3.13.18"
@@ -22540,6 +22540,20 @@
       "ultima_fecha": "2026-12-23",
       "sha256": "a64f18c6cd8b3dad66ce8b085a9447dc8832c8748378a64970fd0c84ff2678f5",
       "notas": "EXP-004 (Short Pressure Reversal). S&P 500+400+600 ACTUALES (ver data/universes/sp1500_short_pressure_manifest.json para fuentes/hashes). Elimina selección manual con hindsight; NO elimina sesgo de supervivencia completo.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 1
+      }
+    },
+    "BTC_USD": {
+      "source": "yahoo",
+      "symbol": "BTC-USD",
+      "role": "crypto",
+      "filas": 4482,
+      "primera_fecha": "2014-09-17",
+      "ultima_fecha": "2026-12-24",
+      "sha256": "1b0cd35a4c3b7bed6bb6d250ab5bcab3f1c2c6b88d5bc7f0f65f07ada7bc39ac",
+      "notas": "Bitcoin en USD. Yahoo solo da histórico desde 2014-09-17 (no 1990 como el resto del catálogo) — cotiza 7 días/semana, a diferencia de los activos accionarios del resto del laboratorio; cualquier análisis que mezcle BTC-USD con un activo accionario debe alinearse por el calendario de NEGOCIACIÓN del activo accionario (días hábiles), nunca al revés. Primera serie cripto de este laboratorio.",
       "hallazgos": {
         "errores": 0,
         "avisos": 1
