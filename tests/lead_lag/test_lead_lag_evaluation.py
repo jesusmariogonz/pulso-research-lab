@@ -71,6 +71,36 @@ def test_placebo_percentil_invoca_prl_stats_percentil_real_vs_placebo(monkeypatc
     assert llamadas[0][0] == 1.23
 
 
+def test_comparacion_bootstrap_benchmarks_invoca_prl_stats_bootstrap_bloques(monkeypatch):
+    llamadas = []
+    fechas = pd.bdate_range("2020-01-01", periods=50)
+    ganadora = pd.Series(np.linspace(0.001, 0.002, 50), index=fechas)
+    bench = pd.Series(0.0005, index=fechas)
+
+    def fake_boot(datos, tamano_bloque, n_replicas, seed):
+        llamadas.append((list(datos.columns), tamano_bloque, n_replicas, seed))
+        arr = np.repeat(datos.to_numpy()[None, :, :], n_replicas, axis=0)
+        return arr
+
+    monkeypatch.setattr(evaluation, "bootstrap_bloques", fake_boot)
+    resultado = evaluation.comparacion_bootstrap_benchmarks(
+        ganadora, {"SPY": bench}, tamano_bloque=10, n_replicas=5, seed=0,
+    )
+    assert len(llamadas) == 1
+    assert llamadas[0][1:] == (10, 5, 0)
+    assert resultado["SPY"] == pytest.approx(1.0)  # ganadora siempre > bench por construcción
+
+
+def test_comparacion_bootstrap_benchmarks_omite_benchmark_con_pocas_obs():
+    fechas = pd.bdate_range("2020-01-01", periods=50)
+    ganadora = pd.Series(0.001, index=fechas)
+    bench_corto = pd.Series(0.0005, index=fechas[:5])  # menos que tamano_bloque=10
+    resultado = evaluation.comparacion_bootstrap_benchmarks(
+        ganadora, {"corto": bench_corto}, tamano_bloque=10, n_replicas=5, seed=0,
+    )
+    assert "corto" not in resultado
+
+
 def test_supera_benchmarks_mezcla():
     resultado = evaluation.supera_benchmarks(0.10, {"a": 0.05, "b": 0.20, "c": float("nan")})
     assert resultado == {"a": True, "b": False, "c": False}

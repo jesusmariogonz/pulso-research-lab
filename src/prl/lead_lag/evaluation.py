@@ -5,7 +5,7 @@ from typing import Dict, List, Optional
 import numpy as np
 import pandas as pd
 
-from prl.stats import deflated_sharpe_ratio, percentil_real_vs_placebo
+from prl.stats import bootstrap_bloques, deflated_sharpe_ratio, percentil_real_vs_placebo
 
 
 def dsr_par(ret_neto: pd.Series, n_trials: int) -> float:
@@ -64,6 +64,44 @@ def relacion_sostenida(pvalue: Optional[float]) -> Optional[bool]:
     if pvalue is None:
         return None
     return bool(pvalue < 0.05)
+
+
+def comparacion_bootstrap_benchmarks(
+    ret_ganadora: pd.Series,
+    ret_benchmarks: Dict[str, pd.Series],
+    tamano_bloque: int = 10,
+    n_replicas: int = 10000,
+    seed: int = 0,
+) -> Dict[str, float]:
+    """Comparación pareada por bootstrap de bloques entre el retorno neto
+    de la ganadora y cada benchmark (misma réplica, misma fila de bloques
+    — ver `PREREGISTRATION.md`/`IMPLEMENTATION_SPEC.md` punto 13).
+
+    Para cada benchmark: recorta ambas series al índice común,
+    ``prl.stats.bootstrap_bloques`` (pasa literal a esa función) sobre el
+    `DataFrame` de 2 columnas ``[ganadora, benchmark]`` — devuelve la
+    fracción de réplicas donde la media de la columna "ganadora" supera
+    a la media de la columna del benchmark, EN LA MISMA réplica. Esto es
+    evidencia suplementaria reportada en `RESULTADOS.md`, no forma parte
+    de los criterios de `etiqueta_par`.
+
+    Un benchmark cuyo índice común con la ganadora tenga menos de
+    `tamano_bloque` observaciones se omite del resultado (declarado, no
+    es un error).
+    """
+    resultado: Dict[str, float] = {}
+    for nombre, ret_bench in ret_benchmarks.items():
+        comunes = ret_ganadora.index.intersection(ret_bench.index)
+        if len(comunes) < tamano_bloque:
+            continue
+        datos = pd.DataFrame(
+            {"ganadora": ret_ganadora.loc[comunes], nombre: ret_bench.loc[comunes]}
+        )
+        replicas = bootstrap_bloques(datos, tamano_bloque, n_replicas, seed)
+        medias_ganadora = replicas[:, :, 0].mean(axis=1)
+        medias_benchmark = replicas[:, :, 1].mean(axis=1)
+        resultado[nombre] = float(np.mean(medias_ganadora > medias_benchmark))
+    return resultado
 
 
 def etiqueta_par(

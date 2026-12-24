@@ -411,8 +411,24 @@ simplemente se descarta de la lista).
 
 Todos los datos de prueba son sintéticos (sin red).
 
+## `prl.lead_lag.evaluation.comparacion_bootstrap_benchmarks` (agregado tras el contrato inicial — ver registro de cambios)
+
+`comparacion_bootstrap_benchmarks(ret_ganadora: pd.Series, ret_benchmarks: dict[str, pd.Series], tamano_bloque=10, n_replicas=10000, seed=0) -> dict[str, float]`:
+implementa el punto 13 del pre-registro ("Bootstrap de bloques", comparación
+pareada contra cada benchmark). Para cada benchmark: recorta al índice común
+con `ret_ganadora`; si tiene menos de `tamano_bloque` observaciones, se omite
+(declarado, no error); si no, `prl.stats.bootstrap_bloques` (literal) sobre
+el `DataFrame` de 2 columnas `[ganadora, benchmark]` — la fracción de
+réplicas donde la media de `ganadora` supera a la media del benchmark EN LA
+MISMA réplica. Es evidencia suplementaria reportada en `RESULTADOS.md`,
+nunca parte de los criterios de `etiqueta_par`. Tests en
+`test_lead_lag_evaluation.py`: monkeypatch de `bootstrap_bloques`
+confirmando la llamada exacta (`tamano_bloque`/`n_replicas`/`seed`); caso
+con benchmark de pocas observaciones → se omite del resultado.
+
 ## Registro de cambios
 
 | Fecha | Cambio |
 |---|---|
 | 2026-12-24 | Contrato inicial (v1), tras fijar los splits por cobertura real por par en `PREREGISTRATION.md`. Reutiliza literalmente `prl.lead_lag.regression`, `prl.growth_max.backtest` y `prl.stats` en vez de reescribir motor de backtest, regresión o fórmulas estadísticas. |
+| 2026-12-24 | Se detectó, al escribir el script de corrida real, que el contrato inicial nunca asignó una función concreta al punto 13 ("bootstrap de bloques pareado contra benchmarks") de las decisiones de diseño — se agregó `prl.lead_lag.evaluation.comparacion_bootstrap_benchmarks`, escrita directamente por esta sesión (no por DeepSeek: es una reutilización mecánica de `prl.stats.bootstrap_bloques`, sin lógica de estrategia nueva), con sus tests. No cambia ningún criterio de éxito del pre-registro — es evidencia suplementaria, igual que en EXP-021/023. |
