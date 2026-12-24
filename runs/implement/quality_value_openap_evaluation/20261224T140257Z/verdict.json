@@ -1,0 +1,10 @@
+{
+  "modulo": "quality_value_openap_evaluation",
+  "destino": "src/prl/quality_value_openap/evaluation.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 22603,
+  "modelo": "deepseek-flash"
+}

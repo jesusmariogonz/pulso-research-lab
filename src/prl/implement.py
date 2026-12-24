@@ -123,6 +123,10 @@ _EXP021 = ROOT / "experiments" / "EXP-021-overnight-alpha-engine" / "IMPLEMENTAT
 for _n in ("features", "grid", "portfolio", "baselines", "evaluation", "orchestrator"):
     MODULOS[f"overnight_alpha_{_n}"] = {"spec": _EXP021, "destino": ROOT / "src" / "prl" / "overnight_alpha" / f"{_n}.py", "test": ROOT / "tests" / "overnight_alpha" / f"test_overnight_alpha_{_n}.py"}
 
+_EXP025 = ROOT / "experiments" / "EXP-025-quality-value-openap" / "IMPLEMENTATION_SPEC.md"
+for _n in ("grid", "evaluation", "orchestrator"):
+    MODULOS[f"quality_value_openap_{_n}"] = {"spec": _EXP025, "destino": ROOT / "src" / "prl" / "quality_value_openap" / f"{_n}.py", "test": ROOT / "tests" / "quality_value_openap" / f"test_quality_value_openap_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "

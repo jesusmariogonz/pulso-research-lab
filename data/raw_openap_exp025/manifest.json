@@ -1,0 +1,18 @@
+{
+  "generado_utc": "2026-12-24T13:58:04.252287+00:00",
+  "fuente_url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/main/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+  "fuente_sha256": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "fuente_bytes": 1439671,
+  "predictores_grid": [
+    "BM",
+    "GP",
+    "PS",
+    "AssetGrowth"
+  ],
+  "n_columnas_totales": 212,
+  "n_filas": 1200,
+  "fecha_min": "1926-01-30T00:00:00",
+  "fecha_max": "2025-12-31T00:00:00",
+  "archivo_congelado": "data/raw_openap_exp025/predictor_ls_returns.parquet",
+  "archivo_sha256": "7bfa69045ef5e2d490a34937075d487db23ef74eb04980f6b4cdba9ae98bb184"
+}
