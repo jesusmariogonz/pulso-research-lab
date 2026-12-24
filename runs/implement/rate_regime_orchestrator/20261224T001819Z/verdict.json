@@ -1,0 +1,10 @@
+{
+  "modulo": "rate_regime_orchestrator",
+  "destino": "src/prl/rate_regime/orchestrator.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 2,
+  "motivo": null,
+  "llamadas": 2,
+  "tokens_salida": 94401,
+  "modelo": "deepseek-flash"
+}

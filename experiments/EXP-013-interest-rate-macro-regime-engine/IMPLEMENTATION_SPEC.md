@@ -556,6 +556,25 @@ análisis secundario por activo, una lista de 1 solo elemento). Pasos:
 Todos los datos de prueba son sintéticos (sin red). `n_placebos` de
 prueba chico (decenas).
 
+## Limitación de diseño declarada antes de correr (encontrada al revisar el código generado, antes de ver cualquier resultado real)
+
+El control de exposición aleatoria (sección 18) solo se calcula para
+celdas cuya regla ganadora es `"cash"` — es, por construcción, un
+control sobre "¿el MOMENTO de reducir exposición importa?", y una
+celda `"tilt"` nunca reduce exposición (reasigna entre los 4 activos,
+siempre 100% invertido). Consecuencia: bajo `evaluation.etiqueta_celda`
+(que exige `placebo_distingue_celda is True` para `VALIDATED`), **una
+celda de tipo `"tilt"` nunca puede alcanzar `VALIDATED`** — su techo es
+`REJECTED`/`INCONCLUSIVE`. Se decide NO cambiar esto (ni el código ni
+el criterio) después de encontrarlo: es, si acaso, la lectura MÁS
+escéptica, no la más permisiva — exigir evidencia contra el azar
+también para una celda de tilt sin un control dedicado habría sido
+inventar un criterio más laxo (ej. exigir solo DSR, sin ningún control
+de azar) para esa celda, exactamente el tipo de relajamiento ad-hoc que
+este laboratorio evita tras el sobreajuste de ADR 0033. Se declara aquí
+ANTES de correr el backtest real sobre datos congelados — no es una
+reacción a un resultado ya visto.
+
 ## Registro de cambios
 
 | Fecha | Cambio |
