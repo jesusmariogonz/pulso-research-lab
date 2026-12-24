@@ -111,6 +111,10 @@ _EXP011 = ROOT / "experiments" / "EXP-011-intraday-adaptive-trading-engine" / "I
 for _n in ("features", "engine", "grid", "baselines", "regime", "evaluation", "orchestrator", "exp011_e"):
     MODULOS[f"intraday_adaptive_{_n}"] = {"spec": _EXP011, "destino": ROOT / "src" / "prl" / "intraday_adaptive" / f"{_n}.py", "test": ROOT / "tests" / "intraday_adaptive" / f"test_intraday_adaptive_{_n}.py"}
 
+_EXP013 = ROOT / "experiments" / "EXP-013-interest-rate-macro-regime-engine" / "IMPLEMENTATION_SPEC.md"
+for _n in ("regime", "rules", "portfolio", "grid", "evaluation", "orchestrator"):
+    MODULOS[f"rate_regime_{_n}"] = {"spec": _EXP013, "destino": ROOT / "src" / "prl" / "rate_regime" / f"{_n}.py", "test": ROOT / "tests" / "rate_regime" / f"test_rate_regime_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "

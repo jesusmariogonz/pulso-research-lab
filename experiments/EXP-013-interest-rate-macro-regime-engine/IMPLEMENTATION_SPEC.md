@@ -324,15 +324,22 @@ Tests en `tests/rate_regime/test_portfolio.py`. Solo `pandas`, `numpy`,
   (pueden coincidir o no con las reales) y devuelve una `Series`
   booleana (`True` = esa fecha usa `cash_fraction` en vez de la regla
   de tilt/sin_regla normal), mismo índice que `celda_en_rebalanceo`.
-* `pesos_con_mascara_cash(celda_en_rebalanceo: pd.Series, regla: dict[str, dict], mascara_cash: pd.Series, activos: list[str]) -> pd.DataFrame`:
-  igual que `pesos_modelo_b`, salvo que el paso `"cash"` se activa
-  SOLO donde `mascara_cash` es `True` (en vez de donde
-  `regla[celda]["tipo"]=="cash"`); en las fechas donde
-  `mascara_cash` es `False` pero `regla[celda]["tipo"]=="cash"`, se
-  usa la regla "como si fuera tilt/sin_regla" — en concreto, se trata
-  esa celda como `"sin_regla"` (pesos de Modelo A) para esas fechas,
-  nunca se inventa un activo ganador que la regla no calculó. Esta
-  función es la que arma el control de la sección 18.
+* `pesos_con_mascara_cash(celda_en_rebalanceo: pd.Series, regla: dict[str, dict], mascara_cash: pd.Series, cash_fraction: float, activos: list[str]) -> pd.DataFrame`:
+  igual que `pesos_modelo_b`, salvo por el tratamiento del paso
+  `"cash"` — el conjunto de fechas que aplican `cash_fraction` (el
+  mismo valor para todas, pasado explícito como parámetro, NO tomado
+  de `regla[celda]["cash_fraction"]`) es exactamente donde
+  `mascara_cash` es `True`, sin importar qué tipo tenga la celda vigente
+  en esa fecha (incluso si esa celda es `"tilt"` o `"sin_regla"` —
+  la máscara manda sobre el paso de cash). Para fechas donde
+  `mascara_cash` es `False`: si la celda vigente es `"tilt"`, se aplica
+  el tilt normal (la máscara nunca toca celdas de tilt); si la celda
+  vigente es `"cash"` pero la máscara dice `False` (esta fecha real de
+  cash no fue elegida por el control), se trata como `"sin_regla"`
+  (pesos de Modelo A) — nunca se inventa un activo ganador que la regla
+  no calculó. Esta función es la que arma el control de la sección 18;
+  el llamador le pasa el `cash_fraction` de la variante que está
+  evaluando.
 
 ### Casos de prueba obligatorios
 
@@ -497,7 +504,8 @@ análisis secundario por activo, una lista de 1 solo elemento). Pasos:
     tramo: `control = {"control_aplicable": False, ...}` (vía
     `evaluation.control_placebo([])`). Si no: para cada uno de
     `n_placebos` (con `seed+i` para determinismo y variedad),
-    `portfolio.control_exposicion_aleatoria` + `pesos_con_mascara_cash`
+    `portfolio.control_exposicion_aleatoria` +
+    `pesos_con_mascara_cash(..., cash_fraction=parametros_ganador["cash_fraction"], ...)`
     → pesos diarios → `ejecutar_backtest` recortado a locked-test →
     `metricas(...)["sharpe"]` → lista de sharpes placebo →
     `evaluation.control_placebo(sharpe_real, sharpes_placebo)`.
