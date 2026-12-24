@@ -55,5 +55,22 @@
     }
   },
   "ordenes_pendientes_primera_apertura": [],
-  "ultima_actualizacion": "2026-12-24T03:30:00Z"
+  "ultima_actualizacion": "2026-12-24T03:30:00Z",
+  "gamma_descontinuado": {
+    "fecha": "2026-12-24",
+    "motivo": "a peticion del usuario: con una sola pata (C) disparada, P-gamma era una copia a mitad de tamano de P-beta (no aporta evidencia independiente)",
+    "cierre_pendiente": [
+      {
+        "symbol": "U",
+        "positionId": 3660776832,
+        "orderId": 402281009
+      },
+      {
+        "symbol": "SHOP",
+        "positionId": 3660776952,
+        "orderId": 402281010
+      }
+    ],
+    "nota": "Ordenes de cierre enviadas 19:04 UTC con el mercado cerrado (cierre temprano): status waitingForMarket, ejecutan en la apertura del lun 28-dic. Al confirmarse, registrar con exp022_ejecutar.py liquidar gamma U <recibido> y liquidar gamma SHOP <recibido>. No volver a cerrar."
+  }
 }

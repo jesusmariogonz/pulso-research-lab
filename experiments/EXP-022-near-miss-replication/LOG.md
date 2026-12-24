@@ -37,3 +37,6 @@ Advertencia de eToro en las 4: instrumentos requieren W-8BEN en archivo
 
 ## 2026-12-24 — Fills confirmados, stops y registro
 Las 4 órdenes se ejecutaron en la madrugada del 24-dic (03:28-03:36 UTC): P-β U 51.20 ($48.32) y SHOP 179.62 ($58.95); P-γ U 51.30 ($24.21) y SHOP 179.63 ($29.48). Se registraron con exp022_ejecutar.py sembrar usando el monto invertido real. Estaban sin stop en eToro: se les puso el stop fijo de la señal (U 43.52, SHOP 153.53; PATCH 202), calculado sobre el precio esperado, no el fill. Los stops se ponen y se registran el mismo día del fill; el trailing de estas patas aún no tiene rutina de recálculo intradía.
+
+## 2026-12-24 — P-γ descontinuado
+A petición del usuario se deja solo P-β: con únicamente la pata C disparada, P-γ era una copia a mitad de tamaño de P-β y sus resultados no son evidencia independiente. Se enviaron las órdenes de cierre de U y SHOP de P-γ a las 19:04 UTC, con el mercado ya cerrado (cierre temprano de Nochebuena): quedaron waitingForMarket y ejecutan en la apertura del lunes 28-dic; mientras tanto conservan su stop. Pendiente: registrar con liquidar gamma. Desviación respecto al preregistro (n=4 candidatos): ahora son 3 candidatos observados (P-α, P-β, R-005); P-γ se reporta como retirado, no se borra del registro.
