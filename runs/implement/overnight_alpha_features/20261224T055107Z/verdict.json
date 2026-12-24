@@ -1,0 +1,10 @@
+{
+  "modulo": "overnight_alpha_features",
+  "destino": "src/prl/overnight_alpha/features.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 8674,
+  "modelo": "deepseek-flash"
+}

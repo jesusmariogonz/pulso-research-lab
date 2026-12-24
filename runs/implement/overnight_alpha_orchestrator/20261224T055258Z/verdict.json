@@ -1,0 +1,10 @@
+{
+  "modulo": "overnight_alpha_orchestrator",
+  "destino": "src/prl/overnight_alpha/orchestrator.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 2,
+  "motivo": null,
+  "llamadas": 2,
+  "tokens_salida": 79209,
+  "modelo": "deepseek-flash"
+}

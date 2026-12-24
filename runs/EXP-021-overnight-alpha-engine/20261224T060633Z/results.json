@@ -1,0 +1,88 @@
+{
+  "experiment": "EXP-021",
+  "n_simbolos_universo": 1502,
+  "n_simbolos_con_datos": 1486,
+  "calendario": {
+    "fecha_min": "2019-01-02",
+    "fecha_max": "2026-12-23",
+    "n_discovery": 1217,
+    "n_validation": 395,
+    "n_locked": 394
+  },
+  "n_variantes_grid_total": 16,
+  "sharpe_validation_por_variante": {
+    "w5_spy1_long_only": -1.6530761876938922,
+    "w5_spy1_long_short": -10.765121702536206,
+    "w5_spy0_long_only": -2.475061051506119,
+    "w5_spy0_long_short": -9.012653072790425,
+    "w20_spy1_long_only": -1.3264503030101205,
+    "w20_spy1_long_short": -11.606984792079436,
+    "w20_spy0_long_only": -2.137333463716944,
+    "w20_spy0_long_short": -9.460201415255156,
+    "w60_spy1_long_only": -1.2635466353643454,
+    "w60_spy1_long_short": -10.261039777583731,
+    "w60_spy0_long_only": -1.9952121544048345,
+    "w60_spy0_long_short": -10.659553483380776,
+    "w126_spy1_long_only": -0.7629004509121894,
+    "w126_spy1_long_short": -10.635826109720533,
+    "w126_spy0_long_only": -1.5025494951553418,
+    "w126_spy0_long_short": -11.67709153479888
+  },
+  "variant_id_ganador": "w126_spy1_long_only",
+  "metricas_locked": {
+    "ganador": {
+      "cagr": -0.21547848545811144,
+      "sharpe_anualizado": -1.42472442634986,
+      "media_diaria": -0.0009108564112821845,
+      "frac_dias_con_posicion": 0.7938931297709924
+    },
+    "spy_buy_hold": {
+      "cagr": 0.16030935049407935,
+      "sharpe_anualizado": 1.1166009342027532,
+      "media_diaria": 0.0006302774634340752,
+      "frac_dias_con_posicion": 1.0
+    },
+    "cash": {
+      "cagr": 0.0,
+      "sharpe_anualizado": -Infinity,
+      "media_diaria": 0.0,
+      "frac_dias_con_posicion": 0.0
+    },
+    "momentum_tradicional": {
+      "cagr": -0.17758891894505313,
+      "sharpe_anualizado": -1.2390902172434823,
+      "media_diaria": -0.0007315371678349048,
+      "frac_dias_con_posicion": 0.7938931297709924
+    },
+    "intradia_equivalente": {
+      "cagr": -0.42365127130922386,
+      "sharpe_anualizado": -2.9598982804473244,
+      "media_diaria": -0.002119358504933594,
+      "frac_dias_con_posicion": 0.7938931297709924
+    }
+  },
+  "dsr": 0.00013971694141478225,
+  "n_trials_dsr": 16,
+  "bootstrap_vs_spy": {
+    "frac_supera_bootstrap": 0.0014,
+    "n_replicas": 10000
+  },
+  "bootstrap_vs_momentum_tradicional": {
+    "frac_supera_bootstrap": 0.1205,
+    "n_replicas": 10000
+  },
+  "placebo": {
+    "n_placebos": 1000,
+    "percentil_real": 0.916,
+    "potencia_confirmada": true,
+    "placebo_distingue": false
+  },
+  "label": "REJECTED",
+  "motivo": "dsr_bajo_umbral_rechazo",
+  "notes": [
+    "El precio de subasta (open) es una aproximacion del precio ejecutable: limitacion declarada en PREREGISTRATION.md.",
+    "Ventanas de 2/5/10 sesiones fuera de alcance en v1.",
+    "Dia-de-semana y VIX no se usan como dimension de grilla.",
+    "16 símbolos del universo sin archivo de datos, omitidos: ACA, AES, BLFS, CWEN-A, DV, HLX, HZO, INDV, ITGR, LEG, LXP, PCRX, QRVO, RAMP, TECH, VAL"
+  ]
+}
