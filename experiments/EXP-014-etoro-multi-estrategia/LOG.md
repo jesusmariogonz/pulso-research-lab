@@ -470,3 +470,6 @@ Mezcla: datos al 2026-12-23; sin salidas ni compras nuevas. Subieron AMZN 256.01
 
 ## 2026-12-24 — Chequeo de apertura: stops EXP-005
 Subieron 6 de 13: COIN 84.41→86.69, DY 170.53→170.54, NVDA 126.24→127.27, RH 48.64→48.68, QDEL 6.83→6.84, VRRM 1.460→1.462 (PATCH 202). Hoy es el día de rebalanceo de EXP-005 (el viernes 25 es feriado); mercado con cierre temprano a las 13:00 ET.
+
+## 2026-12-24 — Chequeo de mediodía: stops EXP-005
+Subió 1 de 13: COIN 86.69→87.88 (PATCH 202). Resto sin cambios.
