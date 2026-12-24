@@ -473,3 +473,6 @@ Subieron 6 de 13: COIN 84.41→86.69, DY 170.53→170.54, NVDA 126.24→127.27, 
 
 ## 2026-12-24 — Chequeo de mediodía: stops EXP-005
 Subió 1 de 13: COIN 86.69→87.88 (PATCH 202). Resto sin cambios.
+
+## 2026-12-24 — Cierre cohorte Cortos (21-dic)
+Cerrada por salida programada (jueves, viernes 25 feriado): LZB +0.07 (22.37→22.36), WAFD −4.89 (23.38→24.07, valor recibido 160.93 estimado desde prepare-close; WAFD aún no figuraba en el historial). AAP ya había salido por stop el 23-dic (−11.97). Cohorte neta: −17.54 USD (−3.52%) incluyendo 0.75 de comisión de apertura; cierre sin comisión. Efectivo final 480.71 = capital de la siguiente cohorte (28-dic).
