@@ -1,0 +1,10 @@
+{
+  "modulo": "futures_alpha_orchestrator",
+  "destino": "src/prl/futures_alpha/orchestrator.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 5,
+  "motivo": null,
+  "llamadas": 5,
+  "tokens_salida": 172557,
+  "modelo": "deepseek-flash"
+}

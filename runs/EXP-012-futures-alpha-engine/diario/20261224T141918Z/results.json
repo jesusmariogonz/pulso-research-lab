@@ -1,0 +1,68 @@
+{
+  "experiment": "EXP-012",
+  "horizonte": "diario",
+  "n_instrumentos": 17,
+  "calendario": {
+    "fecha_min": "2000-07-17T00:00:00",
+    "fecha_max": "2026-12-24T00:00:00",
+    "n_total": 6684,
+    "n_discovery": 3922,
+    "n_validation": 1509,
+    "n_locked": 1253
+  },
+  "n_variantes_grid_total": 5,
+  "sharpe_validation_por_variante": {
+    "w21": -0.4044070185179153,
+    "w63": 0.009972983005021299,
+    "w126": 0.3137097721464059,
+    "w189": -0.1359249347866912,
+    "w252": -0.021764699283355844
+  },
+  "variant_id_ganador": "w126",
+  "metricas_locked": {
+    "ganador": {
+      "cagr": null,
+      "sharpe_anualizado": 0.09448083192132817,
+      "media_por_periodo": 0.0006171827443194523,
+      "frac_periodos_con_posicion": 1.0
+    },
+    "buy_hold": {
+      "cagr": null,
+      "sharpe_anualizado": -0.024326729901282814,
+      "media_por_periodo": -0.00019090917000129148,
+      "frac_periodos_con_posicion": 1.0
+    },
+    "cash": {
+      "cagr": 0.0,
+      "sharpe_anualizado": null,
+      "media_por_periodo": 0.0,
+      "frac_periodos_con_posicion": 0.0
+    }
+  },
+  "dsr": 0.16285524655747802,
+  "n_trials_dsr": 5,
+  "bootstrap_vs_buy_hold": {
+    "frac_supera_bootstrap": 0.586,
+    "n_replicas": 10000
+  },
+  "placebo": {
+    "n_placebos": 1000,
+    "percentil_real": 1.0,
+    "potencia_confirmada": true,
+    "placebo_distingue": true
+  },
+  "label": "REJECTED",
+  "motivo": "dsr_bajo_umbral_rechazo",
+  "notes": [
+    "Datos de futuros continuos de Yahoo; roll yield no reconstruible (H3 fuera de alcance).",
+    "Sin datos de open interest.",
+    "Margen y comision son placeholders no verificados contra IBKR."
+  ],
+  "notes_script": [
+    "omitidos_sin_archivo=[]",
+    "continuo pre-construido de Yahoo (<SIMBOLO>=F), metodologia de ajuste de rollover no auditable (PREREGISTRATION.md)",
+    "sin Open Interest, sin validacion contra contratos individuales en v1",
+    "margen/comision placeholder NO verificados contra IBKR (ver prl.futures_alpha.contratos)",
+    "H3 (Carry) no se corre: INCONCLUSIVE por diseno, ver IMPLEMENTATION_SPEC.md y RESULTADOS.md"
+  ]
+}

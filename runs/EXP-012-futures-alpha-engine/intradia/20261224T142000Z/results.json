@@ -1,0 +1,66 @@
+{
+  "experiment": "EXP-012",
+  "horizonte": "intradia",
+  "n_instrumentos": 17,
+  "calendario": {
+    "fecha_min": "2026-10-14T00:00:00-04:00",
+    "fecha_max": "2026-12-23T23:45:00-05:00",
+    "n_total": 4565,
+    "n_discovery": 1826,
+    "n_validation": 1369,
+    "n_locked": 1370
+  },
+  "n_variantes_grid_total": 4,
+  "sharpe_validation_por_variante": {
+    "w8": -1.8540510835860147,
+    "w32": 1.566079077514692,
+    "w96": 1.533166271478129,
+    "w192": 0.7595668878902876
+  },
+  "variant_id_ganador": "w32",
+  "metricas_locked": {
+    "ganador": {
+      "cagr": -0.9966332394566814,
+      "sharpe_anualizado": -2.2325740109181598,
+      "media_por_periodo": -0.00016691956955209125,
+      "frac_periodos_con_posicion": 1.0
+    },
+    "buy_hold": {
+      "cagr": -0.9992207015732829,
+      "sharpe_anualizado": -2.132716058948474,
+      "media_por_periodo": -0.0001948893497124696,
+      "frac_periodos_con_posicion": 1.0
+    },
+    "cash": {
+      "cagr": 0.0,
+      "sharpe_anualizado": null,
+      "media_por_periodo": 0.0,
+      "frac_periodos_con_posicion": 0.0
+    }
+  },
+  "dsr": 0.056110094461666045,
+  "n_trials_dsr": 4,
+  "bootstrap_vs_buy_hold": {
+    "frac_supera_bootstrap": 0.502,
+    "n_replicas": 10000
+  },
+  "placebo": {
+    "n_placebos": 1000,
+    "percentil_real": 1.0,
+    "potencia_confirmada": true,
+    "placebo_distingue": true
+  },
+  "label": "REJECTED",
+  "motivo": "dsr_bajo_umbral_rechazo",
+  "notes": [
+    "Datos de futuros continuos de Yahoo; roll yield no reconstruible (H3 fuera de alcance).",
+    "Sin datos de open interest.",
+    "Margen y comision son placeholders no verificados contra IBKR."
+  ],
+  "notes_script": [
+    "omitidos_sin_archivo=[]",
+    "piloto corto declarado de antemano (~60 dias reales, Yahoo no retiene mas historia 15min gratis)",
+    "baja potencia estadistica esperada, INCONCLUSIVE es un resultado legitimo, no un fallo de diseno",
+    "split proporcional 40/30/30: discovery->2026-11-10 19:00:00-05:00 validation->2026-12-03 03:45:00-05:00 locked->2026-12-23 23:45:00-05:00"
+  ]
+}

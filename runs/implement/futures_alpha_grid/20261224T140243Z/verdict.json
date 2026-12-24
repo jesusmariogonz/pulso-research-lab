@@ -1,0 +1,10 @@
+{
+  "modulo": "futures_alpha_grid",
+  "destino": "src/prl/futures_alpha/grid.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 213,
+  "modelo": "deepseek-flash"
+}

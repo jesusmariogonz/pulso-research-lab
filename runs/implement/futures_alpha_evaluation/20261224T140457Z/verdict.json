@@ -1,0 +1,10 @@
+{
+  "modulo": "futures_alpha_evaluation",
+  "destino": "src/prl/futures_alpha/evaluation.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 14831,
+  "modelo": "deepseek-flash"
+}

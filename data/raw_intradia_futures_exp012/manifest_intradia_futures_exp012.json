@@ -1,0 +1,129 @@
+{
+  "generado_utc": "2026-12-24T13:57:00.840207+00:00",
+  "fuente": "Yahoo Finance (yfinance), continuo pre-construido <SIMBOLO>=F, sin auto-ajuste",
+  "experimento": "EXP-012",
+  "interval": "15m",
+  "limitacion": "Yahoo solo retiene ~60-70 dias de historia intradia gratis (piloto corto, H2, declarado de antemano como de baja potencia en PREREGISTRATION.md)",
+  "series": {
+    "MES": {
+      "ticker_yahoo": "MES=F",
+      "filas": 4547,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "e36b9049dfbd153ed15c338099238c345b890ffd807afd5a1228356d51cfcbd5"
+    },
+    "MNQ": {
+      "ticker_yahoo": "MNQ=F",
+      "filas": 4548,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "9e76c5856c26fff1562198cf68a5134940ca04f0f244c55047b9230a189b619b"
+    },
+    "MYM": {
+      "ticker_yahoo": "MYM=F",
+      "filas": 4546,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "0163ae6f4fcb38e44e6318d36bccf68ab91847373cb22a2bf817d86deb1e0100"
+    },
+    "M2K": {
+      "ticker_yahoo": "M2K=F",
+      "filas": 4547,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "e45b072db4f179e74322bb766f5a3a8a11bf68c558ae39e7d4557ed6e7d0a393"
+    },
+    "GC": {
+      "ticker_yahoo": "GC=F",
+      "filas": 4548,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "a81ebe5b604f391f385ca3eadcc789af6f1cfb6e42261ae868fa576f06c00051"
+    },
+    "SI": {
+      "ticker_yahoo": "SI=F",
+      "filas": 4546,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "52719af12aa96c284216779cbbdf950e02d448c9fcc19a215772cf8491e75183"
+    },
+    "CL": {
+      "ticker_yahoo": "CL=F",
+      "filas": 4550,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "7d7de3db36010a58fe775412e36f5272c7c278fe7044acdf05bbd825bca9d271"
+    },
+    "NG": {
+      "ticker_yahoo": "NG=F",
+      "filas": 4548,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "1012b7a20e6a8570d82fe400c4bb36ed3b88c040ec29f0ca4e6ead2ba83b6368"
+    },
+    "HG": {
+      "ticker_yahoo": "HG=F",
+      "filas": 4547,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "8fa641a117351cfbfaf272693cc308ab9759a7835bf54c601dc53c5a9c8dc663"
+    },
+    "ZC": {
+      "ticker_yahoo": "ZC=F",
+      "filas": 3493,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "4ec132e75a200da424048f5fcf05e14c14bdeba48ed2554a567ee97cf4701241"
+    },
+    "6E": {
+      "ticker_yahoo": "6E=F",
+      "filas": 4549,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "4939052506a7926a8a8a253b896d777f1ae605f1043b2870d7554cae5d4514ea"
+    },
+    "6B": {
+      "ticker_yahoo": "6B=F",
+      "filas": 4539,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "033d9fdebc47d569a2fd7caf1f7c40655ec9da0f8cca72ce3d6c9ab98db0d3d2"
+    },
+    "6J": {
+      "ticker_yahoo": "6J=F",
+      "filas": 4546,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "9e50c36a78d4aed5885a33a43cff535ff30d029043807ac0a0f5c6f0149fa2e9"
+    },
+    "6C": {
+      "ticker_yahoo": "6C=F",
+      "filas": 4545,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "e16515ee218b73d82e6856498ae7bcc019b3393e405251f324b79dfcf7742305"
+    },
+    "6M": {
+      "ticker_yahoo": "6M=F",
+      "filas": 4526,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "2412608eacf8695a7f28d149300c112c148e8d12fbbd5e0a0a3bdf65fb0317f2"
+    },
+    "ZB": {
+      "ticker_yahoo": "ZB=F",
+      "filas": 4547,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "4c421f45706843d4bf011bf1c518d7de4d5eb842c3fff3ab3efe89b829c226af"
+    },
+    "ZN": {
+      "ticker_yahoo": "ZN=F",
+      "filas": 4548,
+      "primer_timestamp": "2026-10-14 00:00:00-04:00",
+      "ultimo_timestamp": "2026-12-23 23:45:00-05:00",
+      "sha256": "aafe70182e650f5c5ec9c2b145c2b56e1921100d173c9a6c241356eceb330b95"
+    }
+  },
+  "fallidas": []
+}

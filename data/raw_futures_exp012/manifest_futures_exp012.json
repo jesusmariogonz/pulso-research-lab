@@ -1,0 +1,145 @@
+{
+  "generado_utc": "2026-12-24T13:56:44.484981+00:00",
+  "fuente": "Yahoo Finance (yfinance), continuo pre-construido <SIMBOLO>=F, sin auto-ajuste",
+  "experimento": "EXP-012",
+  "interval": "1d",
+  "series": {
+    "MES": {
+      "ticker_yahoo": "MES=F",
+      "filas": 1926,
+      "primera_fecha": "2019-05-03",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "52fe427e8ef07f41a72733162b7a63bfa4546e8986105e575b5267e59c6f8316"
+    },
+    "MNQ": {
+      "ticker_yahoo": "MNQ=F",
+      "filas": 1926,
+      "primera_fecha": "2019-05-03",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "73c2ea0871528b7ad506f0b4541873fce86238d28eb30e669245e8e9312497c1"
+    },
+    "MYM": {
+      "ticker_yahoo": "MYM=F",
+      "filas": 1926,
+      "primera_fecha": "2019-05-03",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "03783ddb8c663db4375fdae4a82c93f6eb8b67350bd20732c5eb3a712e421b12"
+    },
+    "M2K": {
+      "ticker_yahoo": "M2K=F",
+      "filas": 1926,
+      "primera_fecha": "2019-05-03",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "d3cf79a1a02db4ff273f132ca698784f18124ecaccf68da2837cc084c37622b3"
+    },
+    "GC": {
+      "ticker_yahoo": "GC=F",
+      "filas": 6606,
+      "primera_fecha": "2000-08-30",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "759ebce80a5b08485a0505cffb29102c2331d3f26cd5ee224553776b620ebfbe"
+    },
+    "SI": {
+      "ticker_yahoo": "SI=F",
+      "filas": 6607,
+      "primera_fecha": "2000-08-30",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "5eb32618534d620f506f8ff996ae39ece48180804b38460873d0127f44d78cc5"
+    },
+    "CL": {
+      "ticker_yahoo": "CL=F",
+      "filas": 6614,
+      "primera_fecha": "2000-08-23",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "f6785336ec88fb5e30eef2a73fec5f2d73ff04b45dea7fed97cf5f3ba8f62a79"
+    },
+    "NG": {
+      "ticker_yahoo": "NG=F",
+      "filas": 6611,
+      "primera_fecha": "2000-08-30",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "7fe80cb738386e69d4f89533c32200b3de4810ba97f21cf9981f392dc8c1a6be"
+    },
+    "HG": {
+      "ticker_yahoo": "HG=F",
+      "filas": 6610,
+      "primera_fecha": "2000-08-30",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "863a57232f14441aa6343528de5f6876761525f496859f9e8f2bcf4962d16de5"
+    },
+    "ZC": {
+      "ticker_yahoo": "ZC=F",
+      "filas": 6617,
+      "primera_fecha": "2000-07-17",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "26b077d6c2d6ebee6ffffc059a1fa5250323118d47fbcaa8fa1b0104ef84965b"
+    },
+    "6E": {
+      "ticker_yahoo": "6E=F",
+      "filas": 6635,
+      "primera_fecha": "2000-09-12",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "acfc11f15a89d3af3de81adb35921bb3cd39caa02a90bc7b194d2272ce215c3a"
+    },
+    "6B": {
+      "ticker_yahoo": "6B=F",
+      "filas": 6549,
+      "primera_fecha": "2000-10-05",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "dc599b604c3ac2d401d595579f1220ec6b2aa4c3e9befb47d8e0a89e93d3c4ea"
+    },
+    "6J": {
+      "ticker_yahoo": "6J=F",
+      "filas": 6558,
+      "primera_fecha": "2000-09-13",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "cc5e276293001357195735138b553cb9f38fd0b79df33362aa6292a7e00697c2"
+    },
+    "6C": {
+      "ticker_yahoo": "6C=F",
+      "filas": 6655,
+      "primera_fecha": "2000-05-23",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "85948719fa45712c39ae56bd56e488e9c7aa645925443e60ba75b21510c60458"
+    },
+    "6M": {
+      "ticker_yahoo": "6M=F",
+      "filas": 6395,
+      "primera_fecha": "2001-06-18",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "613cd430fb9a51f1635d3bd04cf35d8f27d59b1b7671733fe6271b70e7da9bdb"
+    },
+    "ZB": {
+      "ticker_yahoo": "ZB=F",
+      "filas": 6601,
+      "primera_fecha": "2000-09-21",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "686a272b0d3cce875c10ba1fe25e0a80ccdc553e0a44b78f6ccdca75a3141f0e"
+    },
+    "ZN": {
+      "ticker_yahoo": "ZN=F",
+      "filas": 6595,
+      "primera_fecha": "2000-09-21",
+      "ultima_fecha": "2026-12-24",
+      "valores_nan_close": 0,
+      "sha256": "6aeba8b26cd57a165c25d596d42f47f6f438b96999b9232a0fe4fdab81910287"
+    }
+  },
+  "fallidas": []
+}
