@@ -129,8 +129,53 @@ Ventanas de tenencia múltiples, día de la semana y VIX como dimensiones
 activas de la grilla (quedan como análisis descriptivo), modelado
 específico del precio de subasta.
 
+## Fechas de split (fijadas el 2026-12-24, cobertura real, ninguna vista de resultados de por medio)
+
+Mismo proceso mecánico que EXP-011/013: se confirma la cobertura real
+del universo congelado antes de fijar fechas, no se inventan. De los
+1,502 símbolos de `data/universes/sp1500_short_pressure.txt`
+(reutilizado de EXP-004), 1,486 tienen archivo de datos en
+`data/raw/*.parquet` (16 faltantes, se omiten igual que EXP-004/005 —
+sin archivo, sin elegibilidad posible, nunca se inventa el dato).
+Fecha de fin común: prácticamente todos los símbolos (incluyendo
+`SPY`) tienen su última fila en `2026-12-23` (dato más reciente del
+día de este pre-registro; el símbolo con el dato más atrasado termina
+en `2026-12-08`, 11 sesiones antes — se descarta solo como universo
+elegible ese tramo final, no bloquea la fecha de corte global).
+
+Fecha de inicio: no se usa la intersección de inicio de los 1,486
+símbolos (sería 1990-01-02, solo por los nombres más antiguos — exigir
+eso dejaría el universo inicial con decenas de nombres, no miles).
+Se usa el mismo criterio que ya fijó EXP-004 para este universo exacto:
+**2019-01-02**, punto en el que 1,331 de 1,486 símbolos (89.6%) ya
+tienen historia iniciada — suficiente amplitud para una selección por
+decil (10%) con ~130-150 nombres elegibles por lado desde el arranque,
+sin exigir cobertura total de 1990 que recortaría el universo a un
+puñado de blue chips. Los símbolos que entran después de 2019-01-02
+simplemente no son elegibles hasta cumplir `min_historia=252` sesiones
+propias (ver `IMPLEMENTATION_SPEC.md`) — no se fuerza su inclusión
+temprana.
+
+**Ventana total: 2019-01-02 → 2026-12-23** (2,006 sesiones de `SPY`,
+calendario maestro). Split walk-forward, bloques contiguos, el más
+reciente = locked-test, tocado una sola vez (mismo criterio que
+EXP-004/005/008/011/013):
+
+* **Discovery**: 2019-01-02 → 2023-10-31 (1,217 sesiones, 60.7%) —
+  incluye el ciclo alcista 2019, el crash COVID de marzo 2020, la
+  recuperación 2020-2021 y el bear market de 2022: suficiente
+  variación de régimen para elegir entre las 16 variantes sin verlas
+  en validation/locked-test.
+* **Validation**: 2023-11-01 → 2025-05-30 (395 sesiones, 19.7%) —
+  tramo alcista distinto al de discovery, usado solo para elegir LA
+  variante ganadora entre las 16 (nunca para derivar nada nuevo).
+* **Locked-test**: 2025-06-02 → 2026-12-23 (394 sesiones, 19.6%,
+  tocado una sola vez) — el periodo más reciente, nunca visto hasta la
+  corrida final.
+
 ## Registro de cambios
 
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-24 | Pre-registro inicial, parte de Project Alpha Hunter. Grilla cerrada a 16 variantes (4 ventanas × 2 filtro SPY × 2 dirección), horizonte de 1 noche como primario, resto diferido. LOCK. | (este commit) |
+| 2026-12-24 | Fija fechas exactas de discovery/validation/locked-test a partir de la cobertura real confirmada del universo congelado (1,486/1,502 símbolos con datos, fin común 2026-12-23, inicio 2019-01-02 con 89.6% del universo ya iniciado — mismo criterio que EXP-004 para este universo). Decisión mecánica, no de juicio; ninguna vista de resultados de por medio. | (este commit) |
