@@ -482,3 +482,6 @@ El snapshot de las 17:41 UTC mostraba Cortos en $498.25 (capital inicial) en vez
 
 ## 2026-12-24 — Chequeo de antes del cierre: stops EXP-005
 Subió 1 de 13: COIN 87.88→87.94 (PATCH 202). Resto sin cambios.
+
+## 2026-12-24 — Mezcla EXP-008 (cierre)
+Sin salidas ni compras (D sin señal; ROKU y WOLF omitidas por <252 sesiones). Stops subidos (PATCH 202): AMZN 256.36→258.90, DIS 127.88→129.56, EMR 153.23→153.93, PLTR 193.72→194.53. Efectivo por leg: B 9.92, C 26.10, D 199.30.
