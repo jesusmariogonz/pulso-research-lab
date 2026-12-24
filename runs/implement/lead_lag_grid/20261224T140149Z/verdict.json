@@ -1,0 +1,10 @@
+{
+  "modulo": "lead_lag_grid",
+  "destino": "src/prl/lead_lag/grid.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 189,
+  "modelo": "deepseek-flash"
+}

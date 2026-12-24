@@ -1,0 +1,10 @@
+{
+  "modulo": "lead_lag_orchestrator",
+  "destino": "src/prl/lead_lag/orchestrator.py",
+  "estado": "FALLIDO",
+  "iteraciones": 6,
+  "motivo": "los tests no pasaron tras 6 iteraciones",
+  "llamadas": 6,
+  "tokens_salida": 207221,
+  "modelo": "deepseek-flash"
+}

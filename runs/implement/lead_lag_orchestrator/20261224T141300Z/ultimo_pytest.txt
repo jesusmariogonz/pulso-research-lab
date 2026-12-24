@@ -1,0 +1,35 @@
+.......F
+=================================== FAILURES ===================================
+______________ test_correr_exp024_ningun_par_pasa_da_inconclusive ______________
+
+    def test_correr_exp024_ningun_par_pasa_da_inconclusive():
+        n = 400
+        sp = _splits(n)
+        precios = {}
+        candidatos = []
+        for i in range(3):
+            a, b = _par_independiente(n, seed=200 + i)
+            nombre_a, nombre_b = f"X{i}A", f"X{i}B"
+            precios[nombre_a], precios[nombre_b] = a, b
+            candidatos.append({
+                "lider": nombre_a, "seguidor": nombre_b,
+                "discovery_start": sp["discovery_start"], "discovery_end": sp["discovery_end"],
+                "validation_end": sp["validation_end"], "locked_end": sp["locked_end"],
+            })
+        spy, _ = _par_independiente(n, seed=999)
+        dtb3 = _dtb3_sintetico(n)
+    
+        resultado = orchestrator.correr_exp024(
+            precios, dtb3, spy, candidatos, pool_placebo=[], n_trials=15,
+        )
+>       assert resultado["label_global"] == "INCONCLUSIVE"
+E       AssertionError: assert 'REJECTED' == 'INCONCLUSIVE'
+E         
+E         - INCONCLUSIVE
+E         + REJECTED
+
+tests/lead_lag/test_lead_lag_orchestrator.py:211: AssertionError
+=========================== short test summary info ============================
+FAILED tests/lead_lag/test_lead_lag_orchestrator.py::test_correr_exp024_ningun_par_pasa_da_inconclusive
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 7 passed in 1.31s

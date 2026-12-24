@@ -127,6 +127,14 @@ _EXP025 = ROOT / "experiments" / "EXP-025-quality-value-openap" / "IMPLEMENTATIO
 for _n in ("grid", "evaluation", "orchestrator"):
     MODULOS[f"quality_value_openap_{_n}"] = {"spec": _EXP025, "destino": ROOT / "src" / "prl" / "quality_value_openap" / f"{_n}.py", "test": ROOT / "tests" / "quality_value_openap" / f"test_quality_value_openap_{_n}.py"}
 
+_EXP024 = ROOT / "experiments" / "EXP-024-cross-asset-lead-lag" / "IMPLEMENTATION_SPEC.md"
+for _n in ("grid", "signals", "evaluation", "orchestrator"):
+    MODULOS[f"lead_lag_{_n}"] = {"spec": _EXP024, "destino": ROOT / "src" / "prl" / "lead_lag" / f"{_n}.py", "test": ROOT / "tests" / "lead_lag" / f"test_lead_lag_{_n}.py"}
+
+_EXP012 = ROOT / "experiments" / "EXP-012-futures-alpha-engine" / "IMPLEMENTATION_SPEC.md"
+for _n in ("features", "grid", "portfolio", "evaluation", "orchestrator"):
+    MODULOS[f"futures_alpha_{_n}"] = {"spec": _EXP012, "destino": ROOT / "src" / "prl" / "futures_alpha" / f"{_n}.py", "test": ROOT / "tests" / "futures_alpha" / f"test_futures_alpha_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "
