@@ -12,7 +12,7 @@
         "fill": 51.2,
         "positionId": 3660776831,
         "monto_usd": 48.32,
-        "stop": 43.52
+        "stop": 46.0343
       },
       "SHOP": {
         "leg": "C_riesgo_alto",
@@ -20,7 +20,7 @@
         "fill": 179.62,
         "positionId": 3660776953,
         "monto_usd": 58.95,
-        "stop": 153.53
+        "stop": 157.2234
       }
     },
     "gamma": {

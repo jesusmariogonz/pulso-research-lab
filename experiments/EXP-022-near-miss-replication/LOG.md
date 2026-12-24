@@ -40,3 +40,6 @@ Las 4 órdenes se ejecutaron en la madrugada del 24-dic (03:28-03:36 UTC): P-β 
 
 ## 2026-12-24 — P-γ descontinuado
 A petición del usuario se deja solo P-β: con únicamente la pata C disparada, P-γ era una copia a mitad de tamaño de P-β y sus resultados no son evidencia independiente. Se enviaron las órdenes de cierre de U y SHOP de P-γ a las 19:04 UTC, con el mercado ya cerrado (cierre temprano de Nochebuena): quedaron waitingForMarket y ejecutan en la apertura del lunes 28-dic; mientras tanto conservan su stop. Pendiente: registrar con liquidar gamma. Desviación respecto al preregistro (n=4 candidatos): ahora son 3 candidatos observados (P-α, P-β, R-005); P-γ se reporta como retirado, no se borra del registro.
+
+## 2026-12-24 — Ajuste diario P-β (cierre)
+P-β: sin salidas ni compras (B y D sin señal). Stops subidos (PATCH 202): U 43.52→46.03, SHOP 153.53→157.22. P-γ no se procesó: está descontinuada (cierres de U y SHOP pendientes de ejecución el lun 28-dic; liquidar gamma al confirmarse). Efectivo P-β: B 225.90, C 41.33, D 376.50.
