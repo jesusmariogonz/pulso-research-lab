@@ -4,72 +4,56 @@
   "capital_total_usd": 1507.0,
   "capital_por_candidato_usd": 753.0,
   "nota": "P-alfa y R-005 NO llevan capital nuevo aqui -- ya corren en vivo dentro de EXP-014 (patas 'mezcla EXP-008'=grilla_011 y 'EXP-005', desde ~14-dic-2026). Este archivo solo trackea P-beta y P-gamma, los 2 candidatos genuinamente nuevos. Cuenta demo compartida con EXP-014 (gcid 7028976, demoCid 8085999) -- el saldo grande de la cuenta es de prueba, esta disciplina de capital es auto-impuesta, igual que EXP-014. Esquema de 'posiciones'/'cash_por_candidato' igual al de scripts/exp022_ejecutar.py (espejo de exp014_ejecutar_mezcla.py).",
-  "posiciones": {"beta": {}, "gamma": {}},
-  "cash_por_candidato": {
-    "beta": {"B_mediano_plazo": 225.9, "C_riesgo_alto": 150.6, "D_mean_reversion_rsi2": 376.5},
-    "gamma": {"B_mediano_plazo": 301.2, "C_riesgo_alto": 75.3, "D_mean_reversion_rsi2": 376.5}
-  },
-  "ordenes_pendientes_primera_apertura": [
-    {
-      "candidato": "beta",
-      "symbol": "U",
-      "leg": "C_riesgo_alto",
-      "estrategia": "trend_following",
-      "orderId": 402124786,
-      "referenceId": "89c949a2-55e3-4fd4-bdf3-d5c50a718bf3",
-      "fecha_orden_utc": "2026-12-24T03:20:00Z",
-      "fecha_señal": "2026-12-22",
-      "amount_usd": 48.6,
-      "entry_price_esperado": 51.5,
-      "stop_price_esperado": 43.52,
-      "estado": "pending_waiting_for_market",
-      "nota": "Una vez ejecutada (fill real via get-my-positions-and-orders demo), registrar con: python3 scripts/exp022_ejecutar.py sembrar beta U C_riesgo_alto trend_following <fill_real> <positionId_real> 48.6 43.52 -- y quitar esta entrada."
+  "posiciones": {
+    "beta": {
+      "U": {
+        "leg": "C_riesgo_alto",
+        "estrategia": "trend_following",
+        "fill": 51.2,
+        "positionId": 3660776831,
+        "monto_usd": 48.32,
+        "stop": 43.52
+      },
+      "SHOP": {
+        "leg": "C_riesgo_alto",
+        "estrategia": "trend_following",
+        "fill": 179.62,
+        "positionId": 3660776953,
+        "monto_usd": 58.95,
+        "stop": 153.53
+      }
     },
-    {
-      "candidato": "beta",
-      "symbol": "SHOP",
-      "leg": "C_riesgo_alto",
-      "estrategia": "trend_following",
-      "orderId": 402124787,
-      "referenceId": "3af50313-16d6-4481-81d9-d250664996be",
-      "fecha_orden_utc": "2026-12-24T03:20:00Z",
-      "fecha_señal": "2026-12-22",
-      "amount_usd": 58.96,
-      "entry_price_esperado": 179.57,
-      "stop_price_esperado": 153.53,
-      "estado": "pending_waiting_for_market",
-      "nota": "sembrar beta SHOP C_riesgo_alto trend_following <fill_real> <positionId_real> 58.96 153.53"
-    },
-    {
-      "candidato": "gamma",
-      "symbol": "U",
-      "leg": "C_riesgo_alto",
-      "estrategia": "trend_following",
-      "orderId": 402124788,
-      "referenceId": "6b9192e7-7ded-415d-be2d-ff1cfd2e4fe1",
-      "fecha_orden_utc": "2026-12-24T03:20:00Z",
-      "fecha_señal": "2026-12-22",
-      "amount_usd": 24.3,
-      "entry_price_esperado": 51.5,
-      "stop_price_esperado": 43.52,
-      "estado": "pending_waiting_for_market",
-      "nota": "sembrar gamma U C_riesgo_alto trend_following <fill_real> <positionId_real> 24.3 43.52"
-    },
-    {
-      "candidato": "gamma",
-      "symbol": "SHOP",
-      "leg": "C_riesgo_alto",
-      "estrategia": "trend_following",
-      "orderId": 402124790,
-      "referenceId": "6009cc01-2743-40c9-a180-91a55d6156ee",
-      "fecha_orden_utc": "2026-12-24T03:20:00Z",
-      "fecha_señal": "2026-12-22",
-      "amount_usd": 29.48,
-      "entry_price_esperado": 179.57,
-      "stop_price_esperado": 153.53,
-      "estado": "pending_waiting_for_market",
-      "nota": "sembrar gamma SHOP C_riesgo_alto trend_following <fill_real> <positionId_real> 29.48 153.53"
+    "gamma": {
+      "U": {
+        "leg": "C_riesgo_alto",
+        "estrategia": "trend_following",
+        "fill": 51.3,
+        "positionId": 3660776832,
+        "monto_usd": 24.21,
+        "stop": 43.52
+      },
+      "SHOP": {
+        "leg": "C_riesgo_alto",
+        "estrategia": "trend_following",
+        "fill": 179.63,
+        "positionId": 3660776952,
+        "monto_usd": 29.48,
+        "stop": 153.53
+      }
     }
-  ],
+  },
+  "cash_por_candidato": {
+    "beta": {
+      "B_mediano_plazo": 225.9,
+      "C_riesgo_alto": 41.33,
+      "D_mean_reversion_rsi2": 376.5
+    },
+    "gamma": {
+      "B_mediano_plazo": 301.2,
+      "C_riesgo_alto": 19.61,
+      "D_mean_reversion_rsi2": 376.5
+    }
+  },
+  "ordenes_pendientes_primera_apertura": [],
   "ultima_actualizacion": "2026-12-24T03:30:00Z"
 }
