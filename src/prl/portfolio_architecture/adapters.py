@@ -121,3 +121,29 @@ def recortar_y_rebasar(
     base = recortada["equity"].iloc[0]
     recortada["equity"] = recortada["equity"] * (capital_inicial / base)
     return recortada
+
+
+def aplicar_overlay(retornos: pd.Series, exposure: pd.Series) -> pd.Series:
+    """Aplica una exposición objetivo [0, 1] como interruptor sin look-ahead."""
+    if len(retornos) == 0:
+        resultado = pd.Series(
+            [], dtype="float64", index=retornos.index.copy(), name=None
+        )
+        resultado.index.name = "date"
+        return resultado
+
+    exposicion_alineada = exposure.reindex(retornos.index)
+
+    if exposicion_alineada.isna().any():
+        raise ValueError("exposure no cubre todas las fechas de retornos")
+
+    if (exposicion_alineada < 0).any() or (exposicion_alineada > 1).any():
+        raise ValueError("exposure debe estar en [0, 1]")
+
+    aplicado = exposicion_alineada.shift(1)
+    aplicado.iloc[0] = exposicion_alineada.iloc[0]
+
+    resultado = aplicado * retornos
+    resultado.name = None
+    resultado.index.name = "date"
+    return resultado

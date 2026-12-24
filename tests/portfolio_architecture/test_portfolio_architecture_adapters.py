@@ -5,6 +5,7 @@ import pandas as pd
 import pytest
 
 from prl.portfolio_architecture.adapters import (
+    aplicar_overlay,
     combinar_portafolio,
     equity_desde_retornos,
     recortar_y_rebasar,
@@ -145,3 +146,54 @@ def test_recortar_y_rebasar_rango_vacio_lanza():
     fuera = pd.Timestamp("2099-01-01")
     with pytest.raises(ValueError):
         recortar_y_rebasar(curva, fuera, fuera + pd.Timedelta(days=1), 1000.0)
+
+
+# ---------- aplicar_overlay ----------
+
+def test_aplicar_overlay_desplaza_un_dia_sin_look_ahead():
+    f = pd.to_datetime(_fechas(5))
+    retornos = pd.Series([0.01, 0.02, 0.03, 0.04, 0.05], index=f)
+    # exposicion baja a 0.5 justo en el dia 2 (indice 2); el recorte de
+    # retorno debe verse hasta el dia 3 (aplicado = exposure.shift(1)).
+    exposure = pd.Series([1.0, 1.0, 0.5, 0.5, 1.0], index=f)
+    out = aplicar_overlay(retornos, exposure)
+    assert out.iloc[0] == pytest.approx(0.01)  # dia 0: usa su propia exposicion (1.0)
+    assert out.iloc[1] == pytest.approx(0.02)  # exposicion de ayer (dia0=1.0) sigue en 1.0
+    assert out.iloc[2] == pytest.approx(0.03)  # exposicion de ayer (dia1=1.0) -> sin recorte todavia
+    assert out.iloc[3] == pytest.approx(0.04 * 0.5)  # exposicion de ayer (dia2=0.5) -> SI recorta
+    assert out.iloc[4] == pytest.approx(0.05 * 0.5)  # exposicion de ayer (dia3=0.5) -> SI recorta
+
+
+def test_aplicar_overlay_exposicion_plena_no_cambia_nada():
+    f = pd.to_datetime(_fechas(4))
+    retornos = pd.Series([0.01, -0.02, 0.03, 0.04], index=f)
+    exposure = pd.Series([1.0, 1.0, 1.0, 1.0], index=f)
+    out = aplicar_overlay(retornos, exposure)
+    pd.testing.assert_series_equal(out, retornos, check_names=False)
+
+
+def test_aplicar_overlay_exposicion_incompleta_lanza():
+    f = pd.to_datetime(_fechas(4))
+    retornos = pd.Series([0.01, 0.02, 0.03, 0.04], index=f)
+    exposure = pd.Series([1.0, 1.0], index=f[:2])  # faltan 2 fechas
+    with pytest.raises(ValueError):
+        aplicar_overlay(retornos, exposure)
+
+
+@pytest.mark.parametrize("valor", [-0.1, 1.1])
+def test_aplicar_overlay_fuera_de_rango_lanza(valor):
+    f = pd.to_datetime(_fechas(3))
+    retornos = pd.Series([0.01, 0.02, 0.03], index=f)
+    exposure = pd.Series([1.0, valor, 1.0], index=f)
+    with pytest.raises(ValueError):
+        aplicar_overlay(retornos, exposure)
+
+
+def test_aplicar_overlay_resultado_mismo_indice_y_nombre():
+    f = pd.to_datetime(_fechas(3))
+    retornos = pd.Series([0.01, 0.02, 0.03], index=f, name="foo")
+    exposure = pd.Series([1.0, 0.75, 1.0], index=f)
+    out = aplicar_overlay(retornos, exposure)
+    assert list(out.index) == list(f)
+    assert out.index.name == "date"
+    assert out.name is None

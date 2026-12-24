@@ -197,6 +197,107 @@ internamente, es intencional, no una duplicación a corregir.
   estándar `0`, devuelve `float("nan")` (correlación indefinida, no
   `0.0`).
 
+## Adenda (2026-12-24): overlay E, Risk Parity real y vecinos de grilla
+
+Segunda iteración, declarada en `IMPLEMENTATION_SPEC.md` original como
+pendiente ("el overlay E, P3 (Risk Parity)... quedan para una iteración
+posterior de este mismo módulo"). Cubre las piezas de bajo nivel que
+necesita el orquestador para el overlay y P3/P4/P5/P6/P8 — el mecanismo
+completo de selección por ventana y el ensamblado de los 300 resultados
+vive en la adenda de `exp008` al final de este archivo, no aquí.
+
+### `prl.portfolio_architecture.adapters` — `aplicar_overlay`
+
+* `aplicar_overlay(retornos: pd.Series, exposure: pd.Series) -> pd.Series`:
+  aplica una exposición objetivo (fracción en `[0, 1]`) como interruptor
+  binario sobre una serie de retornos YA COMBINADA (salida de
+  `combinar_portafolio`), nunca sobre el retorno de una sola candidata.
+  `exposure` es una serie con índice de fechas (mismo formato que
+  `retornos_diarios`/`combinar_portafolio`) con valores en `[0, 1]`: la
+  fracción de exposición al portafolio combinado; el resto
+  (`1 - exposure`) se trata como efectivo con retorno **exactamente
+  `0.0`** — no se asume ningún rendimiento de refugio alternativo
+  (bonos, cash sintético con tasa), porque `PREREGISTRATION.md` no fija
+  ese supuesto y no se inventa aquí.
+
+  Mismo mecanismo sin look-ahead que `prl.emergency.backtest.run_backtest`:
+  la exposición decidida al cierre de `t-1` se aplica al retorno de `t`.
+  Algoritmo exacto:
+  1. `aplicado = exposure.reindex(retornos.index)`. `ValueError` si el
+     resultado tiene algún `NaN` (`"exposure no cubre todas las fechas de
+     retornos"`) — nunca se rellena en silencio (ni con `1.0` ni con el
+     último valor disponible).
+  2. `ValueError` si algún valor de `aplicado` (ya reindexado) es `< 0`
+     o `> 1` (`"exposure debe estar en [0, 1]"`).
+  3. `aplicado = aplicado.shift(1)`; `aplicado.iloc[0] = exposure.reindex(retornos.index).iloc[0]`
+     (único día sin día anterior: se usa su propia exposición del día 0,
+     mismo criterio de inicialización que `run_backtest`).
+  4. Devuelve `aplicado * retornos`, mismo índice que `retornos`,
+     `name=None`, índice llamado `"date"`.
+
+### `prl.portfolio_architecture.portfolios` — `pesos_risk_parity` y `vecinos_grilla`
+
+* `pesos_risk_parity(covarianza: pd.DataFrame, peso_maximo: float = 0.5, tol: float = 1e-10, max_iter: int = 500) -> dict[str, float]`:
+  pesos de contribución de riesgo igualitaria (Equal Risk Contribution).
+  `covarianza` es una matriz cuadrada (varianzas/covarianzas de retornos
+  diarios) con el mismo conjunto y ORDEN de nombres en índice y columnas
+  (`ValueError` si no son cuadradas, si índice != columnas en el mismo
+  orden, o si hay menos de 2 candidatas — nombrando cuál de las tres
+  condiciones falló). No importa `adapters` ni `baseline`: recibe la
+  matriz ya calculada, igual criterio que `pesos_volatility_weight`.
+
+  Algoritmo (iterativo, solo `numpy`, sin `scipy.optimize`):
+  1. `w = np.ones(n) / n` (pesos iniciales iguales).
+  2. Repetir hasta `max_iter` veces o hasta que el cambio máximo entre
+     una iteración y la siguiente sea `< tol`:
+     - `marginal = covarianza.to_numpy() @ w` (contribución marginal de
+       riesgo de cada candidata).
+     - `contribucion = w * marginal` (contribución total de cada una a
+       la varianza del portafolio `w @ covarianza @ w`).
+     - `objetivo = (w @ covarianza.to_numpy() @ w) / n` (contribución
+       igualitaria objetivo).
+     - Para cada `i` con `contribucion[i] > 0`:
+       `w_nuevo[i] = w[i] * sqrt(objetivo / contribucion[i])`; si
+       `contribucion[i] <= 0` (puede pasar solo si `w[i] == 0` ya que la
+       covarianza de una sola candidata siempre es `> 0` en una matriz
+       válida), `w_nuevo[i] = w[i]` sin cambio.
+     - `w = w_nuevo / w_nuevo.sum()` (renormaliza a suma 1 tras cada
+       paso).
+  3. **Recorte al tope `peso_maximo`** (después de converger o agotar
+     `max_iter` — en ambos casos se sigue este paso, no es un caso de
+     error): mientras exista algún `w[i] > peso_maximo + 1e-9` y se
+     hayan dado menos de `n` pasadas de recorte:
+     - `excedente = sum(max(0, w[i] - peso_maximo) para todo i)`.
+     - cada `w[i] > peso_maximo` se fija exactamente en `peso_maximo`.
+     - el `excedente` se reparte PROPORCIONAL al peso actual entre las
+       candidatas con `w[i] < peso_maximo` (si ninguna queda estrictamente
+       bajo el tope — solo posible si `peso_maximo * n <= 1.0` — se
+       reparte en partes iguales entre todas).
+  4. Devuelve `{candidata: float(w[i]) for i, candidata in enumerate(covarianza.index)}`,
+     normalizado para que `sum(pesos.values())` esté a `1e-9` de `1.0`.
+
+* `vecinos_grilla(pesos: dict[str, float], candidatas: list[str], paso: float = 0.1, peso_maximo: float = 0.5) -> list[dict[str, float]]`:
+  devuelve los vecinos inmediatos de `pesos` dentro de la grilla de
+  `grilla_pesos(candidatas, paso, peso_maximo)`: todas las combinaciones
+  que resultan de mover exactamente `+paso` en una candidata y `-paso`
+  en otra (manteniendo la suma en `1.0` y cada peso dentro de
+  `[0, peso_maximo]`), para cada par ORDENADO de candidatas distintas
+  (`i != j`, moviendo `+paso` en `i` y `-paso` en `j`) — con 4
+  candidatas hay hasta 12 pares ordenados, pero varios se descartan por
+  violar el tope o quedar negativos. `ValueError` si `pesos` no es
+  exactamente un punto válido de esa grilla (alguna unidad
+  `pesos[c] / paso` no es entera dentro de `1e-9`, o no suma `1.0`, o
+  excede `peso_maximo`) — mismo criterio de "entero dentro de 1e-9" que
+  `grilla_pesos`. El orden del resultado sigue el orden de
+  `itertools.product(candidatas, candidatas)` filtrado a `i != j` (es
+  decir, fijo `i` recorriendo `candidatas` en orden, para cada `i`
+  recorrer `j` en `candidatas` en orden, `i != j`), sin duplicados
+  (si dos pares `(i,j)` distintos producen el mismo diccionario de
+  pesos — no debería pasar con pesos únicos por candidata, pero se
+  declara: se deduplica conservando la primera aparición). Puede
+  devolver una lista vacía (ej. un vértice donde ningún vecino es
+  válido) — no es un error.
+
 ## `prl.portfolio_architecture.portfolios`
 
 Genera combinaciones de pesos sobre las 4 candidatas A-D — no construye
@@ -477,3 +578,86 @@ Pasos:
    Las configuraciones se escriben **en el mismo orden** en que se
    procesaron (grilla, luego P1, luego P2) — nunca reordenadas por
    ningún criterio de desempeño.
+
+### Adenda (2026-12-24): `run_estudio_completo` — overlay E, P3-P8, 300 configuraciones
+
+`run()` NO se modifica (sigue intacta, sus tests siguen pasando sin
+cambios). Se agrega `run_estudio_completo(data_dir, run_dir) -> dict`,
+que lee un tercer archivo de entrada además de los dos de `run()`:
+`data_dir/overlay_exposure_e.json` (`{"serie": [{"date", "score",
+"level", "exposure"}, ...]}`, exposición en `[0, 1]`, mismas fechas que
+`baseline_p0_full_period.json`). Produce 300 configuraciones:
+
+- `grilla_{i:03d}` (146, sin overlay) y `grilla_overlay_{i:03d}` (146,
+  con `adapters.aplicar_overlay` sobre el retorno ya combinado) — mismo
+  orden 0..145 en ambos bloques, grilla sin overlay primero.
+- `P1_equal_weight`, `P2_volatility_weight` (idénticos a `run()`).
+- `P3_risk_parity`, `P4_calmar_optimization`, `P5_sharpe_optimization`,
+  `P6_minimum_drawdown`, `P7_baseline_overlay`,
+  `P8_mejor_restringido_por_robustez`.
+
+`n_trials = 300` (`len(configuraciones)`, sin deduplicar, mismo
+criterio que `run()`). Las 148 configuraciones heredadas de `run()`
+(grilla sin overlay + P1 + P2) deben reproducir **exactamente** los
+mismos `pesos`/`metricas_periodo_completo`/`ventanas_oos`/
+`etiqueta_walkforward` que `run()` — solo `dsr` cambia (nuevo
+`n_trials`). Verificado en
+`tests/portfolio_architecture/test_portfolio_architecture_exp008.py`
+comparando ambas funciones sobre el mismo fixture.
+
+**P0/grilla/P1/P2 (y P7, pesos fijos de producción + overlay) son
+"fijas":** un único peso, sin ninguna dependencia de datos — igual
+mecanismo que `run()`.
+
+**P3-P6 y P8 seleccionan pesos POR VENTANA, no con un único peso
+global**, porque las 5 ventanas de TRAIN se solapan entre sí y el TRAIN
+de una ventana posterior se solapa con el OOS de una ventana anterior
+— agrupar las 5 TRAIN en una sola selección filtraría información de
+OOS hacia la selección de pesos, violando la regla de
+`PREREGISTRATION.md` ("ningún resultado OOS de una ventana retroalimenta
+la selección de pesos de otra"). Cada ventana usa EXCLUSIVAMENTE su
+propio TRAIN de 12 meses:
+
+- **P3:** `portfolios.pesos_risk_parity` sobre la covarianza de los
+  retornos diarios de TRAIN de las 4 candidatas (alineados por
+  intersección + `dropna`, igual criterio que `adapters.combinar_portafolio`).
+- **P4/P5/P6:** argmax Calmar / argmax Sharpe / argmin Max Drawdown de
+  TRAIN sobre las 146 combinaciones de `portfolios.grilla_pesos`,
+  ignorando combinaciones con métrica `NaN` en TRAIN; si todas dan
+  `NaN`, respaldo documentado a `pesos_equal_weight` (campo
+  `"respaldo_equal_weight": true` en el resultado, nunca en silencio).
+- **P8:** igual que P4, restringido al subconjunto "robusto" de la
+  grilla: una combinación es robusta si su Calmar de TRAIN no es más
+  del doble del peor de sus vecinos inmediatos
+  (`portfolios.vecinos_grilla`, ±10pp en una candidata/∓10pp en otra,
+  ambos con Calmar de TRAIN definido y positivo). Si ninguna es
+  robusta, mismo respaldo documentado a equal weight.
+
+Cada configuración "por ventana" reporta `pesos_por_ventana` (5
+dicts, uno por ventana, con su propio `respaldo_equal_weight` y
+metadatos de la selección), `pesos_descriptivos_full_period` (los de
+la ventana 5, los más recientes), `metricas_periodo_completo` calculada
+con esos pesos de la ventana 5 aplicados a TODO el periodo —
+marcada explícitamente `"metricas_periodo_completo_es_descriptivo": true`,
+nunca presentada como walk-forward-válida—, y `oos_realizado`: una
+curva de retornos OOS SIN solape, construida tomando de cada ventana
+solo el tramo `[test_start(ventana), test_start(ventana siguiente))`
+(la última ventana aporta hasta su propio `test_end`), cambiando de
+pesos exactamente en cada punto de reoptimización — simula un
+despliegue walk-forward real. El `dsr` de estas 5 configuraciones se
+calcula sobre `oos_realizado`, no sobre el periodo completo
+descriptivo (para no mezclar varianza de TRAIN en el Sharpe que
+alimenta el DSR). `ventanas_oos`/`ventanas_positivas`/
+`aporte_maximo_ventana_pct`/`etiqueta_walkforward` siguen calculándose
+igual que siempre, sobre las 5 ventanas completas de 6 meses cada una
+(no sobre los tramos de 4 meses de `oos_realizado`), para no perder
+comparabilidad con el resto del estudio.
+
+Esta función (y sus helpers privados) se escribió a mano, no vía el
+ciclo DeepSeek-TDD que sí se usó para `adapters.aplicar_overlay` y
+`portfolios.pesos_risk_parity`/`vecinos_grilla` — dada la importancia
+crítica de no filtrar información OOS entre ventanas que se solapan,
+se priorizó verificación manual exhaustiva (tests + comparación
+numérica directa contra `runs/exp008_grilla_20261206/results.json`)
+sobre el ciclo automático. Declarado explícito en el código
+(docstring de la sección) y aquí, no en silencio.
