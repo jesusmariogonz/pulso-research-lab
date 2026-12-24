@@ -144,8 +144,57 @@ ML sofisticado sin que supere antes a un modelo sencillo).
 
 Mismo criterio que EXP-006 a EXP-012.
 
+## Fechas de split (fijadas el 2026-12-24, cobertura real, ninguna vista de resultados de por medio)
+
+Series descargadas y congeladas hoy mismo: `BND` (Yahoo, desde
+2007-04-10), `DFII10`/`T10YIE` (FRED, desde 2003-01-02) — ver Registro
+de cambios. Con los 4 ETFs del universo narrow y `DGS10` ya congelados,
+la ventana común real (acotada por el instrumento más corto en cada
+extremo) es:
+
+* `VOO`: 2010-09-09 → 2026-12-11 (acota el inicio)
+* `QQQ`: 1999-03-10 → 2026-12-11
+* `BND`: 2007-04-10 → 2026-12-23
+* `GLD`: 2004-11-18 → 2026-12-11
+* `DGS10`: 1962-01-02 → 2026-12-10 (acota el final — un día antes que
+  los ETFs)
+
+**Ventana común: 2010-09-09 → 2026-12-10** (~16.25 años). Split
+walk-forward, proporciones similares a las ya usadas en EXP-004/011
+(bloques contiguos, el más reciente = locked-test, tocado una sola
+vez):
+
+* **Discovery**: 2010-09-09 → 2019-12-31 (≈9.3 años) — incluye ZIRP
+  2010-2015, el "taper tantrum" de 2013 y el ciclo completo de alzas
+  2015-2018 + recortes de 2019: suficiente variación de nivel×dirección
+  para derivar la regla del Modelo B por celda.
+* **Validation**: 2020-01-01 → 2022-12-31 (3 años) — incluye el shock
+  COVID (tasas a mínimos históricos) y el ciclo de alzas más rápido en
+  décadas (2022): régimen muy distinto al de discovery, útil para
+  elegir entre las variantes de la grilla sin verlas en locked-test.
+* **Locked-test**: 2023-01-01 → 2026-12-10 (≈4 años, se toca una sola
+  vez) — "tasas altas por más tiempo" seguido de recortes 2024-2026,
+  un tercer régimen no visto en discovery.
+
+Retorno de efectivo (`DTB3`, FRED, cobertura 1954→hoy) se usa de forma
+uniforme en la corrida principal Y en el análisis secundario
+por-activo (en vez de alternar con `BIL`, que solo cubre desde
+2007-05) — una sola definición de "efectivo" en todo el experimento,
+sin artefactos de cambiar de fuente a medio camino.
+
+**Nota de aritmética en la sección de clasificación de régimen**: el
+texto de arriba dice "6 celdas (3 niveles × 3 direcciones)" — 3×3 da
+matemáticamente 9, no 6. Se deja la redacción original sin tocar (el
+pre-registro está bloqueado), pero la implementación usa el cruce
+completo de 3×3 = **9 celdas** (consistente con "3 niveles × 3
+direcciones" tal como está escrito) y lo reporta así en
+`RESULTADOS.md`, señalando la discrepancia en vez de ocultarla. No es
+un cambio de hipótesis, grilla ni criterio de éxito — es una
+corrección aritmética de una errata de redacción.
+
 ## Registro de cambios
 
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-14 | Pre-registro inicial, Modelo A+B con régimen simplificado (nivel×dirección), universo narrow (VOO/QQQ/BND/GLD), México incluido (pendiente token de Banxico), `USSLIND` excluida (confirmada descontinuada). LOCK. | (este commit) |
+| 2026-12-24 | Descarga/congela `BND`, `DFII10`, `T10YIE` (ya declaradas en `catalog.yaml`). Fija fechas exactas de discovery/validation/locked-test a partir de la cobertura real confirmada de los 4 ETFs + `DGS10` (decisión mecánica, no de juicio). Fija que el retorno de efectivo use `DTB3` de forma uniforme (corrida principal y secundaria). Señala la errata aritmética "6 celdas" vs. el cruce real de 3×3=9 sin corregir la redacción del pre-registro. Ninguna vista de resultados de por medio. | (este commit) |
