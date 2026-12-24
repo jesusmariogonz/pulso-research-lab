@@ -1,8 +1,8 @@
 {
-  "generado_utc": "2026-12-23T22:27:32.215151+00:00",
+  "generado_utc": "2026-12-24T00:02:15.192406+00:00",
   "librerias": {
-    "pandas": "3.1.2",
-    "python": "3.11.18"
+    "pandas": "3.0.5",
+    "python": "3.13.18"
   },
   "series": {
     "GSPC": {
@@ -817,20 +817,6 @@
         "avisos": 0
       }
     },
-    "BND": {
-      "source": "yahoo",
-      "symbol": "BND",
-      "role": "bond_etf",
-      "filas": 4959,
-      "primera_fecha": "2007-04-10",
-      "ultima_fecha": "2026-12-23",
-      "sha256": "91b31f8861c5c0048fed07ae4bc7f628c7e359df4bb6cf5a53f0313ab2244ef2",
-      "notas": "Bonos agregados EE.UU. (Vanguard Total Bond Market), desde 2007-04. Benchmark EXP-013 (Modelo B, Rate Adaptive).",
-      "hallazgos": {
-        "errores": 0,
-        "avisos": 0
-      }
-    },
     "VT": {
       "source": "yahoo",
       "symbol": "VT",
@@ -843,34 +829,6 @@
       "hallazgos": {
         "errores": 0,
         "avisos": 0
-      }
-    },
-    "DFII10": {
-      "source": "fred",
-      "symbol": "DFII10",
-      "role": "real_yield",
-      "filas": 5997,
-      "primera_fecha": "2003-01-02",
-      "ultima_fecha": "2026-12-22",
-      "sha256": "27c42ccec22538f48b9f6f4d62b62887538b80061bf33577abe5328a53c3ed00",
-      "notas": "Tasa real TIPS 10 años. Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time (no se revisa después).",
-      "hallazgos": {
-        "errores": 1,
-        "avisos": 1
-      }
-    },
-    "T10YIE": {
-      "source": "fred",
-      "symbol": "T10YIE",
-      "role": "inflation_expectations",
-      "filas": 5998,
-      "primera_fecha": "2003-01-02",
-      "ultima_fecha": "2026-12-23",
-      "sha256": "d83ea91a16571997c61ce1f56f123e81a535a5154c33bc551910b1449de5c75a",
-      "notas": "Breakeven de inflación 10 años (DGS10 - DFII10, publicado por FRED). Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time.",
-      "hallazgos": {
-        "errores": 0,
-        "avisos": 2
       }
     },
     "MBB": {
@@ -22543,6 +22501,48 @@
       "hallazgos": {
         "errores": 0,
         "avisos": 0
+      }
+    },
+    "BND": {
+      "source": "yahoo",
+      "symbol": "BND",
+      "role": "bond_etf",
+      "filas": 4959,
+      "primera_fecha": "2007-04-10",
+      "ultima_fecha": "2026-12-23",
+      "sha256": "2de12f00f388286cac3fbc847df4db38952f66cbf76e3269e04316065d925ba2",
+      "notas": "Bonos agregados EE.UU. (Vanguard Total Bond Market), desde 2007-04. Benchmark EXP-013 (Modelo B, Rate Adaptive).",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 0
+      }
+    },
+    "DFII10": {
+      "source": "fred",
+      "symbol": "DFII10",
+      "role": "real_yield",
+      "filas": 5997,
+      "primera_fecha": "2003-01-02",
+      "ultima_fecha": "2026-12-22",
+      "sha256": "c4d0a94f1ce0d1b391a830dd324fa9f718726c66b8165451679c01e3033a8853",
+      "notas": "Tasa real TIPS 10 años. Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time (no se revisa después).",
+      "hallazgos": {
+        "errores": 1,
+        "avisos": 1
+      }
+    },
+    "T10YIE": {
+      "source": "fred",
+      "symbol": "T10YIE",
+      "role": "inflation_expectations",
+      "filas": 5998,
+      "primera_fecha": "2003-01-02",
+      "ultima_fecha": "2026-12-23",
+      "sha256": "fd8cc4ba85bfc0c17845d2f97c449a4beb26c133732c3ab9be476d92abc7efce",
+      "notas": "Breakeven de inflación 10 años (DGS10 - DFII10, publicado por FRED). Desde 2003-01-02. Yield de mercado, NO requiere tratamiento point-in-time.",
+      "hallazgos": {
+        "errores": 0,
+        "avisos": 2
       }
     }
   },
