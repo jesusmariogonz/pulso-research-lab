@@ -42,11 +42,12 @@ experimento nuevo con su propio registro — no una extensión de este.
 - **Cuenta demo de eToro** (`account: "demo"`, conector ya usado por
   EXP-014, scopes `trade.demo:read/write` confirmados) — **nunca
   `account: "real"`**, misma barrera que EXP-014 ya se autoimpuso.
-- **Ninguna orden se coloca sin aprobación explícita del usuario en el
-  momento** — mismo criterio que EXP-007 (a diferencia de EXP-014, que
-  corre sin confirmación por señal). Cada operación pasa por
-  `prepare-trade` → se muestra la confirmación completa al usuario →
-  aprobación explícita → `place-trade`.
+- **Ejecución desatendida desde el 2026-12-24** (ver Registro de
+  cambios) — mismo criterio que el resto de EXP-014, NO el de EXP-007.
+  La apertura inicial del 24-dic sí pasó por aprobación explícita del
+  usuario (4 órdenes, una por una); a partir de la tarea programada
+  diaria, entradas, salidas y ajustes de stop se ejecutan sin esperar
+  confirmación por señal, igual que las demás patas de EXP-014.
 - Capital asignado: **30,000 MXN**, convertido a USD al tipo de cambio
   del día de ejecución (≈19.9 MXN/USD al registrar esto, ≈$1,507 USD) —
   repartido en partes iguales entre los 4 candidatos (~$377 USD cada
@@ -85,3 +86,4 @@ ahí (esos veredictos — `INCONCLUSIVE` ambos — no cambian por esto).
 | Fecha | Cambio | Commit |
 |---|---|---|
 | 2026-12-24 | Pre-registro inicial. Corrige el diseño original propuesto en conversación (recalcular DSR con n_trials menor sobre los mismos datos — inválido) por una prueba prospectiva real en cuenta demo. LOCK. | (este commit) |
+| 2026-12-24 | A petición explícita del usuario, cambia el mecanismo de ejecución de "aprobación explícita por operación" (criterio EXP-007) a **desatendido** (criterio EXP-014) para la tarea programada diaria — no para la apertura inicial, que ya corrió con aprobación. | (este commit) |
