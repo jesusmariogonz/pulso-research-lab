@@ -1,0 +1,10 @@
+{
+  "modulo": "pairs_trading_signals",
+  "destino": "src/prl/pairs_trading/signals.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 1209,
+  "modelo": "deepseek-flash"
+}

@@ -1,0 +1,10 @@
+{
+  "modulo": "pairs_trading_grid",
+  "destino": "src/prl/pairs_trading/grid.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 229,
+  "modelo": "deepseek-flash"
+}

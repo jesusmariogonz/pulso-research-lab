@@ -115,6 +115,10 @@ _EXP013 = ROOT / "experiments" / "EXP-013-interest-rate-macro-regime-engine" / "
 for _n in ("regime", "rules", "portfolio", "grid", "evaluation", "orchestrator"):
     MODULOS[f"rate_regime_{_n}"] = {"spec": _EXP013, "destino": ROOT / "src" / "prl" / "rate_regime" / f"{_n}.py", "test": ROOT / "tests" / "rate_regime" / f"test_rate_regime_{_n}.py"}
 
+_EXP023 = ROOT / "experiments" / "EXP-023-statistical-arbitrage-pairs" / "IMPLEMENTATION_SPEC.md"
+for _n in ("signals", "grid", "evaluation", "orchestrator"):
+    MODULOS[f"pairs_trading_{_n}"] = {"spec": _EXP023, "destino": ROOT / "src" / "prl" / "pairs_trading" / f"{_n}.py", "test": ROOT / "tests" / "pairs_trading" / f"test_{_n}.py"}
+
 SISTEMA = (
     "Eres un ingeniero cuantitativo senior. Implementas módulos de Python para que pasen un conjunto de "
     "tests y cumplan un contrato. No inventes requisitos: el contrato y los tests mandan. "

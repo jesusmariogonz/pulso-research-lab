@@ -1,0 +1,10 @@
+{
+  "modulo": "pairs_trading_orchestrator",
+  "destino": "src/prl/pairs_trading/orchestrator.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 3,
+  "motivo": null,
+  "llamadas": 3,
+  "tokens_salida": 126763,
+  "modelo": "deepseek-flash"
+}
