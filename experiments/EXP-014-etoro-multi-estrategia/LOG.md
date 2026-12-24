@@ -479,3 +479,6 @@ Cerrada por salida programada (jueves, viernes 25 feriado): LZB +0.07 (22.37→2
 
 ## 2026-12-24 — Corrección del snapshot (Cortos sin posiciones)
 El snapshot de las 17:41 UTC mostraba Cortos en $498.25 (capital inicial) en vez de su efectivo real $480.71 tras cerrar la cohorte: inflaba el equity en $17.54 y el P&L del día en $32.45 (real: +$14.91). Causa: _pata_viva devolvía _pata_sin_ejecutar (capital inicial) cuando no hay posiciones. Corregido en exp014_generar_snapshot_sitio.py y republicado: equity $1,470.80 (−1.60%), hoy +$14.91, acumulado −$23.95.
+
+## 2026-12-24 — Chequeo de antes del cierre: stops EXP-005
+Subió 1 de 13: COIN 87.88→87.94 (PATCH 202). Resto sin cambios.
