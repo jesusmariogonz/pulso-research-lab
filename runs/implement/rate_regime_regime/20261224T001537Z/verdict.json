@@ -1,0 +1,10 @@
+{
+  "modulo": "rate_regime_regime",
+  "destino": "src/prl/rate_regime/regime.py",
+  "estado": "FALLIDO",
+  "iteraciones": 1,
+  "motivo": "RuntimeError: falta DEEPSEEK_API_KEY en el entorno",
+  "llamadas": 0,
+  "tokens_salida": 0,
+  "modelo": "deepseek-flash"
+}

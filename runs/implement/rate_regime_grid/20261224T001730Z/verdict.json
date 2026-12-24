@@ -1,0 +1,10 @@
+{
+  "modulo": "rate_regime_grid",
+  "destino": "src/prl/rate_regime/grid.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 635,
+  "modelo": "deepseek-flash"
+}

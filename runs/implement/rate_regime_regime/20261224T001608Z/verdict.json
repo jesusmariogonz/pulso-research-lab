@@ -1,0 +1,10 @@
+{
+  "modulo": "rate_regime_regime",
+  "destino": "src/prl/rate_regime/regime.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 7917,
+  "modelo": "deepseek-flash"
+}

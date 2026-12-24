@@ -1,0 +1,10 @@
+{
+  "modulo": "rate_regime_evaluation",
+  "destino": "src/prl/rate_regime/evaluation.py",
+  "estado": "TESTS_PASAN",
+  "iteraciones": 1,
+  "motivo": null,
+  "llamadas": 1,
+  "tokens_salida": 2627,
+  "modelo": "deepseek-flash"
+}
