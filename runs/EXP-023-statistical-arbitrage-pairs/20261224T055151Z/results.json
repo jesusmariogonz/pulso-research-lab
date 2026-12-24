@@ -1,0 +1,316 @@
+{
+  "discovery": {
+    "XLE-XLF": {
+      "pvalue": 0.2809261970811915,
+      "cointegrado_p05": false
+    },
+    "XLE-XLI": {
+      "pvalue": 0.21389090423729268,
+      "cointegrado_p05": false
+    },
+    "XLE-XLK": {
+      "pvalue": 0.1261005211281418,
+      "cointegrado_p05": false
+    },
+    "XLE-XLP": {
+      "pvalue": 0.20340719510285127,
+      "cointegrado_p05": false
+    },
+    "XLE-XLV": {
+      "pvalue": 0.21869690034666467,
+      "cointegrado_p05": false
+    },
+    "XLE-XLY": {
+      "pvalue": 0.1461649847222689,
+      "cointegrado_p05": false
+    },
+    "XLF-XLI": {
+      "pvalue": 0.0007464292477008433,
+      "cointegrado_p05": true
+    },
+    "XLF-XLK": {
+      "pvalue": 0.9934600108505457,
+      "cointegrado_p05": false
+    },
+    "XLF-XLP": {
+      "pvalue": 0.3113588255066576,
+      "cointegrado_p05": false
+    },
+    "XLF-XLV": {
+      "pvalue": 0.379616398530431,
+      "cointegrado_p05": false
+    },
+    "XLF-XLY": {
+      "pvalue": 0.8520433847332379,
+      "cointegrado_p05": false
+    },
+    "XLI-XLK": {
+      "pvalue": 0.9917852352976999,
+      "cointegrado_p05": false
+    },
+    "XLI-XLP": {
+      "pvalue": 0.21688293202890074,
+      "cointegrado_p05": false
+    },
+    "XLI-XLV": {
+      "pvalue": 0.280862594068347,
+      "cointegrado_p05": false
+    },
+    "XLI-XLY": {
+      "pvalue": 0.8575174054114684,
+      "cointegrado_p05": false
+    },
+    "XLK-XLP": {
+      "pvalue": 0.9876955521188097,
+      "cointegrado_p05": false
+    },
+    "XLK-XLV": {
+      "pvalue": 0.9847619539177016,
+      "cointegrado_p05": false
+    },
+    "XLK-XLY": {
+      "pvalue": 0.9932987348147766,
+      "cointegrado_p05": false
+    },
+    "XLP-XLV": {
+      "pvalue": 0.12515271295585495,
+      "cointegrado_p05": false
+    },
+    "XLP-XLY": {
+      "pvalue": 0.5463440586457478,
+      "cointegrado_p05": false
+    },
+    "XLV-XLY": {
+      "pvalue": 0.2050349532319386,
+      "cointegrado_p05": false
+    },
+    "SPY-VOO": {
+      "pvalue": 0.4101205687850755,
+      "cointegrado_p05": false
+    },
+    "QQQ-XLK": {
+      "pvalue": 0.7300911815668509,
+      "cointegrado_p05": false
+    }
+  },
+  "sobrevivientes": [
+    [
+      "XLF",
+      "XLI"
+    ]
+  ],
+  "n_trials": 4,
+  "par_control": [
+    "XLK",
+    "XLP"
+  ],
+  "resultados_por_par": {
+    "XLF-XLI": {
+      "variant_id_ganador": "z1.5_w120",
+      "parametros_ganador": {
+        "entrada_z": 1.5,
+        "ventana": 120
+      },
+      "alpha": -0.6898953067776572,
+      "beta": 0.3661233330442068,
+      "metr_validation": {
+        "cagr": -0.012178115204119822,
+        "max_drawdown": -0.1662889239839458,
+        "calmar": -0.07323467439897288,
+        "sharpe": -0.06065697159658381,
+        "sortino": -0.08340413750544566,
+        "n_days": 818
+      },
+      "metr_locked": {
+        "cagr": -0.010846267017335154,
+        "max_drawdown": -0.14453913892072046,
+        "calmar": -0.07504034615346863,
+        "sharpe": -0.0891773471471628,
+        "sortino": -0.11666001988691778,
+        "n_days": 818
+      },
+      "cagr_benchmarks": {
+        "XLF": 0.16807312882161551,
+        "XLI": 0.1597570857355326,
+        "SPY": 0.16330080150042448,
+        "cash": 0.0432648666699289,
+        "par_aleatorio": 0.016936052307060967
+      },
+      "dsr": 0.11262727203577005,
+      "cointegra_validation": false,
+      "cointegra_locked": false,
+      "pvalue_validation": 0.8322067169342884,
+      "pvalue_locked": 0.5805070465254683
+    }
+  },
+  "resultado_control": {
+    "variant_id_ganador": "z2.0_w60",
+    "parametros_ganador": {
+      "entrada_z": 2.0,
+      "ventana": 60
+    },
+    "alpha": -11.399173151728442,
+    "beta": 0.9423195975271426,
+    "metr_validation": {
+      "cagr": -0.006543151577913631,
+      "max_drawdown": -0.10817570723722436,
+      "calmar": -0.06048633048050982,
+      "sharpe": -0.028338242417438035,
+      "sortino": -0.035379557199023505,
+      "n_days": 818
+    },
+    "metr_locked": {
+      "cagr": 0.016936052307060967,
+      "max_drawdown": -0.19136787101029729,
+      "calmar": 0.08849997764854507,
+      "sharpe": 0.19326467910267361,
+      "sortino": 0.23606790218304627,
+      "n_days": 818
+    },
+    "cagr_benchmarks": {
+      "XLK": 0.20504330127408044,
+      "XLP": 0.09593890391792992,
+      "SPY": 0.16330080150042448,
+      "cash": 0.0432648666699289
+    },
+    "dsr": 0.24100028618241875,
+    "cointegra_validation": false,
+    "cointegra_locked": false,
+    "pvalue_validation": 0.8061627561367795,
+    "pvalue_locked": 0.1010911085889098
+  },
+  "mejor_par_id": "XLF-XLI",
+  "placebo": {
+    "n_placebos": 21,
+    "percentil_real": 0.38095238095238093,
+    "control_aplicable": true,
+    "placebo_distingue": false,
+    "pool": [
+      [
+        "XLE",
+        "XLF"
+      ],
+      [
+        "XLE",
+        "XLI"
+      ],
+      [
+        "XLE",
+        "XLK"
+      ],
+      [
+        "XLE",
+        "XLP"
+      ],
+      [
+        "XLE",
+        "XLV"
+      ],
+      [
+        "XLE",
+        "XLY"
+      ],
+      [
+        "XLF",
+        "XLK"
+      ],
+      [
+        "XLF",
+        "XLP"
+      ],
+      [
+        "XLF",
+        "XLV"
+      ],
+      [
+        "XLF",
+        "XLY"
+      ],
+      [
+        "XLI",
+        "XLK"
+      ],
+      [
+        "XLI",
+        "XLP"
+      ],
+      [
+        "XLI",
+        "XLV"
+      ],
+      [
+        "XLI",
+        "XLY"
+      ],
+      [
+        "XLK",
+        "XLV"
+      ],
+      [
+        "XLK",
+        "XLY"
+      ],
+      [
+        "XLP",
+        "XLV"
+      ],
+      [
+        "XLP",
+        "XLY"
+      ],
+      [
+        "XLV",
+        "XLY"
+      ],
+      [
+        "SPY",
+        "VOO"
+      ],
+      [
+        "QQQ",
+        "XLK"
+      ]
+    ],
+    "pool_ids": [
+      "XLE-XLF",
+      "XLE-XLI",
+      "XLE-XLK",
+      "XLE-XLP",
+      "XLE-XLV",
+      "XLE-XLY",
+      "XLF-XLK",
+      "XLF-XLP",
+      "XLF-XLV",
+      "XLF-XLY",
+      "XLI-XLK",
+      "XLI-XLP",
+      "XLI-XLV",
+      "XLI-XLY",
+      "XLK-XLV",
+      "XLK-XLY",
+      "XLP-XLV",
+      "XLP-XLY",
+      "XLV-XLY",
+      "SPY-VOO",
+      "QQQ-XLK"
+    ]
+  },
+  "label_global": "REJECTED",
+  "supera_benchmarks": {
+    "XLF": false,
+    "XLI": false,
+    "SPY": false,
+    "cash": false,
+    "par_aleatorio": false
+  },
+  "fechas": {
+    "discovery_start": "2010-09-09T00:00:00",
+    "discovery_end": "2020-06-10T00:00:00",
+    "validation_end": "2023-09-10T00:00:00",
+    "locked_end": "2026-12-11T00:00:00"
+  },
+  "notes": [
+    "par_control=XLK-XLP",
+    "n_placebos=21"
+  ]
+}
