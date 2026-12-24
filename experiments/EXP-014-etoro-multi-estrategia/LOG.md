@@ -467,3 +467,6 @@ Chequeo de antes del cierre (23-dic): sin cambios de stop.
 
 ## 2026-12-23 — Mezcla EXP-008 y stops de Cortos (después del cierre)
 Mezcla: datos al 2026-12-23; sin salidas ni compras nuevas. Subieron AMZN 256.01→256.36, DIS 125.62→127.87, EMR 151.42→153.22, PLTR 193.02→193.71 (PATCH 202). Cortos: sin cambios de stop (LZB y WAFD siguen con +5%); la cohorte cierra mañana jueves 24-dic a las 12:40 ET.
+
+## 2026-12-24 — Chequeo de apertura: stops EXP-005
+Subieron 6 de 13: COIN 84.41→86.69, DY 170.53→170.54, NVDA 126.24→127.27, RH 48.64→48.68, QDEL 6.83→6.84, VRRM 1.460→1.462 (PATCH 202). Hoy es el día de rebalanceo de EXP-005 (el viernes 25 es feriado); mercado con cierre temprano a las 13:00 ET.
