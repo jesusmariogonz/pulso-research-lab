@@ -1,0 +1,176 @@
+{
+  "activos": [
+    "VOO",
+    "QQQ",
+    "BND",
+    "GLD"
+  ],
+  "celdas": {
+    "alto_bajando": {
+      "cagr_modelo_a": -0.000711770239585463,
+      "cagr_modelo_b": -0.0009123825744012937,
+      "dsr": 0.0027485524352080905,
+      "label": "REJECTED",
+      "motivo": "cagr_no_supera_modelo_a",
+      "n_episodios": 6,
+      "placebo": null
+    },
+    "alto_estable": {
+      "cagr_modelo_a": 0.178580478994665,
+      "cagr_modelo_b": 0.1834822593040777,
+      "dsr": 0.8616948385413428,
+      "label": "INCONCLUSIVE",
+      "motivo": "dsr_no_significativo",
+      "n_episodios": 10,
+      "placebo": null
+    },
+    "alto_subiendo": {
+      "cagr_modelo_a": 0.021667025099307624,
+      "cagr_modelo_b": 0.021307769611614402,
+      "dsr": 0.012388524292783825,
+      "label": "REJECTED",
+      "motivo": "cagr_no_supera_modelo_a",
+      "n_episodios": 6,
+      "placebo": null
+    },
+    "bajo_bajando": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    },
+    "bajo_estable": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    },
+    "bajo_subiendo": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    },
+    "medio_bajando": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    },
+    "medio_estable": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    },
+    "medio_subiendo": {
+      "cagr_modelo_a": NaN,
+      "cagr_modelo_b": NaN,
+      "dsr": NaN,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 0,
+      "placebo": null
+    }
+  },
+  "control_exposicion_aleatoria": {
+    "control_aplicable": false,
+    "n_placebos": 0,
+    "percentil_real": NaN,
+    "regimen_distingue": null
+  },
+  "dsr": 0.7923256499536271,
+  "fechas": {
+    "discovery_end": "2019-12-31T00:00:00",
+    "discovery_start": "2010-09-09T00:00:00",
+    "locked_end": "2026-12-10T00:00:00",
+    "validation_end": "2022-12-31T00:00:00"
+  },
+  "label_global": "INCONCLUSIVE",
+  "metricas_locked_modelo_a": {
+    "cagr": 0.1713707048317903,
+    "calmar": 1.355359723916502,
+    "max_drawdown": -0.12643927793323428,
+    "n_days": 989,
+    "sharpe": 1.429939490959799,
+    "sortino": 1.9488064852437543
+  },
+  "metricas_locked_modelo_b": {
+    "cagr": 0.1751604010770038,
+    "calmar": 1.3658916842376367,
+    "max_drawdown": -0.1282388663012971,
+    "n_days": 989,
+    "sharpe": 1.4111953185899555,
+    "sortino": 1.9295016774810543
+  },
+  "motivo_global": "dsr_no_significativo",
+  "n_trials_dsr": 24,
+  "notes": [
+    "placebo por celda usa n_placebos_celda = min(n_placebos, 200) por costo computacional de 9 celdas × 24 variantes",
+    "DSR global con n_trials=24; DSR por celda con n_trials=216",
+    "control de exposicion aleatoria se declara no aplicable cuando no hay fechas de rebalanceo con regla cash en el tramo"
+  ],
+  "parametros_ganador": {
+    "cash_fraction": 0.15,
+    "cash_trigger_umbral": 0.0,
+    "min_obs_cell": 2,
+    "tilt_amount": 0.05
+  },
+  "regla_ganadora": {
+    "alto_bajando": {
+      "tipo": "sin_regla"
+    },
+    "alto_estable": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "alto_subiendo": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "bajo_bajando": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "bajo_estable": {
+      "tipo": "sin_regla"
+    },
+    "bajo_subiendo": {
+      "tipo": "sin_regla"
+    },
+    "medio_bajando": {
+      "activo": "GLD",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "medio_estable": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "medio_subiendo": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    }
+  },
+  "variant_id_ganador": "t0.05_c0.15_u0.0_m2"
+}

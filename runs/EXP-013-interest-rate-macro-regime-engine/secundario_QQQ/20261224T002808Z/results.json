@@ -1,0 +1,170 @@
+{
+  "activos": [
+    "QQQ"
+  ],
+  "celdas": {
+    "alto_bajando": {
+      "cagr_modelo_a": 0.027332553506555612,
+      "cagr_modelo_b": 0.027332553506555612,
+      "dsr": 0.008875756304365828,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 3,
+      "placebo": null
+    },
+    "alto_estable": {
+      "cagr_modelo_a": 0.184306251636551,
+      "cagr_modelo_b": 0.184038901467932,
+      "dsr": 0.5979191800560758,
+      "label": "REJECTED",
+      "motivo": "cagr_no_supera_modelo_a",
+      "n_episodios": 8,
+      "placebo": null
+    },
+    "alto_subiendo": {
+      "cagr_modelo_a": 0.007063539831895227,
+      "cagr_modelo_b": 0.006914854922754676,
+      "dsr": 0.005504343214590237,
+      "label": "REJECTED",
+      "motivo": "cagr_no_supera_modelo_a",
+      "n_episodios": 5,
+      "placebo": null
+    },
+    "bajo_bajando": {
+      "cagr_modelo_a": 0.6883740411042127,
+      "cagr_modelo_b": 0.6883740411042127,
+      "dsr": 0.04148332094388792,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 1,
+      "placebo": null
+    },
+    "bajo_estable": {
+      "cagr_modelo_a": 0.09758270097201027,
+      "cagr_modelo_b": 0.09758270097201027,
+      "dsr": 0.021063519946704252,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 2,
+      "placebo": null
+    },
+    "bajo_subiendo": {
+      "cagr_modelo_a": 0.002963379560933621,
+      "cagr_modelo_b": 0.002963379560933621,
+      "dsr": 0.003821161681426922,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 2,
+      "placebo": null
+    },
+    "medio_bajando": {
+      "cagr_modelo_a": 0.014077046383661251,
+      "cagr_modelo_b": 0.013873184506363545,
+      "dsr": 0.008159287974153178,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 4,
+      "placebo": null
+    },
+    "medio_estable": {
+      "cagr_modelo_a": 0.08804278575109858,
+      "cagr_modelo_b": 0.08804278575109858,
+      "dsr": 0.10045289290779447,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 4,
+      "placebo": null
+    },
+    "medio_subiendo": {
+      "cagr_modelo_a": -0.027442153862646035,
+      "cagr_modelo_b": -0.00795172065328964,
+      "dsr": 0.0029645461476023554,
+      "label": "INCONCLUSIVE",
+      "motivo": "observaciones_independientes_insuficientes",
+      "n_episodios": 3,
+      "placebo": false
+    }
+  },
+  "control_exposicion_aleatoria": {
+    "control_aplicable": true,
+    "n_placebos": 1000,
+    "percentil_real": 0.895,
+    "regimen_distingue": false
+  },
+  "dsr": 0.5106186443565883,
+  "fechas": {
+    "discovery_end": "2015-01-03T00:00:00",
+    "discovery_start": "1999-03-10T00:00:00",
+    "locked_end": "2026-12-10T00:00:00",
+    "validation_end": "2020-02-21T00:00:00"
+  },
+  "label_global": "INCONCLUSIVE",
+  "metricas_locked_modelo_a": {
+    "cagr": 0.16711258732476209,
+    "calmar": 0.47585041488714963,
+    "max_drawdown": -0.3511872262723438,
+    "n_days": 1710,
+    "sharpe": 0.7373753013964303,
+    "sortino": 0.978088208019933
+  },
+  "metricas_locked_modelo_b": {
+    "cagr": 0.1713458622063544,
+    "calmar": 0.5307176988209054,
+    "max_drawdown": -0.32285688339965524,
+    "n_days": 1710,
+    "sharpe": 0.7747918113918598,
+    "sortino": 1.0223784761340267
+  },
+  "motivo_global": "dsr_no_significativo",
+  "n_trials_dsr": 24,
+  "notes": [
+    "placebo por celda usa n_placebos_celda = min(n_placebos, 200) por costo computacional de 9 celdas × 24 variantes",
+    "DSR global con n_trials=24; DSR por celda con n_trials=216",
+    "control de exposicion aleatoria se declara no aplicable cuando no hay fechas de rebalanceo con regla cash en el tramo"
+  ],
+  "parametros_ganador": {
+    "cash_fraction": 0.3,
+    "cash_trigger_umbral": 0.0,
+    "min_obs_cell": 2,
+    "tilt_amount": 0.05
+  },
+  "regla_ganadora": {
+    "alto_bajando": {
+      "tipo": "sin_regla"
+    },
+    "alto_estable": {
+      "tipo": "sin_regla"
+    },
+    "alto_subiendo": {
+      "tipo": "sin_regla"
+    },
+    "bajo_bajando": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "bajo_estable": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "bajo_subiendo": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "medio_bajando": {
+      "tipo": "sin_regla"
+    },
+    "medio_estable": {
+      "activo": "QQQ",
+      "tilt_amount": 0.05,
+      "tipo": "tilt"
+    },
+    "medio_subiendo": {
+      "cash_fraction": 0.3,
+      "tipo": "cash"
+    }
+  },
+  "variant_id_ganador": "t0.05_c0.3_u0.0_m2"
+}
