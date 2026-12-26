@@ -1,0 +1,110 @@
+{
+  "world_ex_us": {
+    "region": "world_ex_us",
+    "benchmark_symbol": "EFA",
+    "variante_ganadora": "quality",
+    "sharpe_validation_por_variante": {
+      "momentum": 0.9653899221258434,
+      "quality": 1.1058701775514965,
+      "value": 0.2369501128199754
+    },
+    "n_trials_dsr": 6,
+    "cagr": -0.004532331459361161,
+    "sharpe": -0.0876276175966408,
+    "sortino": -0.0863409064759042,
+    "calmar": -0.03178687284163156,
+    "dsr": 0.06787045006436093,
+    "benchmarks": {
+      "pasivo": {
+        "symbol": "EFA",
+        "cagr": 0.09748702419020239,
+        "sharpe": 0.6398779300156415
+      },
+      "cash": {
+        "cagr": 0.0,
+        "sharpe": -Infinity
+      }
+    },
+    "bootstrap": {
+      "frac_supera_bootstrap": 0.112,
+      "n_replicas": 1000
+    },
+    "placebo": {
+      "n_placebos": 1000,
+      "percentil_real": 0.211,
+      "potencia_confirmada": true,
+      "placebo_distingue": false
+    },
+    "etiqueta": [
+      "REJECTED",
+      "dsr_bajo_umbral_rechazo"
+    ],
+    "discovery_range": [
+      "2001-09-30",
+      "2015-08-31"
+    ],
+    "validation_range": [
+      "2015-09-30",
+      "2020-04-30"
+    ],
+    "locked_test_range": [
+      "2020-05-31",
+      "2024-12-31"
+    ],
+    "n_meses_comunes_totales": 280
+  },
+  "emerging": {
+    "region": "emerging",
+    "benchmark_symbol": "EEM",
+    "variante_ganadora": "momentum",
+    "sharpe_validation_por_variante": {
+      "momentum": 0.8743602991691809,
+      "quality": 0.8312581516251768,
+      "value": 0.1437006867360876
+    },
+    "n_trials_dsr": 6,
+    "cagr": 0.012329199859598239,
+    "sharpe": 0.29667824997681697,
+    "sortino": 0.4927323659294483,
+    "calmar": 0.20212831492243974,
+    "dsr": 0.2429656411187856,
+    "benchmarks": {
+      "pasivo": {
+        "symbol": "EEM",
+        "cagr": 0.009307295114714398,
+        "sharpe": 0.13612737684618212
+      },
+      "cash": {
+        "cagr": 0.0,
+        "sharpe": -Infinity
+      }
+    },
+    "bootstrap": {
+      "frac_supera_bootstrap": 0.585,
+      "n_replicas": 1000
+    },
+    "placebo": {
+      "n_placebos": 1000,
+      "percentil_real": 0.615,
+      "potencia_confirmada": true,
+      "placebo_distingue": false
+    },
+    "etiqueta": [
+      "REJECTED",
+      "dsr_bajo_umbral_rechazo"
+    ],
+    "discovery_range": [
+      "2003-05-31",
+      "2016-04-30"
+    ],
+    "validation_range": [
+      "2016-05-31",
+      "2020-08-31"
+    ],
+    "locked_test_range": [
+      "2020-09-30",
+      "2024-12-31"
+    ],
+    "n_meses_comunes_totales": 260
+  }
+}

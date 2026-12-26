@@ -1,0 +1,53 @@
+{
+  "momentum": {
+    "source_url": "https://jkpfactors.s3.amazonaws.com/public/%5Ball_regions%5D_%5Bmomentum%5D_%5Bmonthly%5D_%5Bew%5D.zip",
+    "downloaded_at_utc": "2026-12-26",
+    "zip_sha256": "d6d90acf6a75e90c0c3540d9f6819c92108981d5ad2bfbd071fbfbf4c3c6df26",
+    "parquet_path": "data/raw_jkp_exp026/momentum.parquet",
+    "parquet_sha256": "211c3d8f7628a8e14e76564c060fca3df74a56900375c3af260d08a85359db39",
+    "n_rows": 2770,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ],
+    "date_min": "1926-04-30",
+    "date_max": "2024-12-31"
+  },
+  "qmj": {
+    "source_url": "https://jkpfactors.s3.amazonaws.com/public/%5Ball_regions%5D_%5Bqmj%5D_%5Bmonthly%5D_%5Bew%5D.zip",
+    "downloaded_at_utc": "2026-12-26",
+    "zip_sha256": "9b62d708753b7328e18fc3feec52e2886bdfa51fef5259d9769d2bab359c7775",
+    "parquet_path": "data/raw_jkp_exp026/qmj.parquet",
+    "parquet_sha256": "def1d774c4484ee6e5655216e4a7bfd501bb1cc5cb6dd15330f3f68a512623a5",
+    "n_rows": 2197,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ],
+    "date_min": "1955-11-30",
+    "date_max": "2024-12-31"
+  },
+  "be_me": {
+    "source_url": "https://jkpfactors.s3.amazonaws.com/public/%5Ball_regions%5D_%5Bbe_me%5D_%5Bmonthly%5D_%5Bew%5D.zip",
+    "downloaded_at_utc": "2026-12-26",
+    "zip_sha256": "911df13671784b9290b034f7364807e9406c1f43676a2776fa87ba2f151e1367",
+    "parquet_path": "data/raw_jkp_exp026/be_me.parquet",
+    "parquet_sha256": "35b8f210a3ff155452812e95dfb44d5f4c5f16077094478c205f5de985489115",
+    "n_rows": 2425,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ],
+    "date_min": "1950-12-31",
+    "date_max": "2024-12-31"
+  }
+}

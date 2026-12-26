@@ -1,0 +1,62 @@
+{
+  "investment": {
+    "zip_sha256": "661b0cb23d12c113d458bb21131f194f3ba5b48223b4278b1f64a7399b69786e",
+    "parquet_sha256": "ac5cda86252bf7c81b91637073b652e1c533b4e8f2751e2eafcb6d0ddc95f0c0",
+    "n_rows": 2679,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ]
+  },
+  "low_risk": {
+    "zip_sha256": "4e75c754db5bf5d31bf60c2ea42c952371d4a33b711e1055ae40bb1a6d411f83",
+    "parquet_sha256": "5ad4e200b7fc581e39932349926b55d82cb6ffc7fc6172178dc4738a348299c9",
+    "n_rows": 2780,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ]
+  },
+  "short_term_reversal": {
+    "zip_sha256": "7b93c2fc78f0a18456d374dc51559be45ffcee88984a7b1d617c7f0144455488",
+    "parquet_sha256": "9f384aa7c124d0eb3ff63fc31ee28f4c9fd40e1a017e75d128889a68f661658f",
+    "n_rows": 2780,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ]
+  },
+  "profitability": {
+    "zip_sha256": "5e4fbd962c74416d0b62c4db9098132033df4134e8a45d2e67ee201d8dad2c8b",
+    "parquet_sha256": "d2fb02bb6ac737a08f3555a2904417f6fb10ce95da0789691b3113fd36c6d892",
+    "n_rows": 2727,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ]
+  },
+  "seasonality": {
+    "zip_sha256": "2c340b72f0b7a26680215d68f77157ba6a4612d0e2e29fdaf6dec05bc605c958",
+    "parquet_sha256": "55b2754bc8117584a92073c76a6178ab20d871a8d31915b8c6d36195d9f3900e",
+    "n_rows": 2774,
+    "locations": [
+      "developed",
+      "emerging",
+      "frontier",
+      "world",
+      "world_ex_us"
+    ]
+  }
+}
