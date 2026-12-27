@@ -15,21 +15,21 @@ página proviene de reoptimizar nada con datos nuevos.
 
 ## Número de señales
 
-**2** fechas de corte acumuladas · **71** señales del bucket ganador.
+**3** fechas de corte acumuladas · **124** señales del bucket ganador.
 
 ## Resultado acumulado
 
 | | Retorno acumulado | Sharpe | Max Drawdown | Hit Rate |
 |---|---|---|---|---|
-| Bucket (ganador) | -36.43% | -26.30 | -22.95% | 12.68% |
-| Momentum simple | -4.70% | -118.65 | -2.45% | 48.57% |
-| Buy & Hold | -2.42% | -1.60 | -3.81% | 49.34% |
-| RSI simple | -9.33% | -2.98 | -10.13% | 41.50% |
-| Combo ingenuo | -6.10% | -4.44 | -0.62% | 43.10% |
-| SPY | -15.17% | -27.52 | -8.91% | 0.00% |
+| Bucket (ganador) | -38.74% | -7.41 | -25.76% | 23.39% |
+| Momentum simple | -8.92% | -12.98 | -6.77% | 42.45% |
+| Buy & Hold | -6.51% | -3.48 | -7.84% | 43.81% |
+| RSI simple | -13.15% | -4.09 | -13.91% | 38.55% |
+| Combo ingenuo | -10.37% | -6.89 | -5.14% | 40.07% |
+| SPY | -17.09% | -8.86 | -10.97% | 0.00% |
 
-**Exceso de retorno vs. Momentum simple**: -17.84%
-**Exceso de retorno vs. SPY**: -12.33%
+**Exceso de retorno vs. Momentum simple**: -11.63%
+**Exceso de retorno vs. SPY**: -8.68%
 
 > Menos de 10 fechas de corte acumuladas: muestra insuficiente para concluir nada todavía, sin importar el signo del resultado.
 
@@ -38,4 +38,4 @@ página proviene de reoptimizar nada con datos nuevos.
 🟡 **INCONCLUSA**
 
 ---
-*Última actualización: 2026-12-14T04:49:22.177739+00:00*
+*Última actualización: 2026-12-27T18:47:54.228517+00:00*
