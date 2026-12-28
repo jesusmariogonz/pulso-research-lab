@@ -491,3 +491,6 @@ Datos al día (data-build OK, integridad OK, SPY al 24-dic). Bug corregido: VIER
 
 ## 2026-12-28 — Cohorte de Cortos fijada (pre-registro, antes de la apertura)
 Datos al 24-dic (último día de mercado). 1,459 evaluadas, 6 con 4 de 4 criterios. Elegidas: HUBG, GRBK, KBH, $160 USD cada una (capital de la pata $480.71, resultado de la cohorte anterior). Pre-registro hecho a las 12:13 UTC, antes de la apertura. Se abren a ~9:40 ET con stop provisional +5%, salvo que se decida otra cosa. Nota: CWEN-A no descarga en Yahoo (posible deslistado); no afecta la selección.
+
+## 2026-12-28 — Posición manual del usuario (fuera de los experimentos)
+A petición del usuario (una teoría suya): compra de Brent Oil (Non Expiry, símbolo eToro EuroOIL, instrumentId 341), $1,000 USD de exposición (el mínimo del instrumento), sin apalancamiento, sin stop ni take-profit, a mantener. Fill 88.83, 11.257458 unidades, positionId 3661058373, orden 402557704. NO pertenece a EXP-014, EXP-022 ni a ninguna pata: no entra al snapshot del sitio ni al widget y ninguna rutina debe tocarla, recalcular su stop ni cerrarla. Costo de entrada ~$0.56 de spread; cargo overnight estimado ~$0.69 por noche (CFD sin vencimiento).
