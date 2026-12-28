@@ -43,3 +43,6 @@ A petición del usuario se deja solo P-β: con únicamente la pata C disparada, 
 
 ## 2026-12-24 — Ajuste diario P-β (cierre)
 P-β: sin salidas ni compras (B y D sin señal). Stops subidos (PATCH 202): U 43.52→46.03, SHOP 153.53→157.22. P-γ no se procesó: está descontinuada (cierres de U y SHOP pendientes de ejecución el lun 28-dic; liquidar gamma al confirmarse). Efectivo P-β: B 225.90, C 41.33, D 376.50.
+
+## 2026-12-28 — Ajuste diario P-β (cierre)
+P-β: sin salidas ni compras. Stop subido (PATCH 202): U 46.04→46.25. P-γ: sus cierres de U (+0.93) y SHOP (−0.17) se ejecutaron el 28-dic de madrugada y ya están registrados con liquidar gamma; nada pendiente.

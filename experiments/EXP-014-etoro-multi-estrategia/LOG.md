@@ -509,3 +509,6 @@ Sin cambios (ningún stop sube).
 
 ## 2026-12-28 — Mezcla EXP-008 (cierre)
 Sin salidas ni compras (D sin señal; ROKU y WOLF omitidas por <252 sesiones). Stop subido (PATCH 202): EMR 153.93→154.89. Efectivo por leg: B 9.92, C 26.10, D 199.30.
+
+## 2026-12-28 — Stops de Cortos (cierre)
+Cohorte HUBG/GRBK/KBH: el stop 2.5xATR recalculado de HUBG (21.95) está por encima del actual (19.68) y en cortos el stop solo baja: no se aplica. Sin otros cambios.
