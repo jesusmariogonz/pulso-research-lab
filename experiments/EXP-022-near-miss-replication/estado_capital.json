@@ -23,24 +23,7 @@
         "stop": 157.2234
       }
     },
-    "gamma": {
-      "U": {
-        "leg": "C_riesgo_alto",
-        "estrategia": "trend_following",
-        "fill": 51.3,
-        "positionId": 3660776832,
-        "monto_usd": 24.21,
-        "stop": 43.52
-      },
-      "SHOP": {
-        "leg": "C_riesgo_alto",
-        "estrategia": "trend_following",
-        "fill": 179.63,
-        "positionId": 3660776952,
-        "monto_usd": 29.48,
-        "stop": 153.53
-      }
-    }
+    "gamma": {}
   },
   "cash_por_candidato": {
     "beta": {
@@ -50,7 +33,7 @@
     },
     "gamma": {
       "B_mediano_plazo": 301.2,
-      "C_riesgo_alto": 19.61,
+      "C_riesgo_alto": 74.06,
       "D_mean_reversion_rsi2": 376.5
     }
   },
