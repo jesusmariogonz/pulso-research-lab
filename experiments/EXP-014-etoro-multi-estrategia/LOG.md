@@ -500,3 +500,6 @@ Abiertas con venta en corto ($160 c/u, stop provisional = cierre previo +5%): HU
 
 ## 2026-12-28 — Ventas del rebalanceo ejecutadas y stops de apertura
 Las 8 órdenes en espera del 24-dic se ejecutaron con comisión de cierre $0: EXP-005 COIN +2.42, DY −1.48, LEU +0.33, NVDA +1.46, QDEL +1.00, VRRM +4.24 (total +7.97; recibido $206.51, cash EXP-005 $59.44→$265.95). Varias salieron de madrugada (~01:05 UTC), antes de la apertura regular; QDEL 12:20, DY 13:26 y VRRM 14:28 UTC. P-γ: U +0.93 (recibido 25.14) y SHOP −0.17 (29.31) registrados con liquidar gamma. Corrección: WAFD (Cortos 24-dic) fue −4.82 real, no −4.89 (diferencia de $0.07 en el efectivo de esa cohorte, no ajustada). Stops de EXP-005 subidos (PATCH 202): ABR 0.679→0.6875, DFH 5.125→5.299, MARA 3.936→4.082, PLAB 17.231→17.481, ROCK 21.975→22.023, RH 48.677→49.78, WHR 19.437→19.894.
+
+## 2026-12-28 — Chequeo de mediodía: stops EXP-005
+Sin cambios (ningún stop sube).
