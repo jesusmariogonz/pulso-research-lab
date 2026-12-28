@@ -1,7 +1,33 @@
 {
-  "cash_disponible_usd": 480.71,
+  "cash_disponible_usd": 0.01,
   "capital_inicial_usd": 498.25,
-  "cohorte": null,
+  "cohorte": {
+    "entrada": "2026-12-28",
+    "salida": "2026-12-31",
+    "posiciones": {
+      "HUBG": {
+        "positionId": 3661084427,
+        "fill": 18.59,
+        "monto_usd": 159.99,
+        "stop": 21.9613,
+        "cierre_minimo": 18.59
+      },
+      "GRBK": {
+        "positionId": 3661084522,
+        "fill": 48.73,
+        "monto_usd": 160.0,
+        "stop": 52.5747,
+        "cierre_minimo": 48.73
+      },
+      "KBH": {
+        "positionId": 3661084557,
+        "fill": 39.61,
+        "monto_usd": 159.99,
+        "stop": 43.7307,
+        "cierre_minimo": 39.61
+      }
+    }
+  },
   "historial": [
     {
       "entrada": "2026-12-21",
