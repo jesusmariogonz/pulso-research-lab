@@ -512,3 +512,6 @@ Sin salidas ni compras (D sin señal; ROKU y WOLF omitidas por <252 sesiones). S
 
 ## 2026-12-28 — Stops de Cortos (cierre)
 Cohorte HUBG/GRBK/KBH: el stop 2.5xATR recalculado de HUBG (21.95) está por encima del actual (19.68) y en cortos el stop solo baja: no se aplica. Sin otros cambios.
+
+## 2026-12-28 — Ajuste diario EXP-005 (cierre)
+NO operó: data-build falló dos veces (22:19 y 22:41 UTC) con los mismos 21 símbolos de universo con datos viejos de Yahoo en CI (p. ej. OGN 18 días, PCRX 42, QRVO 87, TCBI 20, TECH 27, VAL 27 de atraso; CRÍTICO >20 fallidos). Por regla no se compra ni vende con datos viejos. Hoy no era día de rebalanceo; se perdió la compra diaria de nuevas señales con $265.95 de efectivo. Efectivo EXP-005 sin cambios: $265.95. Las 7 posiciones conservan sus stops.
