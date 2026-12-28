@@ -13,5 +13,13 @@
       ],
       "cash_final_usd": 480.71
     }
-  ]
+  ],
+  "cohorte_pendiente": {
+    "fecha": "2026-12-28",
+    "simbolos": [
+      "HUBG",
+      "GRBK",
+      "KBH"
+    ]
+  }
 }

@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-28",
+  "senal": {
+    "fecha": "2026-12-28",
+    "es_dia_de_fijar_cohorte": true,
+    "acciones_elegidas": [
+      "HUBG",
+      "GRBK",
+      "KBH"
+    ],
+    "razon_si_vacio": null,
+    "motivo_si_no_es_dia": null,
+    "evaluadas": 1459,
+    "con_4_de_4": 6,
+    "datos_hasta": "2026-12-24"
+  },
+  "vender_corto": [
+    {
+      "symbol": "HUBG",
+      "monto_usd": 160.0
+    },
+    {
+      "symbol": "GRBK",
+      "monto_usd": 160.0
+    },
+    {
+      "symbol": "KBH",
+      "monto_usd": 160.0
+    }
+  ],
+  "accion": "abrir"
+}
