@@ -503,3 +503,6 @@ Las 8 órdenes en espera del 24-dic se ejecutaron con comisión de cierre $0: EX
 
 ## 2026-12-28 — Chequeo de mediodía: stops EXP-005
 Sin cambios (ningún stop sube).
+
+## 2026-12-28 — Chequeo de antes del cierre: stops EXP-005
+Sin cambios (ningún stop sube).
