@@ -25,6 +25,7 @@ archivos de estado.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -57,14 +58,27 @@ def ejecutar(cartera_actual: dict[str, int], cash_disponible_usd: float) -> dict
 
     comprar_hoy = senal["comprar_hoy"]
     if comprar_hoy:
-        n = len(comprar_hoy)
-        monto_neto = round((cash_disponible_usd - n * COMISION_USD) / n, 2)
-        if monto_neto >= MONTO_MIN_USD:
+        # Regla vigente desde 2026-12-29 (decisión del usuario): si el efectivo no alcanza
+        # para TODAS las señales con >= MONTO_MIN_USD netos cada una (tras la comisión), se
+        # compran solo las que sí caben. La estrategia no define un ranking entre señales,
+        # así que la selección es pseudoaleatoria y reproducible (hash de fecha+símbolo),
+        # no alfabética, para no sesgar hacia las primeras letras.
+        n_max = int(cash_disponible_usd // (MONTO_MIN_USD + COMISION_USD))
+        if n_max >= 1:
+            if len(comprar_hoy) > n_max:
+                elegidas = sorted(
+                    comprar_hoy,
+                    key=lambda s: hashlib.sha256(f"{senal['fecha']}:{s}".encode()).hexdigest(),
+                )[:n_max]
+                resultado["omitidas_por_efectivo"] = sorted(set(comprar_hoy) - set(elegidas))
+                comprar_hoy = sorted(elegidas)
+            n = len(comprar_hoy)
+            monto_neto = round((cash_disponible_usd - n * COMISION_USD) / n, 2)
             resultado["comprar"] = [{"symbol": s, "monto_usd": monto_neto} for s in comprar_hoy]
         else:
             resultado["motivo_si_no_cobertura"] = (
-                f"Hay {n} señales de compra pero el efectivo disponible (${cash_disponible_usd}) "
-                f"no alcanza para el mínimo de $10 por posición de eToro tras la comisión (${n * COMISION_USD}) -- no se compra nada hoy."
+                f"Hay {len(comprar_hoy)} señales de compra pero el efectivo disponible (${cash_disponible_usd}) "
+                f"no alcanza ni para una posición de ${MONTO_MIN_USD} + ${COMISION_USD} de comisión -- no se compra nada hoy."
             )
     return resultado
 

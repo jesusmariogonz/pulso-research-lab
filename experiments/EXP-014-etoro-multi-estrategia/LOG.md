@@ -533,3 +533,6 @@ Sin cambios: los stops 2.5xATR recalculados (GRBK 51.87, KBH 43.56) quedan por e
 
 ## 2026-12-29 — Ajuste diario EXP-005 (cierre)
 Datos OK (data-build tardó ~35 min pero terminó bien; integridad OK, SPY al 29-dic). Plan: no es día de rebalanceo; 26 señales de compra pero con $265.95 el script exige $10 + $1 de comisión por posición ($286 para las 26), así que no compra ninguna. Efectivo EXP-005 sin cambios: $265.95. Decisión de diseño pendiente del usuario: comprar solo algunas señales cuando el efectivo no alcanza.
+
+## 2026-12-29 — Cambio de regla en EXP-005
+A petición del usuario, EXP-005 compra solo las señales que puede pagar cuando el efectivo no alcanza (ver PREREGISTRATION.md, 2026-12-29). Con los $265.95 de hoy compraría 24 de 26 señales (omitidas: STRL y VICR) a $10.08 c/u. Primera compra: la rutina de EXP-005 del 30-dic (22:19 UTC); hoy el mercado ya estaba cerrado.
