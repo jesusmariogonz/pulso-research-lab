@@ -9,22 +9,22 @@
         "positionId": 3661084427,
         "fill": 18.59,
         "monto_usd": 159.99,
-        "stop": 21.9545,
-        "cierre_minimo": 18.59
+        "stop": 21.2936,
+        "cierre_minimo": 18.190000534057617
       },
       "GRBK": {
         "positionId": 3661084522,
         "fill": 48.73,
         "monto_usd": 160.0,
-        "stop": 52.5747,
-        "cierre_minimo": 48.73
+        "stop": 51.8811,
+        "cierre_minimo": 48.040000915527344
       },
       "KBH": {
         "positionId": 3661084557,
         "fill": 39.61,
         "monto_usd": 159.99,
-        "stop": 43.7307,
-        "cierre_minimo": 39.61
+        "stop": 43.5914,
+        "cierre_minimo": 39.56999969482422
       }
     }
   },
