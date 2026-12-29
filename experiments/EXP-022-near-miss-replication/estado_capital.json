@@ -21,13 +21,21 @@
         "positionId": 3660776953,
         "monto_usd": 58.95,
         "stop": 157.2234
+      },
+      "XLE": {
+        "leg": "B_mediano_plazo",
+        "estrategia": "trend_following",
+        "fill": 63.13,
+        "positionId": 3661685820,
+        "monto_usd": 94.7,
+        "stop": 60.1
       }
     },
     "gamma": {}
   },
   "cash_por_candidato": {
     "beta": {
-      "B_mediano_plazo": 225.9,
+      "B_mediano_plazo": 130.2,
       "C_riesgo_alto": 41.33,
       "D_mean_reversion_rsi2": 376.5
     },

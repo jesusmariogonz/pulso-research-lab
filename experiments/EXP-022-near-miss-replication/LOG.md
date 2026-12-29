@@ -46,3 +46,6 @@ P-β: sin salidas ni compras (B y D sin señal). Stops subidos (PATCH 202): U 43
 
 ## 2026-12-28 — Ajuste diario P-β (cierre)
 P-β: sin salidas ni compras. Stop subido (PATCH 202): U 46.04→46.25. P-γ: sus cierres de U (+0.93) y SHOP (−0.17) se ejecutaron el 28-dic de madrugada y ya están registrados con liquidar gamma; nada pendiente.
+
+## 2026-12-29 — Ajuste diario P-β (cierre)
+P-β compra XLE (leg B, trend following): $94.70 invertidos, fill 63.13, 1.500079 unidades, positionId 3661685820, stop inicial 60.10 (PATCH incluido en la orden). Comisión $0.14 + spread $0.18. Sin salidas ni cambios de stops. P-γ: nada pendiente (descontinuada).
