@@ -521,3 +521,6 @@ get-my-positions-and-orders falló con HTTP 401 ('Not authorized. Please provide
 
 ## 2026-12-29 — Conexión de eToro restablecida
 Entre las 14:47 y las ~18:30 UTC eToro rechazó las credenciales (HTTP 401) y se perdieron los chequeos de apertura y mediodía (ni stops ni snapshot); el usuario reconectó el conector y la lectura volvió. Chequeo de stops con precios de las 18:34 UTC: ningún stop de EXP-005 sube; en Cortos los stops 2.5xATR recalculados (GRBK 51.88, KBH 43.59, HUBG ~21.95) están por encima de los actuales (+5%) y no se aplican. Stops colocados en eToro siguieron activos durante la caída.
+
+## 2026-12-29 — Chequeo de antes del cierre: stops EXP-005
+Sin cambios (ningún stop sube).
