@@ -524,3 +524,6 @@ Entre las 14:47 y las ~18:30 UTC eToro rechazó las credenciales (HTTP 401) y se
 
 ## 2026-12-29 — Chequeo de antes del cierre: stops EXP-005
 Sin cambios (ningún stop sube).
+
+## 2026-12-29 — Mezcla EXP-008 (cierre)
+Sin salidas ni compras. Señal de B en XLE omitida: efectivo del leg B insuficiente ($9.92). Stops subidos (PATCH 202): AMZN 258.90→259.51, EMR 154.89→155.59, PLTR 194.53→195.90. Efectivo por leg: B 9.92, C 26.10, D 199.30.

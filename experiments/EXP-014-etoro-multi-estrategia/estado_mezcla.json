@@ -16,7 +16,7 @@
       "fill": 268.08,
       "positionId": 3658954734,
       "monto_usd": 57.29,
-      "stop": 258.8957
+      "stop": 259.5079
     },
     "DIS": {
       "leg": "B",
@@ -32,7 +32,7 @@
       "fill": 162.9,
       "positionId": 3658956144,
       "monto_usd": 53.87,
-      "stop": 154.8879
+      "stop": 155.5937
     },
     "PLTR": {
       "leg": "C",
@@ -40,7 +40,7 @@
       "fill": 208.4,
       "positionId": 3658956669,
       "monto_usd": 68.07,
-      "stop": 194.526
+      "stop": 195.9032
     }
   }
 }
