@@ -530,3 +530,6 @@ Sin salidas ni compras. Señal de B en XLE omitida: efectivo del leg B insuficie
 
 ## 2026-12-29 — Stops de Cortos (cierre)
 Sin cambios: los stops 2.5xATR recalculados (GRBK 51.87, KBH 43.56) quedan por encima de los actuales (+5%: 51.45 y 41.90) y en cortos el stop solo baja.
+
+## 2026-12-29 — Ajuste diario EXP-005 (cierre)
+Datos OK (data-build tardó ~35 min pero terminó bien; integridad OK, SPY al 29-dic). Plan: no es día de rebalanceo; 26 señales de compra pero con $265.95 el script exige $10 + $1 de comisión por posición ($286 para las 26), así que no compra ninguna. Efectivo EXP-005 sin cambios: $265.95. Decisión de diseño pendiente del usuario: comprar solo algunas señales cuando el efectivo no alcanza.
