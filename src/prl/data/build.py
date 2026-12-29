@@ -57,7 +57,23 @@ INICIO = "1990-01-01"
 # variables y mejoraría con el reintento, no esto. Son ~0.7% de un
 # universo de ~1600 símbolos, consistente con el nivel de delistings/
 # fusiones reales que este umbral está pensado para tolerar.
-UMBRAL_FALLIDAS_UNIVERSO = 20
+#
+# Subido de 20 a 30 el 2026-12-29: el grupo de "atascados" creció a 21
+# (se sumaron AES, DV, HZO, IRDM, MKTX, OGN, TCBI, TECH, VAL a los 12 de
+# arriba), tumbando 3 corridas seguidas (2026-12-28/29) sin Release
+# nuevo. Esta vez se confirmó la causa real, no solo se infirió por el
+# patrón: ROKU fue adquirida por Fox Corporation y dejó de cotizar en
+# Nasdaq el 2026-11-06 (fecha que coincide EXACTO con el "último dato"
+# que reportaba Yahoo); AES fue comprada (take-private) por un consorcio
+# GIP/EQT, con cierre el 2026-12-02 (también coincide con su "último
+# dato"); TECH (Bio-Techne) está en proceso de ser adquirida por Merck
+# KGaA. Es decir: una ola real de M&A/delistings de fin de 2026, no un
+# bloqueo técnico — este umbral existe precisamente para tolerar esto,
+# solo que la ola fue un poco más grande que el margen anterior. Subido
+# a 30 (no solo a 21) para dejar margen a que terminen de cerrarse los
+# tratos todavía pendientes (ej. TECH) sin tener que volver a tocar esto
+# en unas semanas.
+UMBRAL_FALLIDAS_UNIVERSO = 30
 # Días corridos de atraso tolerados entre "hoy" y el último dato de Yahoo
 # antes de tratarlo como una corrida fallida (no un aviso, ver
 # UMBRAL_HUECO_DIAS_HABILES en validate.py para huecos DENTRO de la
