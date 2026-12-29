@@ -16,14 +16,14 @@
         "positionId": 3661084522,
         "fill": 48.73,
         "monto_usd": 160.0,
-        "stop": 51.8811,
+        "stop": 51.8651,
         "cierre_minimo": 48.040000915527344
       },
       "KBH": {
         "positionId": 3661084557,
         "fill": 39.61,
         "monto_usd": 159.99,
-        "stop": 43.5914,
+        "stop": 43.5552,
         "cierre_minimo": 39.56999969482422
       }
     }

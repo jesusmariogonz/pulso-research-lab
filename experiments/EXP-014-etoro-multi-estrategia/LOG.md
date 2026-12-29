@@ -527,3 +527,6 @@ Sin cambios (ningún stop sube).
 
 ## 2026-12-29 — Mezcla EXP-008 (cierre)
 Sin salidas ni compras. Señal de B en XLE omitida: efectivo del leg B insuficiente ($9.92). Stops subidos (PATCH 202): AMZN 258.90→259.51, EMR 154.89→155.59, PLTR 194.53→195.90. Efectivo por leg: B 9.92, C 26.10, D 199.30.
+
+## 2026-12-29 — Stops de Cortos (cierre)
+Sin cambios: los stops 2.5xATR recalculados (GRBK 51.87, KBH 43.56) quedan por encima de los actuales (+5%: 51.45 y 41.90) y en cortos el stop solo baja.
