@@ -49,3 +49,6 @@ P-β: sin salidas ni compras. Stop subido (PATCH 202): U 46.04→46.25. P-γ: su
 
 ## 2026-12-29 — Ajuste diario P-β (cierre)
 P-β compra XLE (leg B, trend following): $94.70 invertidos, fill 63.13, 1.500079 unidades, positionId 3661685820, stop inicial 60.10 (PATCH incluido en la orden). Comisión $0.14 + spread $0.18. Sin salidas ni cambios de stops. P-γ: nada pendiente (descontinuada).
+
+## 2026-12-30 — Ajuste diario P-β (cierre)
+P-β compra RTX (leg B, trend following; instrumentId 1033, símbolo eToro 'RTX' no resolvía por símbolo y se usó el id): $101.55 invertidos, fill 210.09, 0.483367 unidades, positionId 3662408113, stop 199.99, comisión $1. Sin salidas ni cambios de stops. Efectivo B de P-β actualizado por el script.

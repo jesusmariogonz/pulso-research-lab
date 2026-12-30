@@ -554,3 +554,6 @@ Compra: OKTA (leg C, momentum breakout), $25.10 invertidos, fill 256.22, 0.09795
 
 ## 2026-12-30 — Ajuste diario EXP-005 (cierre)
 Datos OK (data-build ok, integridad OK, SPY al 30-dic). No es día de rebalanceo. Compras (compra parcial, $29.33 de efectivo): NX $13.63 invertidos, fill 15.38, id 3662408081, stop 13.24 (llenada); WHR $13.66, orden 403244734 waitingForMarket con stop 16.9657 (se llena en la apertura del 31-dic). WHR había salido por stop esa madrugada (−3.89) y volvió a calificar. Omitidas por efectivo: CLSK, FN, MBC, UNIT, VICR. Efectivo restante: $0.01.
+
+## 2026-12-30 — Stops de Cortos (cierre)
+GRBK 51.45→50.07 (PATCH 202). HUBG (20.75) y KBH (43.35) recalculados quedan por encima de los actuales y no se aplican (en cortos el stop solo baja).
