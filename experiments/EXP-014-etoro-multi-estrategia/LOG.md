@@ -542,3 +542,6 @@ A petición del usuario se compraron hoy mismo 24 de las 26 señales (omitidas: 
 
 ## 2026-12-30 — Apertura: 24 compras llenadas, WHR por stop, stops
 Verificación del 14:47 UTC: las 24 compras parciales de EXP-005 se llenaron (sin órdenes pendientes) y todas traen su stop en eToro (valores casi iguales a los sembrados). WHR se cerró por stop a 19.73 el 30-dic 02:03 UTC (P&L −3.89; cash += 29.30; eliminada del seguimiento). Stops subidos (PATCH 202): ABR 0.6917, DFH 5.4071, MARA 4.1129, PLAB 17.5943, ROCK 22.408, RH 50.6386, MU 607.5357, SNDK 73.7639, ONTO 146.8061, SITM 130.3129, SMTC 93.0514, QDEL 6.2657, GTM 2.1879, MTSI 202.24. Efectivo EXP-005 $29.33. Nota: la caída del día incluye $24 de comisiones de las 24 compras ($1 c/u).
+
+## 2026-12-30 — Chequeo de mediodía: stops EXP-005
+Subió 1 de 30: QDEL 6.2657→6.3655 (PATCH 202). Precios derivados de pnl%/tasa de apertura (lectura compacta; error ~0.1%).
