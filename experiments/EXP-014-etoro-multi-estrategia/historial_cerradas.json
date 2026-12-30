@@ -97,5 +97,14 @@
     "cierre": "2026-12-28",
     "motivo": "rebalanceo (ya no califica)",
     "pnl_usd": 4.24
+  },
+  {
+    "symbol": "WHR",
+    "pata": "exp005",
+    "direccion": "largo",
+    "apertura": "2026-12-18",
+    "cierre": "2026-12-30",
+    "motivo": "stop",
+    "pnl_usd": -3.89
   }
 ]
