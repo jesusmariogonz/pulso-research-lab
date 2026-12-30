@@ -545,3 +545,6 @@ Verificación del 14:47 UTC: las 24 compras parciales de EXP-005 se llenaron (si
 
 ## 2026-12-30 — Chequeo de mediodía: stops EXP-005
 Subió 1 de 30: QDEL 6.2657→6.3655 (PATCH 202). Precios derivados de pnl%/tasa de apertura (lectura compacta; error ~0.1%).
+
+## 2026-12-30 — Chequeo de antes del cierre: stops EXP-005
+Subió 1 de 30: ONTO 146.81→147.72 (PATCH 202).
