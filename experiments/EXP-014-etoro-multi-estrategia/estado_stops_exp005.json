@@ -178,5 +178,17 @@
     "stop_actual": 30.598571929931637,
     "atr14_usado": 2.4057140350341797,
     "ultima_actualizacion": "2026-12-30T20:53:20.661357+00:00"
+  },
+  "NX": {
+    "maximo_precio": 15.2,
+    "stop_actual": 13.235714285714286,
+    "atr14_usado": 0.9821428571428571,
+    "ultima_actualizacion": "2026-12-30T22:55:42.031365+00:00"
+  },
+  "WHR": {
+    "maximo_precio": 19.68,
+    "stop_actual": 16.965714558192662,
+    "atr14_usado": 1.357142720903669,
+    "ultima_actualizacion": "2026-12-30T22:55:42.380929+00:00"
   }
 }

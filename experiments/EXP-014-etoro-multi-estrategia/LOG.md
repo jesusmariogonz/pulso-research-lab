@@ -551,3 +551,6 @@ Subió 1 de 30: ONTO 146.81→147.72 (PATCH 202).
 
 ## 2026-12-30 — Mezcla EXP-008 (cierre)
 Compra: OKTA (leg C, momentum breakout), $25.10 invertidos, fill 256.22, 0.097951 unidades, positionId 3662408066, stop inicial 234.03, comisión $1. Señal de B en RTX omitida: efectivo del leg B insuficiente ($9.92). Stop subido (PATCH 202): PLTR 195.91→200.26. Efectivo por leg: B 9.92, C 0.00, D 199.30.
+
+## 2026-12-30 — Ajuste diario EXP-005 (cierre)
+Datos OK (data-build ok, integridad OK, SPY al 30-dic). No es día de rebalanceo. Compras (compra parcial, $29.33 de efectivo): NX $13.63 invertidos, fill 15.38, id 3662408081, stop 13.24 (llenada); WHR $13.66, orden 403244734 waitingForMarket con stop 16.9657 (se llena en la apertura del 31-dic). WHR había salido por stop esa madrugada (−3.89) y volvió a calificar. Omitidas por efectivo: CLSK, FN, MBC, UNIT, VICR. Efectivo restante: $0.01.
