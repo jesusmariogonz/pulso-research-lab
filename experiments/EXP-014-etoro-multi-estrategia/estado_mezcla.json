@@ -1,7 +1,7 @@
 {
   "cash": {
     "B": 9.92,
-    "C": 26.1,
+    "C": 0.0,
     "D": 199.3
   },
   "capital_leg": {
@@ -40,7 +40,15 @@
       "fill": 208.4,
       "positionId": 3658956669,
       "monto_usd": 68.07,
-      "stop": 195.9032
+      "stop": 200.2575
+    },
+    "OKTA": {
+      "leg": "C",
+      "estrategia": "momentum_breakout",
+      "fill": 256.22,
+      "positionId": 3662408066,
+      "monto_usd": 25.1,
+      "stop": 234.03
     }
   }
 }

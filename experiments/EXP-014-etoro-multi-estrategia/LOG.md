@@ -548,3 +548,6 @@ Subió 1 de 30: QDEL 6.2657→6.3655 (PATCH 202). Precios derivados de pnl%/tasa
 
 ## 2026-12-30 — Chequeo de antes del cierre: stops EXP-005
 Subió 1 de 30: ONTO 146.81→147.72 (PATCH 202).
+
+## 2026-12-30 — Mezcla EXP-008 (cierre)
+Compra: OKTA (leg C, momentum breakout), $25.10 invertidos, fill 256.22, 0.097951 unidades, positionId 3662408066, stop inicial 234.03, comisión $1. Señal de B en RTX omitida: efectivo del leg B insuficiente ($9.92). Stop subido (PATCH 202): PLTR 195.91→200.26. Efectivo por leg: B 9.92, C 0.00, D 199.30.
