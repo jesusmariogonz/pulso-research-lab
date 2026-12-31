@@ -106,5 +106,14 @@
     "cierre": "2026-12-30",
     "motivo": "stop",
     "pnl_usd": -3.89
+  },
+  {
+    "symbol": "RH",
+    "pata": "exp005",
+    "direccion": "largo",
+    "apertura": "2026-12-18",
+    "cierre": "2026-12-31",
+    "motivo": "stop",
+    "pnl_usd": -4.97
   }
 ]

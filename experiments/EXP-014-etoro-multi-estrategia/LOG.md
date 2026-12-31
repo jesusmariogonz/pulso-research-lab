@@ -557,3 +557,6 @@ Datos OK (data-build ok, integridad OK, SPY al 30-dic). No es día de rebalanceo
 
 ## 2026-12-30 — Stops de Cortos (cierre)
 GRBK 51.45→50.07 (PATCH 202). HUBG (20.75) y KBH (43.35) recalculados quedan por encima de los actuales y no se aplican (en cortos el stop solo baja).
+
+## 2026-12-31 — Apertura: RH por stop, WHR llenada, 28 stops
+RH se cerró por stop a 51.00 el 31-dic 13:10 UTC (P&L −4.97; cash += 28.23; eliminada del seguimiento). La orden de WHR del 30-dic se llenó a 19.84 ($13.65, stop 16.98). Stops subidos (PATCH 202, todos por pocos centavos salvo PLAB 17.59→18.45 y MU 607.5→614.6): ABR, ROCK, PLAB, DFH, MARA, AMAT, LRCX, MU, SNDK, TER, FORM, MXL, ONTO, PENG, AMKR, ICHR, ACMR, SITM, SMTC, COHU, LEU, ACLS, QDEL, MKSI, UCTT, KLIC, MTSI, CCOI. Efectivo EXP-005 $28.24.
