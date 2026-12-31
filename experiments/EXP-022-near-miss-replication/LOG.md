@@ -52,3 +52,8 @@ P-β compra XLE (leg B, trend following): $94.70 invertidos, fill 63.13, 1.50007
 
 ## 2026-12-30 — Ajuste diario P-β (cierre)
 P-β compra RTX (leg B, trend following; instrumentId 1033, símbolo eToro 'RTX' no resolvía por símbolo y se usó el id): $101.55 invertidos, fill 210.09, 0.483367 unidades, positionId 3662408113, stop 199.99, comisión $1. Sin salidas ni cambios de stops. Efectivo B de P-β actualizado por el script.
+
+### 2026-12-31 — P-β (cierre)
+Plan: sin cierres ni stops; compra CVX (Chevron) $26.65, stop ref 205.62, entry ref 215.87. Mercado cerrado: orden 403395162 PENDIENTE (waitingForMarket, stop 205.62 adjunto); se llena el lunes 4-ene.
+ALERTA: el símbolo "CVX" en eToro resuelve a Convex Finance (cripto, ~$20), NO a Chevron. Chevron es instrumentId 1014 (símbolo CVX.US). Se detectó en prepare-trade (no se colocó); la orden se hizo con instrumentId=1014. Cualquier rutina que compre CVX debe usar instrumentId 1014.
+Pendiente: al llenarse, `sembrar beta CVX.US B_mediano_plazo trend_following FILL POSITION_ID 26.65 205.62`. Cierres de gamma: ya registrados (liquidar gamma, 28-dic).
