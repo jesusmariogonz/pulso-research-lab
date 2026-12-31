@@ -18,7 +18,8 @@ for p in pos:
            "invertido": p["invested"], "pnl": p["pnl"], "pnlPct": p["pnlPercent"], "stopLossRate": p["stopLossRate"]}
     (cortos if p["direction"] == "short" else mezcla if s in mezcla_syms else exp5).append(row)
 ec = json.loads((EXP / "estado_cortos.json").read_text()); em = json.loads((EXP / "estado_mezcla.json").read_text())
-cash5 = json.loads((EXP / "estado_capital_exp005.json").read_text())["cash_disponible_usd"]
+_e5 = json.loads((EXP / "estado_capital_exp005.json").read_text())
+cash5 = round(_e5["cash_disponible_usd"] + _e5.get("comprometido_pendiente_usd", 0.0), 2)  # incluye efectivo congelado en ordenes pendientes
 ent = {"posiciones_exp005": exp5, "cash_exp005_usd": cash5, "posiciones_cortos": cortos, "cash_cortos_usd": ec["cash_disponible_usd"],
        "posiciones_mezcla": mezcla, "cash_mezcla_usd": round(sum(em["cash"].values()), 2),
        "cerradas": json.loads((EXP / "historial_cerradas.json").read_text()) if (EXP / "historial_cerradas.json").exists() else []}
