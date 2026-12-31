@@ -572,3 +572,6 @@ Día de salida (viernes 1-ene feriado). La rutina disparó a las 20:55 UTC, pero
 
 ### 2026-12-31 — Mezcla (cierre)
 Sin salidas, stops ni compras. Señales B (CVX, MA, META, V) omitidas por efectivo del leg B ($9.92). Efectivo: B 9.92, C 0.00, D 199.30.
+
+### 2026-12-31 — Cortos stops
+GRBK stop 50.06→49.78 (aplicado). HUBG (20.62) y KBH (42.76) no se tocan: el nuevo nivel es mayor al actual (solo bajan). Cierres pendientes hasta lunes.
