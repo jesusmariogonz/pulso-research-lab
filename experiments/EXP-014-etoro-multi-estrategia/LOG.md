@@ -569,3 +569,6 @@ Sin cambios (ningún stop sube).
 
 ## 2026-12-31 — Salida de la cohorte de Cortos (órdenes en espera hasta el lunes 4-ene)
 Día de salida (viernes 1-ene feriado). La rutina disparó a las 20:55 UTC, pero un reinicio de la sesión expiró los tokens y las órdenes de cierre se colocaron a las ~21:04-21:05 UTC, con el mercado ya cerrado (cierra 21:00 UTC): HUBG orden 403451776 (id 3661084427), GRBK 403463542 (3661084522), KBH 403451783 (3661084557), todas waitingForMarket. Se ejecutarán en la apertura del lunes 4-ene; mientras tanto conservan sus stops (HUBG 19.68, GRBK 50.06, KBH 41.90). Última lectura (20:53 UTC): GRBK +7.29, HUBG +6.02, KBH +1.17 (≈ +$14.5 no realizado). PENDIENTE el lunes tras la apertura: confirmar fills con get-my-trading-history y registrar con exp014_ejecutar_cortos.py liquidar SYM <recibido> las 3 (cierra la cohorte y deja el efectivo para la siguiente). La rutina de fijación del lunes 12:13 UTC dirá 'ninguna' porque la cohorte sigue abierta: hay que fijar y abrir la cohorte del 4-ene manualmente después de liquidar (desviación: el pre-registro quedaría posterior a la apertura).
+
+### 2026-12-31 — Mezcla (cierre)
+Sin salidas, stops ni compras. Señales B (CVX, MA, META, V) omitidas por efectivo del leg B ($9.92). Efectivo: B 9.92, C 0.00, D 199.30.
