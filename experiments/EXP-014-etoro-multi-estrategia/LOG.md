@@ -563,3 +563,6 @@ RH se cerró por stop a 51.00 el 31-dic 13:10 UTC (P&L −4.97; cash += 28.23; e
 
 ## 2026-12-31 — Chequeo de mediodía: stops EXP-005
 Sin cambios (ningún stop sube).
+
+## 2026-12-31 — Chequeo de antes del cierre: stops EXP-005
+Sin cambios (ningún stop sube).
