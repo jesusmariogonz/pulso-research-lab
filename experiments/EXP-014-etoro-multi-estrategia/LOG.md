@@ -575,3 +575,7 @@ Sin salidas, stops ni compras. Señales B (CVX, MA, META, V) omitidas por efecti
 
 ### 2026-12-31 — Cortos stops
 GRBK stop 50.06→49.78 (aplicado). HUBG (20.62) y KBH (42.76) no se tocan: el nuevo nivel es mayor al actual (solo bajan). Cierres pendientes hasta lunes.
+
+### 2026-12-31 — EXP-005 ajuste diario (día de rebalanceo; viernes 1-ene feriado)
+Datos: data-build OK, SPY al 2026-12-31. Ventas: ninguna (las 31 posiciones siguen calificando). Compras (parcial por efectivo $28.24): MBC y RH $13.12 c/u + $1 comisión; órdenes 403393175 (MBC) y 403389514 (RH) en espera (mercado cerrado) → se llenan el lunes 4-ene. Omitidas por efectivo: CLSK, FN, PDFS, VICR. Cash final 0.00.
+Pendiente lunes: al llenarse, `--sembrar` de MBC y RH con precio real + PATCH del stop (sin stop hasta entonces) y agregarlas al seguimiento. Nota: RH había salido por stop hoy a 51.00 y vuelve a señalar.
